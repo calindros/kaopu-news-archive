@@ -1,11 +1,235 @@
 {
   "details": {
     "date": "2026-11-30",
-    "timestamp": 1796016733,
+    "timestamp": 1796019658,
     "totalPages": 1,
-    "total": 269
+    "total": 270
   },
   "stories": [
+    {
+      "id": "hong-kong-ticketing-system-hack-user-data-5c1ae0",
+      "title": "美国大学理事会系统遭网攻致用户信息外泄",
+      "description": "美国大学理事会管理的新账户注册和CSS Profile助学金申请系统遭网络攻击，部分用户基本账户信息外泄。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T05:22:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-26",
+      "url": "https://kaopu.news/story/2026-11-26/hong-kong-ticketing-system-hack-user-data-5c1ae0",
+      "reference": [
+        "财新",
+        "世界日报"
+      ],
+      "section": "china",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "south-korean-judges-meeting-weighs-independence-statement-c22223",
+      "title": "共同民主党称追责曹喜大并非攻击司法机构",
+      "description": "韩国共同民主党表示，追究大法院院长曹喜大的个人责任，不等于攻击整个司法机构。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T04:55:36+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/south-korean-judges-meeting-weighs-independence-statement-c22223",
+      "reference": [
+        "韩国国际广播电台"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-manufacturing-pmi-rises-remains-below-50-736463",
+      "title": "中国11月制造业PMI微升至49.4仍连续两月收缩",
+      "description": "中国国家统计局和中国物流与采购联合会11月30日公布，11月制造业采购经理指数（PMI）为49.4，较上月上升0.1个百分点，但已连续两个月低于50，仍处于收缩区间。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T04:55:20+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/china-manufacturing-pmi-rises-remains-below-50-736463",
+      "reference": [
+        "澎湃新闻",
+        "第一财经",
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "telegraph-zelensky-signals-crimea-bridge-destruction-8a8779",
+      "title": "《每日电讯报》称泽连斯基示意摧毁克里米亚大桥",
+      "description": "据英国《每日电讯报》援引乌克兰官员和军方相关人士报道，泽连斯基已示意指挥官彻底摧毁连接克里米亚与俄罗斯的大桥剩余部分，乌方正筹备更多袭击。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T04:35:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/telegraph-zelensky-signals-crimea-bridge-destruction-8a8779",
+      "reference": [
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "russian-strike-chernihiv-company-kills-seven-36c18c",
+      "title": "俄军袭击乌克兰切尔尼戈夫州企业致7死7伤",
+      "description": "俄罗斯军队对乌克兰北部切尔尼戈夫州一家地方企业发动袭击，造成7人死亡、7人受伤。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T04:35:06+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/russian-strike-chernihiv-company-kills-seven-36c18c",
+      "reference": [
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "iran-starlink-unauthorized-us-military-action-e94a5d",
+      "title": "SpaceX否认伊朗曾用星链攻击美军",
+      "description": "SpaceX于11月29日否认伊朗军方在战争初期曾使用星链支援针对美军的行动，并要求《华盛顿邮报》撤回报道、公开道歉。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T04:35:02+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-29",
+      "url": "https://kaopu.news/story/2026-11-29/iran-starlink-unauthorized-us-military-action-e94a5d",
+      "reference": [
+        "联合早报",
+        "世界日报",
+        "东亚日报",
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "setsuko-thurlow-urges-nuclear-ban-treaty-abolition-f37712",
+      "title": "瑟洛·节子呼吁借《禁止核武器条约》推动废核",
+      "description": "广岛原子弹轰炸受害者瑟洛·节子11月29日在纽约一场集会上讲述亲历轰炸的经历，并批评妇女、儿童、老人等平民遭到不加区分的杀戮。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T04:34:57+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/setsuko-thurlow-urges-nuclear-ban-treaty-abolition-f37712",
+      "reference": [
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "marape-taiwan-office-closure-seeks-china-un-support-f41d86",
+      "title": "马拉普称关闭台湾驻处以争取中国支持布干维尔议题",
+      "description": "巴布亚新几内亚总理詹姆斯·马拉普30日在悉尼一场会议上表示，关闭台湾驻巴纽代表处，是为争取中国在联合国安理会支持巴纽处理布干维尔独立问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T04:33:04+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/marape-taiwan-office-closure-seeks-china-un-support-f41d86",
+      "reference": [
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "singapore-survey-shows-residents-support-death-penalty-9eefa0",
+      "title": "新加坡调查显示近九成居民支持对严重罪行使用死刑",
+      "description": "新加坡内政部11月30日公布的调查显示，86.9%的受访公民及永久居民赞成对谋杀、贩毒等严重罪行适用死刑，高于2023年的77.4%和2021年的73.7%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T04:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/singapore-survey-shows-residents-support-death-penalty-9eefa0",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "singapore-youth-drug-assessment-tool-c67731",
+      "title": "新加坡内政部将试行青少年防毒评估工具",
+      "description": "新加坡内政部11月30日宣布，将于2027年1月至6月与多个社区机构试行“青少年防毒能力与资源评估工具”（Youth CRADA Tool），并根据一线工作人员的意见和使用情况加以完善。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T04:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/singapore-youth-drug-assessment-tool-c67731",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-fsc-stock-curbs-review-deadline-8c3f93",
+      "title": "金管会称处置股制度检讨最迟明年1月底公布",
+      "description": "台湾金融监督管理委员会主委彭金隆11月30日表示，台湾证券交易所已于11月27日召集专家学者研议处置股制度。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T04:25:58+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/taiwan-fsc-stock-curbs-review-deadline-8c3f93",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "us-newborn-hepatitis-b-vaccine-rate-falls-577fff",
+      "title": "美国新生儿出生后一天内乙肝疫苗接种率降至66%",
+      "description": "美国新生儿出生后一天内接种乙肝疫苗的比例，在2022年达到80%后开始回落，到2026年6月降至66%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T04:12:33+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/us-newborn-hepatitis-b-vaccine-rate-falls-577fff",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "indonesia-tycoon-accused-treason-china-8bb508",
       "title": "普拉博沃指前警察总长策划反政府行动并企图杀害他",
@@ -25,6 +249,42 @@
       "sources": []
     },
     {
+      "id": "panama-arrests-zhang-liang-china-seeks-extradition-90e0b7",
+      "title": "巴拿马警方逮捕张亮中国要求引渡回国",
+      "description": "据纽约时报报道，巴拿马警方7月一个周六上午在巴拿马城拦下商人张亮的黑色奔驰车，查验身份时发现中国方面发出的国际刑警组织红色通缉令。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T04:09:56+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/panama-arrests-zhang-liang-china-seeks-extradition-90e0b7",
+      "reference": [
+        "纽约时报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-fsc-orders-otp-review-f4d33b",
+      "title": "金管会要求银行公会检讨网银OTP验证",
+      "description": "台湾金融监督管理委员会（简称金管会）要求台湾银行公会全面检讨网银一次性密码（OTP）验证方式，并表示将逐案厘清近期盗转事件的责任归属。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T04:04:34+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/taiwan-fsc-orders-otp-review-f4d33b",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "trump-says-huang-launches-chips-outdating-blackwell-efcc5c",
       "title": "特朗普称两款英伟达芯片将超越Blackwell",
       "description": "美国总统特朗普11月29日在华盛顿表示，英伟达首席执行官黄仁勋将推出两款性能超过该公司现有旗舰Blackwell的人工智能芯片。",
@@ -41,6 +301,26 @@
       ],
       "section": "ai",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "alaska-aleutian-quake-tsunami-warning-15df37",
+      "title": "阿留申群岛外海强震后美国发布海啸警报",
+      "description": "阿拉斯加阿留申群岛附近海域发生强震，美国国家海啸预警中心随后向部分沿岸地区发布海啸警报。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T04:00:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/alaska-aleutian-quake-tsunami-warning-15df37",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "world",
+      "sourceCount": 3,
       "sources": []
     },
     {
@@ -191,6 +471,26 @@
       "sources": []
     },
     {
+      "id": "chang-chia-chun-seeks-yunlin-recount-798e4b",
+      "title": "云林地院将全面重计县长选举选票",
+      "description": "云林地方法院将对云林县长选举638个投开票所、超过35万张选票全面重新计票，预计12月7日起进行。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T03:24:55+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-28",
+      "url": "https://kaopu.news/story/2026-11-28/chang-chia-chun-seeks-yunlin-recount-798e4b",
+      "reference": [
+        "中央通訊社",
+        "联合早报",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 10,
+      "sources": []
+    },
+    {
       "id": "asml-tsmc-expand-euv-masks-double-throughput-6f3557",
       "title": "阿斯麦台积电推进光掩模扩容力求曝光效率翻倍",
       "description": "阿斯麦与台积电正推动扩大EUV曝光设备使用的光掩模，计划将其从6英寸见方改为6英寸×12英寸的长方形。",
@@ -249,27 +549,6 @@
       "sources": []
     },
     {
-      "id": "china-manufacturing-pmi-rises-remains-below-50-736463",
-      "title": "中国11月制造业PMI微升至49.4仍处收缩区间",
-      "description": "国家统计局与中国物流与采购联合会11月30日公布的数据显示，2026年11月制造业采购经理指数（PMI）为49.4，比上月上升0.1个百分点，连续第二个月低于50的荣枯线。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T03:05:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/china-manufacturing-pmi-rises-remains-below-50-736463",
-      "reference": [
-        "澎湃新闻",
-        "第一财经",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "el-nino-floods-ecuador-kill-34-6d8bca",
       "title": "世界气象组织预计厄尔尼诺12月创纪录",
       "description": "世界气象组织称，厄尔尼诺自2026年8月以来不断增强，预计12月达到有记录以来最强水平；据预测，其峰值强度约为3.3至3.5摄氏度，将超过此前2.9摄氏度的最高纪录；该组织预计其影响延续至2027年。",
@@ -285,45 +564,6 @@
       ],
       "section": "world",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "iran-starlink-unauthorized-us-military-action-e94a5d",
-      "title": "SpaceX否认华邮关于伊朗用星链攻击美军的报道",
-      "description": "SpaceX于11月29日在社交平台X发声明，否认《华盛顿邮报》有关伊朗在战争初期使用星链支援针对美军行动的报道。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T02:55:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-29",
-      "url": "https://kaopu.news/story/2026-11-29/iran-starlink-unauthorized-us-military-action-e94a5d",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "东亚日报",
-        "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "marape-taiwan-office-closure-seeks-china-un-support-f41d86",
-      "title": "马拉佩称关闭台湾办事处为争取中国安理会支持",
-      "description": "巴布亚新几内亚总理马拉佩称，关闭台湾驻巴新办事处，是为了争取中国在联合国安理会的支持。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T02:49:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/marape-taiwan-office-closure-seeks-china-un-support-f41d86",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -682,24 +922,6 @@
       ],
       "section": "world",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "south-korean-judges-meeting-weighs-independence-statement-c22223",
-      "title": "韩国法官代表会议讨论是否发表司法独立声明",
-      "description": "韩国各级法院法官代表11月30日上午在京畿道高阳市司法研修院召开全国法官代表会议，讨论司法制度和审判实务，并探讨是否就弹劾大法院院长曹喜大及司法独立问题发表共同声明。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T01:05:31+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/south-korean-judges-meeting-weighs-independence-statement-c22223",
-      "reference": [
-        "韩国国际广播电台"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -1377,27 +1599,6 @@
       "sources": []
     },
     {
-      "id": "us-china-russia-discuss-apec-leaders-meeting-04a17e",
-      "title": "中美俄领导人首次三方会晤发表和平宣言",
-      "description": "中国国家主席习近平、美国总统唐纳德·特朗普和俄罗斯总统弗拉基米尔·普京在深圳举行三国领导人首次面对面会晤，会后发表《中俄美元首和平宣言》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-29T13:34:30+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-02",
-      "url": "https://kaopu.news/story/2026-11-02/us-china-russia-discuss-apec-leaders-meeting-04a17e",
-      "reference": [
-        "韩国国际广播电台",
-        "联合早报",
-        "日经",
-        "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 300,
-      "sources": []
-    },
-    {
       "id": "chen-jining-shanghai-party-chief-investigation-c09533",
       "title": "中央纪委国家监委调查上海市委书记陈吉宁",
       "description": "中共中央纪委国家监委11月24日晚宣布，时任上海市委书记、中央政治局委员陈吉宁因涉嫌严重违纪违法，正在接受审查调查。",
@@ -1457,24 +1658,6 @@
       "sources": []
     },
     {
-      "id": "iranian-rial-hits-record-low-nears-3-million-2ff4f2",
-      "title": "伊朗里亚尔跌至历史新低逼近兑美元300万关口",
-      "description": "伊朗里亚尔在持续九个月的战事和美国收紧制裁的压力下跌至历史低位。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-29T13:01:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-29",
-      "url": "https://kaopu.news/story/2026-11-29/iranian-rial-hits-record-low-nears-3-million-2ff4f2",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "us-shoppers-stockpile-black-friday-essentials-1f2f3d",
       "title": "美国黑五网购销售额增至131亿美元",
       "description": "美国2026年“黑色星期五”网购销售额达到131亿美元，同比增长11.1%，超过Adobe Analytics此前约129亿美元的预估。",
@@ -1493,24 +1676,6 @@
       ],
       "section": "life",
       "sourceCount": 10,
-      "sources": []
-    },
-    {
-      "id": "niger-junta-sanctions-cnpc-49825f",
-      "title": "尼日尔军政府宣布制裁中石油及其子公司",
-      "description": "尼日尔军政府宣布制裁中国石油天然气集团（中石油）及其子公司，包括收回阿加德姆地区未开发油田的开发权，并调整出口管道费用承担安排。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-29T12:41:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-29",
-      "url": "https://kaopu.news/story/2026-11-29/niger-junta-sanctions-cnpc-49825f",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -1624,25 +1789,6 @@
       "sources": []
     },
     {
-      "id": "afghanistan-school-mine-warehouse-blast-kills-students-12a5f6",
-      "title": "阿富汗矿企炸药仓库爆炸致10名学生死亡",
-      "description": "阿富汗库纳尔省阿萨达巴德郊区一处矿企炸药仓库于当地时间11月28日上午10时左右爆炸，临近一所学校。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-29T11:57:10+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/afghanistan-school-mine-warehouse-blast-kills-students-12a5f6",
-      "reference": [
-        "联合早报",
-        "公视"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "bank-wealth-products-suffer-drawdowns-982e60",
       "title": "银行理财净值普遍回撤持有人集中晒出亏损",
       "description": "银行理财净值近期普遍回撤，R1、R2产品持有人在社交平台集中发布亏损截图；多家理财公司已解释波动原因，并提醒投资者避免因短期下跌急于赎回。",
@@ -1697,26 +1843,6 @@
       "sources": []
     },
     {
-      "id": "chang-chia-chun-seeks-yunlin-recount-798e4b",
-      "title": "台湾云林地院查封选票 将重新计票",
-      "description": "台湾云林地方法院验票小组29日进入云林县选举委员会，在双方阵营代表和律师见证下，拆开选票存放室封条，对全县638个投开票所、超过35万张选票进行查封和证据保全。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-29T11:27:43+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/chang-chia-chun-seeks-yunlin-recount-798e4b",
-      "reference": [
-        "中央通訊社",
-        "联合早报",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 9,
-      "sources": []
-    },
-    {
       "id": "philippines-asserts-defense-partner-choice-e1d8e5",
       "title": "菲律宾国防部强调有权自主选择防务伙伴",
       "description": "菲律宾国防部发言人安多隆11月29日回应中国对日本拟向菲律宾提供海岸监视雷达和无人机的批评，称菲律宾作为主权国家，有权自行选择合作伙伴并决定如何增强国防能力。",
@@ -1751,24 +1877,6 @@
       ],
       "section": "us",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "california-coast-heat-raises-flood-risk-ef0d4e",
-      "title": "加州沿岸海温刷新纪录加剧洪灾风险",
-      "description": "加州沿岸海水近期异常偏暖。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-29T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-29",
-      "url": "https://kaopu.news/story/2026-11-29/california-coast-heat-raises-flood-risk-ef0d4e",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "world",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2345,25 +2453,6 @@
       "sources": []
     },
     {
-      "id": "hong-kong-ticketing-system-hack-user-data-5c1ae0",
-      "title": "美国大学委员会系统遭黑客入侵致用户信息外泄",
-      "description": "负责美国大学入学考试SAT的美国大学委员会称，黑客侵入其用于开设新账户和提交助学金申请的系统，部分用户基本账户信息外泄。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-29T06:15:18+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-26",
-      "url": "https://kaopu.news/story/2026-11-26/hong-kong-ticketing-system-hack-user-data-5c1ae0",
-      "reference": [
-        "财新",
-        "世界日报"
-      ],
-      "section": "china",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "peco-raises-philadelphia-electricity-rates-99ebb8",
       "title": "Peco将于12月1日起上调费城地区电价约一成",
       "description": "费城电力公司Peco将从12月1日起上调电力供应价格，用户每千瓦时电价将上涨约10.3%。",
@@ -2635,25 +2724,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "hsieh-concedes-tainan-mayor-race-1941ac",
-      "title": "陈亭妃胜出台南市长选举将接任市长",
-      "description": "民进党籍陈亭妃赢得台湾台南市长选举，国民党籍谢龙介于11月28日晚在竞选总部自行宣布败选。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-29T05:20:57+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/hsieh-concedes-tainan-mayor-race-1941ac",
-      "reference": [
-        "中央通訊社",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -3136,24 +3206,6 @@
       "sources": []
     },
     {
-      "id": "shanghai-adds-batch12-drugs-fixed-reimbursement-b3bea4",
-      "title": "上海将第十二批集采药品纳入定额报销",
-      "description": "上海市医保局、上海市卫生健康委员会和上海市药品监督管理局发布通知，将第十二批国家组织药品集中带量采购中符合条件的品种纳入医保支付协同范围。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-28T11:15:37.548533+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/shanghai-adds-batch12-drugs-fixed-reimbursement-b3bea4",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "mamdani-staff-pay-raises-850000-cbae17",
       "title": "马姆达尼被曝为市府幕僚加薪85万美元",
       "description": "《星岛日报美国版》援引《纽约邮报》报道，纽约市长马姆达尼自2026年1月上任以来，至少为46名市府幕僚加薪，金额合计85万美元。",
@@ -3168,24 +3220,6 @@
         "星岛日报美国版"
       ],
       "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nyc-report-grocery-prices-rise-31-percent-650874",
-      "title": "纽约市报告称都会区杂货价格上涨31%",
-      "description": "纽约市经济发展局近日发布报告称，纽约市、纽瓦克、泽西市及周边郊区的食品杂货价格较2019年上涨31%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-28T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/nyc-report-grocery-prices-rise-31-percent-650874",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "life",
       "sourceCount": 1,
       "sources": []
     },
@@ -3222,24 +3256,6 @@
         "星岛日报美国版"
       ],
       "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "singapore-approves-hainan-poultry-imports-bd693a",
-      "title": "新加坡食品局批准海南冷冻及冰鲜禽肉进口",
-      "description": "新加坡食品局已批准海南省向新加坡出口冷冻和冰鲜禽肉，获准品类包括鸡、火鸡、鸭、鹅、鹌鹑、乳鸽、珍珠鸡和野鸡。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-28T10:53:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/singapore-approves-hainan-poultry-imports-bd693a",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "life",
       "sourceCount": 1,
       "sources": []
     },
