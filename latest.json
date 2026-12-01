@@ -1,11 +1,123 @@
 {
   "details": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "timestamp": 1796080572,
     "totalPages": 1,
-    "total": 266
+    "total": 267
   },
   "stories": [
+    {
+      "id": "li-qiang-promulgates-cross-border-gambling-regulation-d1dd9d",
+      "title": "国务院公布跨境赌博防治条例将于明年施行",
+      "description": "中国国务院11月30日公布《跨境赌博防治条例》，条例将于2027年1月1日起施行。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T23:21:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/li-qiang-promulgates-cross-border-gambling-regulation-d1dd9d",
+      "reference": [
+        "澎湃新闻",
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
+      "title": "黄仁勋辞职11天后重返英伟达",
+      "description": "英伟达首席执行官黄仁勋于11月23日获董事会同意复职，距离他辞职仅11天。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T23:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-23",
+      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报",
+        "中央通訊社"
+      ],
+      "section": "us",
+      "sourceCount": 282,
+      "sources": []
+    },
+    {
+      "id": "hongkongers-observe-taipei-election-815f88",
+      "title": "香港个人观选者赴台观察台北选举现场",
+      "description": "23岁的香港人Tiffany于2026年11月赴台观察选举，并参加台湾民进党台北市长候选人沈伯洋的造势活动。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T22:59:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/hongkongers-observe-taipei-election-815f88",
+      "reference": [
+        "端传媒"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "sbs-australia-housing-prices-record-drop-1d61f2",
+      "title": "SBS称澳大利亚房价创四十多年来最大跌幅",
+      "description": "据SBS早新闻报道，澳大利亚房价出现四十多年来最严重的跌势。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T22:22:39+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/sbs-australia-housing-prices-record-drop-1d61f2",
+      "reference": [
+        "SBS"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "new-york-metropolitan-park-casino-design-approved-49d2f9",
+      "title": "纽约市公共设计委员会通过赌场综合体初步设计",
+      "description": "纽约市公共设计委员会于11月30日通过皇后区大都会公园赌场综合体的初步设计申请，表决中仅一名委员反对。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T22:08:16+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/new-york-metropolitan-park-casino-design-approved-49d2f9",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "middle-east-oil-supply-rebound-cuts-prices-19574f",
+      "title": "中东原油供应回升促国际油价下跌",
+      "description": "中东原油供应回升、俄罗斯出口维持高位之际，越来越多分析师预计全球石油市场将再现供应过剩，国际油价下跌。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T22:04:05+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/middle-east-oil-supply-rebound-cuts-prices-19574f",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "jensen-huang-plans-senate-banking-hearing-89052a",
       "title": "美国国会将质询黄仁勋追查芯片流向",
@@ -229,8 +341,8 @@
     },
     {
       "id": "york-region-police-arrest-11-alleged-hitman-network-dcc4f3",
-      "title": "约克区警方称拘捕11人瓦解涉买凶杀人网络",
-      "description": "约克区警方称，代号“Project Playmaker”的联合行动拘捕11人，并瓦解一个涉嫌买凶杀人的犯罪网络。",
+      "title": "约克区警方称瓦解涉嫌买凶杀人网络拘捕11人",
+      "description": "约克区警方11月30日宣布，代号“Project Playmaker”的跨警区调查瓦解了一个涉嫌提供买凶杀人服务的犯罪网络，11人被捕，共被提出185项控罪。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -242,7 +354,7 @@
         "星岛日报加拿大版"
       ],
       "section": "world",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -1832,24 +1944,6 @@
       "sources": []
     },
     {
-      "id": "li-qiang-promulgates-cross-border-gambling-regulation-d1dd9d",
-      "title": "李强签署国务院令公布跨境赌博防治条例",
-      "description": "国务院总理李强近日签署国务院令，公布《跨境赌博防治条例》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T11:03:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/li-qiang-promulgates-cross-border-gambling-regulation-d1dd9d",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "dr-congo-ebola-deaths-reach-6025-96e467",
       "title": "刚果（金）埃博拉疫情死亡人数升至6025人",
       "description": "刚果（金）卫生部11月29日公布的数据显示，5月中旬暴发的埃博拉疫情已造成6025人死亡、12254人确诊，波及全国8个省份；另有3387人康复。",
@@ -2473,24 +2567,6 @@
       "sources": []
     },
     {
-      "id": "byd-exclusive-talks-acquire-hambach-plant-fee791",
-      "title": "路透社称比亚迪排他谈判收购汉巴赫工厂",
-      "description": "据路透社报道，比亚迪正与英力士汽车就收购法国东北部汉巴赫工厂进行排他性谈判；两名知情人士称，交易最快可于2027年1月达成。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T07:43:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/byd-exclusive-talks-acquire-hambach-plant-fee791",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-regulators-order-risky-herbal-injection-sales-halt-6667a3",
       "title": "三部门要求风险大于获益中药注射剂停产停售",
       "description": "国家药监局、国家卫生健康委和国家中医药局近日联合发布2026年第112号公告，要求药品上市许可持有人加强对已上市中药注射剂的管理，制定上市后研究和评价计划。",
@@ -3022,27 +3098,6 @@
       "sources": []
     },
     {
-      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "特朗普介入后英伟达董事会恢复黄仁勋职务",
-      "description": "英伟达董事会于11月23日决定恢复黄仁勋的首席执行官职务，结束他辞职后的11天离任。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T02:31:56+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-23",
-      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "纽约时报",
-        "中央通訊社"
-      ],
-      "section": "us",
-      "sourceCount": 281,
-      "sources": []
-    },
-    {
       "id": "china-us-container-shipments-rise-5c81c8",
       "title": "中国对美海运集装箱量10月同比增长18.9%",
       "description": "2026年10月，中国发往美国的海运集装箱量同比增加18.9%，带动亚洲对美货运总量增长。",
@@ -3318,45 +3373,6 @@
       ],
       "section": "us",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "new-york-thanksgiving-storms-wind-rain-6e2028",
-      "title": "梅西感恩节大游行改期后在曼哈顿举行",
-      "description": "梅西百货第100届感恩节大游行于11月28日在纽约曼哈顿中城举行。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-29T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-22",
-      "url": "https://kaopu.news/story/2026-11-22/new-york-thanksgiving-storms-wind-rain-6e2028",
-      "reference": [
-        "世界日报",
-        "星岛日报美国版",
-        "联合早报",
-        "公视"
-      ],
-      "section": "life",
-      "sourceCount": 31,
-      "sources": []
-    },
-    {
-      "id": "nyc-school-tech-approval-delays-b7dd3c",
-      "title": "据报纽约市教育采购延误影响校园运作",
-      "description": "据《每日新闻》报道，纽约市长马姆达尼与市教育总监卡马尔·塞缪尔斯今年9月推出采购改革和教育科技审查政策后，审批延误使一些学校无法及时取得教学物资及软件。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-29T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-29",
-      "url": "https://kaopu.news/story/2026-11-29/nyc-school-tech-approval-delays-b7dd3c",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "life",
-      "sourceCount": 1,
       "sources": []
     },
     {
