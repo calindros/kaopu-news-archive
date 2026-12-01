@@ -1,11 +1,135 @@
 {
   "details": {
     "date": "2026-12-01",
-    "timestamp": 1796121782,
+    "timestamp": 1796124396,
     "totalPages": 1,
     "total": 258
   },
   "stories": [
+    {
+      "id": "trump-says-huang-launches-chips-outdating-blackwell-efcc5c",
+      "title": "众院情报委员会不参加黄仁勋质询遭民主党质疑",
+      "description": "英伟达首席执行官黄仁勋定于美东时间12月1日上午9时，出席美国众议院外交委员会和中国问题特别委员会的闭门质询，回答有关先进人工智能芯片流向中国、出口管制执行情况及国家安全的问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T10:13:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/trump-says-huang-launches-chips-outdating-blackwell-efcc5c",
+      "reference": [
+        "世界日报",
+        "中央通訊社",
+        "公视",
+        "英国广播公司"
+      ],
+      "section": "ai",
+      "sourceCount": 9,
+      "sources": []
+    },
+    {
+      "id": "china-temperatures-rebound-south-record-highs-b64f76",
+      "title": "中国多地异常回暖后强冷空气将南下",
+      "description": "截至11月30日15时，中国超过110个国家气象观测站刷新11月下旬最高气温历史纪录。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T10:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-28",
+      "url": "https://kaopu.news/story/2026-11-28/china-temperatures-rebound-south-record-highs-b64f76",
+      "reference": [
+        "澎湃新闻",
+        "财新",
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "myanmar-military-allegedly-kills-49-in-strikes-1b298f",
+      "title": "缅甸军方空袭已致近80名平民死亡",
+      "description": "缅甸军方自11月26日起在多地发动空袭等袭击。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T09:57:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/myanmar-military-allegedly-kills-49-in-strikes-1b298f",
+      "reference": [
+        "联合早报",
+        "日本放送协会",
+        "法广"
+      ],
+      "section": "world",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "taipei-reportedly-seeks-shanghai-forum-approval-5b6e70",
+      "title": "台媒称台方不批上海台办副主任级官员赴台出席双城论坛",
+      "description": "台北市政府筹办的2026年台北上海双城论坛，计划于12月20日前在台北举行。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T09:47:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/taipei-reportedly-seeks-shanghai-forum-approval-5b6e70",
+      "reference": [
+        "联合早报",
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "us-agencies-warn-china-business-risks-3be757",
+      "title": "美国三部门警告美企在华经营风险上升",
+      "description": "美国国务院、国土安全部和贸易代表署11月30日联合发布对华经商警示，提醒美国企业、金融机构及个人重新评估在中国投资、经营、贸易和保持商业联系所面临的风险。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T09:26:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/us-agencies-warn-china-business-risks-3be757",
+      "reference": [
+        "法广",
+        "联合早报",
+        "世界日报",
+        "韩民族日报"
+      ],
+      "section": "world",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "sanchez-final-rallies-block-rightwing-win-07225b",
+      "title": "西班牙右翼两党赢得议会多数席位",
+      "description": "西班牙提前举行的议会选举由人民党赢得第一，人民党与呼声党合计取得众议院多数，执政八年的工人社会党败选。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T09:24:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-28",
+      "url": "https://kaopu.news/story/2026-11-28/sanchez-final-rallies-block-rightwing-win-07225b",
+      "reference": [
+        "法广",
+        "财新",
+        "第一财经",
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 27,
+      "sources": []
+    },
     {
       "id": "tehran-utility-plans-rolling-blackouts-3db41d",
       "title": "德黑兰启动全市轮流停电应对冬季能源短缺",
@@ -23,6 +147,45 @@
       ],
       "section": "world",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "ai-face-wallet-fraud-bai-xiaoning-10f119",
+      "title": "警方称AI合成人脸被用于盗刷白晓宁13万余元",
+      "description": "安徽蚌埠储户白晓宁名下农业银行卡资金遭盗刷。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T09:08:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/ai-face-wallet-fraud-bai-xiaoning-10f119",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-controls-legged-robot-exports-b742c4",
+      "title": "中国对部分腿式机器人实施出口管制",
+      "description": "中国商务部、海关总署2026年11月30日发布公告，将达到规定技术指标的部分足式、轮足机器人，以及专门设计用于相关受管制机器人的一体化关节、专门设计用于所有类型腿式机器人的软件和技术纳入出口管制，措施定于12月29日起实施。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T09:05:36+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/china-controls-legged-robot-exports-b742c4",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "日经",
+        "财新"
+      ],
+      "section": "china",
+      "sourceCount": 8,
       "sources": []
     },
     {
@@ -45,6 +208,60 @@
       "sources": []
     },
     {
+      "id": "ye-hanbing-bribery-suspended-death-sentence-97559d",
+      "title": "重庆市第五中级人民法院一审判叶寒冰死刑缓期执行",
+      "description": "重庆市第五中级人民法院于2026年12月1日对叶寒冰受贿案作出一审判决，判处叶寒冰死刑、缓期二年执行，剥夺政治权利终身，并没收个人全部财产。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T09:02:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/ye-hanbing-bribery-suspended-death-sentence-97559d",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "wellington-koo-special-budget-avoids-budget-crowding-3b2ca2",
+      "title": "顾立雄称特别预算可避免年度预算挤压",
+      "description": "12月1日，台湾立法院施政总质询期间，台湾行政院长卓荣泰和台湾国防部长顾立雄回应国防支出增长、2030年国防支出达到GDP 5%的资金安排及军购交货延误问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T09:01:27+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/wellington-koo-special-budget-avoids-budget-crowding-3b2ca2",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-commerce-ministry-seeks-eu-carbon-border-input-f8be50",
+      "title": "商务部征求欧盟碳边境机制对华贸易影响意见",
+      "description": "商务部就欧盟碳边境调节机制（CBAM）及其拟扩展至下游产品的方案对中国贸易的影响公开征求意见。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T08:59:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/china-commerce-ministry-seeks-eu-carbon-border-input-f8be50",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "sejong-former-official-school-stabbing-injures-1749df",
       "title": "世宗市前教育厅职员持刀袭击中学致一死两伤",
       "description": "韩国世宗市一所初中11月30日上午发生持刀袭击，一名前世宗市教育厅职员A某刺伤两名教职员后自伤。",
@@ -61,6 +278,78 @@
       ],
       "section": "asia",
       "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "taiwan-tax-ministry-raises-basic-living-expense-0d84d3",
+      "title": "台湾财政部将明年报税基本生活费提高至22万元",
+      "description": "台湾财政部12月1日公告，115年度综合所得税每人基本生活所需费用定为新台币22万元，较上年度增加7000元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T08:53:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/taiwan-tax-ministry-raises-basic-living-expense-0d84d3",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "houthi-missile-strike-yemeni-troops-saudi-ced0d8",
+      "title": "据报胡塞袭击沙特境内也门部队致60死",
+      "description": "据联合早报报道，也门三名军方消息人士12月1日向法新社称，胡塞武装以导弹袭击沙特境内的也门部队，造成60名也门士兵死亡、150多人受伤。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T08:53:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/houthi-missile-strike-yemeni-troops-saudi-ced0d8",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "shanghai-metro-fare-reform-begins-9e6265",
+      "title": "上海地铁时隔21年调整票价新制今起实施",
+      "description": "上海地铁新票价制度12月1日起实施，这是原有票价机制自2005年启用以来首次调整。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T08:48:08+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/shanghai-metro-fare-reform-begins-9e6265",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "global-commodities-slide-november-c907fd",
+      "title": "11月全球大宗商品价格普遍大幅下跌",
+      "description": "11月，黄金、原油和伦敦金属交易所（LME）铜价均录得显著月度跌幅，白银和铝也走低。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T08:46:49.570602+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/global-commodities-slide-november-c907fd",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -121,6 +410,42 @@
       "sources": []
     },
     {
+      "id": "switzerland-confirms-five-ai-agent-attacks-6785d0",
+      "title": "瑞士确认五起AI智能体攻击其中两起得手",
+      "description": "瑞士联邦网络安全办公室负责人弗洛里安·舒茨透露，目前已确认5起利用人工智能智能体实施的网络攻击，其中3起针对关键基础设施，2起攻击成功。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T08:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/switzerland-confirms-five-ai-agent-attacks-6785d0",
+      "reference": [
+        "瑞士新闻简讯"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "baidu-board-review-first-cash-dividend-93607b",
+      "title": "百度董事会将审议上市以来首次派息事项",
+      "description": "百度公告称，董事会定于12月10日开会，审议上市以来首次现金股息事项。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T08:27:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/baidu-board-review-first-cash-dividend-93607b",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "singapore-tightens-merged-flat-rules-86c8aa",
       "title": "新加坡收紧合并组屋购买条件大户型限五人以上家庭",
       "description": "新加坡建屋发展局收紧毗邻组屋合并申请及合并式组屋转售购买规则，新规自12月1日起施行。",
@@ -136,47 +461,6 @@
       ],
       "section": "life",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "trump-says-huang-launches-chips-outdating-blackwell-efcc5c",
-      "title": "黄仁勋将就对华芯片出口管制接受国会质询",
-      "description": "英伟达首席执行官黄仁勋定于美东时间12月1日上午9时，接受美国众议院外交委员会和美中战略竞争特别委员会的闭门询问，并须宣誓作证。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T08:10:02+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/trump-says-huang-launches-chips-outdating-blackwell-efcc5c",
-      "reference": [
-        "世界日报",
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "ai",
-      "sourceCount": 7,
-      "sources": []
-    },
-    {
-      "id": "us-agencies-warn-china-business-risks-3be757",
-      "title": "美国三部门发布对华经商风险提示",
-      "description": "美国国务院、国土安全部和美国贸易代表办公室11月30日联合发布面向企业的对华经商风险提示，称中国近期法规变化提高了美国企业在华经营的法律与监管风险，也增加了企业遵守美国法律的难度。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T08:05:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/us-agencies-warn-china-business-risks-3be757",
-      "reference": [
-        "法广",
-        "联合早报",
-        "世界日报",
-        "韩民族日报"
-      ],
-      "section": "world",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -270,27 +554,6 @@
       ],
       "section": "asia",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "china-temperatures-rebound-south-record-highs-b64f76",
-      "title": "中国逾110个气象站刷新11月下旬高温纪录",
-      "description": "中国多地近期出现异常暖热。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T07:48:57+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/china-temperatures-rebound-south-record-highs-b64f76",
-      "reference": [
-        "澎湃新闻",
-        "财新",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 5,
       "sources": []
     },
     {
@@ -461,26 +724,6 @@
       "sources": []
     },
     {
-      "id": "myanmar-military-allegedly-kills-49-in-strikes-1b298f",
-      "title": "图克谴责缅军空袭致约80名平民死亡",
-      "description": "联合国人权事务高级专员图克谴责缅甸军方自11月26日起在全国多地发动空袭等暴力行动。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T07:33:34+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/myanmar-military-allegedly-kills-49-in-strikes-1b298f",
-      "reference": [
-        "联合早报",
-        "日本放送协会",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "us-auctions-american-samoa-mining-exploration-blocks-84b223",
       "title": "美国拍卖美属萨摩亚外海深海采矿探勘区块",
       "description": "美国联邦政府已拍卖太平洋两处深海采矿探勘区块，面积合计约1250万公顷。",
@@ -570,27 +813,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-controls-legged-robot-exports-b742c4",
-      "title": "中国将部分腿式机器人及相关物项纳入出口管制",
-      "description": "中国商务部、海关总署11月30日联合发布2026年第63号公告，决定对部分腿式机器人及相关物项实施出口管制，措施定于12月29日起生效。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T07:16:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/china-controls-legged-robot-exports-b742c4",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "日经",
-        "财新"
-      ],
-      "section": "china",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -1975,27 +2197,6 @@
       "sources": []
     },
     {
-      "id": "sanchez-final-rallies-block-rightwing-win-07225b",
-      "title": "西班牙人民党胜选右翼阵营取得议会多数",
-      "description": "西班牙提前举行的议会选举于11月29日投票，人民党赢得众议院最多席位，工人社会党败选。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T03:36:16+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/sanchez-final-rallies-block-rightwing-win-07225b",
-      "reference": [
-        "法广",
-        "财新",
-        "第一财经",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 26,
-      "sources": []
-    },
-    {
       "id": "china-ai-models-expand-science-ff7632",
       "title": "社媒传AI破解RSA-2048专家称暂无迹象",
       "description": "周末，社交媒体流传美国一家顶尖人工智能实验室已经破解RSA-2048加密算法的说法，网络加密安全因此受到质疑。",
@@ -2386,26 +2587,6 @@
       "sources": []
     },
     {
-      "id": "opec-fails-to-agree-2027-output-policy-b5632f",
-      "title": "OPEC+推迟依据产能评估制定后续产量目标",
-      "description": "11月29日，OPEC+线上会议未能就成员国产能评估及2027年产量安排形成共识，决定暂缓依据首次评估结果制定后续产量目标。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T01:02:46.138153+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/opec-fails-to-agree-2027-output-policy-b5632f",
-      "reference": [
-        "中央通訊社",
-        "联合早报",
-        "第一财经"
-      ],
-      "section": "world",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "bloomberg-spacex-dropped-space-interceptor-bid-e3da80",
       "title": "彭博引述知情人士称SpaceX遭剔出武装卫星网络控制软件研发名单",
       "description": "彭博社援引知情人士称，美国战争部官员已将SpaceX、Turion Space和通用动力任务系统公司移出一项武装卫星网络控制软件研发竞标名单。",
@@ -2538,24 +2719,6 @@
       "sources": []
     },
     {
-      "id": "foreign-firms-transfer-indonesia-fuel-stations-37b36c",
-      "title": "外资能源企业转让印尼加油站业务",
-      "description": "壳牌、英国石油公司和维多集团近期先后转让印尼加油站业务。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T00:13:21+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/foreign-firms-transfer-indonesia-fuel-stations-37b36c",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "north-korea-opens-upscale-barbecue-restaurants-f99d50",
       "title": "朝鲜多地新开十多家高档烤肉餐厅",
       "description": "朝鲜劳动党机关报《劳动新闻》称，自9月以来，平壤及全国多地已有十多家高档烤肉餐厅开业。",
@@ -2628,25 +2791,6 @@
       "sources": []
     },
     {
-      "id": "china-releases-biomanufacturing-industry-plan-e096bc",
-      "title": "四部门发布生物制造产业首个五年规划",
-      "description": "中国工业和信息化部、国家发展和改革委员会、教育部、中国科学院联合发布《生物制造产业发展“十五五”规划》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T23:36:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/china-releases-biomanufacturing-industry-plan-e096bc",
-      "reference": [
-        "澎湃新闻",
-        "财新"
-      ],
-      "section": "business",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "china-new-rules-take-effect-828ca5",
       "title": "中国多领域新规自12月起正式施行",
       "description": "中国多个领域的新规自12月1日起施行，涉及食品安全、交通出行、市场监管、生态环境、投资金融和司法保障，相关规则由监管部门、司法机关发布，主题投资风格指引由基金业协会制定。",
@@ -2679,42 +2823,6 @@
         "澎湃新闻"
       ],
       "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-sasac-sets-state-enterprise-reform-priorities-ffb0e2",
-      "title": "国资委召开中央企业专业化整合推进会",
-      "description": "国务院国资委11月27日举行中央企业专业化整合推进会议。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T23:07:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/china-sasac-sets-state-enterprise-reform-priorities-ffb0e2",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "hongkongers-observe-taipei-election-815f88",
-      "title": "香港个人观选者赴台观察台北选举现场",
-      "description": "23岁的香港人Tiffany于2026年11月赴台观察选举，并参加台湾民进党台北市长候选人沈伯洋的造势活动。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T22:59:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/hongkongers-observe-taipei-election-815f88",
-      "reference": [
-        "端传媒"
-      ],
-      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
@@ -2788,44 +2896,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "taiwan-scholars-warn-kmt-cross-strait-2028-edge-ca7871",
-      "title": "台湾学者警告国民党回避两岸议题恐失2028先机",
-      "description": "台湾梅花媒体集团与香港媒体坚料网11月30日在台北联合举办“2026选后台湾政局与两岸关系展望”论坛。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T16:19:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/taiwan-scholars-warn-kmt-cross-strait-2028-edge-ca7871",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "lawrence-wong-rejects-us-overcapacity-tariffs-a2ce70",
-      "title": "黄循财驳斥美301调查拒为降税牺牲政策自主权",
-      "description": "新加坡总理黄循财11月30日驳斥美国贸易代表署结构性产能过剩“301调查”对新加坡的指控，称有关制造业产能过剩、政策偏重出口而牺牲国内消费的说法具有误导性且不正确。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T16:18:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/lawrence-wong-rejects-us-overcapacity-tariffs-a2ce70",
-      "reference": [
-        "联合早报",
-        "中央通訊社",
-        "世界日报"
-      ],
-      "section": "asia",
-      "sourceCount": 4,
       "sources": []
     },
     {
@@ -3366,24 +3436,6 @@
       "sources": []
     },
     {
-      "id": "china-regulator-reports-substandard-product-cases-243ef0",
-      "title": "市场监管总局通报第三批劣质低价查处案例",
-      "description": "国家市场监督管理总局11月30日公布打击劣质低价专项行动第三批典型案件。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T08:28:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/china-regulator-reports-substandard-product-cases-243ef0",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "us-army-dark-eagle-battery-combat-ready-f6705b",
       "title": "美陆军确认首个“暗鹰”导弹连具备作战能力",
       "description": "美国陆军首个“暗鹰”远程高超音速导弹连已完成列装，具备作战部署能力。",
@@ -3553,24 +3605,6 @@
       "sources": []
     },
     {
-      "id": "manhattan-tenant-sues-theguarantors-exclusive-fees-99ba0c",
-      "title": "曼哈顿租客起诉担保公司指独家协议推高保证费",
-      "description": "曼哈顿租客Naifa Al-Anbar近日向联邦法院提起集体诉讼，指控租房担保服务公司TheGuarantors与房东签订独家合作协议，让部分收入或信用条件不达标的租客只能使用该公司的服务，无法比较其他公司的报价。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T06:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/manhattan-tenant-sues-theguarantors-exclusive-fees-99ba0c",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "khanna-stock-trades-conflict-questions-646dbc",
       "title": "罗康纳申报4787笔股票交易引发利益冲突质疑",
       "description": "美国加州民主党众议员罗康纳申报的股票交易数量居国会议员之首；其妻子的信托基金在辉达股价下跌前出售该公司股票，相关情况引来对利益冲突和内幕交易的质疑。",
@@ -3693,24 +3727,6 @@
         "联合早报"
       ],
       "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "singapore-survey-shows-residents-support-death-penalty-9eefa0",
-      "title": "新加坡调查显示近九成居民支持对严重罪行使用死刑",
-      "description": "新加坡内政部11月30日公布的调查显示，86.9%的受访公民及永久居民赞成对谋杀、贩毒等严重罪行适用死刑，高于2023年的77.4%和2021年的73.7%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T04:30:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/singapore-survey-shows-residents-support-death-penalty-9eefa0",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "life",
       "sourceCount": 1,
       "sources": []
     },
@@ -3930,24 +3946,6 @@
       ],
       "section": "ai",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "japan-ai-law-amendment-penalties-f839e5",
-      "title": "日本政府拟修法处罚未落实AI安全措施企业",
-      "description": "日本政府已确定《人工智能（AI）法》修正案概要，拟要求高性能AI的开发和运营企业采取安全措施、报告重大事故，并为不遵守规定者增设处罚。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-29T06:54:39+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-29",
-      "url": "https://kaopu.news/story/2026-11-29/japan-ai-law-amendment-penalties-f839e5",
-      "reference": [
-        "共同网"
-      ],
-      "section": "ai",
-      "sourceCount": 1,
       "sources": []
     },
     {
