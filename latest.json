@@ -1,11 +1,314 @@
 {
   "details": {
     "date": "2026-12-01",
-    "timestamp": 1796107008,
+    "timestamp": 1796110477,
     "totalPages": 1,
-    "total": 264
+    "total": 262
   },
   "stories": [
+    {
+      "id": "trump-says-huang-launches-chips-outdating-blackwell-efcc5c",
+      "title": "美众院情报委员会退出黄仁勋约谈遭民主党质疑",
+      "description": "美国众议院情报委员会在黄仁勋闭门约谈前退出原定联席安排，民主党议员质疑国会能否充分查清英伟达先进AI芯片流入中国的情况及相关国家安全疑虑。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T06:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/trump-says-huang-launches-chips-outdating-blackwell-efcc5c",
+      "reference": [
+        "世界日报",
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "ai",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "bay-area-thanksgiving-flood-transport-risk-0346b1",
+      "title": "柏斯菲卡巨浪冲断市政码头末段结构",
+      "description": "11月25日上午约11时，帝王潮期间的巨浪冲击柏斯菲卡市政码头，导致L形结构伸向海中的最外端一段断裂。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T06:20:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-21",
+      "url": "https://kaopu.news/story/2026-11-21/bay-area-thanksgiving-flood-transport-risk-0346b1",
+      "reference": [
+        "世界日报",
+        "星岛日报美国版",
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 26,
+      "sources": []
+    },
+    {
+      "id": "chinese-ai-firms-recruit-us-talent-bc324e",
+      "title": "中企据报扩大在美招聘争夺顶尖AI人才",
+      "description": "MiniMax、月之暗面和字节跳动Seed近期扩大在美国招聘，目标包括OpenAI、Anthropic等公司的AI研究人员和工程师。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T06:18:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/chinese-ai-firms-recruit-us-talent-bc324e",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "ai",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "anthropic-delays-next-model-pretraining-six-weeks-e1169e",
+      "title": "Anthropic将下一代模型预训练至少推迟六周",
+      "description": "Anthropic首席执行官达里奥·阿莫代伊11月30日在个人网站宣布，公司将下一代模型预训练从原定的2026年11月推迟至少六周，目标改为2027年1月。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T06:09:50+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/anthropic-delays-next-model-pretraining-six-weeks-e1169e",
+      "reference": [
+        "联合早报",
+        "澎湃新闻",
+        "第一财经",
+        "财新"
+      ],
+      "section": "ai",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "chunghwa-telecom-ai-attack-data-access-8c0da6",
+      "title": "中华电信约4.6万笔抽奖数据疑遭黑客未授权访问",
+      "description": "中华电信称，主动监测发现约4.6万笔非本年度抽奖及赠奖活动数据疑被外部黑客借助AI工具未经授权访问。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T06:02:04+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chunghwa-telecom-ai-attack-data-access-8c0da6",
+      "reference": [
+        "财新",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-airlines-union-protests-overtime-fatigue-ca8689",
+      "title": "华航工会赴交通部指控航班超时造成员工过劳",
+      "description": "华航企业工会前往台湾交通部陈情，指部分航班超时、员工过劳，地勤人员申请风灾假也受阻。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:58:31+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/china-airlines-union-protests-overtime-fatigue-ca8689",
+      "reference": [
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "yuanjie-plans-suzhou-laser-chip-line-066bb7",
+      "title": "源杰科技拟投不超12亿元在苏州建芯片产线",
+      "description": "源杰科技11月30日晚公告称，拟由全资子公司源杰半导体科技（苏州）有限公司在苏州工业园区租赁厂房，建设半导体激光器芯片生产线，投资总额不超过12亿元，建设期为12个月。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:55:37.844611+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/yuanjie-plans-suzhou-laser-chip-line-066bb7",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "lee-jae-myung-reaffirms-one-china-principle-a82071",
+      "title": "李在明重申一个中国原则称台湾属于中国",
+      "description": "韩国总统李在明回答记者提问时重申一个中国原则，并表示台湾是中国的一部分。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:50:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/lee-jae-myung-reaffirms-one-china-principle-a82071",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "chery-vietnam-joint-venture-factory-starts-production-ee3c4b",
+      "title": "奇瑞越南合资工厂建成并开始生产",
+      "description": "奇瑞汽车与越南企业GELEXIMCO合建的工厂于11月29日投产，前两期累计投资3.19亿美元，设计年产能为12万辆。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:49:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chery-vietnam-joint-venture-factory-starts-production-ee3c4b",
+      "reference": [
+        "财新"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "germany-italy-agree-gcap-industry-talks-2e8b00",
+      "title": "德意同意国防部长与产业界磋商德国参与GCAP",
+      "description": "德国总理弗里德里希·默茨11月30日在罗马与意大利总理乔治娅·梅洛尼会谈后的联合记者会上表示，德意商定由两国国防部长近期与产业界磋商德国参与日本、英国和意大利共同推进的下一代战机项目“全球战斗航空计划”（GCAP）的可能性。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:45:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/germany-italy-agree-gcap-industry-talks-2e8b00",
+      "reference": [
+        "共同网"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "lintong-qinwang-bridge-connector-plan-9c937f",
+      "title": "临潼区部署秦王二桥整改连接线计划2027年开工",
+      "description": "秦王二桥建成十年仍未通车的情况经总台报道后，西安市临潼区委、区政府召开专题会议，研究部署整改，并推进连接线建设和群众安置工作。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:40:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/lintong-qinwang-bridge-connector-plan-9c937f",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "life",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "sbs-australia-housing-prices-record-drop-1d61f2",
+      "title": "澳大利亚房价11月录得四十多年来最大跌幅",
+      "description": "澳大利亚住宅市场11月出现四十多年来最急剧的一轮下跌。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:35:24+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/sbs-australia-housing-prices-record-drop-1d61f2",
+      "reference": [
+        "SBS"
+      ],
+      "section": "life",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "interpol-assembly-opens-hong-kong-1a28e3",
+      "title": "第94届国际刑警组织大会在香港开幕",
+      "description": "国际刑警组织第94届全体大会11月30日在香港开幕，会期安排至12月3日。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:33:29+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/interpol-assembly-opens-hong-kong-1a28e3",
+      "reference": [
+        "中央通訊社",
+        "联合早报",
+        "英国广播公司",
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "netanyahu-eisenkot-agree-power-sharing-3d6874",
+      "title": "艾森科特宣布与内塔尼亚胡组阁谈判破裂",
+      "description": "以色列正直党领导人加迪·艾森科特11月30日宣布，他与看守总理内塔尼亚胡组建联合政府的谈判已经破裂。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:33:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-28",
+      "url": "https://kaopu.news/story/2026-11-28/netanyahu-eisenkot-agree-power-sharing-3d6874",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "财新"
+      ],
+      "section": "world",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "lee-jae-myung-no-parole-life-sentence-2f3413",
+      "title": "李在明称将加快引入不得假释的无期徒刑",
+      "description": "韩国总统李在明12月1日在青瓦台主持国务会议时表示，将加快推动家庭暴力犯罪排除在“反意思不罚罪”规则适用范围之外，并引入不得假释的无期徒刑，以永久隔离凶恶罪犯。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:29:35+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/lee-jae-myung-no-parole-life-sentence-2f3413",
+      "reference": [
+        "韩国国际广播电台"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "victoria-election-voting-begins-60df9e",
+      "title": "维州联盟党胜选终结工党12年执政",
+      "description": "维多利亚州自由党—国家党联盟在11月28日州议会选举中赢得下议院多数，结束工党连续12年的执政。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:25:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-27",
+      "url": "https://kaopu.news/story/2026-11-27/victoria-election-voting-begins-60df9e",
+      "reference": [
+        "SBS",
+        "法广",
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 13,
+      "sources": []
+    },
     {
       "id": "fadhli-demands-mysiren-cost-breakdown-760d6a",
       "title": "法米称MySiren执行期长不宜直接比价",
@@ -23,6 +326,24 @@
       ],
       "section": "asia",
       "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "korea-chip-domestic-input-share-falls-deac33",
+      "title": "韩国半导体国产中间品投入占比降至四成",
+      "description": "韩国银行经济研究院11月30日发布的一份关于人工智能普及与全球实体供应链变化的报告显示，2020年至2024年，韩国半导体产业中间品投入中本土产品按金额计算的占比从54.5%降至40.8%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:15:25+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/korea-chip-domestic-input-share-falls-deac33",
+      "reference": [
+        "韩民族日报"
+      ],
+      "section": "business",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -44,6 +365,81 @@
       ],
       "section": "china",
       "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "ft-japan-cyberattack-reports-surpass-us-c562d8",
+      "title": "金融时报称日本人均网络攻击报告数10月起超美国",
+      "description": "日本人均网络攻击报告数自今年10月起超过美国。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:14:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/ft-japan-cyberattack-reports-surpass-us-c562d8",
+      "reference": [
+        "共同网"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "trump-family-wlfi-token-plunges-50-percent-af5715",
+      "title": "川普家族支持的WLFI三日暴跌逾六成",
+      "description": "川普家族支持的世界自由金融公司发行的WLFI代币在三天内跌逾六成。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:12:20+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-29",
+      "url": "https://kaopu.news/story/2026-11-29/trump-family-wlfi-token-plunges-50-percent-af5715",
+      "reference": [
+        "世界日报",
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "you-shuzhen-narrowly-wins-hualien-election-81110c",
+      "title": "花莲地院定于12月4日重计县长选票",
+      "description": "花莲地方法院将从12月4日起在花莲县选举委员会重新计算县长选举选票，核验国民党籍游淑贞以357票领先无党籍张峻的结果。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:07:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-29",
+      "url": "https://kaopu.news/story/2026-11-29/you-shuzhen-narrowly-wins-hualien-election-81110c",
+      "reference": [
+        "中央通訊社",
+        "公视",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "hong-kong-ipo-fundraising-tops-400-billion-35efc1",
+      "title": "港股年内IPO募资总额突破4000亿港元",
+      "description": "截至11月30日，港股市场今年已有127家公司完成首次公开募股（IPO），募资约4078亿港元，较上年增长56.58%；完成IPO的公司数量同比增加39.56%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T05:07:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/hong-kong-ipo-fundraising-tops-400-billion-35efc1",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -85,23 +481,22 @@
       "sources": []
     },
     {
-      "id": "trump-says-huang-launches-chips-outdating-blackwell-efcc5c",
-      "title": "众院情报委员会民主党人被排除在黄仁勋听证会外",
-      "description": "美国时间12月1日，辉达首席执行官黄仁勋将出席美国众议院闭门听证，接受有关对华芯片出口和国家安全问题的询问。",
+      "id": "icc-assembly-opens-to-address-us-sanctions-61a2ac",
+      "title": "日本候选人山内由光当选国际刑事法院法官",
+      "description": "国际刑事法院缔约国大会11月30日在荷兰海牙举行法官选举，改选任期将于2027年3月届满的6名法官。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-01T05:00:45+00:00",
+      "updatedAt": "2026-12-01T05:02:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/trump-says-huang-launches-chips-outdating-blackwell-efcc5c",
+      "url": "https://kaopu.news/story/2026-11-30/icc-assembly-opens-to-address-us-sanctions-61a2ac",
       "reference": [
-        "世界日报",
-        "中央通訊社",
-        "公视"
+        "共同网",
+        "日本放送协会"
       ],
-      "section": "ai",
-      "sourceCount": 4,
+      "section": "world",
+      "sourceCount": 3,
       "sources": []
     },
     {
@@ -197,6 +592,24 @@
       "sources": []
     },
     {
+      "id": "taiwan-delegation-vietnam-apec-officials-meeting-a64cd5",
+      "title": "台湾外交部将派团出席越南APEC资深官员会议",
+      "description": "台湾外交部将派代表团参加12月7日至9日在越南归仁举行的APEC非正式资深官员会议。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T04:41:44+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/taiwan-delegation-vietnam-apec-officials-meeting-a64cd5",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "gobind-singh-deo-urges-attorney-general-explain-cases-1d0ee7",
       "title": "哥宾星促马来西亚总检察长交代三宗执法案件",
       "description": "马来西亚行动党全国主席哥宾星12月1日发文，敦促马来西亚总检察长杜苏基交代三宗涉及执法机构的案件。",
@@ -234,22 +647,21 @@
       "sources": []
     },
     {
-      "id": "icc-assembly-opens-to-address-us-sanctions-61a2ac",
-      "title": "国际刑事法院缔约国大会开幕讨论美国制裁",
-      "description": "国际刑事法院缔约国大会11月30日在荷兰海牙开幕，议程包括讨论如何应对美国制裁，并改选6名法官。",
+      "id": "south-korean-judges-meeting-weighs-independence-statement-c22223",
+      "title": "韩国法官代表会议通过声明反对不当弹劾",
+      "description": "韩国全国法官代表会议11月30日在京畿道高阳市司法研修院召开下半年定期会议，通过司法独立立场声明，反对可能动摇司法权和审判独立的不当弹劾。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-01T04:28:57+00:00",
+      "updatedAt": "2026-12-01T04:32:13+00:00",
       "occurredAt": "",
       "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/icc-assembly-opens-to-address-us-sanctions-61a2ac",
+      "url": "https://kaopu.news/story/2026-11-30/south-korean-judges-meeting-weighs-independence-statement-c22223",
       "reference": [
-        "共同网",
-        "日本放送协会"
+        "韩国国际广播电台"
       ],
-      "section": "world",
-      "sourceCount": 2,
+      "section": "asia",
+      "sourceCount": 4,
       "sources": []
     },
     {
@@ -310,6 +722,24 @@
       ],
       "section": "china",
       "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "south-korea-november-exports-record-345f32",
+      "title": "韩国11月出口额刷新单月历史新高",
+      "description": "韩国11月出口总额达到1216.4亿美元，较上年同月增长100.2%，创单月最高纪录。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T04:20:26+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/south-korea-november-exports-record-345f32",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -463,6 +893,24 @@
       "sources": []
     },
     {
+      "id": "taiwan-plans-rental-contract-landlord-penalties-881afd",
+      "title": "卓荣泰称内政部拟修约加重违规房东处置",
+      "description": "12月1日，台湾立法院施政总质询中，民进党籍立委李坤城就学生租金补贴申领率偏低及房东阻止申请等问题质询台湾行政院长卓荣泰。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T03:48:51+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/taiwan-plans-rental-contract-landlord-penalties-881afd",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "argentina-tariff-quota-chinese-car-sales-f4ad9f",
       "title": "阿根廷免税配额推动中国汽车品牌销量攀升",
       "description": "阿根廷政府2025年底允许5万辆进口电动汽车和混合动力汽车免缴关税进入市场，中国品牌汽车销量随之快速增长。",
@@ -478,26 +926,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "anthropic-delays-next-model-pretraining-six-weeks-e1169e",
-      "title": "Anthropic推迟下一代模型训练至少六周",
-      "description": "11月30日，Anthropic宣布将下一代模型的预训练推迟至少六周，从原定的11月延至2027年1月，并在新一代前沿模型训练完成后试行14天等待期。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T03:41:37.655725+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/anthropic-delays-next-model-pretraining-six-weeks-e1169e",
-      "reference": [
-        "联合早报",
-        "澎湃新闻",
-        "第一财经"
-      ],
-      "section": "ai",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -829,26 +1257,6 @@
       "sources": []
     },
     {
-      "id": "you-shuzhen-narrowly-wins-hualien-election-81110c",
-      "title": "花莲地院完成选举资料查封定于12月4日重计",
-      "description": "台湾花莲地方法院已完成花莲县长选举相关资料查封，计划自12月4日起在台湾花莲县选举委员会重新计票。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T02:16:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-29",
-      "url": "https://kaopu.news/story/2026-11-29/you-shuzhen-narrowly-wins-hualien-election-81110c",
-      "reference": [
-        "中央通訊社",
-        "公视",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "van-hollen-challenges-schumer-senate-democratic-leader-b76a8f",
       "title": "范霍伦将挑战舒默竞选参院民主党领袖",
       "description": "美国参议院民主党人定于12月1日以无记名投票选出党团领袖，马里兰州民主党参议员克里斯·范霍伦将挑战现任领袖查克·舒默。",
@@ -899,24 +1307,6 @@
         "联合早报"
       ],
       "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "lintong-qinwang-bridge-connector-plan-9c937f",
-      "title": "临潼拟建连接线推动秦王二桥通车",
-      "description": "西安市临潼区已调整秦王二桥周边交通规划，拟新建连接线，把大桥接入规划中的西安城市环线公路北段渭北新城立交。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T01:57:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/lintong-qinwang-bridge-connector-plan-9c937f",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "life",
       "sourceCount": 1,
       "sources": []
     },
@@ -995,26 +1385,6 @@
       "sources": []
     },
     {
-      "id": "victoria-election-voting-begins-60df9e",
-      "title": "维州联盟党胜选结束工党12年执政",
-      "description": "维多利亚州自由党—国家党联盟在11月28日州议会选举中赢得下议院多数，击败执政12年的工党并组成新政府。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T01:30:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/victoria-election-voting-begins-60df9e",
-      "reference": [
-        "SBS",
-        "法广",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 12,
-      "sources": []
-    },
-    {
       "id": "mag-seven-q3-earnings-trail-sp500-74b379",
       "title": "科技七巨头三季度盈利增速落后标普其余公司",
       "description": "苹果、谷歌、亚马逊、微软、Meta、英伟达和特斯拉组成的“科技七巨头”，2026年第三季度盈利增速首次低于标普500其余493家公司；上一次出现这种情况是在2022年第四季度。",
@@ -1066,24 +1436,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "south-korean-judges-meeting-weighs-independence-statement-c22223",
-      "title": "韩国法官代表会议通过司法独立立场声明",
-      "description": "韩国全国法官代表会议11月30日在京畿道高阳市举行下半年定期会议，通过一份涉及司法权独立的立场声明。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T01:12:24+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/south-korean-judges-meeting-weighs-independence-statement-c22223",
-      "reference": [
-        "韩国国际广播电台"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -1316,27 +1668,6 @@
       "sources": []
     },
     {
-      "id": "interpol-assembly-opens-hong-kong-1a28e3",
-      "title": "国际刑警组织第94届大会在香港开幕",
-      "description": "国际刑警组织第94届全体大会11月30日在香港开幕，会期至12月3日。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T00:14:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/interpol-assembly-opens-hong-kong-1a28e3",
-      "reference": [
-        "中央通訊社",
-        "联合早报",
-        "英国广播公司",
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "foreign-firms-transfer-indonesia-fuel-stations-37b36c",
       "title": "外资能源企业转让印尼加油站业务",
       "description": "壳牌、英国石油公司和维多集团近期先后转让印尼加油站业务。",
@@ -1423,24 +1754,6 @@
         "澎湃新闻"
       ],
       "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "chunghwa-telecom-ai-attack-data-access-8c0da6",
-      "title": "中华电信称遭AI自动化攻击约4.6万笔数据疑遭访问",
-      "description": "中华电信11月30日公告称，黑客利用AI自动化手段攻击其系统，约4.6万笔活动抽奖及赠奖数据疑遭未授权访问。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T23:38:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chunghwa-telecom-ai-attack-data-access-8c0da6",
-      "reference": [
-        "财新"
-      ],
-      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
@@ -1550,24 +1863,6 @@
         "端传媒"
       ],
       "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "sbs-australia-housing-prices-record-drop-1d61f2",
-      "title": "SBS称澳大利亚房价创四十多年来最大跌幅",
-      "description": "据SBS早新闻报道，澳大利亚房价出现四十多年来最严重的跌势。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T22:22:39+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/sbs-australia-housing-prices-record-drop-1d61f2",
-      "reference": [
-        "SBS"
-      ],
-      "section": "life",
       "sourceCount": 1,
       "sources": []
     },
@@ -1695,24 +1990,6 @@
         "加拿大国际广播电台"
       ],
       "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "chinese-ai-firms-recruit-us-talent-bc324e",
-      "title": "《世界日报》称中国AI企业赴美高薪争夺人才",
-      "description": "中国AI企业近期扩大在美国的招聘，试图以高薪和职位机会吸引OpenAI、Anthropic等公司的研究人员与工程师；这一动向据《世界日报》援引《Rest of World》报道。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T19:38:26+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/chinese-ai-firms-recruit-us-talent-bc324e",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "ai",
       "sourceCount": 1,
       "sources": []
     },
@@ -2064,25 +2341,6 @@
       "sources": []
     },
     {
-      "id": "paris-court-upholds-sarkozy-five-year-sentence-2a296e",
-      "title": "巴黎上诉法院维持萨科齐五年监禁判决",
-      "description": "巴黎上诉法院11月30日裁定，前总统尼古拉·萨科齐因2007年竞选时寻求利比亚非法资金，有组织犯罪共谋罪成立，五年监禁判决获维持。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T15:10:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/paris-court-upholds-sarkozy-five-year-sentence-2a296e",
-      "reference": [
-        "澎湃新闻",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "democrats-plan-prediction-market-betting-ban-1f32bd",
       "title": "民主党议员拟提案禁止联邦官员预测市场下注",
       "description": "据世界日报援引MS Now报道，美国民主党众议员杰森·克罗（Jason Crow）和迈克·莱文（Mike Levin）计划于11月30日联合提出法案，禁止总统、国会议员和法官等联邦相关人员在预测市场下注。",
@@ -2250,24 +2508,6 @@
       "sources": []
     },
     {
-      "id": "tehran-utility-plans-rolling-blackouts-3db41d",
-      "title": "德黑兰电力公司计划全市分时停电",
-      "description": "德黑兰电力配电公司计划在冬季来临前于全市分时停电，以应对能源短缺。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T14:07:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/tehran-utility-plans-rolling-blackouts-3db41d",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "jane-kim-proposes-public-wildfire-insurance-09a641",
       "title": "金贞妍提议将住宅山火保险交由公营机构管理",
       "description": "候任加州保险局长金贞妍提出改革住宅保险制度，由公共机构管理其中的山火保障部分。",
@@ -2355,26 +2595,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "netanyahu-eisenkot-agree-power-sharing-3d6874",
-      "title": "内塔尼亚胡与艾森科特组阁谈判未达协议",
-      "description": "以色列看守政府总理内塔尼亚胡与正直党领导人加迪·艾森科特于当地时间2026年11月29日在特拉维夫会谈，讨论组建联合政府。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T13:34:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/netanyahu-eisenkot-agree-power-sharing-3d6874",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "财新"
-      ],
-      "section": "world",
-      "sourceCount": 6,
       "sources": []
     },
     {
@@ -2474,25 +2694,6 @@
       "sources": []
     },
     {
-      "id": "putin-announces-perm-submarine-pacific-fleet-4c4781",
-      "title": "俄罗斯新型核潜艇将加入太平洋舰队",
-      "description": "俄罗斯11月下旬举行新型核潜艇入列仪式，并派战略轰炸机在日本海巡航、飞往越南。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T13:01:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/putin-announces-perm-submarine-pacific-fleet-4c4781",
-      "reference": [
-        "联合早报",
-        "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "china-ndrc-standardizes-energy-supply-contracts-c05e36",
       "title": "国家发改委新规统一规范煤电气保供合同",
       "description": "国家发展改革委出台《能源保供中长期合同管理办法（试行）》，统一规范电煤、电力和天然气保供中长期合同的签订、履行与监管。",
@@ -2549,25 +2750,6 @@
       "sources": []
     },
     {
-      "id": "taiwan-fsc-orders-otp-review-f4d33b",
-      "title": "台湾金管会推动逐步停用网银短信OTP",
-      "description": "台湾金融监督管理委员会（金管会）要求银行公会全面检视网上银行身份验证，推动逐步停用短信一次性密码（OTP），改用更高阶数字认证。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T12:43:43+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/taiwan-fsc-orders-otp-review-f4d33b",
-      "reference": [
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "china-coast-guard-zhujiajian-patrol-east-taiwan-49d93b",
       "title": "中国海警朱家尖舰编队巡查台湾东部海域",
       "description": "中国海警局称，朱家尖舰编队11月30日在台湾以东海域开展常态化执法巡查。",
@@ -2586,24 +2768,6 @@
       ],
       "section": "china",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "motegi-uae-envoy-advance-epa-signing-9c4ca5",
-      "title": "茂木与阿联酋特使同意推动经济协定尽早签署生效",
-      "description": "日本外相茂木敏充11月30日在外务省会见阿联酋特使贾比尔，双方同意推动今年3月结束谈判的日阿经济伙伴关系协定尽早签署并生效。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T12:33:55+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/motegi-uae-envoy-advance-epa-signing-9c4ca5",
-      "reference": [
-        "共同网"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2640,26 +2804,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "taipei-reportedly-seeks-shanghai-forum-approval-5b6e70",
-      "title": "台北市府据报拟申请上海代表团赴台参加双城论坛",
-      "description": "联合早报援引联合报报道称，台北市政府拟于本周向台湾陆委会提交申请，邀请上海方面组团赴台参加今年的双城论坛。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T12:23:42+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/taipei-reportedly-seeks-shanghai-forum-approval-5b6e70",
-      "reference": [
-        "联合早报",
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2700,46 +2844,6 @@
       "sources": []
     },
     {
-      "id": "state-council-optimizes-huijin-stabilization-role-1ab510",
-      "title": "国常会部署资本市场改革后A股三大指数大幅收涨",
-      "description": "11月27日，国务院总理李强主持召开国务院常务会议，研究深化资本市场投融资综合改革。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T12:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/state-council-optimizes-huijin-stabilization-role-1ab510",
-      "reference": [
-        "第一财经",
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 30,
-      "sources": []
-    },
-    {
-      "id": "louis-vuitton-plans-china-ceo-change-dicicco-f007cf",
-      "title": "知情人士称路易威登中国区CEO有意调任日本",
-      "description": "据澎湃新闻援引知情人士消息，路易威登中国大陆总裁兼首席执行官Daniel DiCicco有意调任日本，相关安排仍在内部讨论，尚未敲定。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T12:11:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/louis-vuitton-plans-china-ceo-change-dicicco-f007cf",
-      "reference": [
-        "联合早报",
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "deepseek-expands-team-office-agents-01046b",
       "title": "深度求索扩招团队开发自动化办公代理",
       "description": "中国人工智能公司深度求索正在杭州和北京招聘开发人员，加入办公代理和电脑操作代理团队。",
@@ -2755,24 +2859,6 @@
       ],
       "section": "ai",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "guangzhou-executives-expect-slower-refreshes-cbb0b0",
-      "title": "魏建军警告车企退出海外市场留下“孤儿车”",
-      "description": "广州车展期间，长城汽车董事长魏建军警告，车企如果退出海外市场，可能留下无人跟进服务的“孤儿车”，车主会面临维修和配件供应不足。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T11:56:40.335063+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/guangzhou-executives-expect-slower-refreshes-cbb0b0",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -2826,60 +2912,6 @@
         "澎湃新闻"
       ],
       "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "taiwan-indefinitely-extends-xiaohongshu-ban-cbe39a",
-      "title": "台湾内政部无限期延长对小红书的封锁",
-      "description": "台湾内政部11月30日表示，小红书未按要求完善防诈骗和安全措施，将在原定期限后无限期维持对该平台的封锁。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T11:29:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/taiwan-indefinitely-extends-xiaohongshu-ban-cbe39a",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "guangyao-capital-xiangxue-restructuring-control-f318eb",
-      "title": "广药资本拟取得*ST香雪重整后控制权",
-      "description": "*ST香雪管理人与广药资本签署重整投资协议，广药资本拟通过重整取得公司重整后的实际控制权。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T11:28:37.820324+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/guangyao-capital-xiangxue-restructuring-control-f318eb",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "greece-china-goods-tax-evasion-trial-c2d2b4",
-      "title": "希腊中国商品逃税案首审在雅典开庭",
-      "description": "欧洲检察官办公室宣布，涉嫌借希腊渠道将中国商品输入欧洲、逃避关税和增值税的系列案件，首宗审判于当地时间11月30日在雅典开庭。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T11:20:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/greece-china-goods-tax-evasion-trial-c2d2b4",
-      "reference": [
-        "财新"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -3869,24 +3901,6 @@
       "sources": []
     },
     {
-      "id": "peco-raises-philadelphia-electricity-rates-99ebb8",
-      "title": "Peco将于12月1日起上调费城地区电价约一成",
-      "description": "费城电力公司Peco将从12月1日起上调电力供应价格，用户每千瓦时电价将上涨约10.3%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-29T06:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-29",
-      "url": "https://kaopu.news/story/2026-11-29/peco-raises-philadelphia-electricity-rates-99ebb8",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "philadelphia-federal-judges-test-ai-9c47a7",
       "title": "费城及周边联邦法官试用AI辅助案件处理",
       "description": "据《世界日报》报道，费城及周边约25名来自宾夕法尼亚州及邻近各州的联邦法官，正在参与宾夕法尼亚大学凯里法学院的一项研究计划，试用ChatGPT等人工智能工具辅助办公室工作和部分案件处理。",
@@ -4304,60 +4318,6 @@
         "第一财经"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "suzuki-japan-lfp-battery-mass-production-af97a4",
-      "title": "铃木宣布将在日本量产磷酸铁锂电池",
-      "description": "铃木11月26日宣布，将与储能电池开发商ELIIYPower合作，在日本生产磷酸铁锂（LFP）电池，计划自2029年10月起投产。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-27T02:12:18+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/suzuki-japan-lfp-battery-mass-production-af97a4",
-      "reference": [
-        "日经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "netherlands-opposes-match-act-asml-china-sales-b06228",
-      "title": "荷兰反对美国MATCH法案扩大阿斯麦对华出口限制",
-      "description": "荷兰贸易部长舍尔茨玛11月26日在议会表示，荷兰反对美国MATCH法案在美国境外适用。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-27T01:49:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/netherlands-opposes-match-act-asml-china-sales-b06228",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "esmc-dresden-fab-production-2027-2621f8",
-      "title": "欧积电德勒斯登厂预计2027年底投产",
-      "description": "台积电、英飞凌、博世和恩智浦合资成立的欧洲半导体制造公司（ESMC，简称欧积电），其在德国德累斯顿建设的首座晶圆厂预计于2027年底投产。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-27T00:50:36+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/esmc-dresden-fab-production-2027-2621f8",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "tech",
       "sourceCount": 1,
       "sources": []
     },
