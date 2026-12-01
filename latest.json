@@ -1,11 +1,239 @@
 {
   "details": {
     "date": "2026-12-01",
-    "timestamp": 1796080572,
+    "timestamp": 1796088384,
     "totalPages": 1,
-    "total": 267
+    "total": 266
   },
   "stories": [
+    {
+      "id": "victoria-election-voting-begins-60df9e",
+      "title": "维州联盟党胜选终结工党12年执政",
+      "description": "维多利亚州自由党—国家党联盟在11月28日举行的州议会选举中击败工党，结束工党连续12年的执政。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T00:20:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-27",
+      "url": "https://kaopu.news/story/2026-11-27/victoria-election-voting-begins-60df9e",
+      "reference": [
+        "SBS",
+        "法广",
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 11,
+      "sources": []
+    },
+    {
+      "id": "interpol-assembly-opens-hong-kong-1a28e3",
+      "title": "国际刑警组织第94届大会在香港开幕",
+      "description": "国际刑警组织第94届全体大会11月30日在香港开幕，会期至12月3日。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T00:14:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/interpol-assembly-opens-hong-kong-1a28e3",
+      "reference": [
+        "中央通訊社",
+        "联合早报",
+        "英国广播公司",
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "nvidia-requires-cloud-chip-location-verification-73796e",
+      "title": "英伟达要求美国以外AI云商验证芯片身份和位置",
+      "description": "英伟达11月30日宣布，将要求美国以外的人工智能云服务商使用Fleet Intelligence，核验英伟达芯片的身份及地理位置，以供美国商务部工业与安全局（BIS）审计时查验。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T00:09:34.959315+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/nvidia-requires-cloud-chip-location-verification-73796e",
+      "reference": [
+        "联合早报",
+        "财新",
+        "第一财经"
+      ],
+      "section": "ai",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "anthropic-delays-next-model-pretraining-six-weeks-e1169e",
+      "title": "Anthropic将下一代模型预训练推迟至少六周",
+      "description": "Anthropic首席执行官阿莫代伊星期一（11月30日）表示，公司决定将下一代人工智能模型的预训练至少推迟六周，以完善安全防护。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T00:02:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/anthropic-delays-next-model-pretraining-six-weeks-e1169e",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "jensen-huang-plans-senate-banking-hearing-89052a",
+      "title": "黄仁勋将赴国会说明芯片出口管制问题",
+      "description": "辉达首席执行官黄仁勋将于12月1日接受美国众议院闭门质询，并于12月3日出席美国参议院银行委员会公开听证会，回应先进人工智能芯片出口管制、疑似转运及国家安全问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T23:54:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-26",
+      "url": "https://kaopu.news/story/2026-11-26/jensen-huang-plans-senate-banking-hearing-89052a",
+      "reference": [
+        "澎湃新闻",
+        "日经",
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "ai",
+      "sourceCount": 16,
+      "sources": []
+    },
+    {
+      "id": "donga-ilbo-reports-kim-yongbyon-enrichment-site-7d0e7f",
+      "title": "东亚日报称韩方认定金正恩视察宁边铀浓缩设施",
+      "description": "据东亚日报报道，韩国政府有关部门判断，金正恩11月25日视察的高浓缩铀生产设施及相关设备位于宁边核设施内。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T23:53:24+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/donga-ilbo-reports-kim-yongbyon-enrichment-site-7d0e7f",
+      "reference": [
+        "东亚日报"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "us-agencies-warn-china-business-risks-3be757",
+      "title": "美国三部门示警中国营商风险显著上升",
+      "description": "美国国务院、美国贸易代表办公室和国土安全部11月30日联合发布面向企业的中国营商环境警示，称中国今年出台的一系列规定扩大了对外国企业活动的管控范围，使在华经营面临更高风险。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T23:45:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/us-agencies-warn-china-business-risks-3be757",
+      "reference": [
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-releases-next-generation-network-6g-plan-31eed0",
+      "title": "三部门发布新一代通信网及6G建设路线",
+      "description": "获得国务院同意后，工业和信息化部、国家互联网信息办公室与国家发展改革委于11月26日发布《新一代通信网建设实施方案》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T23:42:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/china-releases-next-generation-network-6g-plan-31eed0",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "chunghwa-telecom-ai-attack-data-access-8c0da6",
+      "title": "中华电信称遭AI自动化攻击约4.6万笔数据疑遭访问",
+      "description": "中华电信11月30日公告称，黑客利用AI自动化手段攻击其系统，约4.6万笔活动抽奖及赠奖数据疑遭未授权访问。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T23:38:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chunghwa-telecom-ai-attack-data-access-8c0da6",
+      "reference": [
+        "财新"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-releases-biomanufacturing-industry-plan-e096bc",
+      "title": "四部门发布生物制造产业首个五年规划",
+      "description": "中国工业和信息化部、国家发展和改革委员会、教育部、中国科学院联合发布《生物制造产业发展“十五五”规划》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T23:36:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/china-releases-biomanufacturing-industry-plan-e096bc",
+      "reference": [
+        "澎湃新闻",
+        "财新"
+      ],
+      "section": "business",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "china-new-rules-take-effect-828ca5",
+      "title": "中国多领域新规自12月起正式施行",
+      "description": "中国多个领域的新规自12月1日起施行，涉及食品安全、交通出行、市场监管、生态环境、投资金融和司法保障，相关规则由监管部门、司法机关发布，主题投资风格指引由基金业协会制定。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T23:34:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/china-new-rules-take-effect-828ca5",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "chongqing-hiv-regulation-partner-notification-rules-f9d8d3",
+      "title": "重庆艾滋病防治条例今起实施双轨告知规定",
+      "description": "重庆市《艾滋病防治条例》于12月1日起施行，规定感染者和病人应及时将感染或发病情况告知配偶、性关系者及申请结婚登记的另一方。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T23:28:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chongqing-hiv-regulation-partner-notification-rules-f9d8d3",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "li-qiang-promulgates-cross-border-gambling-regulation-d1dd9d",
       "title": "国务院公布跨境赌博防治条例将于明年施行",
@@ -23,6 +251,42 @@
       ],
       "section": "china",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-sasac-sets-state-enterprise-reform-priorities-ffb0e2",
+      "title": "国资委召开中央企业专业化整合推进会",
+      "description": "国务院国资委11月27日举行中央企业专业化整合推进会议。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T23:07:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/china-sasac-sets-state-enterprise-reform-priorities-ffb0e2",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "rosatom-proposes-zaporizhzhia-ceasefire-repairs-841476",
+      "title": "俄罗斯原子能公司提议周末停火抢修核电站线路",
+      "description": "据路透社援引俄罗斯媒体报道，俄罗斯国家原子能公司总经理利哈乔夫提议在扎波罗热核电站实施局部停火。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-11-30T23:07:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/rosatom-proposes-zaporizhzhia-ceasefire-repairs-841476",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -116,27 +380,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "jensen-huang-plans-senate-banking-hearing-89052a",
-      "title": "美国国会将质询黄仁勋追查芯片流向",
-      "description": "美国众议院外交委员会定于12月1日牵头闭门约谈辉达首席执行官黄仁勋，调查公司先进人工智能芯片的出口管制及相关国家安全问题。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T21:45:49+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-26",
-      "url": "https://kaopu.news/story/2026-11-26/jensen-huang-plans-senate-banking-hearing-89052a",
-      "reference": [
-        "澎湃新闻",
-        "日经",
-        "联合早报",
-        "世界日报"
-      ],
-      "section": "ai",
-      "sourceCount": 15,
       "sources": []
     },
     {
@@ -1385,26 +1628,6 @@
       "sources": []
     },
     {
-      "id": "interpol-assembly-opens-hong-kong-1a28e3",
-      "title": "国际刑警组织全体大会在香港开幕",
-      "description": "第94届国际刑警组织全体大会11月30日在香港会议展览中心开幕，会期4天。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T12:45:30+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/interpol-assembly-opens-hong-kong-1a28e3",
-      "reference": [
-        "中央通訊社",
-        "联合早报",
-        "英国广播公司"
-      ],
-      "section": "china",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "taiwan-fsc-orders-otp-review-f4d33b",
       "title": "台湾金管会推动逐步停用网银短信OTP",
       "description": "台湾金融监督管理委员会（金管会）要求银行公会全面检视网上银行身份验证，推动逐步停用短信一次性密码（OTP），改用更高阶数字认证。",
@@ -1796,24 +2019,6 @@
       "sources": []
     },
     {
-      "id": "china-releases-biomanufacturing-industry-plan-e096bc",
-      "title": "四部门发布生物制造产业首个五年规划",
-      "description": "工业和信息化部、国家发展改革委、教育部和中国科学院联合公布《生物制造产业发展“十五五”规划》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T11:30:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/china-releases-biomanufacturing-industry-plan-e096bc",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "taiwan-indefinitely-extends-xiaohongshu-ban-cbe39a",
       "title": "台湾内政部无限期延长对小红书的封锁",
       "description": "台湾内政部11月30日表示，小红书未按要求完善防诈骗和安全措施，将在原定期限后无限期维持对该平台的封锁。",
@@ -2020,24 +2225,6 @@
       "sources": []
     },
     {
-      "id": "pakistan-prime-minister-sharif-visits-russia-a2079d",
-      "title": "巴基斯坦总理谢里夫将访问俄罗斯",
-      "description": "巴基斯坦总理谢里夫定于11月30日至12月3日访俄，并与总统普京会晤。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T10:17:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/pakistan-prime-minister-sharif-visits-russia-a2079d",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "malaysia-insolvency-bureau-reports-nearly-30000-cases-677701",
       "title": "马来西亚报穷局公布近五年破产案近三万宗",
       "description": "马来西亚报穷局的统计显示，2022年1月至2026年10月，全国累计破产案件达2万9439宗。",
@@ -2092,24 +2279,6 @@
       "sources": []
     },
     {
-      "id": "russia-accelerates-asset-seizures-0d3932",
-      "title": "俄罗斯政府加快没收资产亲克里姆林宫人士受波及",
-      "description": "俄罗斯当局正加快没收私人企业及外资企业在俄资产，过去被视为亲近克里姆林宫的商界人士和体制内人员也受到波及。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T09:47:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/russia-accelerates-asset-seizures-0d3932",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "delta-dongguan-plans-new-factory-b49e67",
       "title": "台达电东莞子公司拟投资约14亿元新台币兴建新厂",
       "description": "台达电旗下子公司台达电（东莞）决定在东莞新建厂房，工程总价暂估为人民币2.86亿元（约合新台币14.1亿元）。",
@@ -2161,25 +2330,6 @@
       ],
       "section": "asia",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "myanmar-military-allegedly-kills-49-in-strikes-1b298f",
-      "title": "缅甸民族团结政府称军方空袭五地致45人死亡",
-      "description": "缅甸民族团结政府（NUG）称，缅甸军方11月28日对敌对势力活动的5个地区发动空袭，造成45人死亡，其中包括5名儿童。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T09:19:25+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/myanmar-military-allegedly-kills-49-in-strikes-1b298f",
-      "reference": [
-        "联合早报",
-        "日本放送协会"
-      ],
-      "section": "world",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -2474,24 +2624,6 @@
       "sources": []
     },
     {
-      "id": "fumihito-backs-retirement-age-imperial-family-8b651d",
-      "title": "日本皇位第一顺位继承人文仁支持皇室设退休年龄",
-      "description": "日本皇位第一顺位继承人文仁在生日谈话中表示，皇室有必要考虑设立退休年龄，自己也应适用。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T08:03:38+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/fumihito-backs-retirement-age-imperial-family-8b651d",
-      "reference": [
-        "法广"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "trump-pushes-legislation-film-production-us-487a29",
       "title": "特朗普推动立法促影视制作回流美国",
       "description": "美国总统特朗普11月29日在Truth Social表示，正推动立法，促使影视及其他娱乐内容制作回到美国，以减少好莱坞对海外制作基地的依赖。",
@@ -2508,44 +2640,6 @@
       ],
       "section": "us",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "south-korea-retirement-age-65-plan-decfd3",
-      "title": "韩国执政党拟分阶段将退休年龄延至65岁",
-      "description": "韩国共同民主党延长退休年龄特别委员会拟推动法案，将法定退休年龄从60岁逐步提高至65岁，并配套一年返聘。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T07:51:13+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/south-korea-retirement-age-65-plan-decfd3",
-      "reference": [
-        "韩民族日报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-local-bond-issuance-tops-ten-trillion-e91634",
-      "title": "中国地方政府今年发债近10.4万亿元",
-      "description": "截至2026年11月30日，中国地方政府发行债券接近10.4万亿元，连续第二年超过10万亿元，也略高于2025年全年的约10.3万亿元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T07:51:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/china-local-bond-issuance-tops-ten-trillion-e91634",
-      "reference": [
-        "第一财经",
-        "中央通訊社",
-        "联合早报"
-      ],
-      "section": "business",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2954,42 +3048,6 @@
       "sources": []
     },
     {
-      "id": "china-transport-ministry-sets-logistics-target-ab5042",
-      "title": "交通运输部提出物流降本提质增效目标",
-      "description": "交通运输部11月30日通过新闻发布会介绍交通物流降本提质增效进展。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T05:18:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/china-transport-ministry-sets-logistics-target-ab5042",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-court-rejects-us-arbitration-awards-940675",
-      "title": "中国法院裁定不予执行美国仲裁裁决",
-      "description": "据第一财经独家报道，2026年10月15日，相关中级人民法院裁定，不承认和执行美国仲裁协会国际争议解决中心针对一家中国人工智能企业作出的两份仲裁裁决。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T05:11:43.536542+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/china-court-rejects-us-arbitration-awards-940675",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "china",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "yifang-wang-named-nanjing-institute-director-3e0ef4",
       "title": "王贻芳出任南京大学丁肇中研究所所长",
       "description": "据上海交通大学微信公众号消息，11月28日，上海交通大学李政道研究所十周年高质量发展大会举行。",
@@ -3098,24 +3156,6 @@
       "sources": []
     },
     {
-      "id": "china-us-container-shipments-rise-5c81c8",
-      "title": "中国对美海运集装箱量10月同比增长18.9%",
-      "description": "2026年10月，中国发往美国的海运集装箱量同比增加18.9%，带动亚洲对美货运总量增长。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T02:27:43+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/china-us-container-shipments-rise-5c81c8",
-      "reference": [
-        "日经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "uscis-rejects-old-i131-forms-1dbc11",
       "title": "美国移民局将于12月21日起停收旧版I-131表格",
       "description": "美国国籍暨移民局（USCIS）将从12月21日起要求绿卡相关申请使用新版I-131表格，旧版届时不再受理。",
@@ -3203,26 +3243,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-coast-guard-scarborough-patrol-7e480b",
-      "title": "中国南部战区和海警在黄岩岛开展巡逻行动",
-      "description": "中国人民解放军南部战区和中国海警11月29日在黄岩岛及周边区域分别开展战备警巡和执法巡查。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T00:41:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-29",
-      "url": "https://kaopu.news/story/2026-11-29/china-coast-guard-scarborough-patrol-7e480b",
-      "reference": [
-        "澎湃新闻",
-        "中央通訊社",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 4,
       "sources": []
     },
     {
@@ -4036,24 +4056,6 @@
       "sources": []
     },
     {
-      "id": "singapore-competition-watchdog-sets-ai-principles-ed913d",
-      "title": "新加坡竞消委提出AI市场八项指导原则",
-      "description": "新加坡竞争与消费者委员会（竞消委）11月27日发布人工智能市场研究报告，提出八项原则，供企业负责任地开发和应用AI时参考。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-27T09:18:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/singapore-competition-watchdog-sets-ai-principles-ed913d",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "us-approves-spacex-million-satellites-space-data-center-f369bf",
       "title": "FCC有条件批准SpaceX部署最多百万颗卫星",
       "description": "美国联邦通信委员会（FCC）11月25日有条件批准SpaceX在近地轨道部署最多100万颗卫星，建设名为Starmind的太空数据中心网络，为人工智能运算提供支持。",
@@ -4380,24 +4382,6 @@
       ],
       "section": "tech",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "brazil-led-team-discovers-ancient-reef-120cbb",
-      "title": "巴西领衔五国团队推测珊瑚礁可能有500万年历史",
-      "description": "由巴西伊塔雅伊河谷大学海洋学教授荷西·佩雷兹率领的五国团队，在大西洋赤道附近、巴西与西非之间的罗曼什断裂带发现一片珊瑚礁。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-26T11:48:54+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-26",
-      "url": "https://kaopu.news/story/2026-11-26/brazil-led-team-discovers-ancient-reef-120cbb",
-      "reference": [
-        "公视"
-      ],
-      "section": "tech",
-      "sourceCount": 1,
       "sources": []
     },
     {
