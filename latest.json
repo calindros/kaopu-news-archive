@@ -1,11 +1,29 @@
 {
   "details": {
     "date": "2026-12-01",
-    "timestamp": 1796145611,
+    "timestamp": 1796159835,
     "totalPages": 1,
     "total": 262
   },
   "stories": [
+    {
+      "id": "alyce-tzue-adapts-netflix-steps-3db293",
+      "title": "祖小云将成长经历融入《Steps》灰姑娘改编",
+      "description": "台裔美籍动画导演祖小云（Alyce Tzue）执导的Netflix动画电影《Steps》，从灰姑娘两名继姊妹的视角讲述故事。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T19:25:14+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/alyce-tzue-adapts-netflix-steps-3db293",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "culture",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "guterres-says-us-iran-strike-misjudgment-6665c2",
       "title": "古特雷斯称美国袭击伊朗是明显误判",
@@ -23,6 +41,45 @@
       ],
       "section": "world",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "long-island-counties-lose-residents-6082e3",
+      "title": "长岛两郡跨州迁徙净流失逾2.7万人",
+      "description": "美国国税局最新迁徙数据经长岛媒体《South Shore Press》援引披露，2023至2024年间，纳苏郡和苏福克郡跨州迁徙合计净流失27254人，调整后总收入（AGI）合计净减少约18亿美元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T19:16:38+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/long-island-counties-lose-residents-6082e3",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-mainland-affairs-council-urges-beijing-respect-b356c7",
+      "title": "美国国务院否认干预台湾选举并愿与当选者合作",
+      "description": "美国国务院12月1日表示，关于美国干预台湾九合一地方选举的指控并非事实。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T19:00:30+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-29",
+      "url": "https://kaopu.news/story/2026-11-29/taiwan-mainland-affairs-council-urges-beijing-respect-b356c7",
+      "reference": [
+        "中央通訊社",
+        "联合早报",
+        "日本放送协会",
+        "德国之声"
+      ],
+      "section": "asia",
+      "sourceCount": 10,
       "sources": []
     },
     {
@@ -62,6 +119,26 @@
       ],
       "section": "us",
       "sourceCount": 317,
+      "sources": []
+    },
+    {
+      "id": "van-hollen-challenges-schumer-senate-democratic-leader-b76a8f",
+      "title": "舒默以38比12击败范霍伦连任参院民主党领袖",
+      "description": "美国参议院民主党人12月1日在闭门党团会议中举行不记名投票，现任领袖查克·舒默以38票对12票击败来自马里兰州的挑战者克里斯·范霍伦，赢得连任。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T18:11:39+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/van-hollen-challenges-schumer-senate-democratic-leader-b76a8f",
+      "reference": [
+        "世界日报",
+        "法广",
+        "澎湃新闻"
+      ],
+      "section": "us",
+      "sourceCount": 7,
       "sources": []
     },
     {
@@ -171,26 +248,6 @@
       ],
       "section": "world",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "van-hollen-challenges-schumer-senate-democratic-leader-b76a8f",
-      "title": "舒默以38比12击败范霍伦连任参院民主党领袖",
-      "description": "查克·舒默在美国参议院民主党党团领袖选举中胜出，以38票对12票击败来自马里兰州的克里斯·范霍伦，继续担任党团领袖。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T17:20:36+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/van-hollen-challenges-schumer-senate-democratic-leader-b76a8f",
-      "reference": [
-        "世界日报",
-        "法广",
-        "澎湃新闻"
-      ],
-      "section": "us",
-      "sourceCount": 6,
       "sources": []
     },
     {
@@ -2422,26 +2479,6 @@
       "sources": []
     },
     {
-      "id": "nagasaki-museum-changes-nanjing-exhibit-label-a3aa51",
-      "title": "长崎资料馆将南京大屠杀改称“南京事件”",
-      "description": "日本长崎市11月27日公布长崎原子弹爆炸资料馆展板更新确定版，将原有“南京大屠杀”改为“杀害大量平民和俘虏的南京事件”；展板对日军在中国的行为仍使用“侵略”一词。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T07:49:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/nagasaki-museum-changes-nanjing-exhibit-label-a3aa51",
-      "reference": [
-        "共同网",
-        "澎湃新闻",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "new-york-metropolitan-park-casino-design-approved-49d2f9",
       "title": "纽约市公共设计委员会通过大都会公园赌场初步设计",
       "description": "纽约市公共设计委员会11月30日投票通过皇后区大都会公园赌场、酒店及零售娱乐综合体的初步设计申请，画家委员肯塞斯·阿姆斯特德是唯一投反对票的委员。",
@@ -3728,25 +3765,6 @@
       "sources": []
     },
     {
-      "id": "hassett-says-us-will-tighten-chip-controls-8d510e",
-      "title": "哈塞特称最先进芯片若流入中国美国将收紧管制",
-      "description": "美国国家经济委员会主任凯文·哈塞特11月29日接受CNN采访时表示，若证实英伟达最先进芯片已流入中国，或中国方面通过数据中心间接使用这些芯片，美国将收紧高端半导体出口管制，并对下一代先进芯片销售实施更严格审查。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T12:50:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/hassett-says-us-will-tighten-chip-controls-8d510e",
-      "reference": [
-        "联合早报",
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "chen-huiwen-wins-ubs-achievement-award-d0a9a0",
       "title": "陈惠文获颁2026年吴作栋协立奖瑞银成就奖",
       "description": "新传媒协立慈善基金11月30日在新加坡泛太平洋酒店举行第八届吴作栋协立奖颁奖典礼，陈惠文获颁瑞银成就奖及1万元奖金。",
@@ -4633,24 +4651,6 @@
       "url": "https://kaopu.news/story/2026-11-25/metropolitan-shanghai-museum-signs-ten-year-mou-ba2356",
       "reference": [
         "世界日报"
-      ],
-      "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "unesco-xiamen-review-japanese-calligraphy-63f9e2",
-      "title": "联合国教科文组织将于厦门审议日本书道申遗",
-      "description": "联合国教科文组织政府间委员会会议定于11月30日在中国福建省厦门市召开，12月1日起将用3天时间审议58项非遗申报。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-25T01:53:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-25",
-      "url": "https://kaopu.news/story/2026-11-25/unesco-xiamen-review-japanese-calligraphy-63f9e2",
-      "reference": [
-        "共同网"
       ],
       "section": "culture",
       "sourceCount": 1,
