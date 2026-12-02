@@ -1,19 +1,194 @@
 {
   "details": {
     "date": "2026-12-02",
-    "timestamp": 1796167043,
+    "timestamp": 1796174368,
     "totalPages": 1,
     "total": 263
   },
   "stories": [
     {
-      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "特朗普称黄仁勋对芯片流向的国会陈述可信",
-      "description": "英伟达首席执行官黄仁勋出席美国众议院外交事务委员会和美中战略竞争特别委员会的闭门问询，就先进芯片流向中国及其与黄乐的关系作出说明。",
+      "id": "berkshire-announces-buffett-death-cc8175",
+      "title": "伯克希尔宣布巴菲特去世享年96岁",
+      "description": "当地时间12月1日，伯克希尔·哈撒韦公司发布讣告，确认名誉董事长沃伦·巴菲特当天平静离世，享年96岁。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-01T23:08:00+00:00",
+      "updatedAt": "2026-12-02T00:41:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/berkshire-announces-buffett-death-cc8175",
+      "reference": [
+        "第一财经",
+        "澎湃新闻",
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "business",
+      "sourceCount": 11,
+      "sources": []
+    },
+    {
+      "id": "china-controls-legged-robot-exports-b742c4",
+      "title": "中国对部分腿式机器人实施出口管制",
+      "description": "中国商务部、海关总署11月30日发布公告，决定对达到规定性能指标的部分腿式机器人及相关一体化关节、软件和技术实施出口管制，措施将于12月29日起生效。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T00:05:34+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/china-controls-legged-robot-exports-b742c4",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "日经",
+        "财新"
+      ],
+      "section": "china",
+      "sourceCount": 9,
+      "sources": []
+    },
+    {
+      "id": "lee-jae-myung-no-parole-life-sentence-2f3413",
+      "title": "韩国政府推出安心365项目强化恶性犯罪防治",
+      "description": "韩国总统李在明12月1日主持国务会议，韩国政府发布“全民安心365项目”，提出强化恶性犯罪预防和受害人保护。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T00:05:23+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/lee-jae-myung-no-parole-life-sentence-2f3413",
+      "reference": [
+        "韩国国际广播电台",
+        "东亚日报"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "nws-forecasts-three-storms-southern-california-11768d",
+      "title": "强烈冬季风暴席卷南加州引发洪水险情",
+      "description": "强烈冬季风暴席卷南加州，暴雨和强风造成多地道路积水、河溪水位上涨，并引发数起水中救援。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T00:03:57+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-29",
+      "url": "https://kaopu.news/story/2026-11-29/nws-forecasts-three-storms-southern-california-11768d",
+      "reference": [
+        "世界日报",
+        "星岛日报美国版",
+        "法广"
+      ],
+      "section": "us",
+      "sourceCount": 9,
+      "sources": []
+    },
+    {
+      "id": "nvidia-launches-orbital-computing-platform-4cbbc0",
+      "title": "英伟达发布与SpaceX合作设计的轨道数据中心系统",
+      "description": "英伟达12月1日在华盛顿举行的GTC大会公布Kyber Galaxy轨道数据中心基础设施。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T23:54:37.517372+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/nvidia-launches-orbital-computing-platform-4cbbc0",
+      "reference": [
+        "第一财经",
+        "中央通訊社",
+        "联合早报"
+      ],
+      "section": "ai",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "trump-considered-us-government-nvidia-stake-5c6bf4",
+      "title": "美股三大指数首个交易日全线上涨",
+      "description": "美股12月首个交易日三大股指收高，芯片股领涨；霍尔木兹海峡局势推动国际油价大幅上行。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T23:54:37.516238+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/trump-considered-us-government-nvidia-stake-5c6bf4",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "ford-halts-germany-car-production-f93792",
+      "title": "福特将于2028年6月停止科隆工厂整车生产",
+      "description": "福特宣布，将于2028年6月停止德国科隆工厂的整车生产，预计影响约2300个岗位。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T23:52:01+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/ford-halts-germany-car-production-f93792",
+      "reference": [
+        "中央通訊社",
+        "德国之声",
+        "法广"
+      ],
+      "section": "world",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "moreno-congress-vote-chinese-connected-car-ban-6fe710",
+      "title": "莫雷诺称国会下周有望表决中国网联汽车禁令",
+      "description": "据彭博社报道，俄亥俄州共和党参议员伯尼·莫雷诺表示，美国国会有望下周就禁止中国网联汽车进入美国市场的法案表决。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T23:35:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/moreno-congress-vote-chinese-connected-car-ban-6fe710",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-rules-cut-iptv-cable-boot-ads-7c78f5",
+      "title": "多地电视实测发现部分模式难直达直播",
+      "description": "国家广播电视总局第17号令《有线广播电视运营服务管理规定》和第18号令《交互式网络电视运营服务管理暂行规定》于2026年11月27日施行。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T23:31:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-29",
+      "url": "https://kaopu.news/story/2026-11-29/china-rules-cut-iptv-cable-boot-ads-7c78f5",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "life",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
+      "title": "黄仁勋九小时闭门作证称英伟达遵守出口管制",
+      "description": "英伟达首席执行官黄仁勋在美国当地时间12月1日出席美国众议院闭门听证会，就先进芯片流向中国及相关国家安全疑虑接受质询。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T23:27:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-11-23",
       "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
@@ -24,7 +199,97 @@
         "中央通訊社"
       ],
       "section": "us",
-      "sourceCount": 320,
+      "sourceCount": 321,
+      "sources": []
+    },
+    {
+      "id": "shanghai-resale-home-sales-hit-year-high-db3274",
+      "title": "上海11月二手房网签量创6月以来新高",
+      "description": "上海2026年11月二手房（含商业）网签成交26499套，环比增加7.49%、同比增加15.5%，单月成交高于“金九银十”的表现，并达到当年6月以来最高水平。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T23:19:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/shanghai-resale-home-sales-hit-year-high-db3274",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "kennedy-lutnick-nvidia-export-hearing-ede3a8",
+      "title": "肯尼迪称卢特尼克不愿出席英伟达出口管制听证会",
+      "description": "路易斯安那州共和党参议员约翰·肯尼迪称，商务部长霍华德·卢特尼克不愿出席下周的参议院银行委员会听证会，回答英伟达相关出口管制问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T23:17:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/kennedy-lutnick-nvidia-export-hearing-ede3a8",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "cinda-mbk-lawsuit-944-million-claim-f82327",
+      "title": "据财新报道林猷镇起诉信达等索赔66亿元",
+      "description": "据财新报道，以太广场昔日股东林猷镇已在香港法院起诉信达香港、MBK Partners旗下公司及相关人士，索赔9.44亿美元，约合人民币66亿元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T23:11:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/cinda-mbk-lawsuit-944-million-claim-f82327",
+      "reference": [
+        "财新"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "deepseek-open-sources-ascend-inference-code-a5f936",
+      "title": "DeepSeek开源华为昇腾平台生产级推理代码",
+      "description": "DeepSeek于12月1日晚宣布开放自研框架DeepInfer在华为昇腾平台的生产级推理代码。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T23:08:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/deepseek-open-sources-ascend-inference-code-a5f936",
+      "reference": [
+        "财新"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "anthropic-report-ai-hiring-cuts-118e67",
+      "title": "Anthropic报告称三分之二受访企业因AI缩减招聘",
+      "description": "Anthropic于11月23日发布《与人工智能一起工作》报告，内容基于对58家企业客户开展的66次访谈。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T23:06:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/anthropic-report-ai-hiring-cuts-118e67",
+      "reference": [
+        "财新"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -495,26 +760,6 @@
       "sources": []
     },
     {
-      "id": "ford-halts-germany-car-production-f93792",
-      "title": "福特计划2028年6月底前停止科隆汽车生产",
-      "description": "福特计划在2028年6月底前停止德国科隆工厂的汽车生产，结束当地小客车制造业务。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T15:31:44+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/ford-halts-germany-car-production-f93792",
-      "reference": [
-        "中央通訊社",
-        "德国之声",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "beijing-short-course-world-records-9849f6",
       "title": "北京短池世锦赛首日六项世界纪录告破",
       "description": "北京短池游泳世锦赛首个决赛单元于12月1日晚举行，6场决赛和4场半决赛共诞生6项世界纪录。",
@@ -547,24 +792,6 @@
         "澎湃新闻"
       ],
       "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "trump-considered-us-government-nvidia-stake-5c6bf4",
-      "title": "特朗普被曝曾考虑让美国政府入股英伟达",
-      "description": "据第一财经报道，特朗普曾私下提出由美国政府入股英伟达，但尚未与该公司直接讨论。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T15:00:35.550480+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/trump-considered-us-government-nvidia-stake-5c6bf4",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -1195,25 +1422,6 @@
       ],
       "section": "us",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nvidia-launches-orbital-computing-platform-4cbbc0",
-      "title": "英伟达推出面向轨道数据中心的太空计算平台",
-      "description": "英伟达在GTC华盛顿大会演讲开始前公布多项业务计划，推出面向轨道数据中心的Space Computing加速计算平台及Kyber Galaxy，并宣布与Cerebras合作等进展。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T12:44:37.282320+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/nvidia-launches-orbital-computing-platform-4cbbc0",
-      "reference": [
-        "第一财经",
-        "中央通訊社"
-      ],
-      "section": "ai",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -1927,26 +2135,6 @@
       "sources": []
     },
     {
-      "id": "nws-forecasts-three-storms-southern-california-11768d",
-      "title": "强风暴逼近南加州 恐带来突发洪水风险",
-      "description": "周二（12月1日），一场强风暴预计将影响南加州，可能带来豪雨和突发洪水风险，强风也可能造成灾害。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-29",
-      "url": "https://kaopu.news/story/2026-11-29/nws-forecasts-three-storms-southern-california-11768d",
-      "reference": [
-        "世界日报",
-        "星岛日报美国版",
-        "法广"
-      ],
-      "section": "us",
-      "sourceCount": 7,
-      "sources": []
-    },
-    {
       "id": "us-judge-bans-ai-courtroom-use-46fcfd",
       "title": "美国法官下令禁止律师庭审使用人工智能",
       "description": "美国联邦地区法院法官罗森斯滕格尔11月30日下令，禁止律师及自行辩护的诉讼当事人在向法庭陈述论点或庭审时使用人工智能。",
@@ -2257,27 +2445,6 @@
       "sources": []
     },
     {
-      "id": "china-controls-legged-robot-exports-b742c4",
-      "title": "中国对部分腿式机器人实施出口管制",
-      "description": "中国商务部、海关总署2026年11月30日发布公告，将达到规定技术指标的部分足式、轮足机器人，以及专门设计用于相关受管制机器人的一体化关节、专门设计用于所有类型腿式机器人的软件和技术纳入出口管制，措施定于12月29日起实施。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T09:05:36+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/china-controls-legged-robot-exports-b742c4",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "日经",
-        "财新"
-      ],
-      "section": "china",
-      "sourceCount": 8,
-      "sources": []
-    },
-    {
       "id": "south-korean-judges-meeting-weighs-independence-statement-c22223",
       "title": "韩国法官代表会议通过声明反对不当弹劾",
       "description": "韩国全国法官代表会议11月30日通过一项声明，反对以不当弹劾等政治方式削弱法院权力和法官独立审判，并通过了柳凤根提案的修正案。",
@@ -2315,24 +2482,6 @@
       "sources": []
     },
     {
-      "id": "wellington-koo-special-budget-avoids-budget-crowding-3b2ca2",
-      "title": "顾立雄称特别预算可避免年度预算挤压",
-      "description": "12月1日，台湾立法院施政总质询期间，台湾行政院长卓荣泰和台湾国防部长顾立雄回应国防支出增长、2030年国防支出达到GDP 5%的资金安排及军购交货延误问题。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T09:01:27+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/wellington-koo-special-budget-avoids-budget-crowding-3b2ca2",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-commerce-ministry-seeks-eu-carbon-border-input-f8be50",
       "title": "商务部征求欧盟碳边境机制对华贸易影响意见",
       "description": "商务部就欧盟碳边境调节机制（CBAM）及其拟扩展至下游产品的方案对中国贸易的影响公开征求意见。",
@@ -2348,25 +2497,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "sejong-former-official-school-stabbing-injures-1749df",
-      "title": "世宗市前教育厅职员持刀袭击中学致一死两伤",
-      "description": "韩国世宗市一所初中11月30日上午发生持刀袭击，一名前世宗市教育厅职员A某刺伤两名教职员后自伤。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T08:55:25+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/sejong-former-official-school-stabbing-injures-1749df",
-      "reference": [
-        "公视",
-        "韩民族日报"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2443,24 +2573,6 @@
       "sources": []
     },
     {
-      "id": "baidu-board-review-first-cash-dividend-93607b",
-      "title": "百度董事会将审议上市以来首次派息事项",
-      "description": "百度公告称，董事会定于12月10日开会，审议上市以来首次现金股息事项。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T08:27:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/baidu-board-review-first-cash-dividend-93607b",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "singapore-tightens-merged-flat-rules-86c8aa",
       "title": "新加坡收紧合并组屋购买条件大户型限五人以上家庭",
       "description": "新加坡建屋发展局收紧毗邻组屋合并申请及合并式组屋转售购买规则，新规自12月1日起施行。",
@@ -2493,24 +2605,6 @@
         "法广"
       ],
       "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "venezuelans-turn-to-crypto-payments-1ab1e1",
-      "title": "委内瑞拉民众转向加密货币交易和收款",
-      "description": "委内瑞拉民众正更多使用加密货币交易和收款，以应对玻利瓦贬值及实体美元供应有限的情况，法新社报道。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T08:03:36+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/venezuelans-turn-to-crypto-payments-1ab1e1",
-      "reference": [
-        "法广"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -3416,24 +3510,6 @@
       "sources": []
     },
     {
-      "id": "bloomberg-spacex-dropped-space-interceptor-bid-e3da80",
-      "title": "彭博引述知情人士称SpaceX遭剔出武装卫星网络控制软件研发名单",
-      "description": "彭博社援引知情人士称，美国战争部官员已将SpaceX、Turion Space和通用动力任务系统公司移出一项武装卫星网络控制软件研发竞标名单。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T01:01:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/bloomberg-spacex-dropped-space-interceptor-bid-e3da80",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-coast-guard-kinmen-routine-patrol-3dd679",
       "title": "福建海警称在金门附近开展常态执法巡查",
       "description": "中国海警局东海分局新闻发言人朱安庆称，福建海警自2026年11月以来在金门附近海域开展常态执法巡查，旨在加强管控、维护渔民权益与安全，并保障厦金航行作业秩序。",
@@ -3633,27 +3709,6 @@
       "sources": []
     },
     {
-      "id": "us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
-      "title": "英伟达据报暂停向东南亚四国供应服务器",
-      "description": "据第一财经援引一名长期关注东南亚投资的业内人士说法，英伟达已通知合作伙伴暂缓向泰国、马来西亚、新加坡和印度尼西亚供应搭载英伟达芯片的服务器。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T14:43:34.185511+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-14",
-      "url": "https://kaopu.news/story/2026-11-14/us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "财新",
-        "日经"
-      ],
-      "section": "ai",
-      "sourceCount": 63,
-      "sources": []
-    },
-    {
       "id": "china-issues-robot-research-ethics-guidelines-98df26",
       "title": "科技部发布智能机器人研发伦理指引明确五项原则",
       "description": "中国科技部11月30日公布《智能机器人研发伦理指引》，为相关研发活动设定伦理要求，旨在推动负责任创新和有序发展，并防范研发环节的科技伦理风险。",
@@ -3744,24 +3799,6 @@
       "sources": []
     },
     {
-      "id": "us-ai-ipos-stock-supply-downturn-warning-40568a",
-      "title": "美国AI大型IPO增多引来股市下跌警告",
-      "description": "美国人工智能相关大型股票发行正推高美股供给；中央社援引路透社报道，专家警告，新增股票可能令市场承受卖压，并成为股市下跌的先兆。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T13:50:03+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/us-ai-ipos-stock-supply-downturn-warning-40568a",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "us-shoppers-stockpile-black-friday-essentials-1f2f3d",
       "title": "美国黑五网购销售额今年创历史新高",
       "description": "11月27日，美国2026年黑色星期五消费出现线上销售创纪录、实体店客流减少的分化。",
@@ -3834,24 +3871,6 @@
         "澎湃新闻"
       ],
       "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-vocational-schools-set-97-percent-target-506b4a",
-      "title": "五部门提出技工院校毕业去向落实率达到97%以上",
-      "description": "人力资源社会保障部等五部门近日印发《关于推进技工教育高质量特色发展的意见》，提出“十五五”期间技工院校在校生和职业培训规模力争总体稳定，毕业生毕业去向落实率达到97%以上，累计培养培训高技能人才达到200万人以上。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T11:33:50.783570+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/china-vocational-schools-set-97-percent-target-506b4a",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "life",
       "sourceCount": 1,
       "sources": []
     },
@@ -4655,24 +4674,6 @@
       ],
       "section": "culture",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "metropolitan-shanghai-museum-signs-ten-year-mou-ba2356",
-      "title": "大都会艺术博物馆与上海博物馆签署十年合作备忘录",
-      "description": "纽约大都会艺术博物馆与上海博物馆近日在上海签署为期十年的合作备忘录。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-25T06:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-25",
-      "url": "https://kaopu.news/story/2026-11-25/metropolitan-shanghai-museum-signs-ten-year-mou-ba2356",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "culture",
-      "sourceCount": 1,
       "sources": []
     },
     {
