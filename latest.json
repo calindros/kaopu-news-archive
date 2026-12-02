@@ -1,19 +1,39 @@
 {
   "details": {
     "date": "2026-12-02",
-    "timestamp": 1796204033,
+    "timestamp": 1796207828,
     "totalPages": 1,
-    "total": 270
+    "total": 271
   },
   "stories": [
     {
-      "id": "berkshire-announces-buffett-death-cc8175",
-      "title": "传奇投资人沃伦·巴菲特去世，享年96岁",
-      "description": "伯克希尔·哈撒韦公司宣布，名誉董事长沃伦·E·巴菲特于当地时间12月1日安详离世，享年96岁。",
+      "id": "malaysia-air-force-officers-arrested-drug-smuggling-dbdb8c",
+      "title": "国阵称有人施压安华要求减轻或撤销空军运毒案",
+      "description": "据当今大马报道，国阵国会议员秘书处称，首相安华曾数十次受到施压，施压者要求减轻处罚或撤销这起空军人员涉嫌利用军事航空设施参与跨境贩毒的案件。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-02T08:06:02.916476+00:00",
+      "updatedAt": "2026-12-02T09:20:15+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-19",
+      "url": "https://kaopu.news/story/2026-11-19/malaysia-air-force-officers-arrested-drug-smuggling-dbdb8c",
+      "reference": [
+        "联合早报",
+        "当今大马",
+        "财新"
+      ],
+      "section": "asia",
+      "sourceCount": 17,
+      "sources": []
+    },
+    {
+      "id": "berkshire-announces-buffett-death-cc8175",
+      "title": "伯克希尔宣布巴菲特去世，享年96岁",
+      "description": "伯克希尔·哈撒韦公司于当地时间2026年12月1日发布公告，称公司名誉董事长沃伦·巴菲特安详离世，享年96岁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T09:11:39.078450+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-02",
       "url": "https://kaopu.news/story/2026-12-02/berkshire-announces-buffett-death-cc8175",
@@ -24,13 +44,349 @@
         "世界日报"
       ],
       "section": "business",
-      "sourceCount": 40,
+      "sourceCount": 41,
+      "sources": []
+    },
+    {
+      "id": "china-agencies-ai-urban-governance-plan-7dbf9d",
+      "title": "九部门印发意见推动人工智能深度融入城市治理",
+      "description": "住房城乡建设部、国家发展改革委、中央网信办等9部门近日联合印发《关于实施“人工智能+城市治理”行动的意见》，要求各地推进人工智能应用，探索智慧城市管理模式，建设便捷高效的智慧城市。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T09:09:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/china-agencies-ai-urban-governance-plan-7dbf9d",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "ai",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "think-tanks-predict-us-population-decline-289a45",
+      "title": "两家智库预计美国人口2026年首度下降",
+      "description": "美国企业研究院与布鲁金斯学会的分析预计，受特朗普政府收紧移民政策影响，美国2026年总人口到年底很可能出现自1790年官方开始统计以来的首次下降。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T09:04:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/think-tanks-predict-us-population-decline-289a45",
+      "reference": [
+        "世界日报",
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "ministries-strengthen-graduate-job-safety-b94ba4",
+      "title": "两部门部署高校毕业生求职安全教育",
+      "description": "人力资源社会保障部与教育部近日共同发布通知，要求高校、地方人社部门及网络平台完善高校毕业生求职安全教育、招聘风险防控和权益申诉安排。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T09:02:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/ministries-strengthen-graduate-job-safety-b94ba4",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "life",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "estonia-closes-all-russia-road-crossings-f5764e",
+      "title": "爱沙尼亚关闭全部对俄陆路口岸至少六个月",
+      "description": "爱沙尼亚自12月1日起关闭与俄罗斯之间全部5个公路口岸，暂停人员和车辆通行。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:58:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/estonia-closes-all-russia-road-crossings-f5764e",
+      "reference": [
+        "澎湃新闻",
+        "法广",
+        "公视",
+        "财新"
+      ],
+      "section": "world",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "south-korea-november-exports-record-345f32",
+      "title": "韩国11月出口额翻倍创单月历史新高",
+      "description": "韩国11月出口额达到1216.4亿美元，同比增长100.2%，创单月历史新高。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:51:35.760711+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/south-korea-november-exports-record-345f32",
+      "reference": [
+        "中央通訊社",
+        "韩国国际广播电台",
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "lai-ching-te-orders-dpp-lawmakers-unified-vote-c4a0ab",
+      "title": "赖清德要求民进党议员正副议长选举一致投票",
+      "description": "台湾总统兼民进党主席赖清德在九合一地方选举后的首次中常会上，要求党籍地方议员在各地议会正、副议长选举中，按党团决议确定的支持人选投票，并保持一致；违纪者将受到党纪严厉处分。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:49:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/lai-ching-te-orders-dpp-lawmakers-unified-vote-c4a0ab",
+      "reference": [
+        "中央通訊社",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "nws-forecasts-three-storms-southern-california-11768d",
+      "title": "强风暴袭击南加州致洪水泥石流一人失踪",
+      "description": "强烈太平洋风暴于12月1日席卷美国南加州，暴雨使河流水位暴涨，并造成洪水、泥石流和多起救援事件。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:35:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-29",
+      "url": "https://kaopu.news/story/2026-11-29/nws-forecasts-three-storms-southern-california-11768d",
+      "reference": [
+        "世界日报",
+        "星岛日报美国版",
+        "法广",
+        "澎湃新闻"
+      ],
+      "section": "us",
+      "sourceCount": 14,
+      "sources": []
+    },
+    {
+      "id": "tokyo-chinese-student-arrested-over-fatal-platform-push-656f53",
+      "title": "东京警方将推人致死案改按杀人罪移送检方",
+      "description": "东京警方于12月2日将中国籍日语学校学生张雨轩涉嫌推人致死一案，由杀人未遂改按杀人罪移送检方。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:34:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/tokyo-chinese-student-arrested-over-fatal-platform-push-656f53",
+      "reference": [
+        "共同网",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "yoon-suk-yeol-defends-martial-law-appeal-4c578c",
+      "title": "尹锡悦在内乱案二审最后陈述中为戒严辩护",
+      "description": "韩国前总统尹锡悦与前国防部长官金龙显在内乱案二审最后一次庭审中为紧急戒严辩护。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:33:47+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/yoon-suk-yeol-defends-martial-law-appeal-4c578c",
+      "reference": [
+        "韩民族日报"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "ye-hanbing-bribery-suspended-death-sentence-97559d",
+      "title": "四川省原副省长叶寒冰一审被判死刑缓期执行",
+      "description": "重庆市第五中级人民法院一审判处四川省原副省长、原公安厅厅长叶寒冰死刑，缓期二年执行。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:26:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/ye-hanbing-bribery-suspended-death-sentence-97559d",
+      "reference": [
+        "澎湃新闻",
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-regulator-plans-antitrust-enforcement-8d28e3",
+      "title": "市场监管总局将强化重点领域反垄断执法",
+      "description": "市场监管总局表示，“十五五”时期将加大重点领域反垄断执法力度，开展维护企业权益的专项行动，并完善反垄断法律规则体系。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:24:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/china-regulator-plans-antitrust-enforcement-8d28e3",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "maixinlin-terminates-server-contract-seeks-deposit-75e8f3",
+      "title": "迈信林解除8.9亿元算力设备合同追讨订金",
+      "description": "迈信林公告宣布单方面解除与行云科技签订的约8.9亿元算力设备采购合同及补充协议，并要求行云科技返还2.6688亿元订金、承担相应违约责任。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:15:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/maixinlin-terminates-server-contract-seeks-deposit-75e8f3",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "fudan-legal-history-pioneer-ye-xiaoxin-dies-796de7",
+      "title": "复旦法律史学科奠基人叶孝信逝世",
+      "description": "法学家叶孝信因病去世，享年99岁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:12:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/fudan-legal-history-pioneer-ye-xiaoxin-dies-796de7",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "culture",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "rights-restoration-foundation-approves-92-compensation-cases-71301e",
+      "title": "权利回复基金会通过92件赔偿案总额逾1.7亿元",
+      "description": "台湾权利回复基金会11月27日召开第2届第22次董事及监察人会议，审议通过92件威权统治时期国家不法行为赔偿案。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:11:04+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/rights-restoration-foundation-approves-92-compensation-cases-71301e",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-japan-direct-flights-fall-52-9-percent-3290c2",
+      "title": "中国大陆与日本直飞航班前11个月同比降52.9%",
+      "description": "航班管家DAST发布的数据显示，2026年1—11月，中国大陆与日本之间的直飞航班为58447班次，较2025年同期的124011班次减少52.9%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:08:02.915862+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/china-japan-direct-flights-fall-52-9-percent-3290c2",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "russia-claims-downing-852-ukrainian-drones-b3707e",
+      "title": "俄方称击落852架乌克兰无人机",
+      "description": "俄罗斯国防部称，乌克兰夜间袭击俄多地及俄方吞并的克里米亚；俄方称击落852架无人机。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:05:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/russia-claims-downing-852-ukrainian-drones-b3707e",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "banks-delay-cancel-800-billion-yuan-bond-issuance-d75647",
+      "title": "多家银行推迟或取消约800亿元债券发行计划",
+      "description": "2026年11月，工商银行、浦发银行、兴业银行、郑州银行、湖北银行和张家港农商行先后推迟债券发行，东莞农商行则取消发行计划，涉及规模约800亿元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:04:02.916933+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/banks-delay-cancel-800-billion-yuan-bond-issuance-d75647",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "daqiu-liangshan-song-goes-viral-d9268b",
+      "title": "上海支教青年大秋创作《割猪草》走红",
+      "description": "上海支教青年大秋创作的《割猪草》近日在社交媒体走红。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/daqiu-liangshan-song-goes-viral-d9268b",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "life",
+      "sourceCount": 1,
       "sources": []
     },
     {
       "id": "house-passes-epstein-records-disclosure-bill-f434c9",
-      "title": "美国众议院通过法案授权起诉推动公开爱泼斯坦档案",
-      "description": "美国众议院12月1日以419票赞成、4票反对通过一项法案，拟赋予各州检察长、爱泼斯坦案受害者和国会议员起诉联邦政府的权利，以挑战司法部扣留相关档案的决定。",
+      "title": "美国众议院通过法案强化爱泼斯坦档案公开",
+      "description": "美国众议院12月1日以419票赞成、4票反对通过一项法案，拟赋予州总检察长、爱泼斯坦案受害者和国会议员起诉司法部的权利，以追究其是否遵守国会此前要求公开相关档案的法律。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -421,6 +777,25 @@
       "sources": []
     },
     {
+      "id": "kushner-postwar-security-talks-progress-0c9444",
+      "title": "美特使称乌欧安全磋商取得积极进展",
+      "description": "美国特使贾里德·库什纳和史蒂夫·魏科夫在美国联邦参议院外交委员会听证会后表示，美方与乌克兰、欧洲就安全保障及俄乌对话的磋商取得进展，正协调欧洲与俄罗斯方面的立场，并准备将构想整理成书面方案。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T06:31:40+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/kushner-postwar-security-talks-progress-0c9444",
+      "reference": [
+        "公视",
+        "法广"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
       "id": "mlb-owners-announce-player-lockout-7b0e5e",
       "title": "美国职棒大联盟劳资谈判破裂后宣布封馆",
       "description": "美国职棒大联盟与球员工会未能在现行集体谈判协议到期前达成新协议。",
@@ -658,26 +1033,6 @@
       ],
       "section": "life",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "nws-forecasts-three-storms-southern-california-11768d",
-      "title": "南加州强风暴引发洪灾致一名居民失踪",
-      "description": "强烈风暴于12月1日袭击南加州，暴雨令河流水位暴涨，洪水和泥石流冲上道路、灌入住宅，多地封路并发生多起救援。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T06:20:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-29",
-      "url": "https://kaopu.news/story/2026-11-29/nws-forecasts-three-storms-southern-california-11768d",
-      "reference": [
-        "世界日报",
-        "星岛日报美国版",
-        "法广"
-      ],
-      "section": "us",
-      "sourceCount": 13,
       "sources": []
     },
     {
@@ -1080,24 +1435,6 @@
       "url": "https://kaopu.news/story/2026-12-02/el-nino-worsens-pacific-islands-drought-4e7c49",
       "reference": [
         "SBS"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "kushner-postwar-security-talks-progress-0c9444",
-      "title": "美方与乌克兰及欧洲官员讨论战后安全架构取得进展",
-      "description": "美方同乌克兰及欧洲官员就战后安全机制的讨论已有进展。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T06:00:16+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/kushner-postwar-security-talks-progress-0c9444",
-      "reference": [
-        "公视"
       ],
       "section": "world",
       "sourceCount": 1,
@@ -1590,25 +1927,6 @@
       "sources": []
     },
     {
-      "id": "tokyo-chinese-student-arrested-over-fatal-platform-push-656f53",
-      "title": "中国籍留学生涉推女大学生致死被移送检方",
-      "description": "日本警方12月2日将20岁中国籍日语学校学生张雨轩涉嫌在东京JR马喰町站推人致死一案，由杀人未遂改按涉嫌杀人处理，并移送检方。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T04:14:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/tokyo-chinese-student-arrested-over-fatal-platform-push-656f53",
-      "reference": [
-        "共同网",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "taiwan-mainland-affairs-council-urges-beijing-respect-b356c7",
       "title": "国台办称释迦新增注册将拓宽台湾输陆渠道",
       "description": "中国国务院台湾事务办公室发言人朱凤莲12月2日在例行记者会上说，新增登记台湾释迦包装厂和果园，是回应台湾业者需求，由国台办与中国海关总署共同办理。",
@@ -2011,24 +2329,6 @@
       "sources": []
     },
     {
-      "id": "think-tanks-predict-us-population-decline-289a45",
-      "title": "两家智库预计美国人口今年将首次负增长",
-      "description": "美国企业研究所（AEI）与布鲁金斯学会的经济学家预计，移民净流动逆转将使美国总人口在2026年底首次出现负增长。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T02:01:09+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/think-tanks-predict-us-population-decline-289a45",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "australian-bureau-issues-nsw-heat-alerts-a667ea",
       "title": "澳大利亚气象局向新州多地发布高温预警",
       "description": "澳大利亚气象局已将新南威尔士州多个地区纳入高温预警范围，警报类别包括极端高温和严重高温。",
@@ -2139,25 +2439,6 @@
       ],
       "section": "world",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "south-korea-november-exports-record-345f32",
-      "title": "韩国11月出口额翻倍创单月历史新高",
-      "description": "韩国11月出口额达到1216亿美元，较上年同期增长100.2%，刷新单月纪录。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T01:12:39+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/south-korea-november-exports-record-345f32",
-      "reference": [
-        "中央通訊社",
-        "韩国国际广播电台"
-      ],
-      "section": "business",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2322,25 +2603,6 @@
       ],
       "section": "asia",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "lee-jae-myung-no-parole-life-sentence-2f3413",
-      "title": "韩国政府推出安心365项目强化恶性犯罪防治",
-      "description": "韩国总统李在明12月1日主持国务会议，韩国政府发布“全民安心365项目”，提出强化恶性犯罪预防和受害人保护。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T00:05:23+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/lee-jae-myung-no-parole-life-sentence-2f3413",
-      "reference": [
-        "韩国国际广播电台",
-        "东亚日报"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -2823,44 +3085,6 @@
       "sources": []
     },
     {
-      "id": "fadhli-demands-mysiren-cost-breakdown-760d6a",
-      "title": "马来西亚国阵议员要求公开MySiren采购详情",
-      "description": "通讯及多媒体委员会指出，国家预警系统MySiren项目总费用为2亿3500万令吉（含销售及服务税），由普及服务计划（USP）全额支付，无需政府拨款；法米在国会解释，项目为期10年。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T14:21:24+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/fadhli-demands-mysiren-cost-breakdown-760d6a",
-      "reference": [
-        "当今大马",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "japan-security-strategy-china-russia-north-korea-cooperation-351327",
-      "title": "联合早报称日本拟将防卫费占比提至GDP近3%",
-      "description": "日本政府计划在12月修订三份安保文件，并敲定未来五年防卫费总额。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T14:10:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/japan-security-strategy-china-russia-north-korea-cooperation-351327",
-      "reference": [
-        "共同网",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "newsom-spending-fails-curb-california-homelessness-64c3fb",
       "title": "纽森投入巨资仍未化解加州无家可归危机",
       "description": "加州州长纽森执政以来，州府自2019年起投入约400亿元应对无家可归问题并推动可负担住房建设；但联邦最新统计仍显示，全州近18.2万人无家可归，接近美国无家可归者总数的四分之一。",
@@ -2990,26 +3214,6 @@
       "sources": []
     },
     {
-      "id": "estonia-closes-all-russia-road-crossings-f5764e",
-      "title": "爱沙尼亚将关闭对俄五个公路口岸",
-      "description": "爱沙尼亚定于当地时间12月1日19时起关闭与俄罗斯之间全部5个公路口岸，暂停人员和车辆通行。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T13:32:59+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/estonia-closes-all-russia-road-crossings-f5764e",
-      "reference": [
-        "澎湃新闻",
-        "法广",
-        "公视"
-      ],
-      "section": "world",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "taiwan-chip-industry-government-private-capital-954e51",
       "title": "台湾以政府扶持和市场资本发展半导体产业",
       "description": "台湾以政府早期扶持、工业技术研究院（工研院）转移技术和孵化企业，并引入民间及国际资本，逐步发展出以台积电和新竹科学园区为中心的半导体产业。",
@@ -3048,25 +3252,6 @@
       "sources": []
     },
     {
-      "id": "anwar-rejects-china-chip-investment-restrictions-afac39",
-      "title": "安华拒绝限制中企在马投资生产芯片",
-      "description": "马来西亚首相安华表示，马方可以接受美国企业在马来西亚设厂生产芯片并供应美国市场，但不会同意限制中国及其他国家企业在马投资和生产芯片。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T13:21:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/anwar-rejects-china-chip-investment-restrictions-afac39",
-      "reference": [
-        "当今大马",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "france-court-koenig-isis-incitement-sentence-047b32",
       "title": "法国法院判柯妮格16年徒刑",
       "description": "法国法院周一（11月30日）判处前伊斯兰国成员柯妮格16年有期徒刑，案件涉及她煽动他人加入该组织。",
@@ -3081,42 +3266,6 @@
         "公视"
       ],
       "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "esa-reportedly-debates-european-crewed-spaceflight-2912a1",
-      "title": "欧空局据报讨论启动欧洲自主载人航天研究",
-      "description": "据澎湃新闻报道，欧空局近日在罗马举行的中间部长级会议（IMM26）讨论是否启动欧洲自主载人航天能力研究。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T13:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/esa-reportedly-debates-european-crewed-spaceflight-2912a1",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "tsingshan-plans-weda-bay-stake-sale-xingfa-93806c",
-      "title": "彭博称青山控股拟售纬达贝约40%实际权益给信发",
-      "description": "据联合早报报道，彭博社援引知情人士称，青山控股集团计划将其持有的印尼纬达贝铝业大部分股权出售给信发集团。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T12:53:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/tsingshan-plans-weda-bay-stake-sale-xingfa-93806c",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -3471,27 +3620,6 @@
       "sources": []
     },
     {
-      "id": "china-temperatures-rebound-south-record-highs-b64f76",
-      "title": "中国多地异常回暖后强冷空气将南下",
-      "description": "截至11月30日15时，中国超过110个国家气象观测站刷新11月下旬最高气温历史纪录。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T10:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/china-temperatures-rebound-south-record-highs-b64f76",
-      "reference": [
-        "澎湃新闻",
-        "财新",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
       "id": "ai-face-wallet-fraud-bai-xiaoning-10f119",
       "title": "警方称AI合成人脸被用于盗刷白晓宁13万余元",
       "description": "安徽蚌埠储户白晓宁名下农业银行卡资金遭盗刷。",
@@ -3506,24 +3634,6 @@
         "澎湃新闻"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "ye-hanbing-bribery-suspended-death-sentence-97559d",
-      "title": "重庆市第五中级人民法院一审判叶寒冰死刑缓期执行",
-      "description": "重庆市第五中级人民法院于2026年12月1日对叶寒冰受贿案作出一审判决，判处叶寒冰死刑、缓期二年执行，剥夺政治权利终身，并没收个人全部财产。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T09:02:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/ye-hanbing-bribery-suspended-death-sentence-97559d",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
       "sourceCount": 1,
       "sources": []
     },
@@ -3877,24 +3987,6 @@
       "sources": []
     },
     {
-      "id": "sbs-australia-housing-prices-record-drop-1d61f2",
-      "title": "澳大利亚房价11月录得四十多年来最大跌幅",
-      "description": "澳大利亚住宅市场11月出现四十多年来最急剧的一轮下跌。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T05:35:24+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/sbs-australia-housing-prices-record-drop-1d61f2",
-      "reference": [
-        "SBS"
-      ],
-      "section": "life",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "korea-chip-domestic-input-share-falls-deac33",
       "title": "韩国半导体国产中间品投入占比降至四成",
       "description": "韩国银行经济研究院11月30日发布的一份关于人工智能普及与全球实体供应链变化的报告显示，2020年至2024年，韩国半导体产业中间品投入中本土产品按金额计算的占比从54.5%降至40.8%。",
@@ -3963,61 +4055,6 @@
         "纽约时报"
       ],
       "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nvidia-israel-ai-infrastructure-200000-gpus-5724b9",
-      "title": "英伟达计划在以色列部署逾20万块GPU",
-      "description": "英伟达11月30日宣布，将与Crusoe、Highrise AI、Nebius和SDS AI合作，在以色列建设AI基础设施，计划于2030年前分阶段部署逾20万块GPU。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T04:36:39.393063+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/nvidia-israel-ai-infrastructure-200000-gpus-5724b9",
-      "reference": [
-        "中央通訊社",
-        "第一财经"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "singapore-national-cancer-centre-launches-integrated-tcm-656979",
-      "title": "新加坡国立癌症中心推出中西医协作照护计划",
-      "description": "新加坡国立癌症中心与连氏基金12月1日推出“肿瘤·中西合医”（Onco+TCM）计划，将在中心开展肿瘤科医生与中医师协作照护，预计惠及超过4000名癌症患者。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T04:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/singapore-national-cancer-centre-launches-integrated-tcm-656979",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "burnham-pushes-global-ai-safety-rules-4cc981",
-      "title": "伯纳姆推动全球人工智能监管机制获支持",
-      "description": "英国首相伯纳姆正推动建立全球人工智能安全监管机制，倡议获得Anthropic首席执行官阿莫代伊支持。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T03:49:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/burnham-pushes-global-ai-safety-rules-4cc981",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "ai",
       "sourceCount": 1,
       "sources": []
     },
@@ -4800,24 +4837,6 @@
       "url": "https://kaopu.news/story/2026-11-25/los-angeles-internment-memorial-breaks-ground-e713a9",
       "reference": [
         "日本放送协会"
-      ],
-      "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "france-film-agency-ends-ai-dubbing-subsidies-8c9561",
-      "title": "法国电影局不再资助使用AI配音字幕的影视项目",
-      "description": "法国国家电影与动画中心（CNC）宣布，今后不再向使用人工智能进行后期配音或字幕制作的影视项目提供财政支持。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-25T09:03:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-25",
-      "url": "https://kaopu.news/story/2026-11-25/france-film-agency-ends-ai-dubbing-subsidies-8c9561",
-      "reference": [
-        "澎湃新闻"
       ],
       "section": "culture",
       "sourceCount": 1,
