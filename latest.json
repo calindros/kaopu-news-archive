@@ -1,19 +1,40 @@
 {
   "details": {
     "date": "2026-12-02",
-    "timestamp": 1796174368,
+    "timestamp": 1796181712,
     "totalPages": 1,
-    "total": 264
+    "total": 265
   },
   "stories": [
     {
-      "id": "berkshire-announces-buffett-death-cc8175",
-      "title": "伯克希尔名誉董事长巴菲特安详离世，享年96岁",
-      "description": "伯克希尔·哈撒韦公司12月1日宣布，公司名誉董事长沃伦·E·巴菲特当天安详离世，享年96岁。",
+      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
+      "title": "黄仁勋结束近12小时众议院闭门质询",
+      "description": "英伟达首席执行官黄仁勋于美东时间12月1日接受美国众议院外交委员会和中国问题特别委员会闭门询问，议员围绕英伟达芯片是否流入中国及相关国家安全问题向他提问，问询现已结束。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-02T01:41:37.143242+00:00",
+      "updatedAt": "2026-12-02T02:14:27+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-23",
+      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报",
+        "中央通訊社"
+      ],
+      "section": "us",
+      "sourceCount": 327,
+      "sources": []
+    },
+    {
+      "id": "berkshire-announces-buffett-death-cc8175",
+      "title": "伯克希尔证实巴菲特去世享年96岁",
+      "description": "伯克希尔·哈撒韦公司当地时间12月1日发布公告，确认公司名誉董事长沃伦·巴菲特当天安详离世，享年96岁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T02:13:36.289431+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-02",
       "url": "https://kaopu.news/story/2026-12-02/berkshire-announces-buffett-death-cc8175",
@@ -24,7 +45,194 @@
         "世界日报"
       ],
       "section": "business",
-      "sourceCount": 20,
+      "sourceCount": 22,
+      "sources": []
+    },
+    {
+      "id": "think-tanks-predict-us-population-decline-289a45",
+      "title": "两家智库预计美国人口今年将首次负增长",
+      "description": "美国企业研究所（AEI）与布鲁金斯学会的经济学家预计，移民净流动逆转将使美国总人口在2026年底首次出现负增长。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T02:01:09+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/think-tanks-predict-us-population-decline-289a45",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "house-passes-epstein-records-disclosure-bill-f434c9",
+      "title": "美国众议院以419票通过扩大爱泼斯坦档案公开法案",
+      "description": "美国众议院12月1日以419票赞成、4票反对通过一项跨党派法案，要求扩大公开杰弗里·爱泼斯坦相关档案的范围。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T02:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/house-passes-epstein-records-disclosure-bill-f434c9",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "australian-bureau-issues-nsw-heat-alerts-a667ea",
+      "title": "澳大利亚气象局向新州多地发布高温预警",
+      "description": "澳大利亚气象局已将新南威尔士州多个地区纳入高温预警范围，警报类别包括极端高温和严重高温。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T01:55:40+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/australian-bureau-issues-nsw-heat-alerts-a667ea",
+      "reference": [
+        "SBS"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "nvidia-launches-orbital-computing-platform-4cbbc0",
+      "title": "英伟达与SpaceX设计轨道AI系统计划2027年发射",
+      "description": "英伟达12月1日在华盛顿举行的GTC大会上公布与SpaceX共同设计的紧凑型人工智能计算系统Kyber Galaxy，供轨道数据中心开展AI计算。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T01:52:34+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/nvidia-launches-orbital-computing-platform-4cbbc0",
+      "reference": [
+        "第一财经",
+        "中央通訊社",
+        "联合早报",
+        "日经"
+      ],
+      "section": "ai",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "kennedy-lutnick-nvidia-export-hearing-ede3a8",
+      "title": "肯尼迪称卢特尼克不愿出席芯片听证会",
+      "description": "美国共和党参议员约翰·肯尼迪称，商务部长霍华德·卢特尼克原定于12月10日到美国参议院银行委员会，就英伟达及对华芯片出口管制问题作证，但据他了解，卢特尼克现在不愿出席。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T01:50:09+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/kennedy-lutnick-nvidia-export-hearing-ede3a8",
+      "reference": [
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "sheng-thao-corruption-trial-closing-arguments-c2136b",
+      "title": "盛桃联邦腐败案进入结案陈词阶段",
+      "description": "前屋仑（奥克兰）市长盛桃及另外三名被告的联邦腐败案，11月30日进入结案陈词阶段。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T01:42:59+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/sheng-thao-corruption-trial-closing-arguments-c2136b",
+      "reference": [
+        "星岛日报美国版",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-broadcast-regulator-curbs-microdrama-content-49ed0f",
+      "title": "广电总局部署微短剧治理强化审核管理",
+      "description": "国家广播电视总局12月1日召开微短剧专项治理推进会，提出八方面措施，针对低俗化、同质化等问题加强整治和审核。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T01:40:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/china-broadcast-regulator-curbs-microdrama-content-49ed0f",
+      "reference": [
+        "澎湃新闻",
+        "财新",
+        "联合早报"
+      ],
+      "section": "culture",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "nrk-malaysia-allows-zombie-tankers-passage-b069ca",
+      "title": "NRK调查称马来西亚八次检查后仍放行僵尸油轮",
+      "description": "NRK的一项调查称，马来西亚当局曾八次检查“僵尸油轮”，但这些船只在接受检查后仍继续航行，并获准通过马来西亚水域。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T01:39:19+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/nrk-malaysia-allows-zombie-tankers-passage-b069ca",
+      "reference": [
+        "当今大马"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "san-francisco-rally-urges-assault-weapons-ban-ed3141",
+      "title": "旧金山集会呼吁最高法院维持攻击性武器禁令",
+      "description": "旧金山市长罗伟、枪击案幸存者、遇难者家属及民选官员12月1日在市政厅外举行集会，呼吁美国最高法院维持加州等地的攻击性武器禁令。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T01:38:48+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/san-francisco-rally-urges-assault-weapons-ban-ed3141",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "researchers-explain-flow-state-methods-d66d5e",
+      "title": "研究人员介绍进入心流状态的方法",
+      "description": "心理学家和研究人员介绍了心流的益处，以及帮助人们进入这种状态的做法，包括调整任务难度、建立固定仪式和减少干扰。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T01:21:19+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/researchers-explain-flow-state-methods-d66d5e",
+      "reference": [
+        "英国广播公司"
+      ],
+      "section": "life",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -68,6 +276,25 @@
       "sources": []
     },
     {
+      "id": "south-korea-november-exports-record-345f32",
+      "title": "韩国11月出口额翻倍创单月历史新高",
+      "description": "韩国11月出口额达到1216亿美元，较上年同期增长100.2%，刷新单月纪录。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T01:12:39+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/south-korea-november-exports-record-345f32",
+      "reference": [
+        "中央通訊社",
+        "韩国国际广播电台"
+      ],
+      "section": "business",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
       "id": "china-extends-visa-free-entry-49-countries-2028-8ea7ec",
       "title": "中国将对49国免签政策延长至2028年底",
       "description": "中国外交部12月1日宣布，将面向49个国家普通护照持有人的单方面免签入境政策延长至2028年12月31日。",
@@ -105,6 +332,24 @@
       ],
       "section": "world",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "samsung-display-invests-ams-osram-microled-f89bf3",
+      "title": "三星显示参股艾迈斯欧司朗推进Micro LED商业化",
+      "description": "三星显示11月25日宣布，将以约2.1亿欧元认购艾迈斯欧司朗新发行股份。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T01:11:38.293250+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/samsung-display-invests-ams-osram-microled-f89bf3",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -181,6 +426,26 @@
       "sources": []
     },
     {
+      "id": "aws-launches-ergo-inference-model-2150a6",
+      "title": "AWS发布1.1万亿参数开放权重模型Ergo",
+      "description": "亚马逊云科技（AWS）12月1日在美国拉斯维加斯举行的re:Invent 2026大会上发布开放权重推理模型Amazon Ergo，并推出推理系统Trainium3SR。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T00:50:29+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/aws-launches-ergo-inference-model-2150a6",
+      "reference": [
+        "财新",
+        "澎湃新闻",
+        "中央通訊社"
+      ],
+      "section": "ai",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
       "id": "macron-says-huang-poses-no-french-security-risk-071983",
       "title": "马克龙称黄仁勋不构成法国安全风险",
       "description": "法国总统马克龙在周二（12月1日）播出的Politico访谈节目《解码》中表示，他不认为英伟达首席执行官黄仁勋对法国构成安全风险。",
@@ -217,22 +482,21 @@
       "sources": []
     },
     {
-      "id": "aws-launches-ergo-inference-model-2150a6",
-      "title": "亚马逊云科技发布1.1万亿参数推理模型Ergo",
-      "description": "亚马逊云科技（AWS）12月1日在美国拉斯维加斯举行的re:Invent 2026大会上推出开放权重推理模型Amazon Ergo，并介绍Trainium芯片进展和与OpenAI的合作计划。",
+      "id": "aws-deploy-two-million-nvidia-gpus-4ade4e",
+      "title": "AWS宣布未来两年新增部署200万颗英伟达GPU",
+      "description": "亚马逊云科技（AWS）首席执行官马特·加曼12月1日在re:Invent 2026主题演讲中公布新一代自研训练芯片Trainium4，并宣布未来两年额外部署200万颗英伟达GPU。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-02T00:40:00+00:00",
+      "updatedAt": "2026-12-02T00:34:16+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/aws-launches-ergo-inference-model-2150a6",
+      "url": "https://kaopu.news/story/2026-12-02/aws-deploy-two-million-nvidia-gpus-4ade4e",
       "reference": [
-        "财新",
-        "澎湃新闻"
+        "中央通訊社"
       ],
       "section": "ai",
-      "sourceCount": 3,
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -252,27 +516,6 @@
       ],
       "section": "business",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "黄仁勋接受九小时国会闭门质询并否认泄露机密",
-      "description": "英伟达首席执行官黄仁勋12月1日接受美国众议院外交委员会和美中战略竞争特设委员会闭门询问，回应对华芯片销售、个人关系及公司合规方面的质疑。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T00:32:18+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-23",
-      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "纽约时报",
-        "中央通訊社"
-      ],
-      "section": "us",
-      "sourceCount": 323,
       "sources": []
     },
     {
@@ -393,26 +636,6 @@
       "sources": []
     },
     {
-      "id": "nvidia-launches-orbital-computing-platform-4cbbc0",
-      "title": "英伟达发布与SpaceX合作设计的轨道数据中心系统",
-      "description": "英伟达12月1日在华盛顿举行的GTC大会公布Kyber Galaxy轨道数据中心基础设施。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T23:54:37.517372+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/nvidia-launches-orbital-computing-platform-4cbbc0",
-      "reference": [
-        "第一财经",
-        "中央通訊社",
-        "联合早报"
-      ],
-      "section": "ai",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "ford-halts-germany-car-production-f93792",
       "title": "福特将于2028年6月停止科隆工厂整车生产",
       "description": "福特宣布，将于2028年6月停止德国科隆工厂的整车生产，预计影响约2300个岗位。",
@@ -483,24 +706,6 @@
         "澎湃新闻"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "kennedy-lutnick-nvidia-export-hearing-ede3a8",
-      "title": "肯尼迪称卢特尼克不愿出席英伟达出口管制听证会",
-      "description": "路易斯安那州共和党参议员约翰·肯尼迪称，商务部长霍华德·卢特尼克不愿出席下周的参议院银行委员会听证会，回答英伟达相关出口管制问题。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T23:17:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/kennedy-lutnick-nvidia-export-hearing-ede3a8",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "us",
       "sourceCount": 1,
       "sources": []
     },
@@ -910,24 +1115,6 @@
       "sources": []
     },
     {
-      "id": "china-broadcast-regulator-curbs-microdrama-content-49ed0f",
-      "title": "广电总局部署八项举措整治微短剧低俗同质问题",
-      "description": "国家广播电视总局12月1日召开微短剧专项治理推进会，党组成员、副局长何飚出席并讲话。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T15:58:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/china-broadcast-regulator-curbs-microdrama-content-49ed0f",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "russia-fires-cruise-missiles-kyiv-injures-ten-e2e0a7",
       "title": "俄袭击基辅致英国驻乌大使官邸受损",
       "description": "俄罗斯袭击基辅期间，无人机碎片于当地时间12月1日早上约6时击中英国驻基辅大使官邸，造成轻微损坏。",
@@ -1178,24 +1365,6 @@
       "occurredAt": "",
       "publishedAt": "2026-12-01",
       "url": "https://kaopu.news/story/2026-12-01/san-francisco-funds-tenant-housing-aid-d06787",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "sheng-thao-corruption-trial-closing-arguments-c2136b",
-      "title": "盛桃涉贪案检辩围绕贿赂指控展开结案陈词",
-      "description": "前奥克兰市长盛桃涉贪案于2026年11月30日开始结案陈词。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T14:00:51+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/sheng-thao-corruption-trial-closing-arguments-c2136b",
       "reference": [
         "星岛日报美国版"
       ],
@@ -2231,24 +2400,6 @@
       "sources": []
     },
     {
-      "id": "south-africa-improves-hiv-drug-access-ca10a5",
-      "title": "南非改善艾滋病治疗与预防药物可及性",
-      "description": "南非通过集中续配、智能取药柜和长效抗艾药物，改善艾滋病治疗与预防药物的可及性。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T11:00:42.580860+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/south-africa-improves-hiv-drug-access-ca10a5",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "andrea-stewart-cousins-dies-new-york-senate-leader-8db607",
       "title": "考辛斯骤逝奥本尼洗牌 布朗士势力或控制议会",
       "description": "纽约州参议会民主党党团正为已故多数党领袖安德里亚·斯图尔特-考辛斯寻找继任者。",
@@ -2449,24 +2600,6 @@
       "sources": []
     },
     {
-      "id": "vietnam-court-jails-fpt-founder-six-years-32af45",
-      "title": "越南法院判处FPT前首席执行官阮成南六年监禁",
-      "description": "河内市人民法院11月30日判处FPT集团联合创始人兼前首席执行官阮成南六年监禁。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T10:31:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/vietnam-court-jails-fpt-founder-six-years-32af45",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-asean-free-trade-upgrade-takes-effect-e896a9",
       "title": "中国—东盟自贸区3.0版升级议定书正式生效",
       "description": "中国—东盟自贸区3.0版升级议定书于12月1日正式生效。",
@@ -2554,24 +2687,6 @@
       "url": "https://kaopu.news/story/2026-12-01/china-central-bank-revises-rate-rules-831908",
       "reference": [
         "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "baijiu-outsourcing-rules-take-effect-e5c814",
-      "title": "白酒贴牌生产新规施行并纳入统一监管",
-      "description": "《食品委托生产监督管理办法》于12月1日起施行，白酒贴牌、开发酒和品牌授权生产首次纳入部门规章统一监管。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T09:49:38.226692+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/baijiu-outsourcing-rules-take-effect-e5c814",
-      "reference": [
-        "第一财经"
       ],
       "section": "business",
       "sourceCount": 1,
@@ -3128,24 +3243,6 @@
       "sources": []
     },
     {
-      "id": "california-measles-cases-reach-60-9275c0",
-      "title": "加州今年麻疹确诊病例升至60例",
-      "description": "加州2026年麻疹确诊病例达到60例，超过2024年和2025年两年的病例总数。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T06:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/california-measles-cases-reach-60-9275c0",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "california-oak-pruning-digging-violations-aa39e5",
       "title": "加州受保护橡树修枝挖土也可能违规",
       "description": "加州对受保护原生橡树的管制不只涉及砍伐；大幅修剪枝干、挖掘、填土、铺设水泥，或让施工机械进入保护区并损伤树木，都可能违规。",
@@ -3567,24 +3664,6 @@
       "sources": []
     },
     {
-      "id": "us-justice-department-appeals-hasan-execution-stay-ff5337",
-      "title": "美国司法部上诉挑战哈桑枪决暂缓裁定",
-      "description": "堪萨斯州联邦法官托尼·马蒂维11月30日裁定暂缓尼达尔·哈桑的死刑执行，美国司法部随后提出上诉。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T01:47:50+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/us-justice-department-appeals-hasan-execution-stay-ff5337",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-coast-guard-kinmen-routine-patrol-3dd679",
       "title": "福建海警称在金门附近开展常态执法巡查",
       "description": "中国海警局东海分局新闻发言人朱安庆称，福建海警自2026年11月以来在金门附近海域开展常态执法巡查，旨在加强管控、维护渔民权益与安全，并保障厦金航行作业秩序。",
@@ -3601,24 +3680,6 @@
       ],
       "section": "china",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "nvidia-weighs-board-changes-oversight-criticism-c47635",
-      "title": "Semafor称辉达拟调整董事会回应监督质疑",
-      "description": "据Semafor援引知情人士报道，辉达董事会正考虑调整成员及运作方式，以回应外界对其监督公司和首席执行官黄仁勋不力的批评。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T00:57:32+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/nvidia-weighs-board-changes-oversight-criticism-c47635",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "ai",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3856,25 +3917,6 @@
       ],
       "section": "life",
       "sourceCount": 12,
-      "sources": []
-    },
-    {
-      "id": "china-education-ministry-issues-ai-literacy-framework-51691c",
-      "title": "教育部办公厅印发中小学生人工智能素养框架",
-      "description": "教育部办公厅印发《中小学生人工智能素养框架（2026年版）》，为中小学人工智能课程建设、教学实施、资源开发和评价改革提供依据，并为各地各校开展相关教育提供指引。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T12:52:35.539112+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/china-education-ministry-issues-ai-literacy-framework-51691c",
-      "reference": [
-        "澎湃新闻",
-        "第一财经"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -4439,24 +4481,6 @@
         "澎湃新闻"
       ],
       "section": "sports",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "cas-shanghai-finds-rice-paper-misconduct-1f18cc",
-      "title": "中科院上海分院认定水稻论文共同一作学术不端",
-      "description": "中国科学院上海分院11月26日公布《自然》一篇水稻免疫研究论文撤稿争议的调查结论，认定一名王姓共同第一作者存在学术不端，并对多名相关科研人员作出处理。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-27T04:20:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/cas-shanghai-finds-rice-paper-misconduct-1f18cc",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "tech",
       "sourceCount": 1,
       "sources": []
     },
