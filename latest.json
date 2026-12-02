@@ -1,11 +1,88 @@
 {
   "details": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "timestamp": 1796167043,
     "totalPages": 1,
     "total": 263
   },
   "stories": [
+    {
+      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
+      "title": "特朗普称黄仁勋对芯片流向的国会陈述可信",
+      "description": "英伟达首席执行官黄仁勋出席美国众议院外交事务委员会和美中战略竞争特别委员会的闭门问询，就先进芯片流向中国及其与黄乐的关系作出说明。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T23:08:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-23",
+      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报",
+        "中央通訊社"
+      ],
+      "section": "us",
+      "sourceCount": 320,
+      "sources": []
+    },
+    {
+      "id": "chinese-youth-embrace-urban-birdwatching-7fd0f1",
+      "title": "中国年轻人把观鸟融入城市日常生活",
+      "description": "中国年轻人近年逐渐把观鸟带进城市日常，也在社交平台分享对鸟类的喜爱。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T23:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chinese-youth-embrace-urban-birdwatching-7fd0f1",
+      "reference": [
+        "端传媒"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "victoria-election-voting-begins-60df9e",
+      "title": "维州联盟党大胜结束工党12年执政",
+      "description": "澳大利亚维多利亚州自由党—国家党联盟在11月28日州选举中赢得州众议院多数，结束工党连续12年的执政。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T22:57:29+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-27",
+      "url": "https://kaopu.news/story/2026-11-27/victoria-election-voting-begins-60df9e",
+      "reference": [
+        "SBS",
+        "法广",
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 16,
+      "sources": []
+    },
+    {
+      "id": "canada-court-upholds-quebec-secularism-law-f59777",
+      "title": "加拿大最高法院维持魁北克世俗法案大部分条款",
+      "description": "加拿大最高法院11月27日裁定，魁北克2019年通过的第21号世俗主义法案绝大部分有效。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T22:47:31.989000+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/canada-court-upholds-quebec-secularism-law-f59777",
+      "reference": [
+        "加拿大国际广播电台"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "china-extends-visa-free-entry-49-countries-2028-8ea7ec",
       "title": "中国将对49国免签政策延长至2028年底",
@@ -65,47 +142,6 @@
       "sources": []
     },
     {
-      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "黄仁勋在众议院闭门回应芯片出口质疑",
-      "description": "英伟达首席执行官黄仁勋12月1日在美国众议院接受外交事务委员会和美中战略竞争特别委员会闭门问询，回应先进芯片流向中国、出口管制合规及个人争议。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T21:11:58+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-23",
-      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "纽约时报",
-        "中央通訊社"
-      ],
-      "section": "us",
-      "sourceCount": 319,
-      "sources": []
-    },
-    {
-      "id": "victoria-election-voting-begins-60df9e",
-      "title": "维州联盟党赢得州选举终结工党12年执政",
-      "description": "澳大利亚维多利亚州自由党—国家党联盟在11月28日举行的州议会选举中击败执政工党，结束工党连续12年的执政。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T21:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/victoria-election-voting-begins-60df9e",
-      "reference": [
-        "SBS",
-        "法广",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 15,
-      "sources": []
-    },
-    {
       "id": "trump-turkey-s400-disposal-f35-16bc49",
       "title": "特朗普称土耳其同意处置S-400美将提供F-35",
       "description": "12月1日，特朗普在白宫会见阿塞拜疆总统阿利耶夫时表示，土耳其已同意处置俄制S-400防空系统，美国随后将向土方提供F-35战机。",
@@ -121,6 +157,27 @@
       ],
       "section": "world",
       "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-coast-guard-zhujiajian-patrol-east-taiwan-49d93b",
+      "title": "美国国务院批中国海警台湾东部巡查蓄意胁迫",
+      "description": "中国海警局称，朱家尖舰编队于11月30日在台湾以东海域开展常态化执法巡查；美国国务院次日批评相关活动蓄意胁迫、破坏稳定，并称其损害区域和平与安全。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-01T20:38:38+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/china-coast-guard-zhujiajian-patrol-east-taiwan-49d93b",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "china",
+      "sourceCount": 5,
       "sources": []
     },
     {
@@ -2053,25 +2110,6 @@
       "sources": []
     },
     {
-      "id": "icc-assembly-opens-to-address-us-sanctions-61a2ac",
-      "title": "日本检察官山内由光当选国际刑事法院法官",
-      "description": "国际刑事法院缔约国大会11月30日在荷兰海牙开幕，并改选该院18名法官中的6人。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T10:19:54+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/icc-assembly-opens-to-address-us-sanctions-61a2ac",
-      "reference": [
-        "共同网",
-        "日本放送协会"
-      ],
-      "section": "world",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "china-asean-free-trade-upgrade-takes-effect-e896a9",
       "title": "中国—东盟自贸区3.0版升级议定书正式生效",
       "description": "中国—东盟自贸区3.0版升级议定书于12月1日正式生效。",
@@ -3505,24 +3543,6 @@
       "sources": []
     },
     {
-      "id": "chongqing-hiv-regulation-partner-notification-rules-f9d8d3",
-      "title": "重庆艾滋病防治条例今起实施双轨告知规定",
-      "description": "重庆市《艾滋病防治条例》于12月1日起施行，规定感染者和病人应及时将感染或发病情况告知配偶、性关系者及申请结婚登记的另一方。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T23:28:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chongqing-hiv-regulation-partner-notification-rules-f9d8d3",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "pennesi-proposes-reforms-immigrant-names-175738",
       "title": "彭内西建议改进制度减少移民姓名融入障碍",
       "description": "语言人类学家卡伦·彭内西近日提出，应调整行政系统和社会交往方式，减少移民因姓名遇到的融入障碍。",
@@ -3852,24 +3872,6 @@
       ],
       "section": "business",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "japan-logistics-hire-foreign-drivers-shortfall-a2cf95",
-      "title": "日本物流企业招外籍司机实际接收人数远低预期",
-      "description": "日本大型物流企业已开始招聘持“特定技能”在留资格的外籍司机，但汽车运输业接收人数仍远低于政府目标。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T09:19:20+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/japan-logistics-hire-foreign-drivers-shortfall-a2cf95",
-      "reference": [
-        "日本放送协会"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
       "sources": []
     },
     {
