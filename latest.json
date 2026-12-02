@@ -1,19 +1,213 @@
 {
   "details": {
     "date": "2026-12-02",
-    "timestamp": 1796188638,
+    "timestamp": 1796192838,
     "totalPages": 1,
-    "total": 266
+    "total": 269
   },
   "stories": [
     {
-      "id": "berkshire-announces-buffett-death-cc8175",
-      "title": "伯克希尔宣布沃伦·巴菲特逝世，享年96岁",
-      "description": "伯克希尔·哈撒韦公司宣布，公司名誉董事长沃伦·巴菲特于当地时间12月1日安详离世，享年96岁。",
+      "id": "australia-adds-visa-surcharge-81a216",
+      "title": "澳大利亚政府提高境内多类签证申请费用",
+      "description": "澳大利亚政府近期调整至少九类境内签证申请收费，涉及留学生及符合条件的签证持有人家属。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-02T04:20:44.063929+00:00",
+      "updatedAt": "2026-12-02T05:20:06+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/australia-adds-visa-surcharge-81a216",
+      "reference": [
+        "联合早报",
+        "SBS"
+      ],
+      "section": "life",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "nvidia-launches-orbital-computing-platform-4cbbc0",
+      "title": "英伟达与SpaceX公布太空AI计算系统",
+      "description": "英伟达与SpaceX于12月1日公布共同设计的太空人工智能计算基础设施Kyber Galaxy，面向轨道数据中心，计划于2027年发射。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T05:00:45.490054+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/nvidia-launches-orbital-computing-platform-4cbbc0",
+      "reference": [
+        "第一财经",
+        "中央通訊社",
+        "联合早报",
+        "日经"
+      ],
+      "section": "ai",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "unesco-adds-japanese-shodo-heritage-list-30ff62",
+      "title": "日本书道获列联合国教科文组织非遗名录",
+      "description": "联合国教科文组织政府间委员会12月1日在中国福建厦门决定，将日本传统书道列入非物质文化遗产名录。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T04:59:23+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/unesco-adds-japanese-shodo-heritage-list-30ff62",
+      "reference": [
+        "共同网",
+        "日本放送协会"
+      ],
+      "section": "culture",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "china-extends-visa-free-entry-49-countries-2028-8ea7ec",
+      "title": "中国将对49国单方面免签延长至2028年底",
+      "description": "中国外交部宣布，将对49个国家普通护照持有人的单方面免签政策延长至2028年12月31日。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T04:59:14+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/china-extends-visa-free-entry-49-countries-2028-8ea7ec",
+      "reference": [
+        "联合早报",
+        "中央通訊社",
+        "法广",
+        "德国之声"
+      ],
+      "section": "china",
+      "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "china-controls-legged-robot-exports-b742c4",
+      "title": "中国对部分腿式机器人实施出口管制",
+      "description": "中国商务部、海关总署11月30日公布决定，将达到规定技术指标的部分腿式机器人及其相关关节、软件和技术纳入两用物项出口管制，措施定于12月29日起实施。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T04:59:08+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/china-controls-legged-robot-exports-b742c4",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "日经",
+        "财新"
+      ],
+      "section": "china",
+      "sourceCount": 11,
+      "sources": []
+    },
+    {
+      "id": "jetro-survey-japanese-firms-china-rival-share-rises-5dd895",
+      "title": "JETRO调查显示日企视中国企业为头号对手比例上升",
+      "description": "日本贸易振兴机构（JETRO）公布的调查显示，在14个主要国家和地区中，有13个地区认为中国企业是当地头号竞争对手的日系企业占比较两年前上升。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T04:58:56+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/jetro-survey-japanese-firms-china-rival-share-rises-5dd895",
+      "reference": [
+        "日本放送协会"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "yichang-luzhou-launch-regular-container-route-d09da7",
+      "title": "宜昌泸州开通常态化集装箱翻坝对流通道",
+      "description": "“泸州—宜昌—上海”集装箱水运、公路、水运翻坝对流通道近日正式开通。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T04:57:35.183325+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/yichang-luzhou-launch-regular-container-route-d09da7",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "asia-society-says-2027-not-taiwan-invasion-deadline-981958",
+      "title": "亚洲协会报告称2027年并非北京武统期限",
+      "description": "纽约亚洲协会政策研究所中国研究中心于12月1日发布年度报告《China 2027: What to Watch》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T04:52:56+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/asia-society-says-2027-not-taiwan-invasion-deadline-981958",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "trump-school-meal-sugar-draft-87eca0",
+      "title": "据报特朗普政府本周将公布校餐限糖草案",
+      "description": "据《世界日报》转述《华尔街日报》的报道，知情人士称，特朗普政府计划本周公布学校餐点营养规范草案，并与“超加工食品”定义草案一并征求公众意见。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T04:52:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/trump-school-meal-sugar-draft-87eca0",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
+      "title": "黄仁勋接受国会近12小时闭门质询",
+      "description": "英伟达首席执行官黄仁勋于12月1日接受美国众议院外交委员会和众议院中国问题特别委员会闭门质询。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T04:50:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-23",
+      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报",
+        "中央通訊社"
+      ],
+      "section": "us",
+      "sourceCount": 333,
+      "sources": []
+    },
+    {
+      "id": "berkshire-announces-buffett-death-cc8175",
+      "title": "伯克希尔宣布巴菲特逝世享年96岁",
+      "description": "伯克希尔·哈撒韦公司当地时间12月1日宣布，公司名誉董事长沃伦·巴菲特安详离世，享年96岁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T04:48:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-02",
       "url": "https://kaopu.news/story/2026-12-02/berkshire-announces-buffett-death-cc8175",
@@ -24,7 +218,25 @@
         "世界日报"
       ],
       "section": "business",
-      "sourceCount": 31,
+      "sourceCount": 33,
+      "sources": []
+    },
+    {
+      "id": "indonesia-tycoon-accused-treason-china-8bb508",
+      "title": "普拉博沃指控前警察总长密谋政变并企图行刺",
+      "description": "印尼总统普拉博沃11月29日在戈尔卡党庆祝活动上指控前国家警察总长里斯提约及其同伙策动反政府示威，并在他2024年10月就任总统前不久密谋推翻政府。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T04:23:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-27",
+      "url": "https://kaopu.news/story/2026-11-27/indonesia-tycoon-accused-treason-china-8bb508",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 5,
       "sources": []
     },
     {
@@ -47,6 +259,65 @@
       "sources": []
     },
     {
+      "id": "taiwan-mainland-affairs-council-urges-beijing-respect-b356c7",
+      "title": "国台办称释迦新增注册将拓宽台湾输陆渠道",
+      "description": "中国国务院台湾事务办公室发言人朱凤莲12月2日在例行记者会上说，新增登记台湾释迦包装厂和果园，是回应台湾业者需求，由国台办与中国海关总署共同办理。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T04:13:25+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-29",
+      "url": "https://kaopu.news/story/2026-11-29/taiwan-mainland-affairs-council-urges-beijing-respect-b356c7",
+      "reference": [
+        "中央通訊社",
+        "联合早报",
+        "日本放送协会",
+        "德国之声"
+      ],
+      "section": "asia",
+      "sourceCount": 13,
+      "sources": []
+    },
+    {
+      "id": "taipei-reportedly-seeks-shanghai-forum-approval-5b6e70",
+      "title": "庄瑞雄呼吁折衷审核上海访团赴台申请",
+      "description": "台北上海双城论坛筹备期间，民进党立法院党团干事长庄瑞雄12月2日表示，台湾陆委会审核上海访团赴台申请时，应兼顾国家安全与两岸交流；如果议程只是时尚、交通等市政事项，可以考虑折衷处理。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T04:08:19+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/taipei-reportedly-seeks-shanghai-forum-approval-5b6e70",
+      "reference": [
+        "联合早报",
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "china-sports-agency-issues-elite-sports-reform-e2484a",
+      "title": "国家体育总局印发竞技体育管理改革意见",
+      "description": "国家体育总局经国务院同意印发《关于改革完善竞技体育管理体制和运行机制的意见》，通知落款日期为2026年11月30日。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T04:07:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/china-sports-agency-issues-elite-sports-reform-e2484a",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "sports",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "sunwoda-seeks-catl-patent-invalidation-e6ef4a",
       "title": "财新称欣旺达申请宁德时代两项专利无效",
       "description": "财新报道，宁德时代11月在福州中院起诉当地一家二手车经销商，起诉理由是该经销商出售的二手理想车型搭载被指侵权的电池，索赔金额超过亿元。",
@@ -65,45 +336,42 @@
       "sources": []
     },
     {
-      "id": "china-controls-legged-robot-exports-b742c4",
-      "title": "中国将对部分腿式机器人实施出口管制",
-      "description": "中国商务部、海关总署11月30日宣布，将对达到特定技术指标的部分腿式机器人及相关部件、软件和技术实施出口许可管制，措施定于12月29日起生效。",
+      "id": "mlb-owners-announce-player-lockout-7b0e5e",
+      "title": "美国职棒大联盟封馆劳资停摆开始",
+      "description": "美国职棒大联盟与球员工会未能在旧集体谈判协议到期前达成新约。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-02T03:43:59+00:00",
+      "updatedAt": "2026-12-02T03:53:06+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/china-controls-legged-robot-exports-b742c4",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/mlb-owners-announce-player-lockout-7b0e5e",
       "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "日经",
-        "财新"
+        "世界日报",
+        "中央通訊社"
       ],
-      "section": "china",
-      "sourceCount": 10,
+      "section": "sports",
+      "sourceCount": 2,
       "sources": []
     },
     {
-      "id": "taiwan-mainland-affairs-council-urges-beijing-respect-b356c7",
-      "title": "台湾地方选举国民党拿下11县市",
-      "description": "台湾于11月28日举行九合一地方选举，选出全台22个县市的首长。",
+      "id": "chang-chia-chun-seeks-yunlin-recount-798e4b",
+      "title": "云林地院完成封存并公布验票安排",
+      "description": "台湾云林地方法院12月2日表示，选举法庭已完成查封程序，并受理4件重新计票申请。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-02T03:28:00+00:00",
+      "updatedAt": "2026-12-02T03:29:46+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-11-29",
-      "url": "https://kaopu.news/story/2026-11-29/taiwan-mainland-affairs-council-urges-beijing-respect-b356c7",
+      "publishedAt": "2026-11-28",
+      "url": "https://kaopu.news/story/2026-11-28/chang-chia-chun-seeks-yunlin-recount-798e4b",
       "reference": [
         "中央通訊社",
         "联合早报",
-        "日本放送协会",
-        "德国之声"
+        "公视"
       ],
       "section": "asia",
-      "sourceCount": 12,
+      "sourceCount": 15,
       "sources": []
     },
     {
@@ -125,6 +393,24 @@
       "sources": []
     },
     {
+      "id": "korea-japan-extend-10-billion-currency-swap-8e334c",
+      "title": "韩日央行将100亿美元货币互换协议延长三年",
+      "description": "韩国银行12月1日宣布，已与日本央行签署协议，把韩日间100亿美元货币互换安排再延长三年，额度保持不变。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T03:25:43+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/korea-japan-extend-10-billion-currency-swap-8e334c",
+      "reference": [
+        "韩国国际广播电台"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "fitch-raises-malaysia-outlook-positive-0123fa",
       "title": "惠誉将马来西亚信用评级展望调至正面",
       "description": "惠誉评级将马来西亚长期履行财务承诺能力的展望从“稳定”调升至“正面”，但维持其“BBB+”评级。",
@@ -140,27 +426,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "黄仁勋接受近12小时国会闭门问询",
-      "description": "英伟达首席执行官黄仁勋当地时间12月1日在美国众议院接受闭门问询，议员围绕先进芯片可能流向中国、出口管制以及他与黄乐的关系等问题向他提问。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T03:21:17+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-23",
-      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "纽约时报",
-        "中央通訊社"
-      ],
-      "section": "us",
-      "sourceCount": 331,
       "sources": []
     },
     {
@@ -489,24 +754,6 @@
       "sources": []
     },
     {
-      "id": "mlb-owners-announce-player-lockout-7b0e5e",
-      "title": "MLB业主宣布封馆联盟已进入第十次劳资停摆",
-      "description": "美国职棒大联盟（MLB）球团业主与球员工会围绕五年期劳资协议的谈判于12月1日晚间破裂。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T02:32:30+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/mlb-owners-announce-player-lockout-7b0e5e",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "sports",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-broadcast-regulator-curbs-microdrama-content-49ed0f",
       "title": "广电总局部署微短剧专项治理整治低俗同质内容",
       "description": "中国国家广播电视总局12月1日召开微短剧专项治理推进会，部署八方面措施，要求平台治理低俗化、同质化及流量导向等问题。",
@@ -652,27 +899,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nvidia-launches-orbital-computing-platform-4cbbc0",
-      "title": "英伟达与SpaceX设计轨道AI系统计划2027年发射",
-      "description": "英伟达12月1日在华盛顿举行的GTC大会上公布与SpaceX共同设计的紧凑型人工智能计算系统Kyber Galaxy，供轨道数据中心开展AI计算。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T01:52:34+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/nvidia-launches-orbital-computing-platform-4cbbc0",
-      "reference": [
-        "第一财经",
-        "中央通訊社",
-        "联合早报",
-        "日经"
-      ],
-      "section": "ai",
-      "sourceCount": 6,
       "sources": []
     },
     {
@@ -845,27 +1071,6 @@
       ],
       "section": "business",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "china-extends-visa-free-entry-49-countries-2028-8ea7ec",
-      "title": "中国将对49国免签政策延长至2028年底",
-      "description": "中国外交部12月1日宣布，将面向49个国家普通护照持有人的单方面免签入境政策延长至2028年12月31日。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T01:12:35+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/china-extends-visa-free-entry-49-countries-2028-8ea7ec",
-      "reference": [
-        "联合早报",
-        "中央通訊社",
-        "法广",
-        "德国之声"
-      ],
-      "section": "china",
-      "sourceCount": 9,
       "sources": []
     },
     {
@@ -2306,26 +2511,6 @@
       "sources": []
     },
     {
-      "id": "malaysia-air-force-officers-arrested-drug-smuggling-dbdb8c",
-      "title": "马来西亚空军涉运毒案落网人数增至22人",
-      "description": "马来西亚警方调查空军人员涉嫌利用军方航空设施参与跨境贩毒案，12月1日再逮捕4人，使被捕者总数达到22人，其中9人为​​空军人员。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T12:15:15+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-19",
-      "url": "https://kaopu.news/story/2026-11-19/malaysia-air-force-officers-arrested-drug-smuggling-dbdb8c",
-      "reference": [
-        "联合早报",
-        "当今大马",
-        "财新"
-      ],
-      "section": "asia",
-      "sourceCount": 16,
-      "sources": []
-    },
-    {
       "id": "nvidia-foxconn-texas-ai-factory-containers-ac5120",
       "title": "辉达扩大美国制造鸿海预计2027年初开始交付AI工厂货柜",
       "description": "辉达宣布扩大美国先进计算基础设施制造，鸿海将在德州休斯敦按NVIDIA DSX POD参考设计生产模块化AI工厂专用货柜，预计2027年初开始交付。",
@@ -2384,26 +2569,6 @@
       "sources": []
     },
     {
-      "id": "taipei-reportedly-seeks-shanghai-forum-approval-5b6e70",
-      "title": "台媒称台北市府拟申请上海访团赴台参加双城论坛",
-      "description": "据中央社和公视报道，台北市政府预计本周向台湾陆委会提交申请，邀请上海访团赴台参加2026年台北上海双城论坛。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T12:02:27+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/taipei-reportedly-seeks-shanghai-forum-approval-5b6e70",
-      "reference": [
-        "联合早报",
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "clariant-acquires-ashland-47-billion-d8f063",
       "title": "科莱恩以47亿美元全现金收购亚什兰",
       "description": "科莱恩11月30日宣布，已签署有约束力的协议，将以每股74美元的现金收购亚什兰全部股权，交易企业价值为47亿美元。",
@@ -2422,42 +2587,6 @@
       "sources": []
     },
     {
-      "id": "unesco-adds-japanese-shodo-heritage-list-30ff62",
-      "title": "日本书道入选联合国教科文组织非遗名录",
-      "description": "联合国教科文组织政府间委员会12月1日在中国福建厦门决定，将日本传统文化“书道”列入非物质文化遗产名录。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T11:53:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/unesco-adds-japanese-shodo-heritage-list-30ff62",
-      "reference": [
-        "共同网"
-      ],
-      "section": "culture",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "taiwan-unmarried-divorced-household-heads-rise-015940",
-      "title": "台湾未婚和离婚户长增至313.57万人",
-      "description": "台湾2026年第二季度未婚和离婚户长合计313.57万人，占总户长数的31.7%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T11:51:43+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/taiwan-unmarried-divorced-household-heads-rise-015940",
-      "reference": [
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "wef-lagarde-chair-election-d5f179",
       "title": "路透称世界经济论坛董事会拟选拉加德任主席",
       "description": "据路透社援引知情人士消息，世界经济论坛董事会拟于12月4日选举欧洲央行行长克里斯蒂娜·拉加德为下一任主席。",
@@ -2472,24 +2601,6 @@
         "中央通訊社"
       ],
       "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "muhyiddin-lawyer-urges-no-prima-facie-case-f165a2",
-      "title": "郑宝德促高庭判慕尤丁表罪不成立",
-      "description": "慕尤丁所涉建威贪腐案在高庭继续审理，辩方请求法官裁定其表面罪名不成立。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T11:38:12+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/muhyiddin-lawyer-urges-no-prima-facie-case-f165a2",
-      "reference": [
-        "当今大马"
-      ],
-      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
@@ -2785,24 +2896,6 @@
         "财新"
       ],
       "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "chery-vietnam-factory-starts-production-bf6760",
-      "title": "奇瑞越南合资工厂投产年产能达12万辆",
-      "description": "奇瑞汽车与越南GELEXIMCO合资建设的汽车工厂11月29日在越南兴安省兴富工业园投产，设计年产能为12万辆，未来计划扩至20万辆。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T10:48:42.401404+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chery-vietnam-factory-starts-production-bf6760",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -3323,24 +3416,6 @@
       "sources": []
     },
     {
-      "id": "us-shale-growth-slowdown-trump-energy-plan-0af67b",
-      "title": "美国页岩油增产放缓考验特朗普低价能源计划",
-      "description": "美国页岩油增产步伐正在放慢，二叠纪盆地优质钻井地点减少，新井越来越难弥补老井产量下滑。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T06:18:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/us-shale-growth-slowdown-trump-energy-plan-0af67b",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "chicago-winter-overnight-parking-ban-starts-3abd42",
       "title": "芝加哥冬季深夜停车禁令将于今日生效",
       "description": "芝加哥市冬季深夜停车禁令将于12月1日凌晨3时起实施，并持续到2027年4月1日。",
@@ -3666,24 +3741,6 @@
       ],
       "section": "ai",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "australia-adds-visa-surcharge-81a216",
-      "title": "澳大利亚多类境内签证申请加收1500澳元",
-      "description": "澳大利亚政府已对至少九类境内签证申请加收1500澳元附加费。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T02:57:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/australia-adds-visa-surcharge-81a216",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "life",
-      "sourceCount": 1,
       "sources": []
     },
     {
