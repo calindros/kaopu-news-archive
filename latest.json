@@ -3,38 +3,59 @@
     "date": "2026-12-02",
     "timestamp": 1796217874,
     "totalPages": 1,
-    "total": 266
+    "total": 268
   },
   "stories": [
     {
-      "id": "berkshire-announces-buffett-death-cc8175",
-      "title": "伯克希尔宣布巴菲特去世享年96岁",
-      "description": "伯克希尔·哈撒韦公司当地时间12月1日宣布，公司名誉董事长沃伦·巴菲特安详离世，享年96岁。",
+      "id": "nws-forecasts-three-storms-southern-california-11768d",
+      "title": "强冬季风暴重创南加州泥石流致一人失踪",
+      "description": "强烈冬季风暴于12月1日袭击美国南加州，暴雨造成河流水位猛涨、道路和住宅被淹，并引发山洪、泥石流及多起救援。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-02T12:20:00+00:00",
+      "updatedAt": "2026-12-02T13:36:00+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/berkshire-announces-buffett-death-cc8175",
+      "publishedAt": "2026-11-29",
+      "url": "https://kaopu.news/story/2026-11-29/nws-forecasts-three-storms-southern-california-11768d",
       "reference": [
-        "第一财经",
-        "澎湃新闻",
-        "联合早报",
-        "世界日报"
+        "世界日报",
+        "星岛日报美国版",
+        "法广",
+        "澎湃新闻"
       ],
-      "section": "business",
-      "sourceCount": 46,
+      "section": "us",
+      "sourceCount": 19,
+      "sources": []
+    },
+    {
+      "id": "china-broadcast-regulator-curbs-microdrama-content-49ed0f",
+      "title": "广电总局部署微短剧八方面专项治理",
+      "description": "国家广播电视总局12月1日召开微短剧专项治理推进会，部署八方面重点工作，针对流量导向过强、内容低俗和题材重复等问题加强整治。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T13:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/china-broadcast-regulator-curbs-microdrama-content-49ed0f",
+      "reference": [
+        "澎湃新闻",
+        "财新",
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "culture",
+      "sourceCount": 6,
       "sources": []
     },
     {
       "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "米克斯称黄仁勋闭门作证承认知悉芯片转运中国",
-      "description": "美国众议院外交事务委员会和中国问题特别委员会于美国时间12月1日对辉达首席执行官黄仁勋进行闭门质询。",
+      "title": "黄仁勋闭门作证近12小时承认知悉芯片转运中国",
+      "description": "英伟达首席执行官黄仁勋12月1日在美国众议院中国问题特别委员会和外交委员会接受闭门质询，过程近12小时。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-02T11:35:36+00:00",
+      "updatedAt": "2026-12-02T13:28:41+00:00",
       "occurredAt": "",
       "publishedAt": "2026-11-23",
       "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
@@ -45,7 +66,394 @@
         "中央通訊社"
       ],
       "section": "us",
-      "sourceCount": 346,
+      "sourceCount": 348,
+      "sources": []
+    },
+    {
+      "id": "victoria-election-voting-begins-60df9e",
+      "title": "维州联盟党赢得州选举终结工党12年执政",
+      "description": "自由党—国家党联盟在11月28日举行的维多利亚州选举中击败工党，夺得州政府执政权，结束工党连续12年的执政。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T13:19:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-27",
+      "url": "https://kaopu.news/story/2026-11-27/victoria-election-voting-begins-60df9e",
+      "reference": [
+        "SBS",
+        "法广",
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 17,
+      "sources": []
+    },
+    {
+      "id": "berkshire-announces-buffett-death-cc8175",
+      "title": "伯克希尔名誉董事长巴菲特去世，享年96岁",
+      "description": "伯克希尔·哈撒韦公司名誉董事长沃伦·巴菲特于当地时间12月1日去世，享年96岁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T13:11:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/berkshire-announces-buffett-death-cc8175",
+      "reference": [
+        "第一财经",
+        "澎湃新闻",
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "business",
+      "sourceCount": 47,
+      "sources": []
+    },
+    {
+      "id": "china-offices-advance-basic-education-quality-c281ae",
+      "title": "中办国办印发基础教育高质量发展意见",
+      "description": "中共中央办公厅、国务院办公厅印发《关于深入推进基础教育高质量发展的意见》，中国政府网于12月2日公开文件。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T13:04:38.175540+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/china-offices-advance-basic-education-quality-c281ae",
+      "reference": [
+        "澎湃新闻",
+        "第一财经"
+      ],
+      "section": "china",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "mlb-owners-announce-player-lockout-7b0e5e",
+      "title": "美国职业棒球大联盟资方谈判破裂后启动封馆",
+      "description": "美国职业棒球大联盟（MLB）资方与球员工会未能达成新劳资协议，于美国东部时间12月2日0时01分启动封馆。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T13:01:35+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/mlb-owners-announce-player-lockout-7b0e5e",
+      "reference": [
+        "世界日报",
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "sports",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "ford-halts-germany-car-production-f93792",
+      "title": "福特将于2028年6月停止科隆工厂整车生产",
+      "description": "福特于2026年12月1日宣布，计划在2028年6月停止德国科隆尼尔工厂的整车生产，约2300个岗位将受到影响。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T13:00:37.895765+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/ford-halts-germany-car-production-f93792",
+      "reference": [
+        "中央通訊社",
+        "德国之声",
+        "法广",
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "deepseek-open-sources-ascend-inference-code-a5f936",
+      "title": "DeepSeek开源昇腾平台生产级推理代码",
+      "description": "DeepSeek于12月1日晚开源自研推理框架DeepInfer在华为昇腾平台上的生产级代码，并披露该系统已在实际生产环境承接DeepSeek V4.1 Flash的大规模线上用户流量。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T12:56:37.896908+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/deepseek-open-sources-ascend-inference-code-a5f936",
+      "reference": [
+        "财新",
+        "第一财经"
+      ],
+      "section": "ai",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "jiahe-meikang-csrc-probe-4f8eca",
+      "title": "嘉和美康涉嫌信披违规被证监会立案调查",
+      "description": "嘉和美康（688246.SH）因涉嫌信息披露违法违规被中国证监会立案调查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T12:56:37.896647+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/jiahe-meikang-csrc-probe-4f8eca",
+      "reference": [
+        "澎湃新闻",
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-agencies-ai-urban-governance-plan-7dbf9d",
+      "title": "九部门部署人工智能赋能城市治理行动",
+      "description": "住房城乡建设部、国家发展改革委等9部门近日联合印发《关于实施“人工智能+城市治理”行动的意见》，要求各地推进相关工作，探索智慧城市管理模式。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T12:47:41.451205+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/china-agencies-ai-urban-governance-plan-7dbf9d",
+      "reference": [
+        "澎湃新闻",
+        "第一财经"
+      ],
+      "section": "ai",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "filipinos-allegedly-duped-russia-training-9197ec",
+      "title": "菲律宾政府搜寻疑遭诱骗赴俄参军的约30名公民",
+      "description": "菲律宾政府正在寻找约30名据称被工作机会诱骗至俄罗斯、随后接受军事训练的公民。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T12:47:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-29",
+      "url": "https://kaopu.news/story/2026-11-29/filipinos-allegedly-duped-russia-training-9197ec",
+      "reference": [
+        "联合早报",
+        "法广",
+        "德国之声"
+      ],
+      "section": "asia",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "us-house-passes-energy-permitting-reform-244fa7",
+      "title": "美国众议院通过能源审批改革法案",
+      "description": "美国众议院12月1日以249票赞成、176票反对通过《2026年两党美国可负担性与就业法案》，法案将送交总统唐纳德·特朗普签署。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T12:42:50+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/us-house-passes-energy-permitting-reform-244fa7",
+      "reference": [
+        "联合早报",
+        "财新",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "chang-chia-chun-seeks-yunlin-recount-798e4b",
+      "title": "云林地院受理验票声请县长选举将重计",
+      "description": "台湾云林地方法院已受理4件选举验票声请，云林县长选举重新计票将于12月7日开始。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T12:37:21+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-28",
+      "url": "https://kaopu.news/story/2026-11-28/chang-chia-chun-seeks-yunlin-recount-798e4b",
+      "reference": [
+        "中央通訊社",
+        "联合早报",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 16,
+      "sources": []
+    },
+    {
+      "id": "us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
+      "title": "腾讯阿里字节据报考虑将部分英伟达预算转向国产芯片",
+      "description": "腾讯、阿里巴巴和字节跳动正考虑把部分2027年英伟达芯片及算力服务预算转向中国芯片供应商。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T12:31:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-14",
+      "url": "https://kaopu.news/story/2026-11-14/us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "财新",
+        "日经"
+      ],
+      "section": "ai",
+      "sourceCount": 65,
+      "sources": []
+    },
+    {
+      "id": "japan-takaichi-cabinet-approval-falls-41-percent-5d1da7",
+      "title": "关芳弘承认2026年两度邀官僚出席筹款宴会",
+      "description": "日本文部科学大臣关芳弘12月2日在参议院特别委员会披露，2026年有两场政治集资宴会有政府部门官员出席：3月18日，防卫省防卫研究所主任研究官小野圭司参加；3月26日，经济产业省生物化学产业课课长参加。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T12:30:16+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/japan-takaichi-cabinet-approval-falls-41-percent-5d1da7",
+      "reference": [
+        "联合早报",
+        "共同网"
+      ],
+      "section": "asia",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "trump-family-wlfi-token-plunges-50-percent-af5715",
+      "title": "特朗普家族加密资产数日账面损失约6.5亿美元",
+      "description": "特朗普家族旗下加密资产及相关投资数日内大幅缩水，彭博社估算账面损失约6.5亿美元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T12:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-29",
+      "url": "https://kaopu.news/story/2026-11-29/trump-family-wlfi-token-plunges-50-percent-af5715",
+      "reference": [
+        "世界日报",
+        "中央通訊社",
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "spanish-media-us-101st-airborne-cuba-raid-df209c",
+      "title": "西班牙媒体称美军曾研究派第101空降师突袭古巴",
+      "description": "西班牙媒体于当地时间11月30日报道，美国军方曾研究派遣陆军第101空降师数千名士兵，对古巴发动空中突袭。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T12:18:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/spanish-media-us-101st-airborne-cuba-raid-df209c",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-largest-geothermal-project-permit-d76b2b",
+      "title": "将捷四磺子坪二期获许可成台湾最大立案地热案场",
+      "description": "将捷集团表示，旗下结元能源开发的四磺子坪二期地热电厂规划装机容量为19.8兆瓦，已于2026年11月12日获台湾能源署批准开展地热电业筹备。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T12:14:40+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/taiwan-largest-geothermal-project-permit-d76b2b",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "caitong-securities-plans-zheshang-asset-holding-platform-c64c9a",
+      "title": "财通证券拟参与重组设立浙商资产控股平台",
+      "description": "财通证券拟通过全资子公司财通创新参与浙商资产战略重组。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T12:13:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/caitong-securities-plans-zheshang-asset-holding-platform-c64c9a",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "shen-xiaoming-investigated-for-misconduct-e0b533",
+      "title": "沈晓明涉嫌严重违纪违法接受审查调查",
+      "description": "中央纪委国家监委网站12月2日晚发布通报，称沈晓明涉嫌严重违纪违法，正接受该委纪律审查和监察调查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T12:01:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/shen-xiaoming-investigated-for-misconduct-e0b533",
+      "reference": [
+        "澎湃新闻",
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "gaodekang-seeks-le-coq-sportif-china-stake-046ae8",
+      "title": "高德康拟收购乐卡克中国业务公司55%股权",
+      "description": "经营者集中反垄断业务公示信息于11月30日披露，高德康及其关联实体与日本株式会社迪桑特签署协议，拟收购乐卡克（上海）商贸有限公司55%股权。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T11:59:35.937847+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/gaodekang-seeks-le-coq-sportif-china-stake-046ae8",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "hernandez-de-cos-european-central-bank-chief-83b86e",
+      "title": "西班牙前央行行长德科斯将接任欧洲央行行长",
+      "description": "西班牙前央行行长、现任国际清算银行总经理巴勃罗·埃尔南德斯·德科斯将接替克里斯蒂娜·拉加德，出任下一任欧洲央行行长。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T11:41:43.085477+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/hernandez-de-cos-european-central-bank-chief-83b86e",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "world",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -70,22 +478,39 @@
       "sources": []
     },
     {
-      "id": "china-offices-advance-basic-education-quality-c281ae",
-      "title": "中办国办印发意见推进基础教育高质量发展",
-      "description": "中共中央办公厅、国务院办公厅印发《关于深入推进基础教育高质量发展的意见》，中国政府网12月2日公开全文。",
+      "id": "bnef-storage-battery-prices-rise-23-percent-448b84",
+      "title": "彭博新能源财经报告显示储能电池组均价涨23%",
+      "description": "彭博新能源财经12月1日发布的《2026年电池价格调研》显示，按不变价美元计算，全球电池组容量加权均价同比上涨5%，达到117美元/千瓦时。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-02T11:18:01.145042+00:00",
+      "updatedAt": "2026-12-02T11:10:43.789835+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/china-offices-advance-basic-education-quality-c281ae",
+      "url": "https://kaopu.news/story/2026-12-02/bnef-storage-battery-prices-rise-23-percent-448b84",
       "reference": [
-        "澎湃新闻",
         "第一财经"
       ],
-      "section": "china",
-      "sourceCount": 3,
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "bank-america-sp500-7800-target-eae7c7",
+      "title": "美银预计标普500于2027年底升至7800点",
+      "description": "据第一财经报道，美国银行在媒体吹风会上将标普500指数2027年底目标位定为7800点，预测区间为6600至8500点。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T11:04:43.790330+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/bank-america-sp500-7800-target-eae7c7",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -195,27 +620,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nws-forecasts-three-storms-southern-california-11768d",
-      "title": "强风暴袭击南加州造成严重洪灾",
-      "description": "强烈冬季风暴12月1日袭击美国南加州，暴雨引发洪水和土石流，造成道路受阻、局部停电，多地展开水上救援。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-29",
-      "url": "https://kaopu.news/story/2026-11-29/nws-forecasts-three-storms-southern-california-11768d",
-      "reference": [
-        "世界日报",
-        "星岛日报美国版",
-        "法广",
-        "澎湃新闻"
-      ],
-      "section": "us",
-      "sourceCount": 17,
       "sources": []
     },
     {
@@ -490,25 +894,6 @@
       ],
       "section": "culture",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "us-house-passes-energy-permitting-reform-244fa7",
-      "title": "美国众议院通过法案要求数据中心承担新增电网成本",
-      "description": "美国众议院当地时间12月1日以249票赞成、176票反对通过《两党美国可负担性与就业法案》（BAAJA），并接受参议院修正案。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T10:32:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/us-house-passes-energy-permitting-reform-244fa7",
-      "reference": [
-        "联合早报",
-        "财新"
-      ],
-      "section": "us",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -805,24 +1190,6 @@
       ],
       "section": "asia",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-agencies-ai-urban-governance-plan-7dbf9d",
-      "title": "九部门印发意见推动人工智能深度融入城市治理",
-      "description": "住房城乡建设部、国家发展改革委、中央网信办等9部门近日联合印发《关于实施“人工智能+城市治理”行动的意见》，要求各地推进人工智能应用，探索智慧城市管理模式，建设便捷高效的智慧城市。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T09:09:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/china-agencies-ai-urban-governance-plan-7dbf9d",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -1253,25 +1620,6 @@
       "sources": []
     },
     {
-      "id": "deepseek-open-sources-ascend-inference-code-a5f936",
-      "title": "DeepSeek开源昇腾生产级推理代码",
-      "description": "DeepSeek于12月1日晚宣布，开源自研推理框架DeepInfer在华为昇腾平台上的生产级推理代码。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T07:56:53.583994+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/deepseek-open-sources-ascend-inference-code-a5f936",
-      "reference": [
-        "财新",
-        "第一财经"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "supreme-procuratorate-police-criminal-property-oversight-2cd00b",
       "title": "最高检公安部建立查扣冻全流程监督机制",
       "description": "最高人民检察院、公安部12月2日联合发布《关于依法加强刑事诉讼查封、扣押、冻结等强制措施监督工作的意见》。",
@@ -1604,25 +1952,6 @@
       "sources": []
     },
     {
-      "id": "mlb-owners-announce-player-lockout-7b0e5e",
-      "title": "美国职棒大联盟劳资谈判破裂后宣布封馆",
-      "description": "美国职棒大联盟与球员工会未能在现行集体谈判协议到期前达成新协议。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T06:30:42+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/mlb-owners-announce-player-lockout-7b0e5e",
-      "reference": [
-        "世界日报",
-        "中央通訊社"
-      ],
-      "section": "sports",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "new-york-medicaid-cash-assistance-cases-split-509663",
       "title": "纽约市将分阶段拆分白卡与现金补助个案",
       "description": "纽约市人力资源管理局（HRA）将从12月起分阶段拆分原先合并管理的白卡（Medicaid）与现金补助个案。",
@@ -1713,25 +2042,6 @@
       ],
       "section": "us",
       "sourceCount": 8,
-      "sources": []
-    },
-    {
-      "id": "japan-takaichi-cabinet-approval-falls-41-percent-5d1da7",
-      "title": "关芳弘称已谨慎核实宴会官员出席情况",
-      "description": "日本文部科学大臣关芳弘12月2日在参议院全体会议上表示，已对其2025年政治集资宴会有政府部门职员出席一事进行谨慎核查。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T06:25:41+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/japan-takaichi-cabinet-approval-falls-41-percent-5d1da7",
-      "reference": [
-        "联合早报",
-        "共同网"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2249,27 +2559,6 @@
       "sources": []
     },
     {
-      "id": "us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
-      "title": "路透称腾讯阿里字节调整预算转向国产算力",
-      "description": "腾讯、阿里巴巴和字节跳动正调整2027年部分算力预算，将原计划用于购买英伟达芯片和算力服务的部分支出转向中国国产替代方案。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T05:55:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-14",
-      "url": "https://kaopu.news/story/2026-11-14/us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "财新",
-        "日经"
-      ],
-      "section": "ai",
-      "sourceCount": 64,
-      "sources": []
-    },
-    {
       "id": "bank-wealth-products-suffer-drawdowns-982e60",
       "title": "R2个人养老金理财浮亏凸显风险评级差异",
       "description": "近日，债券市场回调与股市调整叠加，银行理财净值普遍承压，部分R1、R2产品出现账面亏损，个人养老金理财也未能避免。",
@@ -2627,80 +2916,6 @@
       "sources": []
     },
     {
-      "id": "chang-chia-chun-seeks-yunlin-recount-798e4b",
-      "title": "云林地院完成封存并公布验票安排",
-      "description": "台湾云林地方法院12月2日表示，选举法庭已完成查封程序，并受理4件重新计票申请。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T03:29:46+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/chang-chia-chun-seeks-yunlin-recount-798e4b",
-      "reference": [
-        "中央通訊社",
-        "联合早报",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 15,
-      "sources": []
-    },
-    {
-      "id": "thailand-court-upholds-thaksin-acquittal-1c0972",
-      "title": "泰国上诉法院维持达信冒犯君主案无罪判决",
-      "description": "泰国上诉法院驳回检方上诉，维持前首相达信冒犯君主案无罪判决。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T03:27:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/thailand-court-upholds-thaksin-acquittal-1c0972",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "korea-japan-extend-10-billion-currency-swap-8e334c",
-      "title": "韩日央行将100亿美元货币互换协议延长三年",
-      "description": "韩国银行12月1日宣布，已与日本央行签署协议，把韩日间100亿美元货币互换安排再延长三年，额度保持不变。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T03:25:43+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/korea-japan-extend-10-billion-currency-swap-8e334c",
-      "reference": [
-        "韩国国际广播电台"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "fitch-raises-malaysia-outlook-positive-0123fa",
-      "title": "惠誉将马来西亚信用评级展望调至正面",
-      "description": "惠誉评级将马来西亚长期履行财务承诺能力的展望从“稳定”调升至“正面”，但维持其“BBB+”评级。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T03:22:07+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/fitch-raises-malaysia-outlook-positive-0123fa",
-      "reference": [
-        "当今大马"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "us-agencies-warn-china-business-risks-3be757",
       "title": "美国三部门发布涉华商业风险提示",
       "description": "美国国务院、美国国土安全部和美国贸易代表办公室于美东时间11月30日联合发布涉华商业风险提示，称中国近期出台的法规提高了美国企业在华投资和经营所面临的法律与监管风险。",
@@ -2779,27 +2994,6 @@
       "sources": []
     },
     {
-      "id": "ford-halts-germany-car-production-f93792",
-      "title": "福特将于2028年停止科隆工厂整车生产",
-      "description": "福特宣布，计划于2028年6月停止德国科隆工厂的整车生产，约2300个岗位将受到影响。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T02:48:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/ford-halts-germany-car-production-f93792",
-      "reference": [
-        "中央通訊社",
-        "德国之声",
-        "法广",
-        "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "singapore-imda-announces-cj-enm-tv-coproduction-dc2cd6",
       "title": "陈杰豪宣布资媒局与CJ ENM开展三年电视联合制作",
       "description": "数码发展及新闻部高级政务部长陈杰豪宣布，新加坡资讯通信媒体发展局将与韩国CJ ENM开展为期三年的电视内容联合制作，并通过人才速成计划为符合条件的项目提供约5000万元资金，支持本地媒体企业开发面向国际市场的电视剧和非剧本类节目。",
@@ -2857,24 +3051,6 @@
       "sources": []
     },
     {
-      "id": "nio-hong-kong-shares-fall-over-10-percent-8295e7",
-      "title": "蔚来港股股价盘中跌幅一度超过10%",
-      "description": "蔚来-SW（9866.HK）12月2日低开后走弱，截至10时16分跌超10%，年内跌幅超过50%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T02:40:39.442815+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/nio-hong-kong-shares-fall-over-10-percent-8295e7",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "aws-launches-ergo-inference-model-2150a6",
       "title": "亚马逊发布万亿参数开放权重模型Ergo",
       "description": "亚马逊云科技（AWS）当地时间12月1日在拉斯维加斯举行的re:Invent 2026大会上发布开放权重模型Amazon Ergo，推出推理芯片系统Trainium3SR，并公布下一代Trainium4的性能目标和发布时间计划。",
@@ -2914,27 +3090,6 @@
       "sources": []
     },
     {
-      "id": "china-broadcast-regulator-curbs-microdrama-content-49ed0f",
-      "title": "广电总局部署微短剧专项治理整治低俗同质内容",
-      "description": "中国国家广播电视总局12月1日召开微短剧专项治理推进会，部署八方面措施，要求平台治理低俗化、同质化及流量导向等问题。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T02:31:22+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/china-broadcast-regulator-curbs-microdrama-content-49ed0f",
-      "reference": [
-        "澎湃新闻",
-        "财新",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "culture",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "china-releases-disability-rights-white-paper-74a913",
       "title": "国务院新闻办发布残疾人权利保障白皮书",
       "description": "国务院新闻办公室于12月2日公布一份白皮书，梳理联合国《残疾人权利公约》通过20年来中国保障残疾人权利的举措。",
@@ -2949,25 +3104,6 @@
         "澎湃新闻"
       ],
       "section": "china",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "yen-hits-four-month-low-5871e5",
-      "title": "日元兑美元在东京市场跌至近四个月低位",
-      "description": "12月2日东京市场开盘时，日元兑美元处于1美元兑160日元后半区间，触及7月下旬以来近四个月低位。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T02:13:15+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/yen-hits-four-month-low-5871e5",
-      "reference": [
-        "共同网",
-        "日经"
-      ],
-      "section": "business",
       "sourceCount": 3,
       "sources": []
     },
@@ -3061,24 +3197,6 @@
         "第一财经"
       ],
       "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-ten-year-bond-yield-record-low-f9dbad",
-      "title": "中国10年期国债收益率创LSEG数据新低",
-      "description": "中国10年期国债收益率12月1日盘中跌入1.5%区间后段，刷新LSEG数据覆盖期内低点。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T01:02:35+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/china-ten-year-bond-yield-record-low-f9dbad",
-      "reference": [
-        "日经"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -3228,26 +3346,6 @@
       "sources": []
     },
     {
-      "id": "victoria-election-voting-begins-60df9e",
-      "title": "维州联盟党大胜结束工党12年执政",
-      "description": "澳大利亚维多利亚州自由党—国家党联盟在11月28日州选举中赢得州众议院多数，结束工党连续12年的执政。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T22:57:29+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/victoria-election-voting-begins-60df9e",
-      "reference": [
-        "SBS",
-        "法广",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 16,
-      "sources": []
-    },
-    {
       "id": "canada-court-upholds-quebec-secularism-law-f59777",
       "title": "加拿大最高法院维持魁北克世俗法案大部分条款",
       "description": "加拿大最高法院11月27日裁定，魁北克2019年通过的第21号世俗主义法案绝大部分有效。",
@@ -3357,43 +3455,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "ontario-auditor-flags-subway-decision-gaps-c57617",
-      "title": "安省审计总长指出两条地铁线决策记录不足",
-      "description": "安大略省审计总长Shelley Spence于12月1日发布报告，指出省运输厅和Metrolinx在为安省线及央街地铁北延线选定路线和车站时，部分决定缺乏充分分析及书面记录。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T17:58:45+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/ontario-auditor-flags-subway-decision-gaps-c57617",
-      "reference": [
-        "星岛日报加拿大版"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "eurozone-november-inflation-falls-3-7-percent-c66ab4",
-      "title": "欧元区11月通胀率降至3.7%",
-      "description": "欧盟统计局12月1日公布，欧元区11月通胀率降至3.7%，低于10月的4.0%和经济学家预期的3.8%；但这一水平仍高于欧洲央行设定的2%目标。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T17:23:20+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/eurozone-november-inflation-falls-3-7-percent-c66ab4",
-      "reference": [
-        "中央通訊社",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -3597,27 +3658,6 @@
       ],
       "section": "china",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "interpol-assembly-opens-hong-kong-1a28e3",
-      "title": "台湾未获邀参加香港国际刑警大会",
-      "description": "国际刑警组织第94届全体大会11月30日在香港开幕，会期至12月3日。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T11:17:52+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/interpol-assembly-opens-hong-kong-1a28e3",
-      "reference": [
-        "中央通訊社",
-        "联合早报",
-        "英国广播公司",
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 7,
       "sources": []
     },
     {
