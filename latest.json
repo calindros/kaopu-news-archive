@@ -1,15 +1,132 @@
 {
   "details": {
     "date": "2026-12-02",
-    "timestamp": 1796199824,
+    "timestamp": 1796204033,
     "totalPages": 1,
-    "total": 271
+    "total": 270
   },
   "stories": [
     {
+      "id": "berkshire-announces-buffett-death-cc8175",
+      "title": "传奇投资人沃伦·巴菲特去世，享年96岁",
+      "description": "伯克希尔·哈撒韦公司宣布，名誉董事长沃伦·E·巴菲特于当地时间12月1日安详离世，享年96岁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T08:06:02.916476+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/berkshire-announces-buffett-death-cc8175",
+      "reference": [
+        "第一财经",
+        "澎湃新闻",
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "business",
+      "sourceCount": 40,
+      "sources": []
+    },
+    {
+      "id": "house-passes-epstein-records-disclosure-bill-f434c9",
+      "title": "美国众议院通过法案授权起诉推动公开爱泼斯坦档案",
+      "description": "美国众议院12月1日以419票赞成、4票反对通过一项法案，拟赋予各州检察长、爱泼斯坦案受害者和国会议员起诉联邦政府的权利，以挑战司法部扣留相关档案的决定。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T07:59:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/house-passes-epstein-records-disclosure-bill-f434c9",
+      "reference": [
+        "联合早报",
+        "法广",
+        "澎湃新闻"
+      ],
+      "section": "us",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "malaysia-anti-graft-probes-tuju-development-7605b9",
+      "title": "马来西亚反贪会调查TuJu开发案并调取文件",
+      "description": "马来西亚反贪污委员会于12月1日启动TuJu开发案调查，并派员前往相关公司总部调取文件和资料。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T07:57:21+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/malaysia-anti-graft-probes-tuju-development-7605b9",
+      "reference": [
+        "联合早报",
+        "当今大马"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "deepseek-open-sources-ascend-inference-code-a5f936",
+      "title": "DeepSeek开源昇腾生产级推理代码",
+      "description": "DeepSeek于12月1日晚宣布，开源自研推理框架DeepInfer在华为昇腾平台上的生产级推理代码。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T07:56:53.583994+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/deepseek-open-sources-ascend-inference-code-a5f936",
+      "reference": [
+        "财新",
+        "第一财经"
+      ],
+      "section": "ai",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "supreme-procuratorate-police-criminal-property-oversight-2cd00b",
+      "title": "最高检公安部建立查扣冻全流程监督机制",
+      "description": "最高人民检察院、公安部12月2日联合发布《关于依法加强刑事诉讼查封、扣押、冻结等强制措施监督工作的意见》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T07:52:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/supreme-procuratorate-police-criminal-property-oversight-2cd00b",
+      "reference": [
+        "澎湃新闻",
+        "第一财经",
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "state-council-forms-specialty-chemicals-group-8f629f",
+      "title": "国务院批准组建中国特种化工集团有限公司",
+      "description": "中国国务院国有资产监督管理委员会于2026年12月2日发布公告称，国务院已批准组建中国特种化工集团有限公司，国资委将代表国务院承担该公司的出资人职责。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T07:50:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/state-council-forms-specialty-chemicals-group-8f629f",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
       "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "黄仁勋闭门作证近12小时回应芯片流向等质询",
-      "description": "英伟达首席执行官黄仁勋于12月1日在美国众议院外交事务委员会和中国问题特别委员会接受闭门问询，时间近12小时。",
+      "title": "议员称黄仁勋承认知悉英伟达芯片流向中国",
+      "description": "美国众议员称，英伟达首席执行官黄仁勋12月1日在美国众议院外交事务委员会和众议院中国问题特别委员会的闭门问询中承认，他知道有部分英伟达芯片流向中国。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -25,6 +142,97 @@
       ],
       "section": "us",
       "sourceCount": 343,
+      "sources": []
+    },
+    {
+      "id": "macron-urges-europe-finance-reform-ai-investment-3bb4c5",
+      "title": "马克龙呼吁欧洲改革金融体系撬动人工智能投资",
+      "description": "马克龙在美国《政治报》访谈中倡议欧洲实现人工智能战略自主，并改革金融体系吸引私人资本。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T07:38:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/macron-urges-europe-finance-reform-ai-investment-3bb4c5",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "malaysia-considers-epf-mediasas-premium-payments-d5a84b",
+      "title": "马来西亚研究允许公积金安康户头缴MediAsas保费",
+      "description": "马来西亚政府正研究允许雇员公积金存户用安康户头（第二户头）的储蓄缴纳MediAsas保费。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T07:31:13+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/malaysia-considers-epf-mediasas-premium-payments-d5a84b",
+      "reference": [
+        "当今大马"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "netanyahu-yields-likud-top-spot-for-unity-6e9443",
+      "title": "内塔尼亚胡愿让出组阁首位推动政治团结",
+      "description": "当地时间12月1日晚，数千名以色列右翼支持者在议会大厦外集会，要求不得组建一个依赖阿拉伯裔政党支持的政府。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T07:26:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/netanyahu-yields-likud-top-spot-for-unity-6e9443",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "chongqing-hiv-regulation-partner-notification-rules-f9d8d3",
+      "title": "重庆艾滋病防治条例施行确立双轨告知",
+      "description": "重庆市《艾滋病防治条例》于2026年12月1日起施行。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T07:19:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chongqing-hiv-regulation-partner-notification-rules-f9d8d3",
+      "reference": [
+        "澎湃新闻",
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "texas-mosques-fires-fbi-probe-64b6ea",
+      "title": "得州南部两座回教堂起火后联邦调查局展开调查",
+      "description": "得克萨斯州南部、靠近墨西哥边境的两座回教堂发生火灾。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T07:19:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/texas-mosques-fires-fbi-probe-64b6ea",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -49,24 +257,93 @@
       "sources": []
     },
     {
-      "id": "berkshire-announces-buffett-death-cc8175",
-      "title": "伯克希尔名誉董事长巴菲特逝世享年96岁",
-      "description": "伯克希尔·哈撒韦公司宣布，公司名誉董事长沃伦·巴菲特于12月1日安详离世，享年96岁。",
+      "id": "malaysia-el-nino-rice-yield-losses-e29b8c",
+      "title": "马来西亚农粮部称厄尔尼诺下稻米减产可达四成",
+      "description": "马来西亚农业及粮食安全部表示，若厄尔尼诺造成长期供水中断，2027年种植季稻米产量可能下降10%至40%。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-02T07:10:00+00:00",
+      "updatedAt": "2026-12-02T07:06:49+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/berkshire-announces-buffett-death-cc8175",
+      "url": "https://kaopu.news/story/2026-12-02/malaysia-el-nino-rice-yield-losses-e29b8c",
       "reference": [
-        "第一财经",
-        "澎湃新闻",
-        "联合早报",
-        "世界日报"
+        "当今大马"
       ],
-      "section": "business",
-      "sourceCount": 39,
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "malaysia-court-grants-najib-90-day-appeal-extension-600559",
+      "title": "马来西亚上诉庭批准纳吉延长90天提呈上诉书期限",
+      "description": "马来西亚上诉庭批准前首相纳吉延长90天期限，以提交一马公司案的上诉书。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T07:05:51+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/malaysia-court-grants-najib-90-day-appeal-extension-600559",
+      "reference": [
+        "当今大马"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "icj-rules-myanmar-rohingya-genocide-b2f254",
+      "title": "国际法院裁定缅甸对罗兴亚人实施种族灭绝",
+      "description": "国际法院11月19日在冈比亚诉缅甸案中以9票赞成、6票反对作出裁定，认定缅甸军方2017年在若开邦北部对罗兴亚人实施了种族灭绝，缅甸违反《防止及惩治种族灭绝罪公约》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T07:05:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/icj-rules-myanmar-rohingya-genocide-b2f254",
+      "reference": [
+        "端传媒"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "lawrence-wong-vietnam-visit-industrial-park-anniversary-9683df",
+      "title": "黄循财将访越出席越新工业园30周年活动",
+      "description": "新加坡总理黄循财将于12月3日应越南总理黎明兴邀请访问越南，这是他就任总理后首次前往胡志明市。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T07:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/lawrence-wong-vietnam-visit-industrial-park-anniversary-9683df",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-reaches-very-high-human-development-25e31f",
+      "title": "联合国报告显示中国首次迈入极高人类发展水平",
+      "description": "联合国开发计划署12月1日发布《2026年人类发展报告》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T06:59:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/china-reaches-very-high-human-development-25e31f",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -141,6 +418,25 @@
       ],
       "section": "asia",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "mlb-owners-announce-player-lockout-7b0e5e",
+      "title": "美国职棒大联盟劳资谈判破裂后宣布封馆",
+      "description": "美国职棒大联盟与球员工会未能在现行集体谈判协议到期前达成新协议。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T06:30:42+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/mlb-owners-announce-player-lockout-7b0e5e",
+      "reference": [
+        "世界日报",
+        "中央通訊社"
+      ],
+      "section": "sports",
+      "sourceCount": 3,
       "sources": []
     },
     {
@@ -271,6 +567,24 @@
       ],
       "section": "life",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "chiang-kai-shek-archives-launch-2862cd",
+      "title": "国史馆蒋中正资料库定于12月正式上线",
+      "description": "台湾国史馆修纂处长廖文硕12月2日表示，“蒋中正总统资料库”计划于2026年12月正式上线，届时将整合45万余笔档案目录，提供蒋中正1948年至1972年的日记等全文资料，并设有“战后台湾人权记忆”单元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T06:24:35+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/chiang-kai-shek-archives-launch-2862cd",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -1334,25 +1648,6 @@
       "sources": []
     },
     {
-      "id": "mlb-owners-announce-player-lockout-7b0e5e",
-      "title": "美国职棒大联盟封馆劳资停摆开始",
-      "description": "美国职棒大联盟与球员工会未能在旧集体谈判协议到期前达成新约。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T03:53:06+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/mlb-owners-announce-player-lockout-7b0e5e",
-      "reference": [
-        "世界日报",
-        "中央通訊社"
-      ],
-      "section": "sports",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "chang-chia-chun-seeks-yunlin-recount-798e4b",
       "title": "云林地院完成封存并公布验票安排",
       "description": "台湾云林地方法院12月2日表示，选举法庭已完成查封程序，并受理4件重新计票申请。",
@@ -1523,24 +1818,6 @@
       ],
       "section": "world",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "supreme-procuratorate-police-criminal-property-oversight-2cd00b",
-      "title": "最高检与公安部出台意见规范刑事查扣冻监督",
-      "description": "中国最高人民检察院与公安部于2026年11月20日联合印发《关于依法加强刑事诉讼查封、扣押、冻结等强制措施监督工作的意见》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T02:47:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/supreme-procuratorate-police-criminal-property-oversight-2cd00b",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -1746,24 +2023,6 @@
       "url": "https://kaopu.news/story/2026-12-02/think-tanks-predict-us-population-decline-289a45",
       "reference": [
         "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "house-passes-epstein-records-disclosure-bill-f434c9",
-      "title": "美国众议院以419票通过扩大爱泼斯坦档案公开法案",
-      "description": "美国众议院12月1日以419票赞成、4票反对通过一项跨党派法案，要求扩大公开杰弗里·爱泼斯坦相关档案的范围。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T02:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/house-passes-epstein-records-disclosure-bill-f434c9",
-      "reference": [
-        "联合早报"
       ],
       "section": "us",
       "sourceCount": 1,
@@ -2153,24 +2412,6 @@
         "财新"
       ],
       "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "deepseek-open-sources-ascend-inference-code-a5f936",
-      "title": "DeepSeek开源华为昇腾平台生产级推理代码",
-      "description": "DeepSeek于12月1日晚宣布开放自研框架DeepInfer在华为昇腾平台的生产级推理代码。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T23:08:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/deepseek-open-sources-ascend-inference-code-a5f936",
-      "reference": [
-        "财新"
-      ],
-      "section": "ai",
       "sourceCount": 1,
       "sources": []
     },
@@ -2620,24 +2861,6 @@
       "sources": []
     },
     {
-      "id": "singapore-arrests-malaysian-scam-mule-suspects-51592b",
-      "title": "新加坡警方今年逮捕至少百名涉嫌充当钱骡的马籍人士",
-      "description": "新加坡警方称，今年前11个月，至少100名马来西亚籍男女因涉嫌在新加坡替诈骗团伙充当钱骡被捕。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T14:03:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/singapore-arrests-malaysian-scam-mule-suspects-51592b",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "newsom-spending-fails-curb-california-homelessness-64c3fb",
       "title": "纽森投入巨资仍未化解加州无家可归危机",
       "description": "加州州长纽森执政以来，州府自2019年起投入约400亿元应对无家可归问题并推动可负担住房建设；但联邦最新统计仍显示，全州近18.2万人无家可归，接近美国无家可归者总数的四分之一。",
@@ -2712,27 +2935,6 @@
       "sources": []
     },
     {
-      "id": "duterte-faces-crimes-against-humanity-trial-8bc4dc",
-      "title": "杜特尔特海牙受审第二日辩方要求交菲法院审理",
-      "description": "12月1日，菲律宾前总统罗德里戈·杜特尔特在海牙国际刑事法院的庭审进入第二天。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T13:53:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/duterte-faces-crimes-against-humanity-trial-8bc4dc",
-      "reference": [
-        "联合早报",
-        "法广",
-        "英国广播公司",
-        "澎湃新闻"
-      ],
-      "section": "asia",
-      "sourceCount": 10,
-      "sources": []
-    },
-    {
       "id": "xiangyou-fraud-fines-13-2-million-yuan-769ac2",
       "title": "湘邮科技及四名责任人因涉嫌财报造假拟罚1320万元",
       "description": "湖南湘邮科技股份有限公司因涉嫌在2023年、2024年年报及2025年半年报中作虚假记载，拟被湖南证监局警告并罚款500万元；董志宏等4名责任人也拟受警告和罚款，公司及个人拟罚金额合计1320万元。",
@@ -2751,24 +2953,6 @@
       "sources": []
     },
     {
-      "id": "japan-food-supermarkets-operating-losses-bf2148",
-      "title": "日本食品超市逾三成陷入营业亏损",
-      "description": "帝国数据库12月1日公布的调查显示，日本食品超市中，2025年度营业亏损企业占32.3%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T13:52:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/japan-food-supermarkets-operating-losses-bf2148",
-      "reference": [
-        "共同网"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "new-york-times-binance-drug-iran-transactions-4fffb7",
       "title": "纽约时报调查指币安仍为涉毒及伊朗相关资金活动提供便利",
       "description": "纽约时报调查称，币安在2023年承认违反美国反洗钱法并支付43亿美元联邦罚款后，仍为贩毒集团及伊朗相关资金活动提供便利。",
@@ -2783,42 +2967,6 @@
         "世界日报"
       ],
       "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "malaysia-selects-40-waste-officers-for-firearms-080993",
-      "title": "马来西亚拟为首批40名废料执法人员申请配枪",
-      "description": "马来西亚房屋及地方政府部计划从固体废物及公共清洁管理机构（SWCorp）的500多名执法人员中选出首批40人，申请配备手枪，并成立精英特别行动队打击非法倾倒垃圾团伙。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T13:46:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/malaysia-selects-40-waste-officers-for-firearms-080993",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "stavian-wins-permit-mvista-undersea-cable-c50e5b",
-      "title": "越南Stavian获准铺设连接四国海底电缆",
-      "description": "越南科技企业Stavian HighTech于12月1日宣布已获政府许可，将铺设连接马来西亚、越南、新加坡和泰国的MViSTA海底数据电缆。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T13:43:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/stavian-wins-permit-mvista-undersea-cable-c50e5b",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
@@ -2955,42 +3103,6 @@
       "sources": []
     },
     {
-      "id": "rutte-says-russia-nato-aggression-will-fail-a50add",
-      "title": "吕特称俄罗斯对北约的侵略行动不会得逞",
-      "description": "北约秘书长吕特12月1日在布鲁塞尔表示，俄罗斯针对北约采取的行动不会得逞，并称北约有能力保卫自身领土。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T13:12:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/rutte-says-russia-nato-aggression-will-fail-a50add",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "qatar-us-iran-talks-mediation-continues-d5d177",
-      "title": "卡塔尔称各方仍在推动美伊恢复谈判",
-      "description": "卡塔尔外交部官员哈希米星期二（12月1日）表示，各方仍保持联络，正推动美伊恢复谈判以结束中东战事。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T13:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/qatar-us-iran-talks-mediation-continues-d5d177",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "tsingshan-plans-weda-bay-stake-sale-xingfa-93806c",
       "title": "彭博称青山控股拟售纬达贝约40%实际权益给信发",
       "description": "据联合早报报道，彭博社援引知情人士称，青山控股集团计划将其持有的印尼纬达贝铝业大部分股权出售给信发集团。",
@@ -3003,24 +3115,6 @@
       "url": "https://kaopu.news/story/2026-12-01/tsingshan-plans-weda-bay-stake-sale-xingfa-93806c",
       "reference": [
         "联合早报"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-evmakers-norway-europe-eu-tariffs-3d68eb",
-      "title": "中国车企借挪威拓展欧洲仍面临欧盟贸易限制",
-      "description": "中国电动车品牌正逐步扩大在挪威的销售，但挪威的条件无法照搬到欧盟：反补贴关税、针对部分混动车的进口配额和较高的运营成本，都增加了拓展难度。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T12:41:35.903807+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/china-evmakers-norway-europe-eu-tariffs-3d68eb",
-      "reference": [
-        "第一财经"
       ],
       "section": "business",
       "sourceCount": 1,
@@ -3248,24 +3342,6 @@
       ],
       "section": "business",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "hochul-seeks-repeal-cca-program-0655c2",
-      "title": "胡楚政府据报要求监管机构废除CCA计划",
-      "description": "据星岛日报美国版报道，纽约州州长凯西·胡楚政府近日要求州公用事业监管机构正式废除社区选择聚合（CCA）绿色能源计划。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/hochul-seeks-repeal-cca-program-0655c2",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3506,25 +3582,6 @@
       "sources": []
     },
     {
-      "id": "china-backs-korean-peninsula-political-solution-af7675",
-      "title": "中国外交部称支持半岛政治解决努力",
-      "description": "中国外交部发言人毛宁12月1日回应中方是否愿促成金正恩与美国总统特朗普会晤时说，中国支持维护半岛和平稳定、通过政治途径处理半岛问题的努力。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T08:03:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/china-backs-korean-peninsula-political-solution-af7675",
-      "reference": [
-        "澎湃新闻",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "new-york-metropolitan-park-casino-design-approved-49d2f9",
       "title": "纽约市公共设计委员会通过大都会公园赌场初步设计",
       "description": "纽约市公共设计委员会11月30日投票通过皇后区大都会公园赌场、酒店及零售娱乐综合体的初步设计申请，画家委员肯塞斯·阿姆斯特德是唯一投反对票的委员。",
@@ -3539,24 +3596,6 @@
         "世界日报"
       ],
       "section": "life",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "zhaotong-accepts-coal-gangue-report-16aeaa",
-      "title": "镇雄县启动清运小学附近煤矸石堆场",
-      "description": "云南省镇雄县已组织清运塘房镇芒部山小学附近的煤矸石堆场，现场有挖掘机和渣土车作业。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T07:40:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/zhaotong-accepts-coal-gangue-report-16aeaa",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
       "sourceCount": 2,
       "sources": []
     },
@@ -3633,25 +3672,6 @@
       ],
       "section": "ai",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "air-china-cargo-executive-wang-hongyan-detained-fd7bb1",
-      "title": "国货航副总裁王洪岩被立案调查并留置",
-      "description": "国货航公告称，公司近日收到相关监察委员会发出的《立案通知书》和《留置通知书》，副总裁王洪岩被立案审查调查并采取留置措施。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T07:01:37.658903+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/air-china-cargo-executive-wang-hongyan-detained-fd7bb1",
-      "reference": [
-        "澎湃新闻",
-        "第一财经"
-      ],
-      "section": "china",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -4002,26 +4022,6 @@
       "sources": []
     },
     {
-      "id": "china-ai-models-expand-science-ff7632",
-      "title": "社媒传AI破解RSA-2048专家称暂无迹象",
-      "description": "周末，社交媒体流传美国一家顶尖人工智能实验室已经破解RSA-2048加密算法的说法，网络加密安全因此受到质疑。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T03:26:11+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/china-ai-models-expand-science-ff7632",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "ai",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "singapore-national-library-exhibits-four-classics-artifacts-7276f7",
       "title": "新加坡国家图书馆将展出四大名著41件珍贵展品",
       "description": "新加坡国家图书馆将于12月8日起在10楼举办中英双语展览“四大名著：经典再叙”，展期六个月，观众可免费入场。",
@@ -4054,24 +4054,6 @@
         "财新"
       ],
       "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "ecommerce-sites-sell-short-video-data-tools-c0f10c",
-      "title": "媒体调查发现电商平台公开售卖短视频用户信息采集服务",
-      "description": "澎湃新闻援引《人民日报》11月30日报道中的调查内容称，电商平台上公开售卖面向“精准获客”的数据采集软件和服务，个人手机号被标出价格。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T23:58:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/ecommerce-sites-sell-short-video-data-tools-c0f10c",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "life",
       "sourceCount": 1,
       "sources": []
     },
