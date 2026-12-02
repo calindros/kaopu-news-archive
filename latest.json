@@ -1,15 +1,78 @@
 {
   "details": {
     "date": "2026-12-02",
-    "timestamp": 1796211932,
+    "timestamp": 1796217874,
     "totalPages": 1,
-    "total": 267
+    "total": 266
   },
   "stories": [
     {
+      "id": "berkshire-announces-buffett-death-cc8175",
+      "title": "伯克希尔宣布巴菲特去世享年96岁",
+      "description": "伯克希尔·哈撒韦公司当地时间12月1日宣布，公司名誉董事长沃伦·巴菲特安详离世，享年96岁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T12:20:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/berkshire-announces-buffett-death-cc8175",
+      "reference": [
+        "第一财经",
+        "澎湃新闻",
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "business",
+      "sourceCount": 46,
+      "sources": []
+    },
+    {
+      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
+      "title": "米克斯称黄仁勋闭门作证承认知悉芯片转运中国",
+      "description": "美国众议院外交事务委员会和中国问题特别委员会于美国时间12月1日对辉达首席执行官黄仁勋进行闭门质询。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T11:35:36+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-23",
+      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报",
+        "中央通訊社"
+      ],
+      "section": "us",
+      "sourceCount": 346,
+      "sources": []
+    },
+    {
+      "id": "china-controls-legged-robot-exports-b742c4",
+      "title": "中国将部分高性能腿式机器人纳入出口管制",
+      "description": "中国商务部、海关总署11月30日公布决定，将达到规定技术指标的部分足式、轮足机器人及相关关节、软件和技术纳入两用物项出口管制，措施定于12月29日生效。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T11:25:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/china-controls-legged-robot-exports-b742c4",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "日经",
+        "财新"
+      ],
+      "section": "china",
+      "sourceCount": 12,
+      "sources": []
+    },
+    {
       "id": "china-offices-advance-basic-education-quality-c281ae",
-      "title": "中办国办印发基础教育高质量发展意见",
-      "description": "12月2日，中国政府网公开了中共中央办公厅、国务院办公厅印发的《关于深入推进基础教育高质量发展的意见》。",
+      "title": "中办国办印发意见推进基础教育高质量发展",
+      "description": "中共中央办公厅、国务院办公厅印发《关于深入推进基础教育高质量发展的意见》，中国政府网12月2日公开全文。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -45,9 +108,99 @@
       "sources": []
     },
     {
+      "id": "fra-blocks-amtrak-land-white-sox-stadium-5c0fc4",
+      "title": "美国联邦铁路局禁售美铁地块白袜新球场受阻",
+      "description": "美国联邦铁路管理局于2026年11月23日撤回对美铁在芝加哥桥港区新建维修中心的全部补助，并禁止美铁出售南环区14街铁路场站用地。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/fra-blocks-amtrak-land-white-sox-stadium-5c0fc4",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "jeffries-urges-repeal-snap-cuts-c95d4b",
+      "title": "杰弗里斯呼吁撤销粮食券福利削减措施",
+      "description": "美国众议院候任议长哈基姆·杰弗里斯11月30日在国会呼吁撤销粮食券福利削减措施。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/jeffries-urges-repeal-snap-cuts-c95d4b",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "medicare-enrollment-deadline-december-7-e24624",
+      "title": "美国红蓝卡年度投保将于12月7日截止",
+      "description": "美国联邦医疗保险（Medicare）年度计划选择窗口将在12月7日结束。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/medicare-enrollment-deadline-december-7-e24624",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "nassau-county-joins-lawsuit-challenging-new-york-law-0b3e52",
+      "title": "Newsday称纳苏县加入诉讼挑战纽约州新法",
+      "description": "据Newsday报道，纳苏县近日加入一宗联邦诉讼，挑战纽约州限制地方执法部门与美国移民及海关执法局（ICE）合作的新法。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/nassau-county-joins-lawsuit-challenging-new-york-law-0b3e52",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "new-york-city-launches-hiv-campaign-7db08a",
+      "title": "纽约市卫生局启动全市艾滋病毒宣传活动",
+      "description": "12月1日世界艾滋病日当天，纽约市卫生局启动“也关乎您”全市宣传活动，并发布年度艾滋病毒报告。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/new-york-city-launches-hiv-campaign-7db08a",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "nws-forecasts-three-storms-southern-california-11768d",
-      "title": "强风暴袭击南加州引发洪灾致一人失踪",
-      "description": "一场强烈风暴于12月1日袭击美国南加州，暴雨引发山洪、泥石流和道路积水，多地居民受困并展开救援，一名72岁居民失踪。",
+      "title": "强风暴袭击南加州造成严重洪灾",
+      "description": "强烈冬季风暴12月1日袭击美国南加州，暴雨引发洪水和土石流，造成道路受阻、局部停电，多地展开水上救援。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -63,6 +216,24 @@
       ],
       "section": "us",
       "sourceCount": 17,
+      "sources": []
+    },
+    {
+      "id": "nyc-buildings-department-inspects-sites-finds-violations-e42bf0",
+      "title": "纽约市楼宇局巡查近170个工地查出近150项违规",
+      "description": "纽约市楼宇局12月1日公布，布鲁克林致命塌楼事故发生后，当局在全市检查近170个建筑工地，发现近150项违规，并在36处地点发出41张停工令。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/nyc-buildings-department-inspects-sites-finds-violations-e42bf0",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -85,6 +256,42 @@
       "sources": []
     },
     {
+      "id": "ocasio-cortez-pushes-nyc-delivery-bill-1002c8",
+      "title": "奥卡西奥-科尔特斯推动纽约市议会通过配送保护法案",
+      "description": "美国联邦众议员奥卡西奥-科尔特斯近日与纽约市长马姆达尼等人推动纽约市议会通过《配送保护法案》，拟通过牌照和用工要求监管亚马逊等企业的最后一公里配送业务。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/ocasio-cortez-pushes-nyc-delivery-bill-1002c8",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "saez-charged-after-pushing-woman-onto-tracks-7485fc",
+      "title": "皇后区前科犯推老妇落轨后被控企图谋杀",
+      "description": "纽约皇后区一名73岁老妇在地铁站候车时遭人从背后推下轨道，推人者随后逃离。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/saez-charged-after-pushing-woman-onto-tracks-7485fc",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "senator-proposes-school-mental-screening-365b3e",
       "title": "陈学理拟提法案要求大城市学区聘员前心理评估",
       "description": "纽约州参议员陈学理12月1日宣布，将向州议会提出编号S0743的“凯蒂法案”，要求人口超过100万人的城市学区在聘用学校助理、辅助专业人员和教学助理前，由持牌心理学家采用专业认可的方法进行心理评估。",
@@ -101,6 +308,78 @@
       ],
       "section": "life",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "target-pays-new-york-plastic-bag-settlement-39a7c9",
+      "title": "Target因违反纽约州禁袋令支付1325万元和解金",
+      "description": "纽约州总检察长詹乐霞12月1日宣布，Target因门店向顾客提供违反州塑料袋禁令的购物袋，与总检察长办公室达成1325万元和解。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/target-pays-new-york-plastic-bag-settlement-39a7c9",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "wynn-ross-sue-challenge-nyc-mansion-tax-2c2ace",
+      "title": "永利罗斯等业主起诉挑战纽约市豪宅税合宪性",
+      "description": "马斯特罗代表长岛、纽约州北部及迈阿密业主提出诉讼，并于12月1日在法庭上质疑纽约市针对非主要居所豪宅征收税项的合宪性；罗斯和永利另有一宗独立诉讼。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/wynn-ross-sue-challenge-nyc-mansion-tax-2c2ace",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "li-qiang-xiamen-international-organizations-dialogue-69a0f7",
+      "title": "李强在厦门与十家国际经济组织负责人举行对话",
+      "description": "中国国务院总理李强12月2日在厦门与10位国际经济组织负责人举行“1+10”对话会，围绕世界经济问题和加强合作交流。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T10:58:50+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/li-qiang-xiamen-international-organizations-dialogue-69a0f7",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-offshore-wind-shifts-cppa-c6f42d",
+      "title": "台湾离岸风电逐步转向企业购售电协议",
+      "description": "台湾离岸风电收入模式正从趸购转向企业购售电协议（CPPA）。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T10:53:48+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/taiwan-offshore-wind-shifts-cppa-c6f42d",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -138,6 +417,24 @@
       ],
       "section": "world",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "foxconn-systems-hit-security-patches-completed-9f400d",
+      "title": "鸿海称部分信息系统遭攻击并已完成修补",
+      "description": "鸿海表示，集团部分信息系统遭到攻击。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-02T10:38:35+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/foxconn-systems-hit-security-patches-completed-9f400d",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -248,27 +545,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "berkshire-announces-buffett-death-cc8175",
-      "title": "伯克希尔证实巴菲特去世享年96岁",
-      "description": "伯克希尔·哈撒韦宣布，公司名誉董事长沃伦·巴菲特于当地时间12月1日安详离世，享年96岁。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T10:20:38.711236+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/berkshire-announces-buffett-death-cc8175",
-      "reference": [
-        "第一财经",
-        "澎湃新闻",
-        "联合早报",
-        "世界日报"
-      ],
-      "section": "business",
-      "sourceCount": 44,
       "sources": []
     },
     {
@@ -1013,27 +1289,6 @@
       ],
       "section": "china",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "议员称黄仁勋承认知悉英伟达芯片流向中国",
-      "description": "美国众议员称，英伟达首席执行官黄仁勋12月1日在美国众议院外交事务委员会和众议院中国问题特别委员会的闭门问询中承认，他知道有部分英伟达芯片流向中国。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T07:44:37.614682+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-23",
-      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "纽约时报",
-        "中央通訊社"
-      ],
-      "section": "us",
-      "sourceCount": 343,
       "sources": []
     },
     {
@@ -2243,27 +2498,6 @@
       "sources": []
     },
     {
-      "id": "china-controls-legged-robot-exports-b742c4",
-      "title": "中国对部分腿式机器人实施出口管制",
-      "description": "中国商务部、海关总署11月30日公布决定，将达到规定技术指标的部分腿式机器人及其相关关节、软件和技术纳入两用物项出口管制，措施定于12月29日起实施。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T04:59:08+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/china-controls-legged-robot-exports-b742c4",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "日经",
-        "财新"
-      ],
-      "section": "china",
-      "sourceCount": 11,
-      "sources": []
-    },
-    {
       "id": "jetro-survey-japanese-firms-china-rival-share-rises-5dd895",
       "title": "JETRO调查显示日企视中国企业为头号对手比例上升",
       "description": "日本贸易振兴机构（JETRO）公布的调查显示，在14个主要国家和地区中，有13个地区认为中国企业是当地头号竞争对手的日系企业占比较两年前上升。",
@@ -2738,24 +2972,6 @@
       "sources": []
     },
     {
-      "id": "south-korea-unveils-ev-industry-plan-bedbef",
-      "title": "韩国政府发布电动汽车产业竞争力强化方案",
-      "description": "韩国政府12月2日上午发布《电动汽车产业竞争力强化方案》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T02:04:56+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/south-korea-unveils-ev-industry-plan-bedbef",
-      "reference": [
-        "韩国国际广播电台"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "australian-bureau-issues-nsw-heat-alerts-a667ea",
       "title": "澳大利亚气象局向新州多地发布高温预警",
       "description": "澳大利亚气象局已将新南威尔士州多个地区纳入高温预警范围，警报类别包括极端高温和严重高温。",
@@ -2903,24 +3119,6 @@
       "sources": []
     },
     {
-      "id": "japan-defense-exports-target-one-trillion-yen-8bf1ef",
-      "title": "日本政府拟到2035年将防卫装备出口增至万亿日元",
-      "description": "日本政府计划到2035年将防卫装备出口额提高至1万亿日元，约合人民币416.81亿元，这是日本首次为此设定量化目标。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T00:42:34+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/japan-defense-exports-target-one-trillion-yen-8bf1ef",
-      "reference": [
-        "日经"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "aws-deploy-two-million-nvidia-gpus-4ade4e",
       "title": "AWS宣布未来两年新增部署200万颗英伟达GPU",
       "description": "亚马逊云科技（AWS）首席执行官马特·加曼12月1日在re:Invent 2026主题演讲中公布新一代自研训练芯片Trainium4，并宣布未来两年额外部署200万颗英伟达GPU。",
@@ -2955,24 +3153,6 @@
       ],
       "section": "business",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "moreno-congress-vote-chinese-connected-car-ban-6fe710",
-      "title": "莫雷诺称国会下周有望表决中国网联汽车禁令",
-      "description": "据彭博社报道，俄亥俄州共和党参议员伯尼·莫雷诺表示，美国国会有望下周就禁止中国网联汽车进入美国市场的法案表决。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T23:35:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/moreno-congress-vote-chinese-connected-car-ban-6fe710",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3235,24 +3415,6 @@
       "sources": []
     },
     {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "布鲁克林地铁袭击案17岁嫌犯落网",
-      "description": "42岁的华裔厨师梁杰才11月25日晚在纽约布鲁克林地铁站遭青少年袭击，脑部重伤并昏迷。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T16:57:58+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "beijing-short-course-world-records-9849f6",
       "title": "北京短池世锦赛首日六项世界纪录告破",
       "description": "北京短池游泳世锦赛首个决赛单元于12月1日晚举行，6场决赛和4场半决赛共诞生6项世界纪录。",
@@ -3286,98 +3448,6 @@
       ],
       "section": "china",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nevada-funeral-director-charged-ash-dumping-30b064",
-      "title": "内华达殡葬公司负责人涉嫌倾倒315人骨灰遭联邦起诉",
-      "description": "联邦探员调查确认，内华达州瑟奇莱特沙漠被弃置的火化骨灰涉及315名死者。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T14:24:42+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/nevada-funeral-director-charged-ash-dumping-30b064",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "newsom-spending-fails-curb-california-homelessness-64c3fb",
-      "title": "纽森投入巨资仍未化解加州无家可归危机",
-      "description": "加州州长纽森执政以来，州府自2019年起投入约400亿元应对无家可归问题并推动可负担住房建设；但联邦最新统计仍显示，全州近18.2万人无家可归，接近美国无家可归者总数的四分之一。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T14:00:58+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/newsom-spending-fails-curb-california-homelessness-64c3fb",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "becerra-homelessness-aid-funding-calls-3d420f",
-      "title": "各界呼吁贝塞拉建立稳定无家可归援助拨款机制",
-      "description": "候任加州州长贝塞拉将于1月就职，专家、倡议团体、地方官员及服务机构呼吁他建立稳定的无家可归援助拨款机制，加强住房预防和州与地方合作。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T14:00:57+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/becerra-homelessness-aid-funding-calls-3d420f",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "san-francisco-funds-tenant-housing-aid-d06787",
-      "title": "旧金山市府投入逾600万元帮助租户避免失去住所",
-      "description": "旧金山市长罗伟11月30日宣布，市政府将投入逾600万元实施三项租户援助计划，包括增加300万元法律援助经费、近100万元租户权益宣传经费，以及213万元可负担住房驻场服务经费，帮助居民避免失去住所。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T14:00:54+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/san-francisco-funds-tenant-housing-aid-d06787",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "bay-area-thanksgiving-flood-transport-risk-0346b1",
-      "title": "帕西域巨浪侵蚀海岸 14栋住宅被列危楼",
-      "description": "帝王潮和巨浪从11月23日前后开始冲击美国加州沿海城市帕西域，侵蚀第四街附近海堤、路面和住宅下方地基。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T14:00:49+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-21",
-      "url": "https://kaopu.news/story/2026-11-21/bay-area-thanksgiving-flood-transport-risk-0346b1",
-      "reference": [
-        "世界日报",
-        "星岛日报美国版",
-        "联合早报"
-      ],
-      "section": "us",
-      "sourceCount": 27,
       "sources": []
     },
     {
@@ -3551,24 +3621,6 @@
       "sources": []
     },
     {
-      "id": "macau-gaming-revenue-falls-11-percent-e2cd28",
-      "title": "澳门博彩毛收入11月同比下滑11%",
-      "description": "澳门博彩监察协调局12月1日公布，澳门11月博彩毛收入为187.7亿澳门元，同比下降11%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T11:06:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/macau-gaming-revenue-falls-11-percent-e2cd28",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "ai-infrastructure-costs-drive-inflation-4e81a0",
       "title": "人工智能基建成本先于生产率红利推高通胀",
       "description": "人工智能基础设施投入正先于生产率红利增加通胀压力，这是第一财经一篇分析的核心判断。",
@@ -3621,24 +3673,6 @@
       ],
       "section": "business",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "new-york-november-average-temperature-record-6e3fba",
-      "title": "纽约市11月平均气温暂超最暖11月纪录",
-      "description": "纽约市中央公园今年11月平均气温截至报道时约为53.2华氏度，高于2020年创下的53华氏度纪录。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/new-york-november-average-temperature-record-6e3fba",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3839,42 +3873,6 @@
         "中央通訊社"
       ],
       "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "new-york-free-childcare-65-billion-benefit-067af1",
-      "title": "报告估算每周35小时免费托育效益最高达65亿美元",
-      "description": "5Boro Institute与波士顿顾问公司（Boston Consulting Group）近日发布纽约市托育经济影响报告。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T06:25:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/new-york-free-childcare-65-billion-benefit-067af1",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "chicago-winter-overnight-parking-ban-starts-3abd42",
-      "title": "芝加哥冬季深夜停车禁令将于今日生效",
-      "description": "芝加哥市冬季深夜停车禁令将于12月1日凌晨3时起实施，并持续到2027年4月1日。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T06:14:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chicago-winter-overnight-parking-ban-starts-3abd42",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "life",
       "sourceCount": 1,
       "sources": []
     },
@@ -4567,24 +4565,6 @@
         "日经"
       ],
       "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "germany-austria-demand-european-tiktok-ownership-e54ce7",
-      "title": "德国奥地利要求TikTok欧洲业务转由欧洲资本持有",
-      "description": "德国和奥地利要求字节跳动将TikTok欧洲业务交由欧洲资本持有，并使推荐功能等技术基础受欧洲管辖。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-27T06:33:02+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/germany-austria-demand-european-tiktok-ownership-e54ce7",
-      "reference": [
-        "日经"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
