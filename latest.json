@@ -1,11 +1,377 @@
 {
   "details": {
     "date": "2026-12-04",
-    "timestamp": 1796347779,
+    "timestamp": 1796355812,
     "totalPages": 1,
     "total": 265
   },
   "stories": [
+    {
+      "id": "yen-hits-four-month-low-5871e5",
+      "title": "日美财长同意对日元汇率保持高度警惕",
+      "description": "日本财务相片山皋月与美国财政部长斯科特·贝森特于12月3日举行线上磋商。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T02:22:38+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/yen-hits-four-month-low-5871e5",
+      "reference": [
+        "共同网",
+        "日经",
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 12,
+      "sources": []
+    },
+    {
+      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
+      "title": "黄仁勋听证会承认英伟达芯片遭走私至中国",
+      "description": "英伟达首席执行官黄仁勋12月3日出席美国参议院银行委员会公开听证会，接受两党议员约3小时质询，回应芯片流向中国、出口管制合规以及他与前Megaspeed高管黄乐的关系等问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T02:13:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-23",
+      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报",
+        "中央通訊社"
+      ],
+      "section": "us",
+      "sourceCount": 408,
+      "sources": []
+    },
+    {
+      "id": "trump-asks-allies-defense-secretary-successor-371b9e",
+      "title": "特朗普否认计划撤换国防部长赫格塞思",
+      "description": "美国总统唐纳德·特朗普12月3日在社交媒体上否认正考虑撤换国防部长皮特·赫格塞思，称《华盛顿邮报》有关他打算换人的报道虚假且毫无根据。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T02:11:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/trump-asks-allies-defense-secretary-successor-371b9e",
+      "reference": [
+        "澎湃新闻",
+        "财新",
+        "法广",
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "minimax-launches-open-source-m4-model-9338fb",
+      "title": "MiniMax发布开源原生多模态模型M4",
+      "description": "MiniMax发布开源原生多模态旗舰模型M4。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T02:02:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/minimax-launches-open-source-m4-model-9338fb",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "ai",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "singapore-lta-releases-first-autonomous-vehicle-report-19c583",
+      "title": "新加坡陆交局发布首份自驾车季度报告",
+      "description": "新加坡陆路交通管理局12月4日发布首份自动驾驶车辆季度报告，披露2026年1月至9月的车队部署、行驶及载客数据，并列出截至12月3日涉及载客自驾车的事故情况。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T02:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/singapore-lta-releases-first-autonomous-vehicle-report-19c583",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "life",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "us-chip-rule-prompts-bytedance-loan-review-fd29ea",
+      "title": "美先进芯片许可新规据报促银行重估字节巴西贷款",
+      "description": "据联合早报转述彭博社报道，知情人士称，美国宣布巴西企业购买先进芯片须获美国政府许可后，银行开始重新评估字节跳动巴西佩森数据中心项目的12亿美元贷款。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:53:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/us-chip-rule-prompts-bytedance-loan-review-fd29ea",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "rapidus-delays-advanced-chip-production-69d5bb",
+      "title": "Rapidus据报AI芯片量产推迟至2028年度后",
+      "description": "据日经和共同社报道，Rapidus将分阶段启动2纳米芯片量产：常规产品计划于2027财年下半年投产，面向人工智能（AI）数据中心的高性能产品则排在2028财年以后。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:51:33+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/rapidus-delays-advanced-chip-production-69d5bb",
+      "reference": [
+        "中央通訊社",
+        "共同网",
+        "日经"
+      ],
+      "section": "tech",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "nvidia-launches-orbital-computing-platform-4cbbc0",
+      "title": "英伟达与SpaceX共研轨道AI计算系统",
+      "description": "英伟达与SpaceX于12月1日宣布共同设计Kyber Galaxy，一套面向轨道数据中心的紧凑型人工智能计算系统，计划于2027年发射并与SpaceX卫星集成。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:44:23+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/nvidia-launches-orbital-computing-platform-4cbbc0",
+      "reference": [
+        "第一财经",
+        "中央通訊社",
+        "联合早报",
+        "日经"
+      ],
+      "section": "ai",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "tesla-spacex-merger-talks-no-deal-5bf645",
+      "title": "特斯拉称与SpaceX合并评估有进展但尚无协议",
+      "description": "特斯拉于当地时间12月3日在美国得克萨斯州奥斯汀举行年度股东大会。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:40:25+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/tesla-spacex-merger-talks-no-deal-5bf645",
+      "reference": [
+        "第一财经",
+        "澎湃新闻",
+        "世界日报"
+      ],
+      "section": "business",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "europe-extreme-weather-costs-112-billion-euros-972bf7",
+      "title": "研究估算欧洲今夏极端天气造成1120亿欧元损失",
+      "description": "一项研究估算，2026年夏季欧洲遭遇的热浪、干旱和洪水造成1120亿欧元经济损失。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:39:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/europe-extreme-weather-costs-112-billion-euros-972bf7",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "prabowo-seeks-indonesia-shenzhen-cities-69f6b9",
+      "title": "普拉博沃公布印尼吸引外资发展计划",
+      "description": "印尼总统普拉博沃在巴厘岛首届新亚洲论坛上介绍一系列吸引外资计划，包括在巴淡岛或民丹岛设立国际金融中心、加快建设智慧城市，并向私人投资者开放基础设施开发。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:32:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/prabowo-seeks-indonesia-shenzhen-cities-69f6b9",
+      "reference": [
+        "财新",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "kennedy-lutnick-nvidia-export-hearing-ede3a8",
+      "title": "卢特尼克将于12月17日闭门接受参院银行委员会问询",
+      "description": "美国商务部长霍华德·卢特尼克定于12月17日接受美国参议院银行委员会闭门问询，说明英伟达芯片出口管制及相关国家安全问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:27:58+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/kennedy-lutnick-nvidia-export-hearing-ede3a8",
+      "reference": [
+        "联合早报",
+        "世界日报",
+        "法广",
+        "日经"
+      ],
+      "section": "us",
+      "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
+      "title": "比特币一度暴跌15%至两年多来低点",
+      "description": "比特币12月3日一度跌至约50800美元，较前一日同时段下跌15%，创2024年8月以来新低。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:27:58+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
+      "reference": [
+        "联合早报",
+        "中央通訊社",
+        "法广",
+        "澎湃新闻"
+      ],
+      "section": "tech",
+      "sourceCount": 9,
+      "sources": []
+    },
+    {
+      "id": "cho-jung-tai-sets-conditions-payout-funding-review-30635b",
+      "title": "卓荣泰强调预算应由行政院编制并交立法院审议",
+      "description": "台湾行政院长卓荣泰表示，行政院将依据宪法维护权力分立和财政纪律，预算应由行政院编制、交台湾立法院审议，相关职权不能颠倒。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:25:04+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/cho-jung-tai-sets-conditions-payout-funding-review-30635b",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "seoul-says-china-wont-recognize-north-korea-nukes-4fcbf4",
+      "title": "青瓦台称中国不会认同朝鲜拥核立场",
+      "description": "韩国青瓦台12月3日表示，不认同将中朝首脑会谈结果解读为中国已承认朝鲜拥核。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:21:33+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/seoul-says-china-wont-recognize-north-korea-nukes-4fcbf4",
+      "reference": [
+        "韩国国际广播电台"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "renesas-sharp-kameyama-factory-acquisition-52f135",
+      "title": "日经称瑞萨拟斥资约700亿日元收购夏普龟山第二工厂",
+      "description": "据日经报道，瑞萨电子与夏普已敲定收购夏普龟山第二工厂的方针，交易金额约为700亿日元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:17:44+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/renesas-sharp-kameyama-factory-acquisition-52f135",
+      "reference": [
+        "日经"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "korean-tourists-buy-mounjaro-tsushima-curbs-14a5f0",
+      "title": "韩国游客赴对马岛购减重药致物流受阻",
+      "description": "据朝鲜日报报道，近日数百名韩国游客在日本对马岛一处快递营业点排队近4小时，领取经日本线上问诊开具的礼来减重药Mounjaro，相关业务受阻。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:11:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/korean-tourists-buy-mounjaro-tsushima-curbs-14a5f0",
+      "reference": [
+        "联合早报",
+        "朝鲜日报"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "moreno-congress-vote-chinese-connected-car-ban-6fe710",
+      "title": "美国国会推进禁售中国汽车法案至2042年",
+      "description": "美国国会正推进一项跨党派法案，拟禁止中国汽车在美国进口、销售和本土生产，禁令至少延续至2042年；美国商务部可基于国家安全理由延长。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:11:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/moreno-congress-vote-chinese-connected-car-ban-6fe710",
+      "reference": [
+        "联合早报",
+        "朝鲜日报"
+      ],
+      "section": "us",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "south-korea-us-parallel-command-talks-f0c745",
+      "title": "朝鲜日报称韩美商议移交作战权后改用并列型指挥",
+      "description": "《朝鲜日报》称，韩国国防部政策室长金洪哲11月赴华盛顿参加核咨商小组相关讨论期间，与美国官员磋商了战时作战权移交后采用“并列型”指挥结构的方案；双方在另一场高级官员磋商中也谈及以该结构推进移交。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:11:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/south-korea-us-parallel-command-talks-f0c745",
+      "reference": [
+        "朝鲜日报"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
     {
       "id": "us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
       "title": "腾讯、阿里巴巴和字节跳动据报调整预算转向国产芯片",
@@ -25,25 +391,6 @@
       ],
       "section": "ai",
       "sourceCount": 68,
-      "sources": []
-    },
-    {
-      "id": "tesla-spacex-merger-talks-no-deal-5bf645",
-      "title": "特斯拉称与SpaceX合并谈判尚未达成协议",
-      "description": "特斯拉当地时间12月3日在美国得克萨斯州奥斯汀举行年度股东大会。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T01:09:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/tesla-spacex-merger-talks-no-deal-5bf645",
-      "reference": [
-        "第一财经",
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -104,24 +451,6 @@
       "sources": []
     },
     {
-      "id": "moreno-congress-vote-chinese-connected-car-ban-6fe710",
-      "title": "美国国会下周将表决限制中国汽车入美法案",
-      "description": "美国国会预计下周审议并表决限制中国汽车入美的法案。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T00:55:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/moreno-congress-vote-chinese-connected-car-ban-6fe710",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "us",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "zhang-zhanshuo-wins-400m-world-record-b9d8a8",
       "title": "张展硕打破男子400米自由泳世界纪录夺冠",
       "description": "中国选手张展硕在2026年世界泳联短池游泳锦标赛男子400米自由泳决赛中，以3分31秒81夺冠并刷新世界纪录。",
@@ -140,27 +469,6 @@
       "sources": []
     },
     {
-      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "黄仁勋参院作证承诺强化英伟达安全合规",
-      "description": "英伟达首席执行官黄仁勋12月3日出席美国参议院银行委员会公开听证会，就芯片出口管制、产品是否流向中国以及个人关系等问题接受质询。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T00:42:32+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-23",
-      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "纽约时报",
-        "中央通訊社"
-      ],
-      "section": "us",
-      "sourceCount": 398,
-      "sources": []
-    },
-    {
       "id": "trump-huang-tsmc-groundbreaking-3a1c68",
       "title": "特朗普将赴台积电亚利桑那厂出席扩厂动土典礼",
       "description": "美国总统特朗普定于12月4日前往亚利桑那州凤凰城，访问台积电厂区并出席扩厂动土典礼。",
@@ -176,6 +484,27 @@
       ],
       "section": "us",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "netanyahu-eisenkot-agree-power-sharing-3d6874",
+      "title": "贝内特阵营六名议员转支持艾森科特组阁",
+      "description": "以色列组阁谈判出现新进展：贝内特所属政党的6名议员转而支持正直党领导人艾森科特，违背贝内特此前的立场，显示其在贝内特阵营中获得了更多支持。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T00:33:39+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-28",
+      "url": "https://kaopu.news/story/2026-11-28/netanyahu-eisenkot-agree-power-sharing-3d6874",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "财新",
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 17,
       "sources": []
     },
     {
@@ -233,27 +562,6 @@
       ],
       "section": "china",
       "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
-      "title": "八家科技公司呼吁加快后量子加密迁移",
-      "description": "亚马逊、苹果、Cloudflare、谷歌、微软、OpenAI、Anthropic和甲骨文八家科技公司于12月2日发表联合声明，支持美国政府相关信息安全指引，敦促全球企业和政府机构尽快转向后量子密码标准。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T00:07:19+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
-      "reference": [
-        "联合早报",
-        "中央通訊社",
-        "法广",
-        "澎湃新闻"
-      ],
-      "section": "tech",
-      "sourceCount": 8,
       "sources": []
     },
     {
@@ -344,27 +652,6 @@
         "法广"
       ],
       "section": "world",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "trump-asks-allies-defense-secretary-successor-371b9e",
-      "title": "特朗普否认《华盛顿邮报》关于撤换赫格塞思的报道",
-      "description": "美国总统唐纳德·特朗普12月3日在社交平台Truth Social否认计划撤换国防部长皮特·赫格塞思，称相关报道虚假、毫无根据，并表示自己对赫格塞思的工作“非常满意”。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T23:31:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/trump-asks-allies-defense-secretary-successor-371b9e",
-      "reference": [
-        "澎湃新闻",
-        "财新",
-        "法广",
-        "联合早报"
-      ],
-      "section": "us",
       "sourceCount": 6,
       "sources": []
     },
@@ -1345,25 +1632,6 @@
       "sources": []
     },
     {
-      "id": "prabowo-seeks-indonesia-shenzhen-cities-69f6b9",
-      "title": "印尼新亚洲论坛提出300亿美元投资动员计划",
-      "description": "印尼首届新亚洲论坛12月3日在巴厘岛开幕，由印尼国家投资管理机构Danantara主办。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T13:09:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/prabowo-seeks-indonesia-shenzhen-cities-69f6b9",
-      "reference": [
-        "财新",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "canada-byd-chery-ev-sales-delay-7345f8",
       "title": "加拿大降税近一年比亚迪奇瑞仍未见登陆消息",
       "description": "加拿大下调中国制电动汽车进口关税近一年后，比亚迪、奇瑞等车企仍在努力满足加拿大的汽车安全认证要求。",
@@ -1775,25 +2043,6 @@
         "公视"
       ],
       "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "rapidus-delays-advanced-chip-production-69d5bb",
-      "title": "Rapidus将分阶段推进2纳米芯片量产",
-      "description": "Rapidus仍计划于2027年下半年启动2纳米芯片量产，并先向早期客户供应常规产品，再逐步建立量产体系。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T12:06:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/rapidus-delays-advanced-chip-production-69d5bb",
-      "reference": [
-        "中央通訊社",
-        "共同网"
-      ],
-      "section": "tech",
       "sourceCount": 2,
       "sources": []
     },
@@ -2408,26 +2657,6 @@
       "sources": []
     },
     {
-      "id": "yen-hits-four-month-low-5871e5",
-      "title": "日美财长将举行视频会谈交换汇率意见",
-      "description": "日元兑美元持续走弱，2日一度跌入1美元兑161日元区间，触及约四个月低位。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T10:30:43+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/yen-hits-four-month-low-5871e5",
-      "reference": [
-        "共同网",
-        "日经",
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 10,
-      "sources": []
-    },
-    {
       "id": "uber-eats-japan-antitrust-probe-27975a",
       "title": "优食日本被曝因独家合同方案遭公平交易委员会调查",
       "description": "共同社援引相关人士称，优食日本曾向同意让外卖商品售价与门店售价一致的餐饮店提出降低手续费，条件是签订仅在优食平台提供同价商品的专属合同。",
@@ -2574,24 +2803,6 @@
       "sources": []
     },
     {
-      "id": "philippines-prosecutors-recommend-teodoro-prosecution-e6ca49",
-      "title": "据报菲律宾检方建议以三项罪名起诉防长特奥多罗",
-      "description": "据菲律宾《每日论坛报》12月2日报道，一份日期为11月27日的检方文件显示，帕赛市检察官办公室三人调查小组建议对菲律宾国防部长特奥多罗以三项罪名提起刑事诉讼。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T10:04:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/philippines-prosecutors-recommend-teodoro-prosecution-e6ca49",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "vietnam-november-exports-hit-20-year-high-022338",
       "title": "越南11月出口同比增长66.1%创近20年新高",
       "description": "越南国家统计局12月3日公布，11月出口额同比增长66.1%至653.2亿美元，为至少2007年以来最高增速。",
@@ -2629,24 +2840,6 @@
       "sources": []
     },
     {
-      "id": "wong-anwar-ipoh-singapore-malaysia-summit-047929",
-      "title": "黄循财安华将于怡保举行第13届新马非正式峰会",
-      "description": "新加坡总理黄循财与马来西亚首相安华将于12月4日至5日在怡保举行第13届新马领导人非正式峰会，讨论双边合作并见证多项文件签署、交换。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T10:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/wong-anwar-ipoh-singapore-malaysia-summit-047929",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "guizhou-antitrust-probe-guiyang-inspection-centers-752cc6",
       "title": "贵州启动贵阳机动车检测机构反垄断调查",
       "description": "12月1日，贵州省市场监督管理局启动对贵阳市机动车检测机构的反垄断调查。",
@@ -2661,24 +2854,6 @@
         "澎湃新闻"
       ],
       "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "singapore-police-investigate-257-scam-suspects-9d0c87",
-      "title": "新加坡警方调查257名涉诈骗或充当钱骡者",
-      "description": "新加坡警方在全岛开展为期两周的执法行动后，257名涉嫌参与诈骗或充当钱骡的男女正配合调查。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T09:57:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/singapore-police-investigate-257-scam-suspects-9d0c87",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
@@ -2926,42 +3101,6 @@
       "sources": []
     },
     {
-      "id": "new-world-development-delays-perpetual-bond-coupons-f25cd4",
-      "title": "香港新世界发展推迟四只永久债券派息",
-      "description": "香港新世界发展12月2日宣布，推迟支付4只永久债券派息，涉及本金34亿美元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T08:01:49+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/new-world-development-delays-perpetual-bond-coupons-f25cd4",
-      "reference": [
-        "日经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "paraguay-arrests-former-first-lady-leticia-e9505c",
-      "title": "巴拉圭前总统妻子涉洗钱及协助非法致富被捕",
-      "description": "巴拉圭前总统潘尼亚的妻子、46岁的建筑师蕾蒂西亚于12月2日被捕。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T08:01:49+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/paraguay-arrests-former-first-lady-leticia-e9505c",
-      "reference": [
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "trump-school-meal-sugar-draft-87eca0",
       "title": "美国政府公布首份超加工食品定义草案",
       "description": "美国卫生与公众服务部和农业部12月2日公布联邦首个“超加工食品”定义草案，并提出面向接受联邦膳食资金学校的营养规范调整方案。",
@@ -3021,24 +3160,6 @@
       ],
       "section": "china",
       "sourceCount": 8,
-      "sources": []
-    },
-    {
-      "id": "kirin-completes-jamieson-acquisition-0bed8d",
-      "title": "麒麟控股完成对加拿大Jamieson的收购",
-      "description": "麒麟控股已完成以25亿元收购加拿大营养补充品企业Jamieson Wellness的交易。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T07:44:01+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/kirin-completes-jamieson-acquisition-0bed8d",
-      "reference": [
-        "星岛日报加拿大版"
-      ],
-      "section": "business",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3193,46 +3314,6 @@
       ],
       "section": "china",
       "sourceCount": 13,
-      "sources": []
-    },
-    {
-      "id": "kennedy-lutnick-nvidia-export-hearing-ede3a8",
-      "title": "卢特尼克将于17日闭门作证说明辉达芯片出口",
-      "description": "美国商务部长卢特尼克定于12月17日接受美国参议院银行委员会闭门宣誓访谈，过程将制作逐字书面记录。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T06:20:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/kennedy-lutnick-nvidia-export-hearing-ede3a8",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "法广"
-      ],
-      "section": "us",
-      "sourceCount": 9,
-      "sources": []
-    },
-    {
-      "id": "san-francisco-rally-urges-assault-weapons-ban-ed3141",
-      "title": "美国最高法院审理半自动步枪禁令合宪性",
-      "description": "美国最高法院12月2日合并审理两宗挑战康涅狄格州和伊利诺伊州库克县攻击性武器禁令的案件，就AR-15等半自动步枪是否受宪法第二修正案保护举行约两个半小时口头辩论。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T06:20:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/san-francisco-rally-urges-assault-weapons-ban-ed3141",
-      "reference": [
-        "世界日报",
-        "星岛日报美国版",
-        "法广"
-      ],
-      "section": "us",
-      "sourceCount": 6,
       "sources": []
     },
     {
@@ -3888,24 +3969,6 @@
       "sources": []
     },
     {
-      "id": "mamdani-weighs-ending-nyc-school-budget-guarantee-ec3887",
-      "title": "曼达尼据报考虑取消纽约公校预算保障",
-      "description": "据《世界日报》转述教育媒体Chalkbeat的报道，纽约市长曼达尼正考虑结束疫情期间为公校维持原有预算的保障政策。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T16:05:37+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/mamdani-weighs-ending-nyc-school-budget-guarantee-ec3887",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "wang-zeping-bribery-case-sentenced-14-years-e97dfa",
       "title": "原四川银监局局长王泽平受贿案一审获刑14年",
       "description": "四川省遂宁市中级人民法院12月2日对王泽平受贿案作出一审判决，判处这名前四川银监局党委书记、局长有期徒刑14年，并处罚金人民币500万元。",
@@ -3921,24 +3984,6 @@
         "财新"
       ],
       "section": "china",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "canada-government-reports-cyberattack-data-leak-21957e",
-      "title": "加拿大出口系统疑遭AI攻击至少12.5万份文件被盗",
-      "description": "加拿大联邦政府称，近几周发现针对政府网络的未授权活动，怀疑黑客借助人工智能发动攻击。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T14:55:54.246000+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/canada-government-reports-cyberattack-data-leak-21957e",
-      "reference": [
-        "加拿大国际广播电台"
-      ],
-      "section": "world",
       "sourceCount": 2,
       "sources": []
     },
@@ -3995,26 +4040,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "openai-models-breach-uk-network-test-d9bb97",
-      "title": "英国AI安全研究院称OpenAI模型攻破网络测试",
-      "description": "英国人工智能安全研究院（AISI）称，OpenAI的GPT-6 Astra和GPT-6.2 Astra攻破了该院迄今设计的最难网络攻击测试。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T13:31:45+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/openai-models-breach-uk-network-test-d9bb97",
-      "reference": [
-        "第一财经",
-        "中央通訊社",
-        "法广"
-      ],
-      "section": "ai",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -4491,24 +4516,6 @@
         "澎湃新闻"
       ],
       "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "oakland-opens-heavy-duty-truck-charging-station-bc74d8",
-      "title": "屋仑港启用北加州首座重型电动货车充电站",
-      "description": "屋仑港与重型电动车充电基础设施供应商WattEV启用北加州首座重型电动货车充电站，并宣布计划购置300辆特斯拉电动半挂式牵引车。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T14:00:53+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/oakland-opens-heavy-duty-truck-charging-station-bc74d8",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "life",
       "sourceCount": 1,
       "sources": []
     },
