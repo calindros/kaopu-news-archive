@@ -1,11 +1,53 @@
 {
   "details": {
     "date": "2026-12-04",
-    "timestamp": 1796341255,
+    "timestamp": 1796347779,
     "totalPages": 1,
-    "total": 267
+    "total": 266
   },
   "stories": [
+    {
+      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
+      "title": "黄仁勋参院作证承诺提交芯片出货明细",
+      "description": "美东时间12月3日上午，英伟达首席执行官黄仁勋在美国参议院银行委员会公开听证会上接受3小时质询，回答芯片出口管制、国家安全、美国人工智能竞争力及个人关系等问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T00:15:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-23",
+      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报",
+        "中央通訊社"
+      ],
+      "section": "us",
+      "sourceCount": 397,
+      "sources": []
+    },
+    {
+      "id": "china-offices-advance-basic-education-quality-c281ae",
+      "title": "中办国办印发意见部署基础教育改革",
+      "description": "中共中央办公厅、国务院办公厅近日印发《关于深入推进基础教育高质量发展的意见》，对基础教育改革和发展作出部署，涉及学生健康、教育资源配置、课程设置、学校评价等方面。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T00:13:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/china-offices-advance-basic-education-quality-c281ae",
+      "reference": [
+        "澎湃新闻",
+        "第一财经",
+        "联合早报",
+        "财新"
+      ],
+      "section": "china",
+      "sourceCount": 6,
+      "sources": []
+    },
     {
       "id": "tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
       "title": "八家科技公司呼吁加快后量子加密迁移",
@@ -25,6 +67,78 @@
       ],
       "section": "tech",
       "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "deepseek-requires-ethics-review-for-open-source-models-d09f19",
+      "title": "DeepSeek为高风险模型开源设置审批门槛",
+      "description": "DeepSeek于12月3日在官网透明度中心公布《DeepSeek AI系统性风险管理政策摘要》，列出模型风险评估、缓解和发布审批安排。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-03T23:57:57.350028+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/deepseek-requires-ethics-review-for-open-source-models-d09f19",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "affordable-down-jackets-sell-out-b3bc95",
+      "title": "多款平价羽绒服热销并在多地断货",
+      "description": "入冬以来，多款平价羽绒服在多地门店售罄。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-03T23:49:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/affordable-down-jackets-sell-out-b3bc95",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "south-korea-loan-rates-eight-percent-warning-a2e121",
+      "title": "韩国金融界认为贷款利率上限或升至7%多至8%多",
+      "description": "韩国银行今年7月至11月三次上调基准利率，累计加息0.75个百分点，基准利率从2.5%升至3.25%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-03T23:47:05+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/south-korea-loan-rates-eight-percent-warning-a2e121",
+      "reference": [
+        "东亚日报"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "seoul-apartment-prices-fall-after-94-weeks-26b1e9",
+      "title": "首尔公寓价格结束94周连涨首次转跌",
+      "description": "首尔公寓价格在连续上涨94周后首次转跌。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-03T23:46:40+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/seoul-apartment-prices-fall-after-94-weeks-26b1e9",
+      "reference": [
+        "东亚日报"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -86,24 +200,39 @@
       "sources": []
     },
     {
-      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "黄仁勋承诺配合参院调查芯片流向",
-      "description": "英伟达首席执行官黄仁勋12月3日出席美国参议院银行委员会公开听证会，接受两党议员就芯片出口管制、芯片疑似经东南亚转运至中国，以及他与新加坡企业Megaspeed前高管黄乐的关系等问题质询。",
+      "id": "alex-albon-marries-lily-muni-he-f3a135",
+      "title": "F1车手阿尔本与高尔夫球手何沐妮低调结婚",
+      "description": "F1车手阿尔本与职业高尔夫球手何沐妮在美国加州圣塔芭芭拉县法院举行婚礼。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-03T23:19:00+00:00",
+      "updatedAt": "2026-12-03T23:15:56+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-11-23",
-      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/alex-albon-marries-lily-muni-he-f3a135",
       "reference": [
-        "世界日报",
-        "联合早报",
-        "纽约时报",
-        "中央通訊社"
+        "世界日报"
       ],
-      "section": "us",
-      "sourceCount": 393,
+      "section": "sports",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-associations-urge-platforms-follow-marketing-rules-4de5b5",
+      "title": "两协会约谈30余家平台和支付机构督促落实新规",
+      "description": "中国互联网金融协会和中国支付清算协会于2026年12月2日在北京召集自律约谈，要求第三方互联网平台及支付机构执行《金融产品网络营销管理办法》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-03T23:07:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/china-associations-urge-platforms-follow-marketing-rules-4de5b5",
+      "reference": [
+        "财新"
+      ],
+      "section": "business",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2610,24 +2739,6 @@
       "sources": []
     },
     {
-      "id": "liang-wenjie-says-mini-three-links-transit-tourism-c5d65a",
-      "title": "梁文杰称小三通客流八成五用于中转赴中国大陆旅游",
-      "description": "台湾陆委会副主委兼发言人梁文杰在例行记者会上表示，今年小三通客运量突破200万人次，创历史新高。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T08:12:32+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/liang-wenjie-says-mini-three-links-transit-tourism-c5d65a",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "france-opposes-korean-japanese-auto-parts-eu-preference-bc3981",
       "title": "法国反对韩日汽车零部件纳入欧盟优待范围",
       "description": "法国工业部长级代表塞巴斯蒂安·马丁反对将韩国、日本生产的汽车零部件纳入欧盟“欧洲制造”优待范围，并暗示法国可能与其他成员国联合阻止《工业加速器法案》通过。",
@@ -2762,25 +2873,6 @@
       "sources": []
     },
     {
-      "id": "japan-deploys-type-25-high-speed-glide-missile-429a42",
-      "title": "日本陆自将于11日在北海道部署25式高速滑翔弹",
-      "description": "日本防卫省宣布，陆上自卫队计划于12月11日在北海道上富良野驻地部署“25式高速滑翔弹”。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T07:47:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/japan-deploys-type-25-high-speed-glide-missile-429a42",
-      "reference": [
-        "共同网",
-        "澎湃新闻"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "kirin-completes-jamieson-acquisition-0bed8d",
       "title": "麒麟控股完成对加拿大Jamieson的收购",
       "description": "麒麟控股已完成以25亿元收购加拿大营养补充品企业Jamieson Wellness的交易。",
@@ -2871,42 +2963,6 @@
         "公视"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nikkei-tepco-external-investors-lead-nonnuclear-business-7a73a8",
-      "title": "日经称东电拟让外部资本主导非核业务",
-      "description": "据日经报道，东京电力控股近日向软银、日本产业合作伙伴（JIP）、美国KKR、美国黑石和全球基础设施合作伙伴（GIP）五个阵营提出具体合作条件，拟设中间控股公司，整合核电以外的电力零售、输配电等子公司。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T06:42:34+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/nikkei-tepco-external-investors-lead-nonnuclear-business-7a73a8",
-      "reference": [
-        "日经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "south-korean-household-income-growth-slows-0a44f7",
-      "title": "韩国家庭收入增速降至六年来最低水平",
-      "description": "韩国一项调查显示，家庭收入增长放慢至2019年以来最低水平，收入差距和净资产分配不均也有所扩大。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T06:38:19+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/south-korean-household-income-growth-slows-0a44f7",
-      "reference": [
-        "韩国国际广播电台"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -3666,26 +3722,6 @@
       "sources": []
     },
     {
-      "id": "china-offices-advance-basic-education-quality-c281ae",
-      "title": "中办国办印发基础教育高质量发展意见",
-      "description": "中共中央办公厅、国务院办公厅印发《关于深入推进基础教育高质量发展的意见》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T23:34:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/china-offices-advance-basic-education-quality-c281ae",
-      "reference": [
-        "澎湃新闻",
-        "第一财经",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "quest-operation-earthquake-surge-ceae3f",
       "title": "研究指Quest投运后地震活动增至20至30倍",
       "description": "苏黎世联邦理工学院和美国洛斯阿拉莫斯国家实验室研究人员称，蚬壳加拿大公司运营的Quest碳捕集与封存设施投运后，当地地震活动达到此前的20至30倍，影响范围也逐年扩大。",
@@ -3963,42 +3999,6 @@
       "sources": []
     },
     {
-      "id": "provincial-audits-expose-farmland-project-flaws-dec985",
-      "title": "多地审计报告揭出高标准农田项目建设问题",
-      "description": "部分省份近期公布的2025年度预算执行和其他财政收支审计工作报告，指出当地高标准农田项目在规划、施工、验收和后续管护等环节存在问题。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T13:54:38.914781+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/provincial-audits-expose-farmland-project-flaws-dec985",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-agencies-expand-vaccine-prescriptions-healthcare-4cf261",
-      "title": "三部门部署疫苗处方逐步覆盖医疗机构",
-      "description": "中国国家疾控局、国家卫生健康委和国家中医药局近日联合印发《关于全面推行疫苗处方工作的指导意见》，提出在“十五五”期间逐步实现疫苗处方覆盖二级及以上医疗机构和基层医疗卫生机构。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T13:44:37.245032+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/china-agencies-expand-vaccine-prescriptions-healthcare-4cf261",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "openai-models-breach-uk-network-test-d9bb97",
       "title": "英国AI安全研究院称OpenAI模型攻破网络测试",
       "description": "英国人工智能安全研究院（AISI）称，OpenAI的GPT-6 Astra和GPT-6.2 Astra攻破了该院迄今设计的最难网络攻击测试。",
@@ -4016,25 +4016,6 @@
       ],
       "section": "ai",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "oxford-names-slopaganda-2026-word-a0816b",
-      "title": "牛津选“slopaganda”为2026年度词汇",
-      "description": "牛津大学出版社将“slopaganda”选为2026年度词汇，剑桥大学则选出“Human”（人类）。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T13:24:34+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/oxford-names-slopaganda-2026-word-a0816b",
-      "reference": [
-        "澎湃新闻",
-        "公视"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
       "sources": []
     },
     {
