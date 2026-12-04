@@ -1,19 +1,39 @@
 {
   "details": {
     "date": "2026-12-04",
-    "timestamp": 1796355812,
+    "timestamp": 1796362912,
     "totalPages": 1,
-    "total": 265
+    "total": 266
   },
   "stories": [
     {
-      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "黄仁勋参院作证承诺加强芯片合规",
-      "description": "英伟达首席执行官黄仁勋12月3日在美国参议院银行委员会公开作证，回答议员关于对华芯片出口管制、疑似转运、个人关系及公司治理的质询。",
+      "id": "chang-chia-chun-seeks-yunlin-recount-798e4b",
+      "title": "云林县长选举寻回两本名册仍缺一袋余票",
+      "description": "台湾云林地方法院为准备云林县长选举重新计票，12月4日上午通知双方委任律师到斗六市公所继续寻找缺失的选务资料。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-04T03:30:43+00:00",
+      "updatedAt": "2026-12-04T04:18:01+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-28",
+      "url": "https://kaopu.news/story/2026-11-28/chang-chia-chun-seeks-yunlin-recount-798e4b",
+      "reference": [
+        "中央通訊社",
+        "联合早报",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 19,
+      "sources": []
+    },
+    {
+      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
+      "title": "黄仁勋承认搭载英伟达芯片的电脑被走私至中国",
+      "description": "英伟达首席执行官黄仁勋在美国参议院银行委员会公开听证会上承认，有搭载英伟达企业级人工智能芯片的电脑被走私至中国；他同时否认芯片由Megaspeed等英伟达直接合作伙伴转运。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T03:51:53+00:00",
       "occurredAt": "",
       "publishedAt": "2026-11-23",
       "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
@@ -24,7 +44,158 @@
         "中央通訊社"
       ],
       "section": "us",
-      "sourceCount": 414,
+      "sourceCount": 415,
+      "sources": []
+    },
+    {
+      "id": "tesla-korea-record-import-car-sales-3a9444",
+      "title": "特斯拉前11个月在韩国登记量破11万辆创进口车纪录",
+      "description": "特斯拉今年1至11月在韩国登记新车111,019辆，较上年同期增长99.7%，成为韩国进口乘用车市场首个年销量达到10万辆的品牌，也刷新单一品牌纪录。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T03:48:04+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/tesla-korea-record-import-car-sales-3a9444",
+      "reference": [
+        "韩民族日报"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "tokyo-chinese-student-arrested-over-fatal-platform-push-656f53",
+      "title": "中国留学生涉推东京女大学生致死案卷移送检方",
+      "description": "11月30日傍晚，20岁中国籍日语学校学生张雨轩涉嫌在东京JR马喰町站将19岁日本女大学生簗濑遥推下站台。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T03:43:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/tokyo-chinese-student-arrested-over-fatal-platform-push-656f53",
+      "reference": [
+        "共同网",
+        "联合早报",
+        "英国广播公司",
+        "德国之声"
+      ],
+      "section": "asia",
+      "sourceCount": 12,
+      "sources": []
+    },
+    {
+      "id": "trump-huang-tsmc-groundbreaking-3a1c68",
+      "title": "特朗普将出席台积电亚利桑那扩厂动土典礼",
+      "description": "美国总统特朗普将于亚利桑那州当地时间12月4日中午12时5分出席台积电扩厂动土典礼。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T03:40:27+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/trump-huang-tsmc-groundbreaking-3a1c68",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "taiwan-raises-2026-growth-forecast-145f9b",
+      "title": "台湾主计总处上调今年经济增长率预测至近半世纪新高",
+      "description": "台湾主计总处最新预测将2026年经济增长率上调至13.28%，为近半世纪最高；2027年预计增长6.51%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T03:35:38+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/taiwan-raises-2026-growth-forecast-145f9b",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "pregnancy-remodels-maternal-brain-years-long-970328",
+      "title": "研究发现怀孕重塑母亲大脑且变化延续多年",
+      "description": "多项研究发现，怀孕会改变母亲大脑的灰质和神经网络，部分变化在产后多年仍可观察到。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T03:33:32+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/pregnancy-remodels-maternal-brain-years-long-970328",
+      "reference": [
+        "英国广播公司"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "xi-putin-trump-first-public-shenzhen-meeting-df8a53",
+      "title": "中美俄领导人深圳会晤并发布和平宣言",
+      "description": "习近平、特朗普和普京11月19日在深圳举行三方会晤，这是三国领导人首次进行此类会谈。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T03:31:47+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/xi-putin-trump-first-public-shenzhen-meeting-df8a53",
+      "reference": [
+        "英国广播公司",
+        "日经",
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "world",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "yan-ning-seeks-external-review-paper-data-6964a8",
+      "title": "颜宁请学术委员会评估《自然》论文数据",
+      "description": "颜宁12月4日在微博回应团队发表于《自然》的论文数据受到质疑。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T03:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/yan-ning-seeks-external-review-paper-data-6964a8",
+      "reference": [
+        "澎湃新闻",
+        "联合早报"
+      ],
+      "section": "tech",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "germany-deepens-taiwan-ties-national-interest-d51f00",
+      "title": "德国在台协会处长称德国将按国家利益深化与台湾关系",
+      "description": "德国在台协会处长狄嘉信12月3日晚在台湾外国记者会上表示，德国将以国家利益为依据深化与台湾的关系，而非依照中国大陆的意见行事。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T03:21:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/germany-deepens-taiwan-ties-national-interest-d51f00",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -66,6 +237,25 @@
       "sources": []
     },
     {
+      "id": "russia-summons-uk-french-envoys-over-call-record-afe6fd",
+      "title": "俄罗斯因网传对话记录召见英法大使",
+      "description": "俄罗斯外交部发言人扎哈罗娃3日对俄新社说，俄方已召见英法驻俄大使，针对网上流传的马克龙与英国首相伯纳姆对话记录。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T03:01:41+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/russia-summons-uk-french-envoys-over-call-record-afe6fd",
+      "reference": [
+        "澎湃新闻",
+        "法广"
+      ],
+      "section": "world",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
       "id": "jake-johnson-wins-minnesota-house-seat-892f34",
       "title": "强生重新计票后赢下明州众议院席位",
       "description": "重新计票结束后，明尼苏达州第一国会选区民主党候选人杰克·强生以317票优势击败共和党现任众议员布拉德·芬斯塔德，赢得众议院席位。",
@@ -84,18 +274,18 @@
       "sources": []
     },
     {
-      "id": "yan-ning-seeks-external-review-paper-data-6964a8",
-      "title": "颜宁请学术委员会组织专家评估论文数据",
-      "description": "颜宁于2026年12月4日上午通过个人微博回应团队一篇《自然》论文的数据质疑。",
+      "id": "amazon-orders-120-blue-origin-launches-4fd9ad",
+      "title": "亚马逊追加订购蓝源120次新格伦发射任务",
+      "description": "亚马逊12月3日宣布与杰夫·贝佐斯旗下蓝源签署协议，新增采购120次新格伦火箭发射服务。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-04T02:58:00+00:00",
+      "updatedAt": "2026-12-04T02:57:50+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/yan-ning-seeks-external-review-paper-data-6964a8",
+      "url": "https://kaopu.news/story/2026-12-04/amazon-orders-120-blue-origin-launches-4fd9ad",
       "reference": [
-        "澎湃新闻"
+        "中央通訊社"
       ],
       "section": "tech",
       "sourceCount": 1,
@@ -136,6 +326,27 @@
       ],
       "section": "asia",
       "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "tesla-spacex-merger-talks-no-deal-5bf645",
+      "title": "特斯拉称与SpaceX合并谈判有进展但尚未达成协议",
+      "description": "特斯拉董事长罗宾·丹霍尔姆当地时间12月3日在得克萨斯州奥斯汀举行的年度股东大会上表示，特斯拉与SpaceX就潜在合并进行的协商已有进展，但双方仍未达成协议，交易最终能否完成也无法保证。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T02:42:41+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/tesla-spacex-merger-talks-no-deal-5bf645",
+      "reference": [
+        "第一财经",
+        "澎湃新闻",
+        "世界日报",
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 4,
       "sources": []
     },
     {
@@ -364,26 +575,6 @@
       ],
       "section": "ai",
       "sourceCount": 8,
-      "sources": []
-    },
-    {
-      "id": "tesla-spacex-merger-talks-no-deal-5bf645",
-      "title": "特斯拉称与SpaceX合并评估有进展但尚无协议",
-      "description": "特斯拉于当地时间12月3日在美国得克萨斯州奥斯汀举行年度股东大会。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T01:40:25+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/tesla-spacex-merger-talks-no-deal-5bf645",
-      "reference": [
-        "第一财经",
-        "澎湃新闻",
-        "世界日报"
-      ],
-      "section": "business",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -651,24 +842,6 @@
       ],
       "section": "sports",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "trump-huang-tsmc-groundbreaking-3a1c68",
-      "title": "特朗普将赴台积电亚利桑那厂出席扩厂动土典礼",
-      "description": "美国总统特朗普定于12月4日前往亚利桑那州凤凰城，访问台积电厂区并出席扩厂动土典礼。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T00:36:15+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/trump-huang-tsmc-groundbreaking-3a1c68",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -1092,24 +1265,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "russia-summons-uk-french-envoys-over-call-record-afe6fd",
-      "title": "法英称马克龙与伯纳姆通话记录系伪造",
-      "description": "法国总统府3日晚向法新社表示，网上流传的所谓马克龙与英国首相伯纳姆涉俄乌通话记录是伪造的。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T19:30:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/russia-summons-uk-french-envoys-over-call-record-afe6fd",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -1758,27 +1913,6 @@
       "sources": []
     },
     {
-      "id": "tokyo-chinese-student-arrested-over-fatal-platform-push-656f53",
-      "title": "中国留学生涉嫌推人致东京女大学生身亡",
-      "description": "20岁中国籍日语学校学生张雨轩涉嫌在东京JR马喰町站将候车的19岁日本女大学生簗濑遥推下站台，女子被进站列车撞击身亡。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T13:13:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/tokyo-chinese-student-arrested-over-fatal-platform-push-656f53",
-      "reference": [
-        "共同网",
-        "联合早报",
-        "英国广播公司",
-        "德国之声"
-      ],
-      "section": "asia",
-      "sourceCount": 11,
-      "sources": []
-    },
-    {
       "id": "canada-byd-chery-ev-sales-delay-7345f8",
       "title": "加拿大降税近一年比亚迪奇瑞仍未见登陆消息",
       "description": "加拿大下调中国制电动汽车进口关税近一年后，比亚迪、奇瑞等车企仍在努力满足加拿大的汽车安全认证要求。",
@@ -2264,26 +2398,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "chang-chia-chun-seeks-yunlin-recount-798e4b",
-      "title": "云林法院找回两袋余票仍有名册和余票未寻获",
-      "description": "云林地方法院在县长选举验票准备过程中发现选举人名册和用余票短缺后，3日打开对应的5处投开票所票袋，找回两袋用余票；两本名册和另一袋用余票仍未寻获。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T11:45:44+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/chang-chia-chun-seeks-yunlin-recount-798e4b",
-      "reference": [
-        "中央通訊社",
-        "联合早报",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 18,
       "sources": []
     },
     {
@@ -2816,44 +2930,6 @@
       "url": "https://kaopu.news/story/2026-12-03/uber-eats-japan-antitrust-probe-27975a",
       "reference": [
         "共同网"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "xi-putin-trump-first-public-shenzhen-meeting-df8a53",
-      "title": "谢锋称中美俄领导人深圳会晤发表和平宣言",
-      "description": "中国国家主席习近平、俄罗斯总统普京和美国总统特朗普11月19日在深圳举行三方会晤，谢锋称会议发表了《和平宣言》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T10:16:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/xi-putin-trump-first-public-shenzhen-meeting-df8a53",
-      "reference": [
-        "英国广播公司",
-        "日经",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "japan-labor-union-sets-spring-wage-demand-2583a5",
-      "title": "日本劳动组合总联合会敲定明年春斗加薪要求",
-      "description": "日本劳动组合总联合会12月2日在千叶县浦安市举行中央委员会会议，敲定明年春季劳资谈判方针：总体加薪目标约为6%，最低幅度设为5%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T10:14:29+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/japan-labor-union-sets-spring-wage-demand-2583a5",
-      "reference": [
-        "日本放送协会"
       ],
       "section": "asia",
       "sourceCount": 1,
@@ -4007,43 +4083,6 @@
       "sources": []
     },
     {
-      "id": "metrolinx-signs-3-billion-ontario-line-contract-337b03",
-      "title": "都会联通签下30亿元安省线高架工程合约",
-      "description": "安省基建局12月1日宣布，都会联通（Metrolinx）与Trillium Guideway Partners签订目标价30亿元的合约，建设多伦多安省线的高架路段及5座车站。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T18:47:56+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/metrolinx-signs-3-billion-ontario-line-contract-337b03",
-      "reference": [
-        "星岛日报加拿大版"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "meeks-huang-trump-nvidia-ballroom-donation-99426c",
-      "title": "米克斯称特朗普亲自向英伟达索要宴会厅捐款",
-      "description": "美国民主党众议员米克斯称，英伟达首席执行官黄仁勋在赴国会与他会谈时说，特朗普曾亲自向英伟达索取白宫宴会厅建设捐款。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T18:31:03+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/meeks-huang-trump-nvidia-ballroom-donation-99426c",
-      "reference": [
-        "法广",
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "meta-terms-spur-independent-artists-platform-exit-78a054",
       "title": "Meta拟改条款引发独立艺术家退出社媒",
       "description": "Meta拟调整服务条款，独立艺术家担忧作品及其艺术风格未经许可被用于人工智能训练并生成仿作，部分创作者因此离开脸书、Instagram等平台，也有人停止更新内容。",
@@ -4518,24 +4557,6 @@
         "联合早报"
       ],
       "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "tencent-anti-fraud-chief-summarizes-scam-trends-b64111",
-      "title": "腾讯反诈中心秘书长刘峰归纳今年骗术三大变化",
-      "description": "腾讯反诈中心秘书长刘峰将今年电信诈骗的变化概括为“AI化、剧本化、精准化”。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T00:16:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/tencent-anti-fraud-chief-summarizes-scam-trends-b64111",
-      "reference": [
-        "财新"
-      ],
-      "section": "tech",
       "sourceCount": 1,
       "sources": []
     },
