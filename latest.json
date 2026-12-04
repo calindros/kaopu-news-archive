@@ -7,6 +7,65 @@
   },
   "stories": [
     {
+      "id": "bombardier-quebec-workers-reject-deal-overtime-ban-55dd5a",
+      "title": "庞巴迪魁省工人再否协议下周起停加班",
+      "description": "代表庞巴迪蒙特利尔约2400名员工的国际机械师及航空航天工人协会说，最新一轮表决中，79.9%的会员反对临时协议，投票率为77.5%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T18:52:24+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/bombardier-quebec-workers-reject-deal-overtime-ban-55dd5a",
+      "reference": [
+        "星岛日报加拿大版"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "trump-says-russia-attend-g20-putin-attendance-uncertain-1e3cc2",
+      "title": "拉夫罗夫受普京委托将率团出席迈阿密G20峰会",
+      "description": "俄罗斯外长拉夫罗夫将受总统普京委托，率代表团出席定于12月14日至15日在美国迈阿密举行的二十国集团（G20）峰会。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T18:23:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/trump-says-russia-attend-g20-putin-attendance-uncertain-1e3cc2",
+      "reference": [
+        "法广",
+        "联合早报",
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
+      "title": "比特币因人工智能安全疑虑跌破五万美元",
+      "description": "比特币在纽约市场进一步下跌，最新报49500美元，较前一交易日下跌7.8%，跌破5万美元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T18:22:51+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
+      "reference": [
+        "联合早报",
+        "中央通訊社",
+        "法广",
+        "澎湃新闻"
+      ],
+      "section": "tech",
+      "sourceCount": 12,
+      "sources": []
+    },
+    {
       "id": "trump-huang-tsmc-groundbreaking-3a1c68",
       "title": "特朗普抵达凤凰城出席台积电第五期扩建动土典礼",
       "description": "美国总统特朗普已于美西时间12月4日抵达亚利桑那州凤凰城，出席台积电凤凰城厂区第五期扩建工程动土典礼。",
@@ -319,25 +378,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "trump-says-russia-attend-g20-putin-attendance-uncertain-1e3cc2",
-      "title": "特朗普称普京不会亲自出席迈阿密G20峰会",
-      "description": "特朗普表示，他认为俄罗斯总统普京不会亲自赴美参加本月稍后举行的G20峰会，并相信俄罗斯会派高级代表出席。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T15:01:43+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/trump-says-russia-attend-g20-putin-attendance-uncertain-1e3cc2",
-      "reference": [
-        "法广",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2319,24 +2359,6 @@
       "sources": []
     },
     {
-      "id": "woolworths-cyberattack-customer-data-stolen-a45685",
-      "title": "澳洲伍尔沃斯遭网络攻击顾客个人信息被窃",
-      "description": "澳大利亚超市企业伍尔沃斯向澳大利亚证券交易所表示，公司遭网络攻击，网络犯罪分子已取得顾客个人信息。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T07:03:45+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/woolworths-cyberattack-customer-data-stolen-a45685",
-      "reference": [
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "joshua-wong-appeals-ten-year-sentence-435b60",
       "title": "香港民主派人士黄之锋就十年刑期提出上诉",
       "description": "黄之锋于12月3日就香港高等法院判处他的10年刑期提出上诉。",
@@ -2355,27 +2377,6 @@
       ],
       "section": "china",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
-      "title": "美国安局示警加密风险促企业迁移抗量子密码",
-      "description": "美国国家安全局（NSA）12月2日表示，人工智能实验室向美国政府报告的新发现涉及部分现用加密系统的安全性，并敦促国家安全系统和敏感网络运营者加快迁移至抗量子密码技术。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T06:51:35.726894+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
-      "reference": [
-        "联合早报",
-        "中央通訊社",
-        "法广",
-        "澎湃新闻"
-      ],
-      "section": "tech",
-      "sourceCount": 11,
       "sources": []
     },
     {
