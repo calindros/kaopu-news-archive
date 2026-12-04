@@ -3,17 +3,150 @@
     "date": "2026-12-04",
     "timestamp": 1796347779,
     "totalPages": 1,
-    "total": 266
+    "total": 265
   },
   "stories": [
     {
-      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "黄仁勋参院作证承诺提交芯片出货明细",
-      "description": "美东时间12月3日上午，英伟达首席执行官黄仁勋在美国参议院银行委员会公开听证会上接受3小时质询，回答芯片出口管制、国家安全、美国人工智能竞争力及个人关系等问题。",
+      "id": "us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
+      "title": "腾讯、阿里巴巴和字节跳动据报调整预算转向国产芯片",
+      "description": "腾讯、阿里巴巴和字节跳动正在调整2027年用于英伟达芯片和海外算力服务的部分预算，考虑把资金转向中国芯片供应商。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-04T00:15:00+00:00",
+      "updatedAt": "2026-12-04T01:10:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-14",
+      "url": "https://kaopu.news/story/2026-11-14/us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "财新",
+        "日经"
+      ],
+      "section": "ai",
+      "sourceCount": 68,
+      "sources": []
+    },
+    {
+      "id": "tesla-spacex-merger-talks-no-deal-5bf645",
+      "title": "特斯拉称与SpaceX合并谈判尚未达成协议",
+      "description": "特斯拉当地时间12月3日在美国得克萨斯州奥斯汀举行年度股东大会。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:09:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/tesla-spacex-merger-talks-no-deal-5bf645",
+      "reference": [
+        "第一财经",
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "us-importers-sue-customs-tariff-refunds-533a02",
+      "title": "两家美国公司起诉特朗普政府追讨310亿美元关税",
+      "description": "两家美国公司于2026年12月3日提起诉讼，要求美国海关部门退还特朗普政府依据关税政策征收的310亿美元税款，约合401亿新元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:03:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/us-importers-sue-customs-tariff-refunds-533a02",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "us-house-passes-energy-permitting-reform-244fa7",
+      "title": "特朗普签署法案放宽电力基建审批监管",
+      "description": "美国总统唐纳德·特朗普12月3日签署《两党美国可负担性与就业法案》（BAAJA），放宽电力基础设施项目的环境审查和许可监管。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:02:05+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/us-house-passes-energy-permitting-reform-244fa7",
+      "reference": [
+        "联合早报",
+        "财新",
+        "世界日报",
+        "日经"
+      ],
+      "section": "us",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "min-zin-transferred-yunnan-criminal-detention-a04c30",
+      "title": "中国当局将美籍学者敏津转至云南刑事拘留所",
+      "description": "美籍缅甸问题学者敏津已被转至云南省一处刑事拘留所。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T01:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/min-zin-transferred-yunnan-criminal-detention-a04c30",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "moreno-congress-vote-chinese-connected-car-ban-6fe710",
+      "title": "美国国会下周将表决限制中国汽车入美法案",
+      "description": "美国国会预计下周审议并表决限制中国汽车入美的法案。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T00:55:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/moreno-congress-vote-chinese-connected-car-ban-6fe710",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "zhang-zhanshuo-wins-400m-world-record-b9d8a8",
+      "title": "张展硕打破男子400米自由泳世界纪录夺冠",
+      "description": "中国选手张展硕在2026年世界泳联短池游泳锦标赛男子400米自由泳决赛中，以3分31秒81夺冠并刷新世界纪录。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T00:52:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/zhang-zhanshuo-wins-400m-world-record-b9d8a8",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "sports",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
+      "title": "黄仁勋参院作证承诺强化英伟达安全合规",
+      "description": "英伟达首席执行官黄仁勋12月3日出席美国参议院银行委员会公开听证会，就芯片出口管制、产品是否流向中国以及个人关系等问题接受质询。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T00:42:32+00:00",
       "occurredAt": "",
       "publishedAt": "2026-11-23",
       "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
@@ -24,7 +157,61 @@
         "中央通訊社"
       ],
       "section": "us",
-      "sourceCount": 397,
+      "sourceCount": 398,
+      "sources": []
+    },
+    {
+      "id": "trump-huang-tsmc-groundbreaking-3a1c68",
+      "title": "特朗普将赴台积电亚利桑那厂出席扩厂动土典礼",
+      "description": "美国总统特朗普定于12月4日前往亚利桑那州凤凰城，访问台积电厂区并出席扩厂动土典礼。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T00:36:15+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/trump-huang-tsmc-groundbreaking-3a1c68",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "nsa-urges-post-quantum-cryptography-adoption-c65c06",
+      "title": "美国国家安全局敦促加快后量子密码迁移",
+      "description": "美国国家安全局（NSA）当地时间12月2日要求国家安全系统资产持有者、运维单位和供应商加快部署后量子密码技术，并尽早完成系统迁移，以保护相关系统。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T00:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/nsa-urges-post-quantum-cryptography-adoption-c65c06",
+      "reference": [
+        "财新"
+      ],
+      "section": "tech",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "peter-peizhong-wang-warns-vaccine-misinformation-3544d1",
+      "title": "王培忠提醒加拿大民众警惕疫苗虚假信息",
+      "description": "传染病学专家王培忠提醒加拿大华裔警惕疫苗相关错误和虚假信息。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T00:25:27.063000+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/peter-peizhong-wang-warns-vaccine-misinformation-3544d1",
+      "reference": [
+        "加拿大国际广播电台"
+      ],
+      "section": "life",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -139,24 +326,6 @@
       ],
       "section": "asia",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "zhang-zhanshuo-wins-400m-world-record-b9d8a8",
-      "title": "张展硕刷新男子400米自由泳世界纪录夺金",
-      "description": "中国选手张展硕在2026年世界短池游泳锦标赛男子400米自由泳决赛中游出3分31秒81，夺得金牌，并刷新了尘封14年的该项目世界纪录。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T23:44:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/zhang-zhanshuo-wins-400m-world-record-b9d8a8",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "sports",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -1665,24 +1834,6 @@
       "sources": []
     },
     {
-      "id": "nsa-urges-post-quantum-cryptography-adoption-c65c06",
-      "title": "美国国家安全局敦促加快采用后量子密码技术",
-      "description": "美国国家安全局12月2日要求美国国家安全系统的拥有方、运行方及供应商加快引入后量子密码技术，并尽早完成迁移，以保护相关系统。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T11:54:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/nsa-urges-post-quantum-cryptography-adoption-c65c06",
-      "reference": [
-        "财新"
-      ],
-      "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "juewei-foods-seeks-liaoji-bangbangji-control-928c13",
       "title": "绝味食品拟斥资2.64亿元取得廖记食品控制权",
       "description": "绝味食品拟投入约2.64亿元，通过收购股权和受让基金份额取得廖记食品控制权。",
@@ -2931,24 +3082,6 @@
       "sources": []
     },
     {
-      "id": "taiwan-raises-2026-growth-forecast-145f9b",
-      "title": "台湾主计总处上调经济增长率预测至13.28%",
-      "description": "台湾主计总处将2026年经济增长率预测上调至13.28%，并预计2027年为6.51%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T07:12:33+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/taiwan-raises-2026-growth-forecast-145f9b",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "taiwan-disabled-families-submit-survival-appeal-585f1f",
       "title": "台湾重症失能家庭向卫福部递交求生书",
       "description": "国际身心障碍者日当天上午，台湾各地重症失能者、家庭照顾者及看护工雇主代表前往台湾卫生福利部门前递交《重症失能家庭求生书》，要求改善照护质量、人员短缺和长期照护资源分配。",
@@ -3063,24 +3196,6 @@
       "sources": []
     },
     {
-      "id": "trump-huang-tsmc-groundbreaking-3a1c68",
-      "title": "据报特朗普拟与黄仁勋同台亮相台积电动土礼",
-      "description": "据《世界日报》援引MS NOW报道，特朗普将于12月4日前往亚利桑那州凤凰城，出席台积电扩厂动土仪式。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T06:21:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/trump-huang-tsmc-groundbreaking-3a1c68",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "kennedy-lutnick-nvidia-export-hearing-ede3a8",
       "title": "卢特尼克将于17日闭门作证说明辉达芯片出口",
       "description": "美国商务部长卢特尼克定于12月17日接受美国参议院银行委员会闭门宣誓访谈，过程将制作逐字书面记录。",
@@ -3118,62 +3233,6 @@
       ],
       "section": "us",
       "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "us-state-department-revokes-passports-child-support-debt-a44c6f",
-      "title": "美国国务院分阶段吊销欠抚养费超万元者护照",
-      "description": "美国国务院已分阶段吊销积欠子女抚养费超过1万美元者的有效护照。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T06:20:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/us-state-department-revokes-passports-child-support-debt-a44c6f",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "us-house-passes-energy-permitting-reform-244fa7",
-      "title": "美国众议院通过法案要求大型数据中心自担电网成本",
-      "description": "美国众议院以249票赞成、176票反对通过《2026年跨党派美国可负担与就业法案》，要求大型数据中心承担新增能源和基础设施费用，避免成本转由家庭分摊。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T06:18:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/us-house-passes-energy-permitting-reform-244fa7",
-      "reference": [
-        "联合早报",
-        "财新",
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "illinois-chicago-immigration-lawsuit-dismissed-1e161d",
-      "title": "伊州与芝加哥移民执法诉讼遭驳回",
-      "description": "美国联邦地方法官萨拉·L·艾利斯于2026年11月30日驳回伊利诺伊州和芝加哥市针对特朗普政府移民执法行动提起的诉讼。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T06:17:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/illinois-chicago-immigration-lawsuit-dismissed-1e161d",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3533,27 +3592,6 @@
       "sources": []
     },
     {
-      "id": "us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
-      "title": "腾讯阿里字节据报调整预算转向国产芯片",
-      "description": "腾讯、阿里巴巴和字节跳动正调整2027年人工智能相关预算，将部分原计划用于英伟达芯片和海外算力服务的资金转向中国芯片供应商及自研项目。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T01:52:21+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-14",
-      "url": "https://kaopu.news/story/2026-11-14/us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "财新",
-        "日经"
-      ],
-      "section": "ai",
-      "sourceCount": 67,
-      "sources": []
-    },
-    {
       "id": "nissan-chemical-jiangsu-semiconductor-plant-a5b677",
       "title": "日经称日产化学拟在江苏建半导体材料厂",
       "description": "据日经报道，日产化学计划通过2026年9月设立的全资子公司，在中国江苏省投资约100亿日元建设工厂，目标在2030年前后量产用于半导体光刻工序的抗反射材料和多层材料。",
@@ -3905,26 +3943,6 @@
       "sources": []
     },
     {
-      "id": "daqing-court-sentences-wang-lixia-life-c6a3f5",
-      "title": "大庆中院一审判处王莉霞无期徒刑",
-      "description": "黑龙江省大庆市中级人民法院12月2日对王莉霞受贿案作出一审判决，判处她无期徒刑、终身剥夺政治权利，并没收个人全部财产。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T14:30:40+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/daqing-court-sentences-wang-lixia-life-c6a3f5",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "meta-terms-spur-independent-artists-platform-exit-78a054",
       "title": "Meta拟改条款引发独立艺术家退出社媒",
       "description": "Meta拟调整服务条款，独立艺术家担忧作品及其艺术风格未经许可被用于人工智能训练并生成仿作，部分创作者因此离开脸书、Instagram等平台，也有人停止更新内容。",
@@ -3958,25 +3976,6 @@
         "联合早报"
       ],
       "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "fremont-parents-sue-northstar-ski-resort-dc2b50",
-      "title": "科林·康滑雪遇难后父母起诉北星度假村",
-      "description": "21岁的科林·康在北星加州度假村滑雪后失踪，随后被发现窒息身亡；其父母查尔斯·康和王秋近日向普莱瑟县高等法院起诉北星及其母公司威尔度假村，指控度假村重大过失并索赔，金额未披露。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T14:00:54+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/fremont-parents-sue-northstar-ski-resort-dc2b50",
-      "reference": [
-        "世界日报",
-        "星岛日报美国版"
-      ],
-      "section": "life",
       "sourceCount": 2,
       "sources": []
     },
@@ -4529,25 +4528,6 @@
       ],
       "section": "culture",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "spacex-tesla-all-stock-merger-talks-1bdd2a",
-      "title": "华尔街日报称SpaceX与特斯拉商谈全股票合并",
-      "description": "SpaceX与特斯拉仍在商谈全股票合并。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T11:03:37+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/spacex-tesla-all-stock-merger-talks-1bdd2a",
-      "reference": [
-        "中央通訊社",
-        "法广"
-      ],
-      "section": "business",
-      "sourceCount": 2,
       "sources": []
     },
     {
