@@ -1,11 +1,148 @@
 {
   "details": {
     "date": "2026-12-04",
-    "timestamp": 1796406000,
+    "timestamp": 1796418960,
     "totalPages": 1,
     "total": 266
   },
   "stories": [
+    {
+      "id": "ocasio-cortez-pushes-nyc-delivery-bill-1002c8",
+      "title": "亚马逊及外包商联盟警告：或迁出纽约市十多座仓库",
+      "description": "纽约市议会定于12月17日表决第518号《外送保护法》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T20:07:01+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/ocasio-cortez-pushes-nyc-delivery-bill-1002c8",
+      "reference": [
+        "星岛日报美国版",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "poilievre-ends-washington-visit-seeks-tariff-free-trade-619538",
+      "title": "博励治结束华盛顿访问倡以资源争取免关税贸易",
+      "description": "加拿大联邦保守党党领博励治周五（12月4日）结束为期两天的华盛顿访问。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T20:03:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/poilievre-ends-washington-visit-seeks-tariff-free-trade-619538",
+      "reference": [
+        "星岛日报加拿大版"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
+      "title": "比特币跌破5万美元创2024年8月以来新低",
+      "description": "比特币4日午后一度跌至48,966美元，跌破5万美元关口，为2024年8月以来首次。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T20:03:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
+      "reference": [
+        "联合早报",
+        "中央通訊社",
+        "法广",
+        "澎湃新闻"
+      ],
+      "section": "tech",
+      "sourceCount": 15,
+      "sources": []
+    },
+    {
+      "id": "us-justice-department-appeals-hasan-execution-stay-ff5337",
+      "title": "美国最高法院驳回哈桑暂缓执行死刑申请",
+      "description": "美国联邦最高法院12月4日驳回尼达尔·哈桑要求暂缓执行死刑的紧急申请。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T19:48:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/us-justice-department-appeals-hasan-execution-stay-ff5337",
+      "reference": [
+        "世界日报",
+        "法广",
+        "公视"
+      ],
+      "section": "us",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
+      "title": "黄仁勋承认英伟达电脑遭走私至中国",
+      "description": "英伟达首席执行官黄仁勋12月3日在美国参议院银行委员会公开听证会上接受两党议员质询，回应搭载英伟达芯片的电脑流入中国、出口管制及个人关系等问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T19:46:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-23",
+      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报",
+        "中央通訊社"
+      ],
+      "section": "us",
+      "sourceCount": 447,
+      "sources": []
+    },
+    {
+      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "title": "舒默承诺协助梁杰财家属赴美探视",
+      "description": "美国联邦参议院少数党领袖查克·舒默12月4日表示，其办公室正在协助重伤华裔厨师梁杰财的家属办理赴美签证，以便亲属尽快到医院探视。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T19:33:02+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "reference": [
+        "世界日报",
+        "澎湃新闻",
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 13,
+      "sources": []
+    },
+    {
+      "id": "john-bolton-sentenced-six-months-prison-43309d",
+      "title": "特朗普前国安顾问波顿因涉机密文件被判6个月监禁",
+      "description": "美国前国家安全顾问约翰·波顿12月4日被判在联邦监狱服刑6个月。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T19:17:15+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/john-bolton-sentenced-six-months-prison-43309d",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "bombardier-quebec-workers-reject-deal-overtime-ban-55dd5a",
       "title": "庞巴迪魁省工人再否协议下周起停加班",
@@ -42,27 +179,6 @@
       ],
       "section": "world",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
-      "title": "比特币因人工智能安全疑虑跌破五万美元",
-      "description": "比特币在纽约市场进一步下跌，最新报49500美元，较前一交易日下跌7.8%，跌破5万美元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T18:22:51+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
-      "reference": [
-        "联合早报",
-        "中央通訊社",
-        "法广",
-        "澎湃新闻"
-      ],
-      "section": "tech",
-      "sourceCount": 12,
       "sources": []
     },
     {
@@ -571,27 +687,6 @@
       ],
       "section": "business",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "黄仁勋参院作证称相信芯片设备遭走私至中国",
-      "description": "英伟达首席执行官黄仁勋12月3日在美国参议院银行委员会公开听证会上接受约3小时质询，议员围绕受限制芯片流入中国、出口管制合规以及他的私人关系提出问题。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T14:29:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-23",
-      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "纽约时报",
-        "中央通訊社"
-      ],
-      "section": "us",
-      "sourceCount": 446,
       "sources": []
     },
     {
@@ -1170,26 +1265,6 @@
       ],
       "section": "asia",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "us-justice-department-appeals-hasan-execution-stay-ff5337",
-      "title": "哈桑律师紧急申请最高法院暂缓枪决",
-      "description": "美国陆军已将尼达尔·哈桑的行刑队枪决安排在12月5日，定于美国中部时间13时在德州胡德堡执行。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T12:33:50+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/us-justice-department-appeals-hasan-execution-stay-ff5337",
-      "reference": [
-        "世界日报",
-        "法广",
-        "公视"
-      ],
-      "section": "us",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -2322,24 +2397,6 @@
       "sources": []
     },
     {
-      "id": "tusk-official-visit-china-7a7420",
-      "title": "波兰总理图斯克将于12月7日至9日访华",
-      "description": "波兰总理图斯克将于12月7日至9日对中国进行正式访问。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T07:26:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/tusk-official-visit-china-7a7420",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "us-south-korea-form-group-counter-china-russia-83e65f",
       "title": "布伦森称韩美设组应对中俄介入半岛冲突",
       "description": "驻韩美军司令兼韩美联军司令泽维尔·布伦森12月2日在首尔记者会上说，韩美两军已在联合演习中设立“第三方介入应对小组”，研究半岛发生冲突时如何应对中国和俄罗斯介入。",
@@ -2635,26 +2692,6 @@
       ],
       "section": "us",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "纽约布碌仑华裔厨师地铁遇袭后重伤昏迷",
-      "description": "42岁华裔厨师梁杰财11月25日晚下班回家途中，在纽约布碌仑D线地铁汉密尔顿堡公园大道站遭人追打，头部和躯干严重受伤。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T06:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "reference": [
-        "世界日报",
-        "澎湃新闻",
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 11,
       "sources": []
     },
     {
@@ -3673,24 +3710,6 @@
       "sources": []
     },
     {
-      "id": "republicans-confirm-trump-judges-reach-300-07ec08",
-      "title": "共和党加速确认法官提名使特朗普任命法官达300人",
-      "description": "美国参议院2日批准特朗普提名的两名联邦法官，使其两届任期任命的联邦法官总数达到300人。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T12:55:07+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/republicans-confirm-trump-judges-reach-300-07ec08",
-      "reference": [
-        "公视"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "taiwan-approves-higher-fines-untransferred-cars-880be9",
       "title": "台湾行政院通过权利车管理修法草案",
       "description": "台湾行政院12月3日通过《道路交通管理处罚条例》第16条、第61条修正草案，拟提高车辆转让后未过户的处罚，并对违规牌照车辆涉及特定重罪增列没入规定；草案将送台湾立法院审议。",
@@ -3948,24 +3967,6 @@
         "星岛日报美国版"
       ],
       "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "new-york-extends-care-transition-90-days-5d4561",
-      "title": "纽约州将医保连续治疗过渡期延至90天",
-      "description": "纽约州金融服务厅12月2日发布新指引，将患者更换保险后继续由原网络外医生治疗的过渡期从60天延长至最多90天，并放宽申请保障的疾病条件。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/new-york-extends-care-transition-90-days-5d4561",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
       "sourceCount": 1,
       "sources": []
     },
