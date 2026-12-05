@@ -1,19 +1,79 @@
 {
   "details": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "timestamp": 1796427199,
     "totalPages": 1,
     "total": 267
   },
   "stories": [
     {
-      "id": "trump-huang-tsmc-groundbreaking-3a1c68",
-      "title": "台积电凤凰城第五厂举行动土仪式",
-      "description": "台积电12月4日在美国亚利桑那州凤凰城厂区南厂区，为第五期晶圆厂Fab 5举行动土仪式，启动新一轮扩建。",
+      "id": "china-reportedly-tests-space-weapon-6e9cbb",
+      "title": "中国据报在轨发射弹体尝试拦截地面导弹",
+      "description": "中国被曝利用在轨卫星尝试从太空拦截地面发射的导弹。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-04T21:36:04+00:00",
+      "updatedAt": "2026-12-04T23:19:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/china-reportedly-tests-space-weapon-6e9cbb",
+      "reference": [
+        "联合早报",
+        "世界日报",
+        "德国之声",
+        "英国广播公司"
+      ],
+      "section": "china",
+      "sourceCount": 9,
+      "sources": []
+    },
+    {
+      "id": "australian-bureau-issues-nsw-heat-alerts-a667ea",
+      "title": "悉尼多地遭遇初夏热浪气温逼近42摄氏度",
+      "description": "悉尼及澳大利亚多地遭遇高温，气象专家称本轮为初夏热浪。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T23:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/australian-bureau-issues-nsw-heat-alerts-a667ea",
+      "reference": [
+        "SBS"
+      ],
+      "section": "world",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
+      "title": "黄仁勋参院作证承认英伟达芯片电脑遭走私",
+      "description": "英伟达首席执行官黄仁勋在美国参议院银行、住房和城市事务委员会公开听证会上，就英伟达芯片流入中国、出口管制合规及个人关系等问题接受两党议员质询。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T23:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-23",
+      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报",
+        "中央通訊社"
+      ],
+      "section": "us",
+      "sourceCount": 450,
+      "sources": []
+    },
+    {
+      "id": "trump-huang-tsmc-groundbreaking-3a1c68",
+      "title": "台积电在亚利桑那州为第五期工程动土",
+      "description": "台积电12月4日在美国亚利桑那州凤凰城南厂区，为Fab 21第五期工程举行扩建动土仪式。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T22:45:12+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-03",
       "url": "https://kaopu.news/story/2026-12-03/trump-huang-tsmc-groundbreaking-3a1c68",
@@ -22,7 +82,47 @@
         "中央通訊社"
       ],
       "section": "us",
-      "sourceCount": 9,
+      "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "canada-adds-24000-jobs-november-6d256e",
+      "title": "加拿大11月新增2.4万个就业岗位",
+      "description": "加拿大统计局公布，2026年11月加拿大就业人数增加2.4万个，结束此前连续三个月的下滑；失业率从10月的6.7%降至6.4%，回到8月水平。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T22:12:03.176000+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/canada-adds-24000-jobs-november-6d256e",
+      "reference": [
+        "星岛日报加拿大版",
+        "加拿大国际广播电台"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
+      "title": "AI安全担忧令比特币跌破五万美元",
+      "description": "比特币12月4日在纽约市场继续下跌，最新报价跌9.83%至48,383.76美元，盘中最低触及48,234美元，跌破5万美元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-04T22:03:09+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
+      "reference": [
+        "联合早报",
+        "中央通訊社",
+        "法广",
+        "澎湃新闻"
+      ],
+      "section": "tech",
+      "sourceCount": 16,
       "sources": []
     },
     {
@@ -118,27 +218,6 @@
       "sources": []
     },
     {
-      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "黄仁勋参院作证称相信搭载英伟达芯片的电脑遭走私",
-      "description": "当地时间12月3日，英伟达首席执行官黄仁勋在美国参议院银行、住房和城市事务委员会出席公开听证会，作证约3小时，回应英伟达芯片流向中国、出口管制合规以及他与Megaspeed前高管黄乐的关系等问题。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T20:31:49+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-23",
-      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "纽约时报",
-        "中央通訊社"
-      ],
-      "section": "us",
-      "sourceCount": 448,
-      "sources": []
-    },
-    {
       "id": "ocasio-cortez-pushes-nyc-delivery-bill-1002c8",
       "title": "亚马逊及外包商联盟警告：或迁出纽约市十多座仓库",
       "description": "纽约市议会定于12月17日表决第518号《外送保护法》。",
@@ -173,27 +252,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
-      "title": "比特币跌破5万美元创2024年8月以来新低",
-      "description": "比特币4日午后一度跌至48,966美元，跌破5万美元关口，为2024年8月以来首次。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T20:03:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
-      "reference": [
-        "联合早报",
-        "中央通訊社",
-        "法广",
-        "澎湃新闻"
-      ],
-      "section": "tech",
-      "sourceCount": 15,
       "sources": []
     },
     {
@@ -419,24 +477,6 @@
       ],
       "section": "business",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "canada-adds-24000-jobs-november-6d256e",
-      "title": "加拿大11月新增2.4万个职位",
-      "description": "加拿大统计局公布的11月劳动力数据录得新增2.4万个职位，失业率从10月的6.7%降至6.4%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T16:03:15+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/canada-adds-24000-jobs-november-6d256e",
-      "reference": [
-        "星岛日报加拿大版"
-      ],
-      "section": "business",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2344,24 +2384,6 @@
       "sources": []
     },
     {
-      "id": "wadephul-visits-china-ninth-strategic-dialogue-3d2482",
-      "title": "德国外长瓦德富尔将访华举行第九轮战略对话",
-      "description": "中国外交部宣布，德国外交部长瓦德富尔应王毅邀请，将于12月7日访华。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T08:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/wadephul-visits-china-ninth-strategic-dialogue-3d2482",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "panasonic-energy-accuses-eve-energy-patent-infringement-7fd1fb",
       "title": "松下能源在美指控亿纬锂能侵犯圆柱电池专利",
       "description": "松下能源在美国指控亿纬锂能侵犯多项圆柱电池专利，并将博世、宝马等下游客户列为被告。",
@@ -3969,25 +3991,6 @@
       ],
       "section": "china",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "beijing-jiaotong-yu-zujun-surrenders-probe-eb91a7",
-      "title": "北京交大前校长余祖俊主动投案接受审查调查",
-      "description": "北京交通大学原党委副书记、校长余祖俊因涉嫌严重违纪违法主动投案，现正接受纪律审查和监察调查。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T11:00:03+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/beijing-jiaotong-yu-zujun-surrenders-probe-eb91a7",
-      "reference": [
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 2,
       "sources": []
     },
     {
