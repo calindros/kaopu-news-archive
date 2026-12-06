@@ -1,11 +1,231 @@
 {
   "details": {
-    "date": "2026-12-05",
-    "timestamp": 1796514332,
+    "date": "2026-12-06",
+    "timestamp": 1796521515,
     "totalPages": 1,
-    "total": 268
+    "total": 269
   },
   "stories": [
+    {
+      "id": "china-reportedly-tests-space-weapon-6e9cbb",
+      "title": "据报中国用在轨卫星发射弹体拦截地面导弹",
+      "description": "中国据报于2026年10月下旬尝试从在轨卫星发射弹体，拦截一枚由地面发射的导弹。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T01:17:12+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/china-reportedly-tests-space-weapon-6e9cbb",
+      "reference": [
+        "联合早报",
+        "世界日报",
+        "德国之声",
+        "英国广播公司"
+      ],
+      "section": "china",
+      "sourceCount": 12,
+      "sources": []
+    },
+    {
+      "id": "trump-huang-tsmc-groundbreaking-3a1c68",
+      "title": "台积电亚利桑那第五期扩建工程动土",
+      "description": "台积电12月4日在美国亚利桑那州凤凰城为Fab 21第五期扩建工程举行动土典礼。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T00:57:05+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/trump-huang-tsmc-groundbreaking-3a1c68",
+      "reference": [
+        "世界日报",
+        "中央通訊社",
+        "联合早报",
+        "公视"
+      ],
+      "section": "us",
+      "sourceCount": 31,
+      "sources": []
+    },
+    {
+      "id": "us-justice-department-appeals-hasan-execution-stay-ff5337",
+      "title": "美国陆军行刑队枪决胡德堡枪击案凶手哈桑",
+      "description": "美国陆军12月5日在得克萨斯州胡德堡军事基地以行刑队枪决尼达尔·哈桑，医师于当地时间下午1时17分确认其死亡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T00:47:44+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/us-justice-department-appeals-hasan-execution-stay-ff5337",
+      "reference": [
+        "世界日报",
+        "法广",
+        "公视",
+        "澎湃新闻"
+      ],
+      "section": "us",
+      "sourceCount": 13,
+      "sources": []
+    },
+    {
+      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "title": "纽约华裔厨师遭地铁袭击后伤重不治",
+      "description": "42岁华裔厨师梁杰财11月25日晚在纽约布碌仑乘坐D线地铁返家途中遭袭，头部和身体严重受伤，住院治疗后于12月4日去世。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T00:47:23+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "reference": [
+        "世界日报",
+        "澎湃新闻",
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 23,
+      "sources": []
+    },
+    {
+      "id": "deepseek-requires-ethics-review-for-open-source-models-d09f19",
+      "title": "DeepSeek收紧高风险模型开源审批机制",
+      "description": "DeepSeek于12月3日在官网透明度中心公布《DeepSeek AI系统性风险管理政策摘要》，说明公司将如何评估模型风险、采取缓解措施并审批开源权重发布。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T00:41:45.619031+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/deepseek-requires-ethics-review-for-open-source-models-d09f19",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "ai",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "eu-ministers-curb-russian-tourist-visas-02c76a",
+      "title": "法国计划将俄罗斯公民旅游签证发放量减半",
+      "description": "欧盟各国内政部长12月3日在布鲁塞尔同意收紧俄罗斯公民非必要旅行签证政策，旅游签证是重点。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T00:34:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/eu-ministers-curb-russian-tourist-visas-02c76a",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
+      "title": "黄仁勋承认搭载英伟达芯片的电脑遭走私",
+      "description": "英伟达首席执行官黄仁勋12月3日在华盛顿出席美国参议院银行委员会听证会，接受两党议员约三小时质询，议题包括受管制芯片流向中国及相关国家安全问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T00:28:14+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-23",
+      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报",
+        "中央通訊社"
+      ],
+      "section": "us",
+      "sourceCount": 477,
+      "sources": []
+    },
+    {
+      "id": "trump-names-waltz-white-house-press-secretary-67000e",
+      "title": "特朗普任命华尔兹出任白宫新闻秘书",
+      "description": "美国总统特朗普12月4日在社交媒体宣布，任命美国常驻联合国代表迈克尔·华尔兹为下一任白宫新闻秘书。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T00:19:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-05",
+      "url": "https://kaopu.news/story/2026-12-05/trump-names-waltz-white-house-press-secretary-67000e",
+      "reference": [
+        "澎湃新闻",
+        "世界日报",
+        "联合早报",
+        "法广"
+      ],
+      "section": "us",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "takeshi-iwaya-urges-japan-china-dialogue-95359c",
+      "title": "岩屋毅称日本应主动对华沟通改善关系",
+      "description": "日本自民党议员、前外相岩屋毅12月4日在共同社加盟社论说研究会上表示，要改善日中关系，日本应主动与中国沟通。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T00:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/takeshi-iwaya-urges-japan-china-dialogue-95359c",
+      "reference": [
+        "共同网",
+        "联合早报",
+        "澎湃新闻"
+      ],
+      "section": "asia",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "ningde-jikeng-tunnel-truck-fire-kills-22-7d5585",
+      "title": "福建福鼎吉坑隧道货车起火致26人死亡",
+      "description": "12月5日0时许，沈海高速福建宁德福鼎段吉坑隧道内一辆重型半挂货车起火，浓烟扩散后造成鲁BC3986客车内26人死亡、10人受伤。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-05T23:39:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-05",
+      "url": "https://kaopu.news/story/2026-12-05/ningde-jikeng-tunnel-truck-fire-kills-22-7d5585",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社",
+        "法广"
+      ],
+      "section": "china",
+      "sourceCount": 31,
+      "sources": []
+    },
+    {
+      "id": "99-ranch-closes-three-california-stores-e8f1e9",
+      "title": "99大华加州两店已歇业，佛尔森店将于12月15日关闭",
+      "description": "99大华在加州一个月内接连关闭三家门店，奇诺店和布利桑顿玫瑰花园店已经停业，沙加缅度县佛尔森店定于12月15日结束营业。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-05T23:37:16+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/99-ranch-closes-three-california-stores-e8f1e9",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "militants-attack-pakistan-mine-take-hostages-45472b",
       "title": "巴基斯坦雷科迪克矿区遭袭致9人死亡",
@@ -28,24 +248,21 @@
       "sources": []
     },
     {
-      "id": "trump-names-waltz-white-house-press-secretary-67000e",
-      "title": "特朗普任命沃尔兹出任白宫新闻秘书",
-      "description": "美国总统特朗普宣布，美国常驻联合国代表迈克尔·沃尔兹将出任白宫新闻秘书，定于2027年1月1日履新。",
+      "id": "tianshun-wind-chairman-yan-junxu-detained-9220b2",
+      "title": "天顺风能实控人严俊旭被相关监察委员会留置",
+      "description": "天顺风能12月4日公告称，公司实际控制人、董事长兼总经理严俊旭已被相关监察委员会采取留置措施。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-05T23:04:50+00:00",
+      "updatedAt": "2026-12-05T23:10:00+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/trump-names-waltz-white-house-press-secretary-67000e",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/tianshun-wind-chairman-yan-junxu-detained-9220b2",
       "reference": [
-        "澎湃新闻",
-        "世界日报",
-        "联合早报",
-        "法广"
+        "澎湃新闻"
       ],
-      "section": "us",
-      "sourceCount": 6,
+      "section": "business",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -121,27 +338,6 @@
       "sources": []
     },
     {
-      "id": "us-justice-department-appeals-hasan-execution-stay-ff5337",
-      "title": "美国军方在胡德堡以行刑队处决哈桑",
-      "description": "美国陆军在德克萨斯州胡德堡基地以行刑队处决2009年枪击案凶手尼达尔·哈桑。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T20:29:17+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/us-justice-department-appeals-hasan-execution-stay-ff5337",
-      "reference": [
-        "世界日报",
-        "法广",
-        "公视",
-        "澎湃新闻"
-      ],
-      "section": "us",
-      "sourceCount": 11,
-      "sources": []
-    },
-    {
       "id": "cbs-nvidia-vstecs-china-government-military-links-a45272",
       "title": "CBS称辉达伙伴伟仕佳杰有中国政府背景股东及军方关联",
       "description": "美国哥伦比亚广播公司新闻网（CBS News）披露，辉达在东南亚的核心合作伙伴伟仕佳杰被指有中国政府背景股东及与中国军方相关的人员，并与四家被美国列入黑名单的中国企业有业务往来。",
@@ -158,26 +354,6 @@
       ],
       "section": "business",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "布鲁克林地铁遇袭华裔厨师梁杰财伤重去世",
-      "description": "42岁华裔厨师梁杰财11月25日乘纽约布鲁克林D线地铁返家时，在汉密尔顿堡公园大道站附近遭两名未成年人袭击，另有一名未成年人涉案，头部和身体重伤。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T18:55:17+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "reference": [
-        "世界日报",
-        "澎湃新闻",
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 20,
       "sources": []
     },
     {
@@ -255,48 +431,6 @@
       "sources": []
     },
     {
-      "id": "trump-huang-tsmc-groundbreaking-3a1c68",
-      "title": "台积电凤凰城第五期扩建工程开工",
-      "description": "台积电12月4日在美国亚利桑那州凤凰城为Fab 21第五期扩建工程举行开工仪式。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T16:28:21+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/trump-huang-tsmc-groundbreaking-3a1c68",
-      "reference": [
-        "世界日报",
-        "中央通訊社",
-        "联合早报",
-        "公视"
-      ],
-      "section": "us",
-      "sourceCount": 30,
-      "sources": []
-    },
-    {
-      "id": "ningde-jikeng-tunnel-truck-fire-kills-22-7d5585",
-      "title": "沈海高速吉坑隧道货车起火致26人死亡",
-      "description": "12月5日0时许，沈海高速（G15）福建宁德福鼎段吉坑隧道内，一辆重型半挂货车起火并产生大量浓烟，后方鲁BC3986客车内26人死亡、10人受伤。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T15:59:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/ningde-jikeng-tunnel-truck-fire-kills-22-7d5585",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社",
-        "法广"
-      ],
-      "section": "china",
-      "sourceCount": 30,
-      "sources": []
-    },
-    {
       "id": "porter-pilots-back-strike-mandate-2452f3",
       "title": "波特航空机师以93%支持罢工授权",
       "description": "波特航空机师以93%的支持率通过罢工授权投票，劳资双方仍在协商首份集体协议。",
@@ -349,27 +483,6 @@
       ],
       "section": "world",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "国会公布黄仁勋笔录披露芯片走私证据",
-      "description": "美国众议院外交事务委员会和中国问题特别委员会12月4日公布英伟达首席执行官黄仁勋的闭门问询笔录。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T15:26:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-23",
-      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "纽约时报",
-        "中央通訊社"
-      ],
-      "section": "us",
-      "sourceCount": 476,
       "sources": []
     },
     {
@@ -1958,26 +2071,6 @@
       "sources": []
     },
     {
-      "id": "takeshi-iwaya-urges-japan-china-dialogue-95359c",
-      "title": "岩屋毅呼吁日本主动对华沟通改善关系",
-      "description": "日本前外相岩屋毅12月4日在共同社加盟媒体的论说研究会上发言，呼吁日本政府主动与中国接触，推动日中关系改善。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T05:48:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/takeshi-iwaya-urges-japan-china-dialogue-95359c",
-      "reference": [
-        "共同网",
-        "联合早报",
-        "澎湃新闻"
-      ],
-      "section": "asia",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "singapore-cyber-agency-urges-quantum-safe-migration-c0ba6d",
       "title": "新加坡网安局敦促机构启动量子安全迁移",
       "description": "新加坡网络安全局局长方素仪12月4日在领英表示，量子安全迁移的既定期限不变，并呼吁企业和机构尽早评估风险、安排系统升级。",
@@ -2331,27 +2424,6 @@
       "sources": []
     },
     {
-      "id": "china-reportedly-tests-space-weapon-6e9cbb",
-      "title": "路透称中国用在轨卫星尝试拦截地面导弹",
-      "description": "中国据报于今年10月下旬利用在轨卫星尝试拦截一枚从地面发射的导弹。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T02:21:23+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/china-reportedly-tests-space-weapon-6e9cbb",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "德国之声",
-        "英国广播公司"
-      ],
-      "section": "china",
-      "sourceCount": 10,
-      "sources": []
-    },
-    {
       "id": "us-student-extortion-canadian-teen-self-harm-a1e5ed",
       "title": "美高中生涉嫌勒索并被指诱导加拿大少女自残",
       "description": "一名18岁美国高中生在少年法庭被控多项罪名。",
@@ -2531,25 +2603,6 @@
       ],
       "section": "world",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "russia-summons-uk-french-envoys-over-call-record-afe6fd",
-      "title": "俄罗斯召见英法大使要求解释网传通话记录",
-      "description": "俄罗斯外交部12月3日召见英国和法国驻俄大使，要求两国解释一份网上流传的英法领导人涉乌通话记录。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T23:48:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/russia-summons-uk-french-envoys-over-call-record-afe6fd",
-      "reference": [
-        "澎湃新闻",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 5,
       "sources": []
     },
     {
@@ -3739,24 +3792,6 @@
       "sources": []
     },
     {
-      "id": "jensen-huang-q-clearance-reported-expired-843fcd",
-      "title": "CNN称黄仁勋Q级安全许可已失效",
-      "description": "据CNN独家报道，两名知情人士称，英伟达首席执行官黄仁勋于2019年在洛斯阿拉莫斯国家实验室获得美国能源部授予的Q级访问授权，可接触美国核计划的高度机密信息。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T04:08:08+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/jensen-huang-q-clearance-reported-expired-843fcd",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "xu-tao-reframes-sun-yat-sen-shanghai-53b947",
       "title": "徐涛以城市视角重读孙中山与上海",
       "description": "上海社会科学院研究员徐涛在新书《城市革命：孙中山与上海》中，从城市生活和资源入手，重新考察孙中山的革命思想及其与上海的联系。",
@@ -4081,24 +4116,6 @@
       "url": "https://kaopu.news/story/2026-12-03/restler-nyc-apartments-rent-protection-gap-09b0c0",
       "reference": [
         "世界日报"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "canada-fines-firm-156000-bars-foreign-workers-e9f4d3",
-      "title": "加拿大罚款涉事公司15.6万元并禁聘外劳一年",
-      "description": "编号公司1142471 BC Ltd.因违反加拿大临时外籍劳工计划，2026年10月初被联邦政府罚款15.6万加元，并被禁止一年内通过该计划聘用外籍劳工。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T19:03:10+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/canada-fines-firm-156000-bars-foreign-workers-e9f4d3",
-      "reference": [
-        "星岛日报加拿大版"
       ],
       "section": "life",
       "sourceCount": 1,
