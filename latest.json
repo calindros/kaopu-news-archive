@@ -1,11 +1,284 @@
 {
   "details": {
     "date": "2026-12-06",
-    "timestamp": 1796556851,
+    "timestamp": 1796564608,
     "totalPages": 1,
-    "total": 268
+    "total": 269
   },
   "stories": [
+    {
+      "id": "china-offshore-wind-capacity-reaches-51270-mw-fde029",
+      "title": "中国海上风电累计装机占全球比重过半",
+      "description": "截至2026年10月底，中国海上风电累计装机达到5127万千瓦，全球占比已超过一半。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T12:56:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/china-offshore-wind-capacity-reaches-51270-mw-fde029",
+      "reference": [
+        "第一财经",
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "title": "纽约民众跨桥游行为遇袭身亡厨师讨公道",
+      "description": "42岁的华裔厨师梁杰财在纽约布鲁克林乘地铁时遭未成年人袭击，接受九天维持生命治疗后于12月4日去世。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T12:47:44+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "reference": [
+        "世界日报",
+        "澎湃新闻",
+        "星岛日报美国版",
+        "德国之声"
+      ],
+      "section": "us",
+      "sourceCount": 35,
+      "sources": []
+    },
+    {
+      "id": "nvidia-delays-quarterly-sec-filing-11ffdb",
+      "title": "英伟达因内控重大缺陷延迟提交季度报告",
+      "description": "英伟达12月4日通知美国证券交易委员会，将延后提交截至10月25日季度的10-Q报告，并计划在获准的延期内完成申报。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T12:41:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-05",
+      "url": "https://kaopu.news/story/2026-12-05/nvidia-delays-quarterly-sec-filing-11ffdb",
+      "reference": [
+        "中央通訊社",
+        "法广",
+        "第一财经",
+        "世界日报"
+      ],
+      "section": "business",
+      "sourceCount": 13,
+      "sources": []
+    },
+    {
+      "id": "china-csrc-proposes-front-running-penalty-rules-eb9ab8",
+      "title": "证监会拟细化内幕交易及“老鼠仓”处罚标准",
+      "description": "中国证监会12月4日就内幕交易和利用未公开信息交易两项行政处罚规则草案公开征求意见，拟进一步明确违法行为认定及处罚裁量标准。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T12:39:36.591825+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/china-csrc-proposes-front-running-penalty-rules-eb9ab8",
+      "reference": [
+        "联合早报",
+        "第一财经",
+        "财新"
+      ],
+      "section": "business",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "trump-names-waltz-white-house-press-secretary-67000e",
+      "title": "特朗普任命沃尔兹出任白宫新闻秘书",
+      "description": "美国总统特朗普12月4日在社交媒体宣布，任命美国常驻联合国代表迈克尔·沃尔兹为白宫新闻秘书。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T12:32:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-05",
+      "url": "https://kaopu.news/story/2026-12-05/trump-names-waltz-white-house-press-secretary-67000e",
+      "reference": [
+        "澎湃新闻",
+        "世界日报",
+        "联合早报",
+        "法广"
+      ],
+      "section": "us",
+      "sourceCount": 9,
+      "sources": []
+    },
+    {
+      "id": "cnn-zhipu-cloud-nvidia-ai-training-11112f",
+      "title": "Tesari调查称智谱训练高度依赖英伟达芯片",
+      "description": "美国情报公司Tesari的一项调查称，已被美国列入实体清单的中国人工智能企业智谱，训练模型所需算力可能高度依赖英伟达芯片。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T12:26:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-05",
+      "url": "https://kaopu.news/story/2026-12-05/cnn-zhipu-cloud-nvidia-ai-training-11112f",
+      "reference": [
+        "世界日报",
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "berkshire-announces-buffett-death-cc8175",
+      "title": "伯克希尔确认巴菲特去世享年96岁",
+      "description": "伯克希尔·哈撒韦公司12月1日宣布，名誉董事长沃伦·巴菲特去世，享年96岁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T12:20:40.279515+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/berkshire-announces-buffett-death-cc8175",
+      "reference": [
+        "第一财经",
+        "澎湃新闻",
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "business",
+      "sourceCount": 60,
+      "sources": []
+    },
+    {
+      "id": "hubei-firms-dump-toluene-wastewater-13b252",
+      "title": "公安县企业偷排含甲苯废水致丹水河鱼虾秧苗受损",
+      "description": "湖北荆州公安县青吉工业园区企业借雨水管网偷排含甲苯工业废水、污染丹水河一事，近日经央视《每周质量报告》曝光。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T11:51:42.281568+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/hubei-firms-dump-toluene-wastewater-13b252",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-linked-hackers-use-ai-target-us-agencies-d30af1",
+      "title": "纽约时报称中国关联黑客疑借AI入侵美政府系统",
+      "description": "美国联邦调查局12月5日警告，黑客正利用人工智能工具，在少量人工参与下推进网络入侵的多个环节。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T11:51:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-05",
+      "url": "https://kaopu.news/story/2026-12-05/china-linked-hackers-use-ai-target-us-agencies-d30af1",
+      "reference": [
+        "联合早报",
+        "日本放送协会"
+      ],
+      "section": "china",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "china-securities-regulator-reports-governance-campaign-31ff88",
+      "title": "中国证监会披露上市公司治理专项行动进展",
+      "description": "12月6日，中国证监会公布新一轮上市公司治理专项行动的阶段性进展，并表示将继续从严整治大股东违规占用资金、违规担保等问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T11:42:37.591161+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/china-securities-regulator-reports-governance-campaign-31ff88",
+      "reference": [
+        "第一财经",
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "han-jun-ho-apologizes-singapore-remarks-353495",
+      "title": "韩俊镐为贬低新加坡族群言论道歉",
+      "description": "韩国行政安全部长提名人韩俊镐就2011年访谈中贬低新加坡族群及新加坡人的言论道歉；韩国最大在野党国民力量党要求总统李在明撤回对他的提名。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T11:33:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/han-jun-ho-apologizes-singapore-remarks-353495",
+      "reference": [
+        "联合早报",
+        "法广"
+      ],
+      "section": "asia",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "france-baltic-ministers-urge-russia-ceasefire-56796b",
+      "title": "法国与波罗的海三国外长促俄立即无条件停火",
+      "description": "法国与爱沙尼亚、拉脱维亚、立陶宛外长呼吁俄罗斯无条件立即停火，开启乌克兰问题和平谈判。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T11:19:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/france-baltic-ministers-urge-russia-ceasefire-56796b",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-coast-guard-ships-enter-japan-waters-5e896a",
+      "title": "日方称两艘中国海警船驶出尖阁周边领海",
+      "description": "日本第11管区海上保安总部称，两艘中国海警船于12月5日20时40分左右进入尖阁诸岛（中国称钓鱼岛）周边日本领海，次日12时55分左右驶出并进入毗连区。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T11:17:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/china-coast-guard-ships-enter-japan-waters-5e896a",
+      "reference": [
+        "日本放送协会",
+        "澎湃新闻",
+        "共同网"
+      ],
+      "section": "asia",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "scammers-impersonate-brands-defraud-40-victims-110965",
+      "title": "诈骗集团冒名发送钓鱼短信致至少40人受害",
+      "description": "诈骗集团近日冒充和欣客运、小三美日及苹果公司，发送虚假的车票和购物交易提醒，制造信用卡遭盗刷的假象。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-06T11:10:13+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/scammers-impersonate-brands-defraud-40-victims-110965",
+      "reference": [
+        "公视"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "yin-xiaofang-dies-aged-95-bb5a53",
       "title": "越剧艺术家尹小芳逝世，享年95岁",
@@ -22,26 +295,6 @@
       ],
       "section": "culture",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "逾万人跨桥游行要求追究梁杰财案责任",
-      "description": "42岁华裔厨师梁杰财11月25日晚下班乘地铁回家时，在纽约布鲁克林汉密尔顿堡公园大道站遭未成年人袭击，头部重伤并接受生命维持治疗。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "reference": [
-        "世界日报",
-        "澎湃新闻",
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 33,
       "sources": []
     },
     {
@@ -114,25 +367,6 @@
       ],
       "section": "sports",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-securities-regulator-reports-governance-campaign-31ff88",
-      "title": "证监会通报上市公司治理专项行动阶段性进展",
-      "description": "中国证监会近日公布新一轮上市公司治理专项行动的阶段性进展，并将分红、收购、审计轮换和信息披露低级错误列为后续监管工作重点。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T10:29:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/china-securities-regulator-reports-governance-campaign-31ff88",
-      "reference": [
-        "第一财经",
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -394,27 +628,6 @@
       ],
       "section": "ai",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nvidia-delays-quarterly-sec-filing-11ffdb",
-      "title": "英伟达因内控重大缺失延迟提交季度报告",
-      "description": "英伟达12月4日通知美国证券交易委员会，原定提交的截至2026年10月25日季度10-Q报告将延期，公司计划在获准的延长期内完成申报。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T08:16:53+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/nvidia-delays-quarterly-sec-filing-11ffdb",
-      "reference": [
-        "中央通訊社",
-        "法广",
-        "第一财经",
-        "世界日报"
-      ],
-      "section": "business",
-      "sourceCount": 12,
       "sources": []
     },
     {
@@ -723,25 +936,6 @@
       "sources": []
     },
     {
-      "id": "china-coast-guard-ships-enter-japan-waters-5e896a",
-      "title": "中国海警称日渔船进入钓鱼岛领海后遭驱离",
-      "description": "中国海警局称，日本“鹤丸”号渔船于12月5日至6日进入钓鱼岛领海，中国海警舰艇随后对其采取管控措施并警告其离开。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T06:56:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/china-coast-guard-ships-enter-japan-waters-5e896a",
-      "reference": [
-        "日本放送协会",
-        "澎湃新闻"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "china-safety-office-holds-talks-quanzhou-taiyuan-c65f56",
       "title": "国务院安委会办公室约谈泉州太原负责人督促整改",
       "description": "国务院安委会办公室近日约谈福建省泉州市、山西省太原市政府主要负责人，要求两地落实安全生产各项责任措施。",
@@ -800,24 +994,24 @@
       "sources": []
     },
     {
-      "id": "trump-names-waltz-white-house-press-secretary-67000e",
-      "title": "特朗普任命华尔兹出任白宫新闻秘书",
-      "description": "美国总统特朗普12月4日在社交平台宣布，任命现任美国常驻联合国代表迈克尔·华尔兹为下一任白宫新闻秘书。",
+      "id": "us-justice-department-appeals-hasan-execution-stay-ff5337",
+      "title": "美国陆军枪决胡德堡枪击案凶手哈桑",
+      "description": "美国陆军12月5日在得克萨斯州胡德堡基地以行刑队枪决尼达尔·哈桑。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
       "updatedAt": "2026-12-06T06:28:00+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/trump-names-waltz-white-house-press-secretary-67000e",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/us-justice-department-appeals-hasan-execution-stay-ff5337",
       "reference": [
-        "澎湃新闻",
         "世界日报",
-        "联合早报",
-        "法广"
+        "法广",
+        "公视",
+        "澎湃新闻"
       ],
       "section": "us",
-      "sourceCount": 8,
+      "sourceCount": 16,
       "sources": []
     },
     {
@@ -854,27 +1048,6 @@
       ],
       "section": "life",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "us-justice-department-appeals-hasan-execution-stay-ff5337",
-      "title": "美国陆军行刑队枪决胡德堡枪击案凶手",
-      "description": "12月5日，美国陆军在得克萨斯州胡德堡军事基地内的军事监狱，以行刑队枪决尼达尔·哈桑。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T06:23:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/us-justice-department-appeals-hasan-execution-stay-ff5337",
-      "reference": [
-        "世界日报",
-        "法广",
-        "公视",
-        "澎湃新闻"
-      ],
-      "section": "us",
-      "sourceCount": 14,
       "sources": []
     },
     {
@@ -1287,25 +1460,6 @@
       "sources": []
     },
     {
-      "id": "han-jun-ho-apologizes-singapore-remarks-353495",
-      "title": "韩国行政安全部长提名人因贬损新加坡族群言论道歉",
-      "description": "韩国行政安全部长提名人韩俊镐因早年贬低新加坡族群的言论道歉，在野党议员要求总统李在明撤回提名。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T04:31:48+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/han-jun-ho-apologizes-singapore-remarks-353495",
-      "reference": [
-        "联合早报",
-        "法广"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "trump-pushes-eisenhower-building-paint-plan-b003f8",
       "title": "CNN称特朗普推动粉刷艾森豪大楼外墙",
       "description": "据世界日报援引CNN报道，特朗普正推动将艾森豪行政办公大楼的灰色花岗岩外墙刷成白色，希望使其外观与白宫建筑群更统一。",
@@ -1418,24 +1572,6 @@
       ],
       "section": "tech",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "china-offshore-wind-capacity-reaches-51270-mw-fde029",
-      "title": "中国海上风电累计装机达5127万千瓦",
-      "description": "中国国家能源局数据显示，截至2026年10月底，中国海上风电累计装机达到5127万千瓦。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T03:09:36.037031+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/china-offshore-wind-capacity-reaches-51270-mw-fde029",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -1814,24 +1950,6 @@
       "sources": []
     },
     {
-      "id": "cnn-zhipu-cloud-nvidia-ai-training-11112f",
-      "title": "CNN称智谱疑借云计算商使用英伟达芯片训练模型",
-      "description": "CNN近日独家报道，遭美国列入实体清单的中国人工智能企业智谱，训练模型所需算力似乎大量依赖英伟达芯片。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T17:11:10+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/cnn-zhipu-cloud-nvidia-ai-training-11112f",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "bnai-brith-seeks-armed-religious-site-guards-345cf2",
       "title": "B’nai Brith促联邦修规允许宗教场所安保持枪",
       "description": "B’nai Brith Canada建议加拿大联邦政府修改枪械规定，允许负责保护宗教场所的安保人员携带枪械。",
@@ -2092,24 +2210,6 @@
       "sources": []
     },
     {
-      "id": "russia-ukraine-ceasefire-zaporizhzhia-power-line-repairs-f2cb7a",
-      "title": "俄乌局部停火生效以便抢修扎波罗热核电站输电线",
-      "description": "国际原子能机构斡旋促成的俄乌局部停火已于12月5日生效，工作人员正抢修向扎波罗热核电站供电的唯一外部输电线，以恢复场外供电。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T13:56:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/russia-ukraine-ceasefire-zaporizhzhia-power-line-repairs-f2cb7a",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "tech-firms-urge-post-quantum-cryptography-migration-2e98a0",
       "title": "比特币续跌近14%至4.14万美元",
       "description": "比特币在美东时间12月5日上午8时5分报41,399.77美元，较此前下跌约13.8%。",
@@ -2239,25 +2339,6 @@
       ],
       "section": "china",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "china-linked-hackers-use-ai-target-us-agencies-d30af1",
-      "title": "美媒称涉华黑客借Artex入侵美机构网络",
-      "description": "《纽约时报》援引美国官员称，与中国有关联的黑客组织涉嫌使用名为Artex的人工智能工具，非法访问美国多个机构的网络，包括中央情报局（CIA）和联邦调查局（FBI）的部分系统。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T12:32:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/china-linked-hackers-use-ai-target-us-agencies-d30af1",
-      "reference": [
-        "联合早报",
-        "日本放送协会"
-      ],
-      "section": "china",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -3127,27 +3208,6 @@
       "sources": []
     },
     {
-      "id": "berkshire-announces-buffett-death-cc8175",
-      "title": "巴菲特在奥马哈低调下葬仅至亲出席",
-      "description": "沃伦·巴菲特于12月3日在家乡内布拉斯加州奥马哈举行的小型仪式中下葬，出席者只有他的三名子女和仍在世的胞妹。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T04:10:32+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/berkshire-announces-buffett-death-cc8175",
-      "reference": [
-        "第一财经",
-        "澎湃新闻",
-        "联合早报",
-        "世界日报"
-      ],
-      "section": "business",
-      "sourceCount": 59,
-      "sources": []
-    },
-    {
       "id": "deepmind-open-sources-cellgemma-cancer-therapy-0b2c18",
       "title": "DeepMind开源CellGemma探索肿瘤疗法",
       "description": "谷歌旗下DeepMind近日开源生物基础模型CellGemma，并公布与学术合作者使用该模型探索肿瘤疗法的研究。",
@@ -3776,42 +3836,6 @@
         "共同网"
       ],
       "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "pinglu-canal-cargo-exceeds-three-million-tonnes-e7d15f",
-      "title": "平陆运河累计过货量突破300万吨",
-      "description": "截至11月底，平陆运河累计过货量为333.5万吨，其中181.31万吨在南宁港完成吞吐。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T09:19:38.674643+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/pinglu-canal-cargo-exceeds-three-million-tonnes-e7d15f",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "zhao-long-fujian-taiwan-integration-a0c04f",
-      "title": "赵龙提出福建未来五年推进闽台融合发展",
-      "description": "福建省委书记赵龙11月26日在福建省第十二次党代会上作报告，提出未来五年进一步推动闽台融合，并提升两岸融合发展示范区建设质量。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T08:09:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/zhao-long-fujian-taiwan-integration-a0c04f",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "china",
       "sourceCount": 1,
       "sources": []
     },
