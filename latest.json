@@ -1,28 +1,342 @@
 {
   "details": {
     "date": "2026-12-07",
-    "timestamp": 1796607736,
+    "timestamp": 1796614980,
     "totalPages": 1,
-    "total": 265
+    "total": 263
   },
   "stories": [
     {
-      "id": "ocean-infinity-resumes-mh370-search-65db67",
-      "title": "马来西亚重启MH370深海搜寻行动",
-      "description": "马来西亚政府12月6日重启马航MH370深海搜寻。",
+      "id": "nasdaq-launches-23-hour-stock-trading-fac872",
+      "title": "纳斯达克等平台已启动美股每日23小时交易",
+      "description": "美国股市新交易安排已于美东时间12月6日21时启用：纳斯达克和纽约证券交易所旗下电子平台NYSE Arca已开始提供每周五天、每日23小时交易。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-07T01:15:00+00:00",
+      "updatedAt": "2026-12-07T02:38:39.115136+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/nasdaq-launches-23-hour-stock-trading-fac872",
+      "reference": [
+        "中央通訊社",
+        "第一财经",
+        "澎湃新闻",
+        "共同网"
+      ],
+      "section": "business",
+      "sourceCount": 11,
+      "sources": []
+    },
+    {
+      "id": "takaichi-political-group-image-expenses-criticism-0156b2",
+      "title": "高市早苗称政治资金仅支付总裁选举化妆造型费",
+      "description": "日本首相高市早苗12月5日在个人X账号说明，资金管理团体承担的化妆及服装造型费用，仅限2025年自民党总裁选举相关活动中付给签约服务商的款项。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T02:22:45+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/takaichi-political-group-image-expenses-criticism-0156b2",
+      "reference": [
+        "澎湃新闻",
+        "共同网",
+        "日经"
+      ],
+      "section": "asia",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "ratcliffe-says-jensen-huang-should-disclose-relationship-ee1647",
+      "title": "美国中情局局长称黄仁勋应申报与黄乐关系",
+      "description": "美国中央情报局局长约翰·拉特克利夫12月5日在加利福尼亚州里根国防论坛接受福克斯新闻主持人布雷特·拜尔采访，首次公开谈及英伟达首席执行官黄仁勋与中国商人黄乐相关的国家安全争议。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:53:06+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/ratcliffe-says-jensen-huang-should-disclose-relationship-ee1647",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报"
+      ],
+      "section": "us",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "beijing-japanese-school-marks-50th-anniversary-6ece3a",
+      "title": "北京日本人学校举行50周年纪念仪式",
+      "description": "北京日本人学校12月5日在北京一家酒店举行建校50周年纪念仪式。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:48:17+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-05",
+      "url": "https://kaopu.news/story/2026-12-05/beijing-japanese-school-marks-50th-anniversary-6ece3a",
+      "reference": [
+        "共同网",
+        "中央通訊社",
+        "联合早报",
+        "日经"
+      ],
+      "section": "asia",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "nvidia-delays-quarterly-sec-filing-11ffdb",
+      "title": "英伟达披露内控重大缺陷并延迟提交季报",
+      "description": "英伟达12月4日披露，未能按期向美国证券交易委员会提交截至2026年10月25日季度的10-Q报告，计划在获准的延期期间完成申报。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:48:17+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-05",
+      "url": "https://kaopu.news/story/2026-12-05/nvidia-delays-quarterly-sec-filing-11ffdb",
+      "reference": [
+        "中央通訊社",
+        "法广",
+        "第一财经",
+        "世界日报"
+      ],
+      "section": "business",
+      "sourceCount": 15,
+      "sources": []
+    },
+    {
+      "id": "cctv-investigation-industrial-waste-road-projects-edb4f7",
+      "title": "济南成立联合调查组整治工业固废堆放问题",
+      "description": "济南市已成立联合调查组，针对莱芜区牛泉镇工业固废脱硫灰露天堆放问题开展现场处置和核查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:46:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/cctv-investigation-industrial-waste-road-projects-edb4f7",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "cgn-laos-solar-first-cross-border-green-trade-e341cd",
+      "title": "中广核老挝光伏项目完成首单跨境证电合一交易",
+      "description": "中广核老挝北部清洁能源基地一期100万千瓦光伏项目所发的10万千瓦时清洁电力，近日经跨境电网送入云南，完成全国首单“证电合一”跨境绿电交易。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:45:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/cgn-laos-solar-first-cross-border-green-trade-e341cd",
+      "reference": [
+        "财新"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-reportedly-tests-space-weapon-6e9cbb",
+      "title": "中国据报尝试从轨道拦截地面导弹",
+      "description": "据路透社援引三名知情人士称，中国于2026年10月下旬使用在轨“试验三十三号”卫星发射弹体，试图拦截一枚从地面发射的导弹。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:43:48+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/china-reportedly-tests-space-weapon-6e9cbb",
+      "reference": [
+        "联合早报",
+        "世界日报",
+        "德国之声",
+        "英国广播公司"
+      ],
+      "section": "china",
+      "sourceCount": 15,
+      "sources": []
+    },
+    {
+      "id": "us-doj-probes-huang-le-agent-role-85b8e1",
+      "title": "美司法部据报调查黄乐是否充当外国代理人",
+      "description": "据美国哥伦比亚广播公司（CBS）引述知情人士报道，美国司法部正对超速国际前高管黄乐展开刑事调查，联邦调查局在核查她是否违反《外国代理人登记法》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:42:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/us-doj-probes-huang-le-agent-role-85b8e1",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "nikkei-honda-software-chief-president-e786d0",
+      "title": "日经称四灶真人将接任本田社长",
+      "description": "据日经报道，本田董事四灶真人（49岁）将接任社长，负责带领公司应对汽车软件与经营转型。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:40:07+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/nikkei-honda-software-chief-president-e786d0",
+      "reference": [
+        "日经"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "ocean-infinity-resumes-mh370-search-65db67",
+      "title": "马来西亚重启海洋无限MH370深海搜寻",
+      "description": "马来西亚政府12月6日重启马航MH370客机深海搜寻。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:30:52+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-05",
       "url": "https://kaopu.news/story/2026-12-05/ocean-infinity-resumes-mh370-search-65db67",
       "reference": [
         "联合早报",
-        "澎湃新闻"
+        "澎湃新闻",
+        "当今大马"
       ],
       "section": "world",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "netanyahu-eisenkot-agree-power-sharing-3d6874",
+      "title": "艾森科特宣布组建47席少数派政府",
+      "description": "以色列正直党领导人加迪·艾森科特当地时间12月6日晚通知总统赫尔佐格，宣布组阁成功，并计划以47席组成少数派紧急政府，提交议会寻求信任投票。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:28:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-28",
+      "url": "https://kaopu.news/story/2026-11-28/netanyahu-eisenkot-agree-power-sharing-3d6874",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "财新",
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 22,
+      "sources": []
+    },
+    {
+      "id": "oecd-raises-global-growth-forecasts-6f7e0e",
+      "title": "经合组织将2027年全球经济增速上调至3.3%",
+      "description": "经济合作与发展组织（OECD）于2026年12月4日发布最新《经济展望》，将2027年全球经济增长预测上调至3.3%，并预计能源冲击过后全球经济仍将扩张。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:27:55+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/oecd-raises-global-growth-forecasts-6f7e0e",
+      "reference": [
+        "澎湃新闻",
+        "中央通訊社",
+        "第一财经",
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
+      "title": "黄仁勋国会作证承认搭载芯片电脑遭走私",
+      "description": "英伟达首席执行官黄仁勋在美国国会就先进芯片流向中国、公司出口管控及其与黄乐的关系接受质询。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:26:55+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-23",
+      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报",
+        "中央通訊社"
+      ],
+      "section": "us",
+      "sourceCount": 489,
+      "sources": []
+    },
+    {
+      "id": "taiwan-stocks-plunge-below-40000-e4a164",
+      "title": "台股早盘重挫逾2000点跌破4万点",
+      "description": "台湾股市7日开盘下跌506.79点，加权股价指数报40456.67点，开盘成交额为新台币111.61亿元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:22:42+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/taiwan-stocks-plunge-below-40000-e4a164",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "imf-china-trend-inflation-turns-negative-28d33b",
+      "title": "IMF分析显示中国趋势通胀已转为负值",
+      "description": "国际货币基金组织（IMF）经济学家撰写的一份工作论文称，中国趋势通胀在最近一次估算中已转为负值，该估算对应2026年8月。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:22:37+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/imf-china-trend-inflation-turns-negative-28d33b",
+      "reference": [
+        "日经"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-defense-firms-revenue-rebounds-444596",
+      "title": "中国八家军工企业营收在反腐冲击后恢复增长",
+      "description": "斯德哥尔摩国际和平研究所周一（12月7日）发布报告称，进入全球军工企业百强榜的八家中国国有背景企业，2025年总收入达980亿美元，同比增长3.2%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:18:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/china-defense-firms-revenue-rebounds-444596",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -68,6 +382,135 @@
       "sources": []
     },
     {
+      "id": "us-justice-department-appeals-hasan-execution-stay-ff5337",
+      "title": "美国陆军枪决胡德堡枪击案凶手哈桑",
+      "description": "美国陆军12月5日在得克萨斯州胡德堡基地以行刑队枪决尼达尔·哈桑。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:04:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/us-justice-department-appeals-hasan-execution-stay-ff5337",
+      "reference": [
+        "世界日报",
+        "法广",
+        "公视",
+        "澎湃新闻"
+      ],
+      "section": "us",
+      "sourceCount": 17,
+      "sources": []
+    },
+    {
+      "id": "americans-move-ireland-nearly-20000-bc9c71",
+      "title": "美国赴爱尔兰移居人数两年增至近两万",
+      "description": "近年从美国迁往爱尔兰的人数明显上升。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:01:12+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/americans-move-ireland-nearly-20000-bc9c71",
+      "reference": [
+        "公视"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "bristol-team-maps-global-canopy-atlas-ab6b91",
+      "title": "布里斯托大学团队绘制全球树冠三维图集",
+      "description": "英国布里斯托大学牵头的国际研究团队整合近3500组光达测量数据，制作出覆盖56个国家的全球树冠三维图集。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:01:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/bristol-team-maps-global-canopy-atlas-ab6b91",
+      "reference": [
+        "公视"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "duterte-stands-trial-icc-crimes-against-humanity-ef2d27",
+      "title": "杜特蒂在国际刑事法院因危害人类罪受审",
+      "description": "菲律宾前总统罗德里戈·杜特蒂于2026年11月30日在荷兰海牙国际刑事法院（ICC）出庭受审。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:01:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/duterte-stands-trial-icc-crimes-against-humanity-ef2d27",
+      "reference": [
+        "公视"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "estonia-closes-russia-border-d07c6b",
+      "title": "爱沙尼亚关闭对俄陆路口岸至少六个月",
+      "description": "爱沙尼亚以国家安全为由，关闭与俄罗斯接壤的陆路口岸至少6个月，并在边境检查站部署防御障碍。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:01:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/estonia-closes-russia-border-d07c6b",
+      "reference": [
+        "公视"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "kadokawa-malaysia-team-cocreates-manga-japan-market-879462",
+      "title": "角川携马来西亚团队共制漫画销往日本",
+      "description": "角川与马来西亚漫画团队以跨国分工方式制作《X探险特工队》，这部马来西亚创作的漫画已进入日本及其他海外市场。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:01:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/kadokawa-malaysia-team-cocreates-manga-japan-market-879462",
+      "reference": [
+        "公视"
+      ],
+      "section": "culture",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "uk-england-schools-curriculum-gcse-reform-a89f2e",
+      "title": "英国政府拟改革英格兰中学课纲及GCSE考试",
+      "description": "英国政府近日提出英格兰中学课程和GCSE考试改革方案。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:01:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/uk-england-schools-curriculum-gcse-reform-a89f2e",
+      "reference": [
+        "公视"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "japan-plans-low-interest-defense-loans-bb1ae6",
       "title": "共同社称日本拟以低息贷款扶持防卫产业",
       "description": "日本政府计划以长期低息贷款扶持小型无人机、人工智能等军民两用防卫项目，资金用于扩建工厂、添置设备和研发。",
@@ -84,6 +527,60 @@
       ],
       "section": "asia",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "korean-tourists-tsushima-mounjaro-logistics-disrupted-87b7a9",
+      "title": "韩国游客赴对马岛取猛健乐致当地物流受阻",
+      "description": "韩国游客近期乘渡轮前往日本长崎县对马岛领取猛健乐，集中取件已严重影响当地物流。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:00:15+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/korean-tourists-tsushima-mounjaro-logistics-disrupted-87b7a9",
+      "reference": [
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "spain-peoples-party-wins-without-majority-0f95c2",
+      "title": "西班牙人民党胜选但未获议会多数",
+      "description": "西班牙国会选举中，人民党在众议院350个席位中赢得132席，成为第一大党，但距离176席的过半门槛还差44席。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:00:15+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/spain-peoples-party-wins-without-majority-0f95c2",
+      "reference": [
+        "公视"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "gaza-doctors-documentary-oscars-eligibility-3aa448",
+      "title": "纪录片《美国医生》挺进奥斯卡角逐",
+      "description": "纪录片《美国医生》挺进奥斯卡角逐。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T01:00:14+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/gaza-doctors-documentary-oscars-eligibility-3aa448",
+      "reference": [
+        "公视"
+      ],
+      "section": "culture",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -221,27 +718,6 @@
       "sources": []
     },
     {
-      "id": "netanyahu-eisenkot-agree-power-sharing-3d6874",
-      "title": "艾森科特组建少数派政府寻求国会批准",
-      "description": "以色列正直党党魁艾森科特于当地时间12月6日晚、组阁期限届满前约3小时通知总统赫佐格，称已完成组阁，并将把第38届政府提交国会寻求批准。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T00:17:31+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/netanyahu-eisenkot-agree-power-sharing-3d6874",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "财新",
-        "日本放送协会"
-      ],
-      "section": "world",
-      "sourceCount": 21,
-      "sources": []
-    },
-    {
       "id": "china-securities-regulator-reports-governance-campaign-31ff88",
       "title": "证监会公布上市公司治理专项行动阶段性进展",
       "description": "中国证监会12月6日公布2026年新一轮上市公司治理专项行动的阶段性进展，并表示将继续整治大股东违规占用资金、违规担保等问题。",
@@ -313,27 +789,6 @@
       ],
       "section": "life",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "众院公布黄仁勋闭门作证记录披露安全疏漏",
-      "description": "美国众议院外交委员会和中国问题特别委员会公布英伟达首席执行官黄仁勋的闭门作证记录。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T23:50:13+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-23",
-      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "纽约时报",
-        "中央通訊社"
-      ],
-      "section": "us",
-      "sourceCount": 485,
       "sources": []
     },
     {
@@ -415,26 +870,6 @@
       ],
       "section": "china",
       "sourceCount": 41,
-      "sources": []
-    },
-    {
-      "id": "nasdaq-launches-23-hour-stock-trading-fac872",
-      "title": "美国五家交易所将启动每周五天23小时交易",
-      "description": "纳斯达克、NYSE Arca、Cboe旗下EDGX、MEMX和24X将于美东时间12月6日晚9时启动每周五天、每日23小时的股票交易安排。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T23:06:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/nasdaq-launches-23-hour-stock-trading-fac872",
-      "reference": [
-        "中央通訊社",
-        "第一财经",
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -643,27 +1078,6 @@
       ],
       "section": "us",
       "sourceCount": 36,
-      "sources": []
-    },
-    {
-      "id": "nvidia-delays-quarterly-sec-filing-11ffdb",
-      "title": "辉达因内控重大缺失延后提交季度报告",
-      "description": "辉达因财务报告内部控制存在重大缺失，推迟向美国证券交易委员会提交截至2026年10月25日季度的10-Q报告。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T18:28:21+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/nvidia-delays-quarterly-sec-filing-11ffdb",
-      "reference": [
-        "中央通訊社",
-        "法广",
-        "第一财经",
-        "世界日报"
-      ],
-      "section": "business",
-      "sourceCount": 14,
       "sources": []
     },
     {
@@ -890,26 +1304,6 @@
       "sources": []
     },
     {
-      "id": "beijing-japanese-school-marks-50th-anniversary-6ece3a",
-      "title": "北京日本人学校举行建校50周年纪念活动",
-      "description": "北京日本人学校建校50周年纪念活动于12月5日在北京举行。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T14:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/beijing-japanese-school-marks-50th-anniversary-6ece3a",
-      "reference": [
-        "共同网",
-        "中央通訊社",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "takeshi-iwaya-urges-japan-china-dialogue-95359c",
       "title": "岩屋毅称日本应主动对华沟通改善关系",
       "description": "日本前外相、自民党议员岩屋毅12月4日表示，日中关系恶化的起因在日本，并呼吁日本政府主动与中国接触、推动对话。",
@@ -1084,24 +1478,6 @@
       "sources": []
     },
     {
-      "id": "cctv-investigation-industrial-waste-road-projects-edb4f7",
-      "title": "央视调查发现多地工业固废违规流入道路工程",
-      "description": "总台《财经调查》调查发现，山东、山西、湖南、河北等地存在工业固废未按规范处置、违规销售或转运的情况，部分废渣被用于道路等工程。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T13:31:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/cctv-investigation-industrial-waste-road-projects-edb4f7",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "japan-deploys-type-25-high-speed-glide-missile-429a42",
       "title": "日本陆自计划在北海道部署高速滑翔弹",
       "description": "日本陆上自卫队计划于12月11日在北海道上富良野驻屯地部署“25式高速滑翔弹”。",
@@ -1174,27 +1550,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-reportedly-tests-space-weapon-6e9cbb",
-      "title": "据报中国用在轨卫星尝试拦截地面导弹",
-      "description": "中国据报于2026年10月下旬利用在轨卫星发射弹体，尝试拦截一枚从地面发射的导弹。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T13:06:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/china-reportedly-tests-space-weapon-6e9cbb",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "德国之声",
-        "英国广播公司"
-      ],
-      "section": "china",
-      "sourceCount": 13,
       "sources": []
     },
     {
@@ -1918,25 +2273,6 @@
       "sources": []
     },
     {
-      "id": "ratcliffe-says-jensen-huang-should-disclose-relationship-ee1647",
-      "title": "美国中情局局长称黄仁勋应申报亲密关系",
-      "description": "美国中央情报局局长约翰·拉特克利夫12月5日在加州里根国防论坛接受采访时说，美国多个情报部门曾关注中国商人黄乐的动向，也追踪中国获取英伟达先进芯片的行动。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T07:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/ratcliffe-says-jensen-huang-should-disclose-relationship-ee1647",
-      "reference": [
-        "世界日报",
-        "联合早报"
-      ],
-      "section": "us",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "anwar-orders-review-us-chip-curbs-impact-285571",
       "title": "安华要求部长研究美芯片新限制对马半导体业影响",
       "description": "马来西亚首相安华要求贸工部长佐哈里和第二财长阿米尔韩沙评估美国收紧芯片出口限制对马来西亚半导体产业的影响。",
@@ -2026,27 +2362,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "us-justice-department-appeals-hasan-execution-stay-ff5337",
-      "title": "美国陆军枪决胡德堡枪击案凶手哈桑",
-      "description": "美国陆军12月5日在得克萨斯州胡德堡基地以行刑队枪决尼达尔·哈桑。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T06:28:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/us-justice-department-appeals-hasan-execution-stay-ff5337",
-      "reference": [
-        "世界日报",
-        "法广",
-        "公视",
-        "澎湃新闻"
-      ],
-      "section": "us",
-      "sourceCount": 16,
       "sources": []
     },
     {
@@ -2492,26 +2807,6 @@
       "sources": []
     },
     {
-      "id": "kushner-postwar-security-talks-progress-0c9444",
-      "title": "拉特克利夫称普京至少明年春季才考虑外交选项",
-      "description": "美国中央情报局局长拉特克利夫12月5日在加利福尼亚州里根国防论坛表示，俄罗斯准备整个冬季继续作战。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T03:49:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/kushner-postwar-security-talks-progress-0c9444",
-      "reference": [
-        "公视",
-        "法广",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "tianwen-2-collects-asteroid-sample-71d233",
       "title": "天问二号成功采集小行星样品并复飞",
       "description": "天问二号探测器于2026年12月5日成功采集小行星2016 HO3样品，随后顺利复飞。",
@@ -2528,44 +2823,6 @@
       ],
       "section": "tech",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "europe-extreme-weather-costs-112-billion-euros-972bf7",
-      "title": "欧洲今夏极端天气造成1120亿欧元经济损失",
-      "description": "一项发表于《通讯-地球与环境》的研究估算，2026年夏季热浪、干旱和洪水使欧洲经济活动损失约1120亿欧元，相当于2025年同期损失的约2.6倍。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T03:06:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/europe-extreme-weather-costs-112-billion-euros-972bf7",
-      "reference": [
-        "联合早报",
-        "法广",
-        "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "english-channel-boat-accident-kills-two-men-f78375",
-      "title": "英吉利海峡小船事故致两名男子死亡",
-      "description": "两名男子乘坐小型船只横渡英吉利海峡时死亡，肯特郡警方正调查事故经过。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T03:03:42+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/english-channel-boat-accident-kills-two-men-f78375",
-      "reference": [
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2989,42 +3246,6 @@
       "sources": []
     },
     {
-      "id": "philippines-central-bank-may-hike-again-bb00f8",
-      "title": "菲律宾央行行长称年底前仍可能加息",
-      "description": "菲律宾央行行长雷莫洛纳12月5日在央行研讨会记者会上说，若通胀高于央行预期，年底前再次加息的可能性会增加。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T11:07:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/philippines-central-bank-may-hike-again-bb00f8",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "boston-school-committee-approves-school-closures-47cb39",
-      "title": "波士顿学区委员会通过三所公校关闭方案",
-      "description": "波士顿学区委员会12月2日晚投票通过关闭三所公立学校的方案，涉及东波士顿幼儿教育中心、大埃格尔斯顿高中和查尔斯镇高中，相关行政程序由此启动。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/boston-school-committee-approves-school-closures-47cb39",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-airlines-raise-domestic-fuel-surcharges-a01ee9",
       "title": "多家航空公司上调中国境内航线燃油附加费",
       "description": "多家航空公司提高中国境内航线客票的燃油附加费，新标准适用于12月5日（含）起售出的机票。",
@@ -3155,27 +3376,6 @@
       "sources": []
     },
     {
-      "id": "oecd-raises-global-growth-forecasts-6f7e0e",
-      "title": "经合组织将2026年全球增长预测上调至3.2%",
-      "description": "经济合作与发展组织（OECD）12月4日发布最新《经济展望》，将2026年全球经济增长预测从9月估计的2.9%上调至3.2%，并预计2027年和2028年均增长3.3%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T09:30:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/oecd-raises-global-growth-forecasts-6f7e0e",
-      "reference": [
-        "澎湃新闻",
-        "中央通訊社",
-        "第一财经",
-        "联合早报"
-      ],
-      "section": "business",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "report-maps-community-reuse-practices-19c0e4",
       "title": "报告梳理多地社区重复使用实践模式",
       "description": "近日，《社区型重复使用：从一次性到重复使用的地方实践》报告发布，梳理多地社区项目，并探讨如何让重复使用进入日常生活。",
@@ -3194,43 +3394,6 @@
       "sources": []
     },
     {
-      "id": "lilly-orforglipron-china-commercial-supply-ed879c",
-      "title": "礼来口服减重药在中国启动商业供货",
-      "description": "礼来中国启动奥氟格列隆（穆优达）在中国的商业供货，首批药品自12月4日起陆续供应医疗机构、药品零售机构及符合许可和监管要求的电商平台。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T09:22:43.506566+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/lilly-orforglipron-china-commercial-supply-ed879c",
-      "reference": [
-        "澎湃新闻",
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "takaichi-five-year-defense-spending-stance-53e3d2",
-      "title": "共同社称高市拟下周就五年防卫费总额表态",
-      "description": "据共同社援引相关人士报道，高市早苗拟下周说明2027年度起五年防卫费总额，政府考虑将表态时间定在12月11日、专家会议提交报告后。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T09:09:34+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/takaichi-five-year-defense-spending-stance-53e3d2",
-      "reference": [
-        "共同网"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "silicon-valley-backs-open-weight-models-2a3b7c",
       "title": "黄仁勋风波后硅谷支持开放权重模型的声音增强",
       "description": "黄仁勋风波发生后，硅谷支持开放权重人工智能模型的声音增多。",
@@ -3245,24 +3408,6 @@
         "中央通訊社"
       ],
       "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "us-military-kadena-parachute-training-04127a",
-      "title": "美军在嘉手纳基地再次实施伞降训练",
-      "description": "美军12月5日上午在冲绳县嘉手纳基地进行伞降训练。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T08:46:29+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/us-military-kadena-parachute-training-04127a",
-      "reference": [
-        "共同网"
-      ],
-      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
@@ -3359,25 +3504,6 @@
       "sources": []
     },
     {
-      "id": "hong-kong-festival-drops-japanese-artists-bbf5f7",
-      "title": "共同社称港府要求音乐节排除日本艺人",
-      "description": "共同社援引活动相关人士称，香港政府在Clockenflap场地使用协商中提出不邀请日本艺人的条件，并表示若邀请日本艺人便不提供场地。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T06:23:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/hong-kong-festival-drops-japanese-artists-bbf5f7",
-      "reference": [
-        "中央通訊社",
-        "共同网"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "chinese-heirs-face-us-estate-tax-4ec0f6",
       "title": "南加州华人子女继承房产面临高额遗产税",
       "description": "据《世界日报》报道，一名未移居美国的华人去世后，其名下价值约100万美元的南加州房产令已在美国取得税务居民身份的子女面临遗产税问题。",
@@ -3393,24 +3519,6 @@
       ],
       "section": "life",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "childrens-place-closes-us-stores-f89833",
-      "title": "The Children’s Place宣布关闭全美门店",
-      "description": "童装零售商The Children’s Place宣布将关闭美国各地门店，并以折扣清货。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T06:12:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/childrens-place-closes-us-stores-f89833",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "business",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3484,24 +3592,6 @@
         "联合早报"
       ],
       "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "lei-jun-qiu-bojun-end-kingsoft-voting-pact-737488",
-      "title": "雷军与求伯君终止金山软件投票同意安排",
-      "description": "雷军与求伯君于2026年12月4日签署协议，终止双方此前在金山软件的投票同意安排。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T05:20:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/lei-jun-qiu-bojun-end-kingsoft-voting-pact-737488",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -3690,24 +3780,6 @@
       "sources": []
     },
     {
-      "id": "us-youth-switches-flip-phone-confidence-967da5",
-      "title": "美国23岁青年改用翻盖手机找回自信",
-      "description": "一名23岁青年改用翻盖式功能手机，尝试减少对智能手机的依赖。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T13:19:24+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/us-youth-switches-flip-phone-confidence-967da5",
-      "reference": [
-        "公视"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "qianxin-subsidiary-banned-military-procurement-5b64c0",
       "title": "奇安信网神被禁参加全军采购活动三年",
       "description": "奇安信全资子公司奇安信网神信息技术（北京）股份有限公司因参与项目采购时存在违规行为，被军队采购网禁止参加全军物资工程服务采购活动三年。",
@@ -3798,43 +3870,6 @@
         "澎湃新闻"
       ],
       "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "qiu-wenxing-china-engage-us-lawmakers-243fb0",
-      "title": "邱文星称中方将加强与美国新一届国会沟通",
-      "description": "中国驻美公使邱文星表示，中方将加强同美国新一届国会议员沟通，向他们说明中美关系，并接触共和、民主两党人士。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T11:23:21+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/qiu-wenxing-china-engage-us-lawmakers-243fb0",
-      "reference": [
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "zhoushan-fishing-vessel-sinks-five-missing-eaa794",
-      "title": "浙岱渔02609船在舟山海域沉没5人失联",
-      "description": "浙岱渔02609船于12月3日23时许在浙江舟山海域沉没，船上5人失联。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T10:50:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/zhoushan-fishing-vessel-sinks-five-missing-eaa794",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
       "sourceCount": 1,
       "sources": []
     },
@@ -4206,24 +4241,6 @@
       "sources": []
     },
     {
-      "id": "agc-recycles-solar-panel-glass-a88829",
-      "title": "AGC推进废旧光伏玻璃水平回收",
-      "description": "日本AGC正将废旧光伏面板中的玻璃重新用于平板玻璃生产，住友商事则携手澳大利亚和新西兰企业，建设废旧电动汽车电池回收、再利用和再资源化供应链。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T22:09:25+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/agc-recycles-solar-panel-glass-a88829",
-      "reference": [
-        "日经"
-      ],
-      "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "yingda-confirms-na-wei-death-330307",
       "title": "主持人演员那威因病去世享年58岁",
       "description": "主持人、演员那威于2026年12月3日去世，享年58岁。",
@@ -4260,25 +4277,6 @@
       ],
       "section": "culture",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "eu-finds-meta-scam-ad-risk-failings-c810b1",
-      "title": "欧盟初步认定Meta未充分防范诈骗广告",
-      "description": "欧盟委员会12月3日初步认定，Meta未充分评估和降低Facebook、Instagram上的诈骗广告风险，涉嫌违反《数字服务法》，并要求整改。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T13:46:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/eu-finds-meta-scam-ad-risk-failings-c810b1",
-      "reference": [
-        "法广",
-        "澎湃新闻"
-      ],
-      "section": "tech",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -4722,42 +4720,6 @@
       "url": "https://kaopu.news/story/2026-12-01/paul-french-revisits-puyi-forbidden-city-7a1957",
       "reference": [
         "纽约时报"
-      ],
-      "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "singapore-national-library-exhibits-four-classics-artifacts-7276f7",
-      "title": "新加坡国家图书馆将展出四大名著41件珍贵展品",
-      "description": "新加坡国家图书馆将于12月8日起在10楼举办中英双语展览“四大名著：经典再叙”，展期六个月，观众可免费入场。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T02:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/singapore-national-library-exhibits-four-classics-artifacts-7276f7",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "chinese-dramas-enter-netflix-global-top-ten-c1bc74",
-      "title": "至少五部中国大陆剧集进入Netflix全球非英语周榜前十",
-      "description": "彭博社援引Netflix榜单数据称，今年至少有5部中国大陆剧集进入该平台全球非英语剧集周榜前十；去年榜单前十没有中国大陆剧集。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T12:16:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/chinese-dramas-enter-netflix-global-top-ten-c1bc74",
-      "reference": [
-        "澎湃新闻"
       ],
       "section": "culture",
       "sourceCount": 1,
