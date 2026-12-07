@@ -1,11 +1,108 @@
 {
   "details": {
     "date": "2026-12-07",
-    "timestamp": 1796664651,
+    "timestamp": 1796679860,
     "totalPages": 1,
-    "total": 265
+    "total": 266
   },
   "stories": [
+    {
+      "id": "us-flu-season-at-least-3400-deaths-00300d",
+      "title": "加州流感季提前加剧已致198人死亡",
+      "description": "加州本季流感活动较往年提前增强，病毒检测阳性率已达“极高”水平，急诊就诊和住院人数仍在增加。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T21:18:36+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/us-flu-season-at-least-3400-deaths-00300d",
+      "reference": [
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "global-defense-firms-record-sales-bde0fd",
+      "title": "全球百大军工企业2025年销售额创新高",
+      "description": "斯德哥尔摩国际和平研究所（SIPRI）2026年12月7日发布报告称，全球百大军工企业2025年武器及军事服务销售额同比增长7.7%，达到7660亿美元，创下新高。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T21:08:27+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/global-defense-firms-record-sales-bde0fd",
+      "reference": [
+        "共同网",
+        "中央通訊社",
+        "法广",
+        "日经"
+      ],
+      "section": "world",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "justice-department-investigates-nvidia-no-crime-evidence-4c986c",
+      "title": "美国司法部称暂无英伟达及黄仁勋犯罪证据",
+      "description": "美国司法部称，目前没有证据显示英伟达或首席执行官黄仁勋涉嫌犯罪。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T20:55:03+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/justice-department-investigates-nvidia-no-crime-evidence-4c986c",
+      "reference": [
+        "第一财经",
+        "联合早报",
+        "澎湃新闻",
+        "日经"
+      ],
+      "section": "tech",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "european-parliament-backs-de-cos-ecb-chief-c2f24a",
+      "title": "欧洲议会经委会支持德科斯出任欧洲央行行长",
+      "description": "当地时间12月7日，欧洲议会经济与货币事务委员会表决支持欧盟理事会提出的任命方案，拟由巴勃罗·埃尔南德斯·德科斯出任下一任欧洲央行行长。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T20:41:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/european-parliament-backs-de-cos-ecb-chief-c2f24a",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "toronto-declares-mpox-outbreak-fbdf50",
+      "title": "多伦多公共卫生局宣布猴痘疫情达到暴发水平",
+      "description": "多伦多公共卫生局于12月7日宣布，当地猴痘疫情已达到暴发水平，并公布六场临时疫苗接种安排。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T20:11:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/toronto-declares-mpox-outbreak-fbdf50",
+      "reference": [
+        "星岛日报加拿大版"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "yuesheng-wang-hydro-quebec-acquitted-9bf1e0",
       "title": "魁北克水电局前研究员王跃生被判无罪",
@@ -854,26 +951,6 @@
       ],
       "section": "asia",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "global-defense-firms-record-sales-bde0fd",
-      "title": "全球百大军火商去年销售额升至7660亿美元",
-      "description": "斯德哥尔摩国际和平研究所（SIPRI）12月7日发布报告称，2025年全球百大军火商军火销售收入合计7660亿美元，同比增长7.7%，创下新高。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T13:03:44+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/global-defense-firms-record-sales-bde0fd",
-      "reference": [
-        "共同网",
-        "中央通訊社",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2338,24 +2415,6 @@
       "sources": []
     },
     {
-      "id": "brazil-court-upholds-sentence-reduction-law-3f61a5",
-      "title": "巴西最高法院多数大法官认定减刑法合宪",
-      "description": "巴西最高法院多数大法官认定，2025年通过的一项法律符合宪法。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T07:31:45+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/brazil-court-upholds-sentence-reduction-law-3f61a5",
-      "reference": [
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-telecom-unveils-hong-kong-ai-computing-center-097751",
       "title": "中国电信香港AI智算中心揭幕并计划月内投产",
       "description": "中国电信香港AI智算中心12月7日在香港新界将军澳揭幕，计划于12月投产，为大模型训练、科研和产业智能化提供算力。",
@@ -2802,24 +2861,6 @@
       ],
       "section": "asia",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "trump-kim-jong-un-meet-soon-453435",
-      "title": "特朗普称与金正恩关系良好并将不久后会面",
-      "description": "美国总统特朗普表示，他与朝鲜国务委员会委员长金正恩关系良好，双方不久后将会面。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T05:38:19+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/trump-kim-jong-un-meet-soon-453435",
-      "reference": [
-        "韩国国际广播电台"
-      ],
-      "section": "us",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3352,27 +3393,6 @@
       ],
       "section": "culture",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "justice-department-investigates-nvidia-no-crime-evidence-4c986c",
-      "title": "美司法部长称英伟达及黄仁勋暂无犯罪证据",
-      "description": "美国司法部长托德·布兰奇12月6日接受美国广播公司采访时表示，司法部目前没有证据显示英伟达或其首席执行官黄仁勋涉及犯罪。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T00:42:36+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/justice-department-investigates-nvidia-no-crime-evidence-4c986c",
-      "reference": [
-        "第一财经",
-        "联合早报",
-        "澎湃新闻",
-        "日经"
-      ],
-      "section": "tech",
-      "sourceCount": 4,
       "sources": []
     },
     {
