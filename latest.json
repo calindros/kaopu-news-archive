@@ -1,11 +1,261 @@
 {
   "details": {
     "date": "2026-12-07",
-    "timestamp": 1796624805,
+    "timestamp": 1796628194,
     "totalPages": 1,
-    "total": 259
+    "total": 261
   },
   "stories": [
+    {
+      "id": "moreno-congress-vote-chinese-connected-car-ban-6fe710",
+      "title": "美国众议院本周将表决拟禁中国汽车法案",
+      "description": "美国众议院计划于12月7日当周表决《2026年联网汽车安全法案》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T06:13:15+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/moreno-congress-vote-chinese-connected-car-ban-6fe710",
+      "reference": [
+        "联合早报",
+        "朝鲜日报",
+        "财新",
+        "韩民族日报"
+      ],
+      "section": "us",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "minimax-launches-open-source-m4-model-9338fb",
+      "title": "闫俊杰称M4强化学习投入预训练两成算力",
+      "description": "MiniMax于12月3日发布旗舰模型M4。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T06:12:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/minimax-launches-open-source-m4-model-9338fb",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "财新"
+      ],
+      "section": "ai",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "nasdaq-launches-23-hour-stock-trading-fac872",
+      "title": "纳斯达克等平台启动美股每日23小时交易",
+      "description": "美国纳斯达克和纽约证券交易所旗下电子平台NYSE Arca等交易平台已启动美股“23/5”制度：美东时间12月6日21时起，市场每周开放5天、每天交易23小时。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T06:11:04+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/nasdaq-launches-23-hour-stock-trading-fac872",
+      "reference": [
+        "中央通訊社",
+        "第一财经",
+        "澎湃新闻",
+        "共同网"
+      ],
+      "section": "business",
+      "sourceCount": 14,
+      "sources": []
+    },
+    {
+      "id": "trump-pushes-eisenhower-building-paint-plan-b003f8",
+      "title": "据报特朗普政府拟刷白艾森豪大楼外墙",
+      "description": "据世界日报援引CNN报道，特朗普政府计划把艾森豪行政办公大楼的灰色花岗岩外墙涂成白色，以统一白宫建筑群的视觉风格。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/trump-pushes-eisenhower-building-paint-plan-b003f8",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "trump-urges-fed-steep-rate-cuts-821607",
+      "title": "特朗普敦促美联储迅速大幅降息",
+      "description": "美国总统特朗普6日在社交平台Truth Social发文，批评美国利率过高，要求美联储尽快大幅降息，而非只作小幅调整。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/trump-urges-fed-steep-rate-cuts-821607",
+      "reference": [
+        "澎湃新闻",
+        "世界日报"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "netanyahu-eisenkot-agree-power-sharing-3d6874",
+      "title": "艾森科特宣布组建少数派紧急政府待议会表决",
+      "description": "以色列正直党领导人艾森科特当地时间12月6日通知总统赫尔佐格，称已组建新一届政府，并计划本周提交议会进行信任投票。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T05:55:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-28",
+      "url": "https://kaopu.news/story/2026-11-28/netanyahu-eisenkot-agree-power-sharing-3d6874",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "财新",
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 27,
+      "sources": []
+    },
+    {
+      "id": "trump-kim-jong-un-meet-soon-453435",
+      "title": "特朗普称与金正恩关系良好并将不久后会面",
+      "description": "美国总统特朗普表示，他与朝鲜国务委员会委员长金正恩关系良好，双方不久后将会面。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T05:38:19+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/trump-kim-jong-un-meet-soon-453435",
+      "reference": [
+        "韩国国际广播电台"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "cambridge-ai-identifies-all-13-kidney-cancers-b07fc8",
+      "title": "剑桥团队用AI找出全部13例肾癌",
+      "description": "剑桥大学早期癌症研究所牵头的团队使用了一款新开发的人工智能工具，并用约克郡肾癌筛查试验近4000名参与者的CT影像检验其表现。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T05:34:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/cambridge-ai-identifies-all-13-kidney-cancers-b07fc8",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "rfi-reports-malaysia-plans-deport-1450-myanmar-migrants-64584a",
+      "title": "法广称马来西亚计划遣返约1450名缅甸移民",
+      "description": "据法广报道，马来西亚计划遣返约1450名缅甸移民，这批人将搭乘三艘缅甸海军舰艇返回缅甸。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T05:33:43+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/rfi-reports-malaysia-plans-deport-1450-myanmar-migrants-64584a",
+      "reference": [
+        "法广"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "lg-energy-solution-cyberattack-halts-global-production-5990b9",
+      "title": "LG能源解决方案因网攻暂停全球生产",
+      "description": "韩国电池企业LG能源解决方案在2026年12月6日凌晨发现外部网络攻击后，预防性关闭网络系统，全球生产设施因此全部停产。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T05:33:42+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/lg-energy-solution-cyberattack-halts-global-production-5990b9",
+      "reference": [
+        "中央通訊社",
+        "朝鲜日报",
+        "韩国国际广播电台",
+        "法广"
+      ],
+      "section": "business",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "zelenskyy-unannounced-britain-visit-cooperation-2c499e",
+      "title": "泽连斯基未预告访英寻求加强合作",
+      "description": "乌克兰总统泽连斯基未事先公布行程访问英国，寻求加强合作。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T05:33:42+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/zelenskyy-unannounced-britain-visit-cooperation-2c499e",
+      "reference": [
+        "法广"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "woolworths-cyberattack-customer-data-stolen-a45685",
+      "title": "黑客声称暗网出售伍尔沃斯逾千万顾客资料",
+      "description": "澳大利亚零售商伍尔沃斯确认，客户数据库上周遭到黑客入侵。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T05:30:43+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/woolworths-cyberattack-customer-data-stolen-a45685",
+      "reference": [
+        "法广",
+        "SBS"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "taiwan-executive-yuan-weighs-foreign-agent-registration-13e81c",
+      "title": "台湾行政院研议修法纳入外国代理人登记制度",
+      "description": "台湾行政院正研议修订《反渗透法》，并考虑纳入外国代理人登记制度，以避免民众主动或被动协助外部势力。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T05:22:14+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/taiwan-executive-yuan-weighs-foreign-agent-registration-13e81c",
+      "reference": [
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
       "title": "曼达尼称川普批准梁杰财家属赴美签证",
@@ -28,6 +278,43 @@
       "sources": []
     },
     {
+      "id": "us-food-companies-warn-2027-price-rises-db79f2",
+      "title": "美国食品企业预警2027年食品价格上涨",
+      "description": "美国食品企业警告，原料、运输和包装等成本增加，2027年食品价格面临上涨压力。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T05:15:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/us-food-companies-warn-2027-price-rises-db79f2",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-ministry-considers-expanded-export-controls-d6bedb",
+      "title": "台湾经济部联手美方调查高端AI服务器违规转运",
+      "description": "台湾经济部表示，针对高端AI服务器违规流入中国大陆的线索，正与美国及台湾检察、调查机关协作；数起相关案件已转入司法调查阶段。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T05:08:27+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/taiwan-ministry-considers-expanded-export-controls-d6bedb",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
       "id": "wang-hsi-ling-dies-aged-97-deb049",
       "title": "台湾前情报局长汪希苓去世享年97岁",
       "description": "台湾前国防部情报局局长、海军退役中将汪希苓于12月6日去世，终年97岁。",
@@ -47,6 +334,42 @@
       "sources": []
     },
     {
+      "id": "taiwan-launches-korea-china-steel-dumping-probe-afdd73",
+      "title": "台湾财政部启动韩中冷轧扁轧钢品反倾销调查",
+      "description": "台湾财政部12月7日宣布，对韩国及中国大陆产的特定冷轧扁轧钢品启动反倾销调查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T05:07:30+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/taiwan-launches-korea-china-steel-dumping-probe-afdd73",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "jensen-huang-scandal-trump-camp-divide-7d865f",
+      "title": "黄仁勋风波令川普阵营内部出现分歧",
+      "description": "围绕辉达首席执行官黄仁勋的桃色丑闻，以及辉达先进芯片对华销售和后续转运争议，川普阵营内部出现分歧。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T05:05:59+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/jensen-huang-scandal-trump-camp-divide-7d865f",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "ivonescimab-trial-results-lift-akeso-shares-b7c213",
       "title": "依沃西三期研究获阳性结果带动康方股价大涨",
       "description": "康方生物海外合作伙伴Summit Therapeutics宣布，依沃西单抗在全球III期HARMONi-3研究的预设无进展生存期（PFS）最终分析中取得显著阳性结果。",
@@ -62,27 +385,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "netanyahu-eisenkot-agree-power-sharing-3d6874",
-      "title": "艾森科特宣布组建少数派紧急政府",
-      "description": "以色列在野党正直党领袖加迪·艾森科特12月6日晚在组阁授权到期前约3小时通知总统赫尔佐格，宣布组建新政府已成为可能，并将把政府提交议会寻求信任。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T04:57:36+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/netanyahu-eisenkot-agree-power-sharing-3d6874",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "财新",
-        "日本放送协会"
-      ],
-      "section": "world",
-      "sourceCount": 24,
       "sources": []
     },
     {
@@ -127,6 +429,24 @@
       "sources": []
     },
     {
+      "id": "mediatek-proposes-intel-tsmc-hybrid-packaging-b56cf8",
+      "title": "联发科据报提出英特尔与台积电混合封装方案",
+      "description": "联发科近期在美国公开的一项专利申请，据中央社援引媒体报道，披露了一种混合封装设计：在有机载板中嵌入英特尔EMIB硅桥，并配合台积电CoWoS-L中介层。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T04:54:19+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/mediatek-proposes-intel-tsmc-hybrid-packaging-b56cf8",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "chiang-ho-seek-explanation-taichung-tied-votes-b6a85f",
       "title": "台中选委会称13处同票不足以认定选务不法",
       "description": "台湾台中市长选举开票结果显示，民进党候选人何欣纯与国民党候选人江启臣在全市1980个投开票所中的13个得票数相同。",
@@ -160,6 +480,42 @@
       ],
       "section": "asia",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "hong-kong-drug-device-regulator-launches-691645",
+      "title": "香港药物及医疗器械监督管理中心成立",
+      "description": "香港药物及医疗器械监督管理中心12月7日成立。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T04:45:13+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/hong-kong-drug-device-regulator-launches-691645",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "jpmorgan-order-error-taiwan-stocks-limit-down-f5c8db",
+      "title": "摩根大通证券承认失误致16档台股跌停成交",
+      "description": "12月4日台湾股市盘后零股交易中，16只权重股以跌停价成交。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T04:40:06+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/jpmorgan-order-error-taiwan-stocks-limit-down-f5c8db",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -252,6 +608,43 @@
         "联合早报"
       ],
       "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "aoun-urges-calm-after-hezbollah-smuggling-protests-8df35d",
+      "title": "真主党支持者封堵贝鲁特机场公路抗议进入第六天",
+      "description": "黎巴嫩政府12月1日将涉及13名被控替真主党走私炸药者的案件移交最高司法委员会审理，随后真主党支持者展开连续示威。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T04:03:41+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/aoun-urges-calm-after-hezbollah-smuggling-protests-8df35d",
+      "reference": [
+        "联合早报",
+        "法广"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "nauru-court-remands-chinese-asylum-cases-994368",
+      "title": "法新社称诺鲁法院发回两起中国庇护案重审",
+      "description": "法新社查阅2026年5月至11月的法院判决后发现，至少4名中国籍寻求庇护者已对诺鲁拒绝其申请提起上诉。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T04:03:40+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/nauru-court-remands-chinese-asylum-cases-994368",
+      "reference": [
+        "法广"
+      ],
+      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -597,27 +990,6 @@
       ],
       "section": "us",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "nasdaq-launches-23-hour-stock-trading-fac872",
-      "title": "纳斯达克与NYSE Arca启动美股23/5交易",
-      "description": "纳斯达克和纽约证券交易所旗下电子交易平台NYSE Arca已启动美股“23/5”交易模式。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T02:45:06+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/nasdaq-launches-23-hour-stock-trading-fac872",
-      "reference": [
-        "中央通訊社",
-        "第一财经",
-        "澎湃新闻",
-        "共同网"
-      ],
-      "section": "business",
-      "sourceCount": 12,
       "sources": []
     },
     {
@@ -1319,25 +1691,6 @@
       "sources": []
     },
     {
-      "id": "taiwan-ministry-considers-expanded-export-controls-d6bedb",
-      "title": "台湾经济部研议扩大高端芯片出口管制配套",
-      "description": "台湾经济部6日晚发布三点声明称，正与美国合作调查高端AI服务器经第三地违规转运，并依台美对等贸易协定承诺及《贸易法》授权，研究扩大高端芯片等高科技产品的出口管制配套，同时与业者沟通。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T00:24:30+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/taiwan-ministry-considers-expanded-export-controls-d6bedb",
-      "reference": [
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "china-cyber-bureau-publishes-five-aiding-cases-31df86",
       "title": "公安部网安局公布5起帮信罪典型案例",
       "description": "公安部网安局公布5起帮助信息网络犯罪活动罪典型案例，涉及服务器技术支持、涉诈电话通信传输、批量发送诈骗短信、远程拨打诈骗电话和网络支付账号实名认证等环节。",
@@ -1673,24 +2026,6 @@
         "澎湃新闻"
       ],
       "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "trump-urges-fed-steep-rate-cuts-821607",
-      "title": "特朗普敦促美联储迅速大幅下调利率",
-      "description": "美国总统特朗普当地时间12月6日在社交平台发帖，称美国利率过高，并要求美联储尽快大幅降息。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T16:33:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/trump-urges-fed-steep-rate-cuts-821607",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -2241,24 +2576,6 @@
       "sources": []
     },
     {
-      "id": "france-baltic-ministers-urge-russia-ceasefire-56796b",
-      "title": "法国与波罗的海三国外长促俄立即无条件停火",
-      "description": "法国与爱沙尼亚、拉脱维亚、立陶宛外长呼吁俄罗斯无条件立即停火，开启乌克兰问题和平谈判。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T11:19:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/france-baltic-ministers-urge-russia-ceasefire-56796b",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "scammers-impersonate-brands-defraud-40-victims-110965",
       "title": "诈骗集团冒名发送钓鱼短信致至少40人受害",
       "description": "诈骗集团近日冒充和欣客运、小三美日及苹果公司，发送虚假的车票和购物交易提醒，制造信用卡遭盗刷的假象。",
@@ -2363,42 +2680,6 @@
         "德国之声"
       ],
       "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "lagarde-world-economic-forum-chair-1f8530",
-      "title": "即将卸任的欧洲央行行长拉加德将出任世界经济论坛主席",
-      "description": "世界经济论坛（WEF）董事会已一致表决同意邀请欧洲央行行长克里斯蒂娜·拉加德出任论坛主席。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T10:08:38.055973+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/lagarde-world-economic-forum-chair-1f8530",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "aoun-urges-calm-after-hezbollah-smuggling-protests-8df35d",
-      "title": "黎巴嫩政府移交真主党走私案后奥恩呼吁降温",
-      "description": "黎巴嫩政府12月1日将涉及13名被控替真主党走私炸药者的案件移交最高司法委员会审理，随后真主党支持者连续举行抗议。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T10:02:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/aoun-urges-calm-after-hezbollah-smuggling-protests-8df35d",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -2625,26 +2906,6 @@
       "sources": []
     },
     {
-      "id": "minimax-launches-open-source-m4-model-9338fb",
-      "title": "MiniMax发布M4并披露强化学习研发进展",
-      "description": "中国人工智能企业MiniMax于12月3日推出旗舰模型M4。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T07:26:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/minimax-launches-open-source-m4-model-9338fb",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "财新"
-      ],
-      "section": "ai",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
       "id": "china-sichuan-ship-joins-navy-service-26cb33",
       "title": "中国海军宣布四川舰即将入列",
       "description": "中国海军12月6日在广东珠海高栏港举行专场发布会，宣布首艘076型两栖攻击舰四川舰入列准备顺利，按照既定计划即将加入人民海军战斗序列。",
@@ -2679,25 +2940,6 @@
       ],
       "section": "asia",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "sri-lanka-raids-suspected-scam-center-e5debe",
-      "title": "斯里兰卡警方突查科伦坡疑似诈骗中心逮捕120名外国人",
-      "description": "斯里兰卡警方12月4日根据一支协助当地调查人员打击跨国犯罪的中国团队提供的情报，突击搜查首都科伦坡一处疑似网络诈骗中心，逮捕120名涉嫌计算机相关犯罪的外国人。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T07:01:47+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/sri-lanka-raids-suspected-scam-center-e5debe",
-      "reference": [
-        "联合早报",
-        "法广"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -3050,60 +3292,6 @@
       "sources": []
     },
     {
-      "id": "lu-shiow-yen-plans-2028-presidential-bid-4802ea",
-      "title": "知情人士称卢秀燕参选2028计划未变",
-      "description": "知情人士称，卢秀燕参选2028年台湾地区领导人选举的方向没有改变，她计划在卸任台中市长前说明后续动向。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T05:18:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/lu-shiow-yen-plans-2028-presidential-bid-4802ea",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "taiwan-police-revise-drug-saliva-screening-standards-c85627",
-      "title": "台湾刑事局将调整毒品唾液快筛检测标准",
-      "description": "台湾刑事局将配合台湾卫生福利部降低毒品唾液快筛的检测阈值，并收紧结果判定标准；检测项目还将新增彩虹烟主要成分α-PiHP。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T04:59:03+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/taiwan-police-revise-drug-saliva-screening-standards-c85627",
-      "reference": [
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "japan-bluefin-tuna-quota-rises-25-percent-1bd439",
-      "title": "国际会议决定日本太平洋蓝鳍金枪鱼大型鱼配额增25%",
-      "description": "日本水产厅称，太平洋蓝鳍金枪鱼资源管理国际会议敲定新配额：自2027年起两年内，日本大型鱼捕捞额度较此前增加25%，小型鱼额度减少6%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T04:56:37+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/japan-bluefin-tuna-quota-rises-25-percent-1bd439",
-      "reference": [
-        "日本放送协会"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "luigi-mangione-seeks-25-year-sentence-a886b3",
       "title": "孟乔内请求联邦法官判刑不超过25年",
       "description": "涉嫌杀害联合健康保险公司首席执行官布赖恩·汤普森的路易吉·孟乔内，12月5日向联邦法院递交量刑材料，请求联邦地区法官玛格丽特·加内特判处他不超过25年监禁，并向汤普森家属道歉。",
@@ -3120,24 +3308,6 @@
       ],
       "section": "us",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "trump-pushes-eisenhower-building-paint-plan-b003f8",
-      "title": "CNN称特朗普推动粉刷艾森豪大楼外墙",
-      "description": "据世界日报援引CNN报道，特朗普正推动将艾森豪行政办公大楼的灰色花岗岩外墙刷成白色，希望使其外观与白宫建筑群更统一。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T04:30:15+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/trump-pushes-eisenhower-building-paint-plan-b003f8",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3214,24 +3384,6 @@
       "sources": []
     },
     {
-      "id": "tianshun-wind-chairman-yan-junxu-detained-9220b2",
-      "title": "天顺风能实控人严俊旭被相关监察委员会留置",
-      "description": "天顺风能12月4日公告称，公司实际控制人、董事长兼总经理严俊旭已被相关监察委员会采取留置措施。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T23:10:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/tianshun-wind-chairman-yan-junxu-detained-9220b2",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "canadian-law-firms-rethink-hourly-billing-70d56f",
       "title": "人工智能促加拿大律所重审按时计费模式",
       "description": "加拿大多家律师事务所正因人工智能提升法律工作的处理效率，重新评估传统按小时计费方式，并尝试固定收费等替代方案。",
@@ -3283,25 +3435,6 @@
       ],
       "section": "ai",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "cbs-nvidia-vstecs-china-government-military-links-a45272",
-      "title": "CBS称辉达伙伴伟仕佳杰有中国政府背景股东及军方关联",
-      "description": "美国哥伦比亚广播公司新闻网（CBS News）披露，辉达在东南亚的核心合作伙伴伟仕佳杰被指有中国政府背景股东及与中国军方相关的人员，并与四家被美国列入黑名单的中国企业有业务往来。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T19:21:50+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/cbs-nvidia-vstecs-china-government-military-links-a45272",
-      "reference": [
-        "中央通訊社",
-        "世界日报"
-      ],
-      "section": "business",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -3359,24 +3492,6 @@
       "sources": []
     },
     {
-      "id": "bay-area-seven-bridges-toll-hike-payment-5139ba",
-      "title": "湾区七座收费大桥明年起按付款方式加价",
-      "description": "湾区七座州属收费大桥将从2027年1月1日起上调通行费。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T14:00:58+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/bay-area-seven-bridges-toll-hike-payment-5139ba",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "singapore-lta-releases-first-autonomous-vehicle-report-19c583",
       "title": "新加坡陆交局发布首份自驾车季度报告",
       "description": "新加坡陆路交通管理局12月4日发布首份自驾车季度报告，披露车队规模、行驶数据及事故调查进展。",
@@ -3392,24 +3507,6 @@
       ],
       "section": "life",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "immigrant-households-welfare-benefits-76-percent-higher-ab143b",
-      "title": "移民研究中心报告称移民户长家庭福利高出76%",
-      "description": "移民研究中心（Center for Immigration Studies）12月2日发布报告称，2023年由移民担任户长的家庭平均每户获得1万3435美元公共福利，比户长在美国出生的家庭高76%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T13:37:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/immigrant-households-welfare-benefits-76-percent-higher-ab143b",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -3539,42 +3636,6 @@
         "联合早报"
       ],
       "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-consumption-tax-reform-collection-shift-c35f95",
-      "title": "中国政府提出优化消费税并推进征收环节后移",
-      "description": "中国政府在2026年3月政府工作报告中提出调整消费税征税范围和税率，并推进部分品目征收环节后移。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T10:13:20.902739+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/china-consumption-tax-reform-collection-shift-c35f95",
-      "reference": [
-        "财新"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "tencent-removes-external-model-quota-caps-fd777d",
-      "title": "澎湃新闻称腾讯取消员工外部模型额度比例限制",
-      "description": "澎湃新闻援引知情人士消息称，腾讯近期在内网发布致歉声明，承认Token额度试点干扰了员工日常工作，并宣布暂停试点。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T10:04:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/tencent-removes-external-model-quota-caps-fd777d",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "ai",
       "sourceCount": 1,
       "sources": []
     },
@@ -4126,26 +4187,6 @@
       ],
       "section": "sports",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "rapidus-delays-advanced-chip-production-69d5bb",
-      "title": "Rapidus据报AI芯片量产推迟至2028年度后",
-      "description": "据日经和共同社报道，Rapidus将分阶段启动2纳米芯片量产：常规产品计划于2027财年下半年投产，面向人工智能（AI）数据中心的高性能产品则排在2028财年以后。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T01:51:33+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/rapidus-delays-advanced-chip-production-69d5bb",
-      "reference": [
-        "中央通訊社",
-        "共同网",
-        "日经"
-      ],
-      "section": "tech",
-      "sourceCount": 3,
       "sources": []
     },
     {
