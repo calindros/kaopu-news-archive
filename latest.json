@@ -1,11 +1,32 @@
 {
   "details": {
     "date": "2026-12-07",
-    "timestamp": 1796636715,
+    "timestamp": 1796639173,
     "totalPages": 1,
-    "total": 262
+    "total": 260
   },
   "stories": [
+    {
+      "id": "tokyo-chinese-student-arrested-over-fatal-platform-push-656f53",
+      "title": "中国留学生涉嫌在东京推女大学生下站台致死",
+      "description": "东京警方正以涉嫌杀人罪调查中国籍日语学校学生张雨轩。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T08:59:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-30",
+      "url": "https://kaopu.news/story/2026-11-30/tokyo-chinese-student-arrested-over-fatal-platform-push-656f53",
+      "reference": [
+        "共同网",
+        "联合早报",
+        "英国广播公司",
+        "德国之声"
+      ],
+      "section": "asia",
+      "sourceCount": 19,
+      "sources": []
+    },
     {
       "id": "trump-urges-fed-steep-rate-cuts-821607",
       "title": "美国总统特朗普敦促美联储迅速大幅降息",
@@ -27,6 +48,24 @@
       "sources": []
     },
     {
+      "id": "dario-amodei-backs-global-ai-pause-26f611",
+      "title": "阿莫戴称若中国参与全球应暂停AI发展",
+      "description": "Anthropic首席执行官达里奥·阿莫戴6日在社交平台X表示，如果中国也参与，且暂停能够覆盖全球并得到验证，全球就应尝试暂停人工智能发展。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T08:31:26+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/dario-amodei-backs-global-ai-pause-26f611",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "china-politburo-sets-2027-economic-agenda-95cfc2",
       "title": "中共中央政治局部署2027年经济工作",
       "description": "中共中央政治局12月7日召开会议，由习近平主持。",
@@ -45,6 +84,24 @@
       ],
       "section": "china",
       "sourceCount": 11,
+      "sources": []
+    },
+    {
+      "id": "holmes-documentary-questions-truth-boundaries-66eab2",
+      "title": "《你能看见一切》以霍姆斯拍摄质疑纪录片真实边界",
+      "description": "纪录片《你能看见一切》记录伊丽莎白·霍姆斯入狱前最后34天的生活，并通过导演出镜、保留创作分歧和情景再现，追问镜头能否让人确认一个人说的是真话。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T08:26:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/holmes-documentary-questions-truth-boundaries-66eab2",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "culture",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -84,6 +141,24 @@
       ],
       "section": "ai",
       "sourceCount": 72,
+      "sources": []
+    },
+    {
+      "id": "musk-attacks-gates-usaid-aid-dispute-ae2f1f",
+      "title": "马斯克连续发帖抨击盖茨引发USAID争议",
+      "description": "埃隆·马斯克自12月5日起在社交媒体连续发帖抨击比尔·盖茨，双方围绕美国国际开发署（USAID）援助项目及其影响公开隔空交锋。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T08:18:38.050926+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/musk-attacks-gates-usaid-aid-dispute-ae2f1f",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "us",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -205,6 +280,42 @@
       "sources": []
     },
     {
+      "id": "taiwan-audit-probes-apache-simulator-budget-overrun-280fc5",
+      "title": "台湾审计部门立案调查阿帕契模拟器预算超支案",
+      "description": "台湾审计部门已就陆军AH-64E阿帕契飞行训练模拟器维护经费超支一事立案，并要求台湾国防部核查详情。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T07:52:54+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/taiwan-audit-probes-apache-simulator-budget-overrun-280fc5",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "landry-pushes-louisiana-data-centers-45e609",
+      "title": "兰德里以税收优惠推动路易斯安纳州数据中心建设",
+      "description": "路易斯安纳州州长杰夫·兰德里正以税收优惠和行政支持，积极推动大型人工智能与云计算数据中心项目，Meta、亚马逊网络服务（AWS）等企业在该州的投资计划涉及数百亿元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T07:50:14+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/landry-pushes-louisiana-data-centers-45e609",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "xi-jinping-hosts-economic-policy-meeting-e2720d",
       "title": "习近平主持党外人士座谈会听取经济工作建议",
       "description": "中共中央12月4日在中南海召开党外人士座谈会，习近平主持会议，听取各民主党派中央、全国工商联负责人和无党派人士代表对2026年经济形势及2027年经济工作的意见建议。",
@@ -221,6 +332,42 @@
       ],
       "section": "china",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "india-semiconductor-industry-trails-taiwan-korea-86b1f6",
+      "title": "印度半导体产业扩张短期仍难追赶台韩先进水平",
+      "description": "印度半导体产业建设正从政策推动进入厂房建设和商业生产阶段：一座晶圆厂已动工，数座封装测试厂开始运营。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T07:44:12+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/india-semiconductor-industry-trails-taiwan-korea-86b1f6",
+      "reference": [
+        "英国广播公司"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "solidigm-reportedly-cancels-new-york-factory-plan-cbfe45",
+      "title": "Solidigm被曝取消纽约450亿美元建厂计划",
+      "description": "据路透社报道，SK海力士美国子公司Solidigm已撤回在纽约州马西地区建设NAND闪存芯片厂的方案，原定投资450亿美元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T07:42:14+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/solidigm-reportedly-cancels-new-york-factory-plan-cbfe45",
+      "reference": [
+        "韩国国际广播电台"
+      ],
+      "section": "business",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -245,24 +392,21 @@
       "sources": []
     },
     {
-      "id": "tokyo-chinese-student-arrested-over-fatal-platform-push-656f53",
-      "title": "东京推人致死案侦查案卷移送检方 嫌疑人未移交",
-      "description": "东京JR马喰町站一名19岁女大学生簗濑遥候车时遭人推下站台，被进站列车撞击身亡。",
+      "id": "rafizi-says-johor-melaka-cash-handouts-common-aef0a0",
+      "title": "拉菲兹称柔佛马六甲州选派钱现象日益普遍",
+      "description": "马来西亚同心党领袖拉菲兹称，柔佛和马六甲州选期间向选民派钱的现象越来越普遍，并认为这显示马来西亚打击贪污的工作出现倒退。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-07T07:38:00+00:00",
+      "updatedAt": "2026-12-07T07:38:46+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/tokyo-chinese-student-arrested-over-fatal-platform-push-656f53",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/rafizi-says-johor-melaka-cash-handouts-common-aef0a0",
       "reference": [
-        "共同网",
-        "联合早报",
-        "英国广播公司",
-        "德国之声"
+        "当今大马"
       ],
       "section": "asia",
-      "sourceCount": 18,
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -393,6 +537,24 @@
       "url": "https://kaopu.news/story/2026-12-07/echo-sails-arctic-svalbard-greenland-0588a6",
       "reference": [
         "SBS"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "tokyo-small-homes-top-100-million-yen-c35cb1",
+      "title": "东京23区新建小型独栋住宅均价首破1亿日元",
+      "description": "东京Kantei公布的统计显示，东京23区新建小型独栋住宅11月平均预期售价达到1亿209万日元，较10月上涨7.1%，创2014年4月开始统计以来新高，均价首次超过1亿日元；同比上涨26%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-07T07:01:59+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/tokyo-small-homes-top-100-million-yen-c35cb1",
+      "reference": [
+        "中央通訊社"
       ],
       "section": "life",
       "sourceCount": 1,
@@ -2608,25 +2770,6 @@
       "sources": []
     },
     {
-      "id": "wadephul-visits-china-ninth-strategic-dialogue-3d2482",
-      "title": "德国外长瓦德富尔将赴北京与王毅举行战略对话",
-      "description": "德国外交部长约翰·瓦德富尔定于12月7日访问北京，并与中国外交部长王毅举行第九轮中德外交与安全战略对话。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T15:34:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/wadephul-visits-china-ninth-strategic-dialogue-3d2482",
-      "reference": [
-        "联合早报",
-        "德国之声"
-      ],
-      "section": "world",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "xiaogang-he-wins-global-climate-research-prize-f82cfb",
       "title": "新加坡国立大学助理教授何小刚获首届全球气候研究奖",
       "description": "新加坡国立大学助理教授何小刚获得首届全球气候研究奖。",
@@ -2801,24 +2944,6 @@
       "sources": []
     },
     {
-      "id": "thailand-biofuel-swap-subsidy-9e0d6a",
-      "title": "泰国政府推出换车补贴推广生物燃料",
-      "description": "泰国首相阿努廷12月4日在第43届泰国国际汽车博览会开幕式上宣布一系列措施，推广B20柴油和E20汽油，包括旧车换新补贴、免费改装旧车、扩大提供生物燃料的加油站网络，并下调生物燃料消费税。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T13:12:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/thailand-biofuel-swap-subsidy-9e0d6a",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "computing-demand-boosts-china-transformer-orders-2d61af",
       "title": "算力需求推升中国特种变压器海外订单",
       "description": "中国电力企业联合会主办的2026年第33届中国国际电力设备及技术展览会于12月3日至5日举行，展示输变电、海上风电及算电协同等领域的设备与方案。",
@@ -2852,45 +2977,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-offshore-wind-capacity-reaches-51270-mw-fde029",
-      "title": "中国海上风电累计装机占全球比重过半",
-      "description": "截至2026年10月底，中国海上风电累计装机达到5127万千瓦，全球占比已超过一半。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T12:56:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/china-offshore-wind-capacity-reaches-51270-mw-fde029",
-      "reference": [
-        "第一财经",
-        "联合早报"
-      ],
-      "section": "business",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "china-csrc-proposes-front-running-penalty-rules-eb9ab8",
-      "title": "证监会拟细化内幕交易及“老鼠仓”处罚标准",
-      "description": "中国证监会12月4日就内幕交易和利用未公开信息交易两项行政处罚规则草案公开征求意见，拟进一步明确违法行为认定及处罚裁量标准。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T12:39:36.591825+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/china-csrc-proposes-front-running-penalty-rules-eb9ab8",
-      "reference": [
-        "联合早报",
-        "第一财经",
-        "财新"
-      ],
-      "section": "business",
-      "sourceCount": 4,
       "sources": []
     },
     {
@@ -2966,24 +3052,6 @@
         "第一财经"
       ],
       "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "jokowi-denies-ordering-prabowo-wiretap-plot-46e678",
-      "title": "佐科首次回应普拉博沃窃听叛国案否认曾下令",
-      "description": "印尼前总统佐科12月4日在个人社交媒体账号发布一段四分钟视频，首次公开回应涉及总统普拉博沃的窃听、叛国及暗杀阴谋指控。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T12:12:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/jokowi-denies-ordering-prabowo-wiretap-plot-46e678",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
@@ -3500,24 +3568,6 @@
       "sources": []
     },
     {
-      "id": "pennsylvania-lawmakers-automatic-pay-raise-5c2a02",
-      "title": "宾州议员年薪自动上调4.19%",
-      "description": "宾夕法尼亚州议员的基本年薪按生活成本调整机制上调4.19%，达到118,351.09美元，无需议会表决。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T06:05:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/pennsylvania-lawmakers-automatic-pay-raise-5c2a02",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "american-airlines-passenger-downgraded-seat-dispute-7bf1d6",
       "title": "美航因头等舱座椅故障要求乘客降舱让座",
       "description": "美国航空一趟纽约飞芝加哥的航班上，乘客Cindy称，自己坐入付费购买的头等舱后，被要求改坐经济舱，为两名头等舱座椅发生故障的白人男性乘客腾出座位；另一名印度裔男性乘客也被要求降舱。",
@@ -3569,42 +3619,6 @@
         "联合早报"
       ],
       "section": "tech",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "us-judge-rejects-openai-chat-seal-a377d1",
-      "title": "美国法官拒绝OpenAI全面封存枪手ChatGPT对话",
-      "description": "美国联邦法官杰奎琳·柯利12月3日拒绝OpenAI全面封存图布勒岭枪击案枪手杰西·范鲁茨勒与ChatGPT的对话记录，只允许遮蔽部分内容。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T02:24:59+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/us-judge-rejects-openai-chat-seal-a377d1",
-      "reference": [
-        "星岛日报加拿大版"
-      ],
-      "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "deepseek-requires-ethics-review-for-open-source-models-d09f19",
-      "title": "DeepSeek收紧高风险模型开源审批机制",
-      "description": "DeepSeek于12月3日在官网透明度中心公布《DeepSeek AI系统性风险管理政策摘要》，说明公司将如何评估模型风险、采取缓解措施并审批开源权重发布。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T00:41:45.619031+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/deepseek-requires-ethics-review-for-open-source-models-d09f19",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "ai",
       "sourceCount": 2,
       "sources": []
     },
@@ -3861,24 +3875,6 @@
       ],
       "section": "culture",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "new-york-schools-students-miss-iep-therapy-dadb12",
-      "title": "纽约市公校特殊教育服务缺口扩大",
-      "description": "纽约市公校2025至2026学年特殊教育报告显示，9380名学生整个学年一次也没有接受个别化教育计划（IEP）规定的语言治疗；未获服务的人数和比例都比上一学年增加。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-05T06:24:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/new-york-schools-students-miss-iep-therapy-dadb12",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "life",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -4169,27 +4165,6 @@
       ],
       "section": "tech",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "tesla-spacex-merger-talks-no-deal-5bf645",
-      "title": "特斯拉称与SpaceX合并谈判有进展但尚未达成协议",
-      "description": "特斯拉董事长罗宾·丹霍尔姆当地时间12月3日在得克萨斯州奥斯汀举行的年度股东大会上表示，特斯拉与SpaceX就潜在合并进行的协商已有进展，但双方仍未达成协议，交易最终能否完成也无法保证。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-04T02:42:41+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/tesla-spacex-merger-talks-no-deal-5bf645",
-      "reference": [
-        "第一财经",
-        "澎湃新闻",
-        "世界日报",
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 4,
       "sources": []
     },
     {
@@ -4746,24 +4721,6 @@
         "中央通訊社"
       ],
       "section": "sports",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "paul-french-revisits-puyi-forbidden-city-7a1957",
-      "title": "保罗弗伦奇新书重述溥仪紫禁城岁月",
-      "description": "保罗·弗伦奇的新书《中国末代皇帝——紫禁城的黄昏》聚焦溥仪与婉容结婚后至两人离开紫禁城前的约两年。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-01T04:48:54+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/paul-french-revisits-puyi-forbidden-city-7a1957",
-      "reference": [
-        "纽约时报"
-      ],
-      "section": "culture",
       "sourceCount": 1,
       "sources": []
     },
