@@ -3,17 +3,37 @@
     "date": "2026-12-08",
     "timestamp": 1796700054,
     "totalPages": 1,
-    "total": 266
+    "total": 265
   },
   "stories": [
     {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "纽约检方更新梁杰财遇袭身亡案指控",
-      "description": "纽约检方于12月7日更新梁杰财遇袭身亡案涉案未成年人的指控。",
+      "id": "dario-amodei-backs-global-ai-pause-26f611",
+      "title": "阿莫代伊主张中国参与全球暂停AI研发",
+      "description": "Anthropic首席执行官达里奥·阿莫代伊当地时间12月6日晚在社交平台X表态，Anthropic和美国AI行业不应单方面停止研发；如果能达成中国参与、执行情况可核查的全球暂停协议，他认为各方应暂停研发。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-08T02:21:00+00:00",
+      "updatedAt": "2026-12-08T03:19:07+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/dario-amodei-backs-global-ai-pause-26f611",
+      "reference": [
+        "中央通訊社",
+        "朝鲜日报",
+        "韩民族日报"
+      ],
+      "section": "ai",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "title": "梁杰财案两名未成年嫌疑人被控谋杀罪",
+      "description": "纽约布鲁克林地铁袭击中国籍厨师梁杰财致死案，12月7日出现司法进展：两名男性未成年嫌疑人的指控由谋杀未遂升级为谋杀罪。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T03:17:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-01",
       "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
@@ -24,7 +44,364 @@
         "德国之声"
       ],
       "section": "us",
-      "sourceCount": 68,
+      "sourceCount": 70,
+      "sources": []
+    },
+    {
+      "id": "us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
+      "title": "美国芯片管制推动东南亚成为中国算力枢纽",
+      "description": "《纽约时报》调查称，美国限制先进人工智能芯片直接销往中国后，中国企业转而远程调用东南亚数据中心的算力训练模型，使该地区成为中国企业获取算力的重要枢纽。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T03:10:36+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-14",
+      "url": "https://kaopu.news/story/2026-11-14/us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "财新",
+        "日经"
+      ],
+      "section": "ai",
+      "sourceCount": 75,
+      "sources": []
+    },
+    {
+      "id": "huang-yanping-nature-science-influencers-0c46fa",
+      "title": "黄燕萍入选《自然》2026年度十大科学人物",
+      "description": "《自然》杂志公布2026年度十大科学人物名单，中国科学院高能物理研究所粒子物理学家黄燕萍因在胶球研究中发挥关键作用入选。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:57:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/huang-yanping-nature-science-influencers-0c46fa",
+      "reference": [
+        "澎湃新闻",
+        "财新"
+      ],
+      "section": "tech",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-reportedly-tests-space-weapon-6e9cbb",
+      "title": "中国据报从在轨卫星发射弹体拦截地面导弹",
+      "description": "中国据报于2026年10月下旬尝试从在轨卫星发射弹体，拦截一枚地面发射的导弹。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:52:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/china-reportedly-tests-space-weapon-6e9cbb",
+      "reference": [
+        "联合早报",
+        "世界日报",
+        "德国之声",
+        "英国广播公司"
+      ],
+      "section": "china",
+      "sourceCount": 18,
+      "sources": []
+    },
+    {
+      "id": "uk-court-orders-bitcoin-lawsuit-cost-sharing-9cbc1b",
+      "title": "英国高等法院裁定比特币追索各方定期分摊费用",
+      "description": "英国高等法院当地时间12月7日就钱志敏案比特币追索程序中的共同开支争议作出裁决，要求参与方在案件审理期间按期分担费用，并支持牵头律所Fieldfisher的主张。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:50:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/uk-court-orders-bitcoin-lawsuit-cost-sharing-9cbc1b",
+      "reference": [
+        "财新"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "anthropic-openai-ecc-flaw-discovery-6f8ac9",
+      "title": "Anthropic、OpenAI被曝发现ECC弱点",
+      "description": "据《纽约时报》援引知情人士报道，Anthropic于2026年10月发现椭圆曲线密码学（ECC）弱点，OpenAI在11月基本复现。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:47:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/anthropic-openai-ecc-flaw-discovery-6f8ac9",
+      "reference": [
+        "联合早报",
+        "澎湃新闻",
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "ai",
+      "sourceCount": 22,
+      "sources": []
+    },
+    {
+      "id": "nvidia-shareholder-sues-board-huang-damages-4943a0",
+      "title": "英伟达股价四日连跌市值蒸发逾6000亿美元",
+      "description": "英伟达股价当地时间12月7日下跌5.72%，连续第四个交易日收跌；四个交易日累计下跌16.33%，市值减少超过6000亿美元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:45:36.635859+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/nvidia-shareholder-sues-board-huang-damages-4943a0",
+      "reference": [
+        "联合早报",
+        "第一财经"
+      ],
+      "section": "ai",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-officials-survey-2027-trade-in-subsidies-0e07bb",
+      "title": "有关部门组织多地调研为明年以旧换新补贴作准备",
+      "description": "有关部门近期正组织多地开展调研、听取行业意见，为2027年消费品以旧换新补贴安排做准备；第一财经从多地家电行业协会及企业处了解到这一进展。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:44:36.636367+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/china-officials-survey-2027-trade-in-subsidies-0e07bb",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "japan-q3-gdp-contraction-revised-08-percent-f392fc",
+      "title": "日本三季度GDP修正值下调至年率下降0.8%",
+      "description": "日本内阁府12月8日发布2026年第三季度GDP修订值：7月至9月实际GDP环比下降0.2%，折合年率下降0.8%，较11月初值的0.1%降幅扩大，为四个季度以来首次出现负增长。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:44:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/japan-q3-gdp-contraction-revised-08-percent-f392fc",
+      "reference": [
+        "共同网"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "irs-raises-2027-retirement-plan-limits-c1b848",
+      "title": "美国国税局提高2027年退休计划缴款上限",
+      "description": "美国国税局公布的2027年退休计划规则将提高多类职场退休账户的年度缴款上限；据世界日报援引理财财经媒体Moneywise称，部分50岁以上高收入员工缴纳额外款项的方式也将改变。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:42:02+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/irs-raises-2027-retirement-plan-limits-c1b848",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "reynolds-signals-uk-china-services-trade-talks-5f15b0",
+      "title": "雷诺兹暗示英国明年拟与中国谈服务贸易协议",
+      "description": "英国商业和贸易部长乔纳森·雷诺兹暗示，英国正准备明年与中国就潜在服务贸易协议展开谈判。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:42:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/reynolds-signals-uk-china-services-trade-talks-5f15b0",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "western-estimate-russian-november-casualties-record-59c8a0",
+      "title": "吕特称俄军死亡人数或已达约70万",
+      "description": "北约秘书长吕特12月7日在布鲁塞尔告诉记者，俄罗斯全面入侵乌克兰以来，俄军死亡人数可能已约为70万。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:42:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-05",
+      "url": "https://kaopu.news/story/2026-12-05/western-estimate-russian-november-casualties-record-59c8a0",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-goods-trade-grows-20-8-percent-f542ba",
+      "title": "中国前11个月货物贸易进出口总值增长20.8%",
+      "description": "中国海关总署公布的数据显示，今年1至11月，中国货物贸易进出口总额为49.8万亿元，同比增长20.8%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:35:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/china-goods-trade-grows-20-8-percent-f542ba",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-laos-police-arrest-226-scam-suspects-986677",
+      "title": "中老警方捣毁老挝14处电诈窝点抓获226名嫌疑人",
+      "description": "自2026年10月起，中国与老挝警方依托国际打击电信网络诈骗联盟开展协作。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:32:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/china-laos-police-arrest-226-scam-suspects-986677",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "lg-energy-solution-cyberattack-halts-global-production-5990b9",
+      "title": "LG新能源遭网络攻击后全球生产一度停摆",
+      "description": "LG新能源在遭遇外部网络攻击后，于12月6日预防性切断网络系统，并暂停全球生产。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:28:41+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/lg-energy-solution-cyberattack-halts-global-production-5990b9",
+      "reference": [
+        "中央通訊社",
+        "朝鲜日报",
+        "韩国国际广播电台",
+        "法广"
+      ],
+      "section": "business",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "anhui-chu-river-second-flood-2026-5048d8",
+      "title": "安徽滁河发生2026年第2号洪水",
+      "description": "近日降雨推动安徽滁河水位快速上升。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:27:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/anhui-chu-river-second-flood-2026-5048d8",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "uk-bans-under-16s-from-social-media-e445e6",
+      "title": "英国政府将禁止16岁以下儿童使用主要社交媒体",
+      "description": "英国政府将从2027年5月26日起禁止16岁以下儿童使用主要社交媒体。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:11:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/uk-bans-under-16s-from-social-media-e445e6",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "asian-emerging-economies-issue-panda-bonds-c6b9aa",
+      "title": "亚洲新兴经济体发行熊猫债拓宽融资渠道",
+      "description": "2026年5月至9月，巴基斯坦、印度尼西亚等亚洲新兴经济体政府发行人民币计价的熊猫债，拓展美元以外的融资渠道。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:08:07+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/asian-emerging-economies-issue-panda-bonds-c6b9aa",
+      "reference": [
+        "日经"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "takaichi-tops-forbes-most-powerful-women-list-5c1c52",
+      "title": "高市早苗登顶福布斯全球最具影响力女性榜",
+      "description": "《福布斯》12月7日发布2026年全球100位最具影响力女性榜，日本首相高市早苗居首，较去年上升两位。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:08:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/takaichi-tops-forbes-most-powerful-women-list-5c1c52",
+      "reference": [
+        "日经",
+        "共同网"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "jensen-huang-transfers-nvidia-shares-estate-tax-321c31",
+      "title": "黄仁勋被曝转移260亿美元英伟达股票规避遗产税",
+      "description": "《纽约时报》报道称，证券披露文件显示，黄仁勋自2025年3月20日起，将价值约260亿美元的英伟达股票转入六家有限责任公司。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T02:05:48+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/jensen-huang-transfers-nvidia-shares-estate-tax-321c31",
+      "reference": [
+        "纽约时报"
+      ],
+      "section": "business",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -143,27 +520,6 @@
       "sources": []
     },
     {
-      "id": "lg-energy-solution-cyberattack-halts-global-production-5990b9",
-      "title": "LG新能源全球工厂遭网络攻击后逐步复产",
-      "description": "韩国电池企业LG新能源发现外部网络攻击后，于12月6日预防性切断网络系统，全球生产一度暂停。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T01:48:43+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/lg-energy-solution-cyberattack-halts-global-production-5990b9",
-      "reference": [
-        "中央通訊社",
-        "朝鲜日报",
-        "韩国国际广播电台",
-        "法广"
-      ],
-      "section": "business",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
       "id": "taiwan-legislature-defers-national-stabilization-fund-bill-cc4ac6",
       "title": "台湾立法院暂缓审议国安基金扩容草案",
       "description": "台湾立法院财政委员会7日审议扩大国家金融安定基金可运用规模的修法草案。",
@@ -180,6 +536,24 @@
       ],
       "section": "asia",
       "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "taiwan-national-stabilization-fund-denies-retreat-c3770e",
+      "title": "台湾国安基金否认缩手称将继续护盘",
+      "description": "台湾国安基金表示，美股近期持续重挫，台湾股市受到波及；基金仍将全力维持市场稳定，并否认媒体所称已经“缩手”护盘。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T01:41:14+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/taiwan-national-stabilization-fund-denies-retreat-c3770e",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -203,24 +577,6 @@
       "sources": []
     },
     {
-      "id": "takaichi-tops-forbes-most-powerful-women-list-5c1c52",
-      "title": "高市早苗登上福布斯全球最具影响力女性榜首",
-      "description": "《福布斯》12月7日发布全球最具影响力女性百人榜，日本首相高市早苗居首，较去年上升两位。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T01:37:40+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/takaichi-tops-forbes-most-powerful-women-list-5c1c52",
-      "reference": [
-        "日经"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "malaysia-teachers-charged-spm-leak-5693c7",
       "title": "马来西亚三名教师因SPM泄题案被控24项罪名",
       "description": "马来西亚2026年教育文凭考试（SPM）泄题案中，三名涉案教师12月7日在霹雳州怡保地庭合计面对24项控状，罪名涉及非法持有及串谋持有考试试卷。",
@@ -238,6 +594,24 @@
       ],
       "section": "asia",
       "sourceCount": 19,
+      "sources": []
+    },
+    {
+      "id": "us-lawmakers-propose-china-chip-controls-ed9ac6",
+      "title": "美国国会议员拟推三项法案收紧对华芯片管制",
+      "description": "美国国会议员本周讨论推动三项法案，拟进一步限制中国获取先进半导体及相关设备。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T01:37:08+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/us-lawmakers-propose-china-chip-controls-ed9ac6",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -298,6 +672,25 @@
       "sources": []
     },
     {
+      "id": "taiwan-election-commission-delays-liu-certificate-2720b8",
+      "title": "台湾中选会因云林验票延期颁发刘建国当选证书",
+      "description": "台湾中选会因云林县长选举验票仍在进行，推迟原定12月7日下午1时向刘建国颁发当选证书，并表示将另择日期送交。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T01:24:03+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/taiwan-election-commission-delays-liu-certificate-2720b8",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
       "id": "us-voters-poll-taiwan-troop-deployment-4f95d2",
       "title": "美国民调显示仅11%选民支持派兵保卫台湾",
       "description": "美国外交政策网站Responsible Statecraft于12月7日发布一项美国选民民调。",
@@ -319,8 +712,8 @@
     },
     {
       "id": "tesla-ends-spacex-merger-talks-ba108c",
-      "title": "特斯拉与SpaceX终止合并谈判",
-      "description": "特斯拉已终止与SpaceX就潜在合并进行的谈判。",
+      "title": "特斯拉与SpaceX因估值分歧终止合并谈判",
+      "description": "特斯拉与SpaceX终止潜在合并谈判。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -335,26 +728,28 @@
         "法广"
       ],
       "section": "business",
-      "sourceCount": 7,
+      "sourceCount": 8,
       "sources": []
     },
     {
-      "id": "dario-amodei-backs-global-ai-pause-26f611",
-      "title": "阿莫迪主张中国参与全球暂停AI开发",
-      "description": "Anthropic首席执行官达里奥·阿莫迪当地时间12月6日晚表示，若包括中国在内的各方共同参与并接受核验，全球应暂停AI开发；Anthropic和美国AI产业不应单方面停止开发。",
+      "id": "netanyahu-eisenkot-agree-power-sharing-3d6874",
+      "title": "艾森科特宣布组建以色列少数派政府",
+      "description": "以色列反对派正直党领导人艾森科特于12月6日在组阁授权期限届满前通知总统赫尔佐格，称已组建新政府，并计划提交议会批准。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-08T01:02:00+00:00",
+      "updatedAt": "2026-12-08T01:03:00+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/dario-amodei-backs-global-ai-pause-26f611",
+      "publishedAt": "2026-11-28",
+      "url": "https://kaopu.news/story/2026-11-28/netanyahu-eisenkot-agree-power-sharing-3d6874",
       "reference": [
-        "中央通訊社",
-        "朝鲜日报"
+        "澎湃新闻",
+        "联合早报",
+        "财新",
+        "日本放送协会"
       ],
-      "section": "ai",
-      "sourceCount": 3,
+      "section": "world",
+      "sourceCount": 32,
       "sources": []
     },
     {
@@ -393,24 +788,6 @@
         "当今大马"
       ],
       "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nvidia-shareholder-sues-board-huang-damages-4943a0",
-      "title": "英伟达股东起诉董事会及黄仁勋索赔",
-      "description": "詹尼斯是英伟达股东及Jennis Trust受托人，12月4日在美国特拉华州衡平法院起诉公司董事会和首席执行官黄仁勋，要求赔偿英伟达损失。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T00:51:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/nvidia-shareholder-sues-board-huang-damages-4943a0",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "ai",
       "sourceCount": 1,
       "sources": []
     },
@@ -539,24 +916,6 @@
         "澎湃新闻"
       ],
       "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "japan-q3-gdp-contraction-revised-08-percent-f392fc",
-      "title": "日本三季度GDP年率降幅扩大至0.8%",
-      "description": "日本内阁府12月8日公布2026年第三季度国内生产总值（GDP）修正数据。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T00:23:31+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/japan-q3-gdp-contraction-revised-08-percent-f392fc",
-      "reference": [
-        "共同网"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -1140,27 +1499,6 @@
       "sources": []
     },
     {
-      "id": "netanyahu-eisenkot-agree-power-sharing-3d6874",
-      "title": "艾森科特宣布组建紧急政府将提交议会表决",
-      "description": "以色列正直党领导人加迪·艾森科特12月6日通知总统赫尔佐格，称已组建新政府，并计划将其提交议会举行信任投票。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T16:47:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/netanyahu-eisenkot-agree-power-sharing-3d6874",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "财新",
-        "日本放送协会"
-      ],
-      "section": "world",
-      "sourceCount": 31,
-      "sources": []
-    },
-    {
       "id": "canada-retailers-adjust-store-networks-bc07a8",
       "title": "加拿大多家零售品牌调整门店网络",
       "description": "加拿大多家零售品牌今年重整门店网络，童装、服装及户外品牌收缩之际，超市、服装和百货业者仍有扩店计划。",
@@ -1252,24 +1590,6 @@
       ],
       "section": "china",
       "sourceCount": 9,
-      "sources": []
-    },
-    {
-      "id": "huang-yanping-nature-science-influencers-0c46fa",
-      "title": "黄燕萍入选《自然》2026年度十大科学人物",
-      "description": "2026年度影响科学界的十人名单于12月7日由英国《自然》杂志网站公布。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T16:01:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/huang-yanping-nature-science-influencers-0c46fa",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "tech",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -1834,24 +2154,6 @@
       "sources": []
     },
     {
-      "id": "uk-demands-chinese-embassy-surrender-stun-baton-9fc023",
-      "title": "公视称英国要求中国使馆涉事人员交出电击警棍",
-      "description": "据公视报道，中国驻英国使馆人员被指在伦敦使馆外向示威者挥动电击警棍；英国《枪支法》将这类武器列为违禁品。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T12:43:07+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/uk-demands-chinese-embassy-surrender-stun-baton-9fc023",
-      "reference": [
-        "公视"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "bater-appointed-china-natural-resources-ministry-party-chief-790149",
       "title": "中央决定巴特尔出任中国自然资源部党组书记",
       "description": "中央决定由巴特尔担任中国自然资源部党组书记，刘国洪不再担任该职。",
@@ -2062,25 +2364,6 @@
       "sources": []
     },
     {
-      "id": "germany-october-industrial-orders-fall-5cdc6c",
-      "title": "德国10月工业订单意外环比下降3.1%",
-      "description": "德国联邦统计局公布的初步数据显示，德国10月工业订单环比下降3.1%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T11:33:44+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/germany-october-industrial-orders-fall-5cdc6c",
-      "reference": [
-        "中央通訊社",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "xpeng-plans-2027-driving-subscription-fees-918fad",
       "title": "小鹏计划2027年二季度启动智驾订阅收费",
       "description": "小鹏宣布计划于2027年第二季度为图灵AI智驾开启订阅收费，具体价格尚未公布。",
@@ -2095,24 +2378,6 @@
         "第一财经"
       ],
       "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "ortega-overtakes-arnault-europes-richest-34dc9e",
-      "title": "奥尔特加超越阿尔诺成为欧洲首富",
-      "description": "彭博亿万富豪指数近期更新显示，Inditex联合创始人阿曼西奥·奥尔特加的个人财富升至约1350亿美元，折合约1250亿欧元，排名全球第12；LVMH董事长伯纳德·阿尔诺排在第13位。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T11:21:39.479906+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/ortega-overtakes-arnault-europes-richest-34dc9e",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -2243,24 +2508,6 @@
       "sources": []
     },
     {
-      "id": "german-firms-plan-china-investment-2b5517",
-      "title": "德国在华商会调查显示六成德企计划增加在华投资",
-      "description": "德国在华商会发布的年度商业氛围调查显示，尽管在华经营仍面临价格竞争、需求疲弱等难题，六成受访德国企业计划未来两年增加在中国的投资，高于上一年调查的53%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T10:50:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/german-firms-plan-china-investment-2b5517",
-      "reference": [
-        "德国之声"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "singapore-library-opens-four-classics-exhibition-07f8bc",
       "title": "新加坡国家图书馆将开放四大名著主题展",
       "description": "新加坡国家图书馆与中国国家图书馆合作举办的“四大名著：经典再叙”展览，将于12月8日起在新加坡国家图书馆十楼向公众开放，展至2027年6月6日。",
@@ -2351,24 +2598,6 @@
       ],
       "section": "us",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "kpmg-estimates-china-distressed-assets-over-10-trillion-7233a9",
-      "title": "毕马威报告估算中国不良资产供给超10万亿元",
-      "description": "毕马威近日发布《中国不良资产行业发展研究（2026年）》，估算中国当前不良资产供给超10万亿元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T10:11:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/kpmg-estimates-china-distressed-assets-over-10-trillion-7233a9",
-      "reference": [
-        "财新"
-      ],
-      "section": "business",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2539,24 +2768,6 @@
       "sources": []
     },
     {
-      "id": "thailand-raises-ev-import-tax-buying-rush-1fe551",
-      "title": "泰国提高进口电动车税率引发年底购车潮",
-      "description": "泰国将自2027年1月1日起，把未使用泰国零部件的整装进口纯电动车国产税率从10%调高至35%，消费者赶在新税率生效前购车，曼谷国际车展出现抢购。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T09:34:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/thailand-raises-ev-import-tax-buying-rush-1fe551",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "openai-revenue-miss-tokyo-stocks-fall-0baca0",
       "title": "台北股市重挫5.07%领跌亚洲股市",
       "description": "亚洲股市7日多数收跌，台北股市下跌5.07%，成为亚洲主要市场中跌幅最大的股市。",
@@ -2596,48 +2807,6 @@
       "sources": []
     },
     {
-      "id": "us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
-      "title": "腾讯等据报拟将英伟达预算转向国产芯片",
-      "description": "据路透社引述四名知情人士报道，腾讯、阿里巴巴和字节跳动正在调整2027年用于英伟达芯片及算力服务的部分预算，计划转向中国供应商。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T09:16:01+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-14",
-      "url": "https://kaopu.news/story/2026-11-14/us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "财新",
-        "日经"
-      ],
-      "section": "ai",
-      "sourceCount": 73,
-      "sources": []
-    },
-    {
-      "id": "ocean-infinity-resumes-mh370-search-65db67",
-      "title": "马来西亚重启MH370南印度洋深海搜寻",
-      "description": "马来西亚政府已于12月6日重启对失联马航MH370的南印度洋深海搜寻，由海底勘探公司海洋无限负责。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T09:03:49+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/ocean-infinity-resumes-mh370-search-65db67",
-      "reference": [
-        "联合早报",
-        "澎湃新闻",
-        "当今大马",
-        "英国广播公司"
-      ],
-      "section": "world",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "ny-post-faa-agrees-68m-hiring-settlement-7adc83",
       "title": "纽约邮报称FAA同意付6880万美元和解航管招聘案",
       "description": "《世界日报》援引《纽约邮报》报道，联邦航空总署（FAA）已同意以6880万美元与1000多名求职者和解一宗航空管制员招聘诉讼。",
@@ -2671,25 +2840,6 @@
       ],
       "section": "china",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "chiang-ho-seek-explanation-taichung-tied-votes-b6a85f",
-      "title": "台中选委会称13处同票不足认定选务异常",
-      "description": "台湾台中市选举委员会12月7日回应市长选举中何欣纯与江启臣在13个投票站得票相同的质疑，称仅凭数字现象不足以认定选举结果遭人为调整或涉及不法。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T08:31:46+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/chiang-ho-seek-explanation-taichung-tied-votes-b6a85f",
-      "reference": [
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2746,24 +2896,6 @@
       ],
       "section": "us",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "us-military-kadena-parachute-training-04127a",
-      "title": "美军连续两日在嘉手纳基地实施伞降训练",
-      "description": "美军12月5日、6日连续两天在冲绳县嘉手纳基地举行伞降训练。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T07:59:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/us-military-kadena-parachute-training-04127a",
-      "reference": [
-        "共同网"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -2971,27 +3103,6 @@
       "sources": []
     },
     {
-      "id": "china-reportedly-tests-space-weapon-6e9cbb",
-      "title": "据报中国10月尝试从轨道发射武器拦截导弹",
-      "description": "中国据报于2026年10月尝试从一颗在轨卫星发射弹体，拦截一枚由地面发射的导弹。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T06:29:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/china-reportedly-tests-space-weapon-6e9cbb",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "德国之声",
-        "英国广播公司"
-      ],
-      "section": "china",
-      "sourceCount": 17,
-      "sources": []
-    },
-    {
       "id": "new-york-unvaccinated-child-measles-death-dc8b81",
       "title": "纽约州未接种麻疹疫苗儿童感染后死亡",
       "description": "纽约州卫生官员4日证实，塞内卡县一名未接种麻疹疫苗的儿童感染后死亡，这是该州今年第二起麻疹相关死亡。",
@@ -3044,24 +3155,6 @@
       ],
       "section": "us",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "california-cvs-settles-pricing-lawsuit-a53495",
-      "title": "加州CVS和解要求门店实施全州扫价保障",
-      "description": "加州多县检方就CVS门店结账价高于广告价或货架标价提起消费者保护诉讼后，CVS同意支付约626万美元，并在全州门店实施“扫价保障”（Scan Right Guarantee）。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T06:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/california-cvs-settles-pricing-lawsuit-a53495",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -3379,25 +3472,6 @@
       "sources": []
     },
     {
-      "id": "zhang-shiping-faces-bribery-prosecution-a421d5",
-      "title": "中华全国总工会原副主席张世平被提起公诉",
-      "description": "中华全国总工会原副主席张世平因涉嫌受贿、利用影响力受贿，已由上海市人民检察院第一分院向上海市第一中级人民法院提起公诉。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T02:27:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/zhang-shiping-faces-bribery-prosecution-a421d5",
-      "reference": [
-        "澎湃新闻",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "eu-ends-generative-ai-marking-transition-30a6bd",
       "title": "欧盟结束生成式人工智能标记过渡期",
       "description": "欧盟《人工智能法案》为既有生成式人工智能系统设置的技术标记过渡期于2026年12月2日结束。",
@@ -3434,24 +3508,6 @@
       "sources": []
     },
     {
-      "id": "china-emergency-ministry-issues-disaster-risk-outlook-b05d98",
-      "title": "应急管理部发布12月自然灾害风险研判",
-      "description": "应急管理部12月6日公布面向2026年12月的全国自然灾害风险研判结果。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T02:16:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/china-emergency-ministry-issues-disaster-risk-outlook-b05d98",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "softbank-sells-skyvault-ai-stake-0816c9",
       "title": "日经称软银已出售其所持SkyVault全部股份",
       "description": "软银集团称，已出售其所持SkyVault AI全部股份，并不再参与与该公司有关的数据中心项目。",
@@ -3470,24 +3526,6 @@
       "sources": []
     },
     {
-      "id": "cctv-investigation-industrial-waste-road-projects-edb4f7",
-      "title": "济南成立联合调查组整治工业固废堆放问题",
-      "description": "济南市已成立联合调查组，针对莱芜区牛泉镇工业固废脱硫灰露天堆放问题开展现场处置和核查。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T01:46:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/cctv-investigation-industrial-waste-road-projects-edb4f7",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "nikkei-honda-software-chief-president-e786d0",
       "title": "日经称四灶真人将接任本田社长",
       "description": "据日经报道，本田董事四灶真人（49岁）将接任社长，负责带领公司应对汽车软件与经营转型。",
@@ -3498,24 +3536,6 @@
       "occurredAt": "",
       "publishedAt": "2026-12-07",
       "url": "https://kaopu.news/story/2026-12-07/nikkei-honda-software-chief-president-e786d0",
-      "reference": [
-        "日经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "imf-china-trend-inflation-turns-negative-28d33b",
-      "title": "IMF分析显示中国趋势通胀已转为负值",
-      "description": "国际货币基金组织（IMF）经济学家撰写的一份工作论文称，中国趋势通胀在最近一次估算中已转为负值，该估算对应2026年8月。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T01:22:37+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/imf-china-trend-inflation-turns-negative-28d33b",
       "reference": [
         "日经"
       ],
@@ -3777,43 +3797,6 @@
       ],
       "section": "business",
       "sourceCount": 61,
-      "sources": []
-    },
-    {
-      "id": "computing-demand-boosts-china-transformer-orders-2d61af",
-      "title": "算力需求推升中国特种变压器海外订单",
-      "description": "中国电力企业联合会主办的2026年第33届中国国际电力设备及技术展览会于12月3日至5日举行，展示输变电、海上风电及算电协同等领域的设备与方案。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T13:09:36.854952+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/computing-demand-boosts-china-transformer-orders-2d61af",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "cnn-zhipu-cloud-nvidia-ai-training-11112f",
-      "title": "Tesari调查称智谱训练高度依赖英伟达芯片",
-      "description": "美国情报公司Tesari的一项调查称，已被美国列入实体清单的中国人工智能企业智谱，训练模型所需算力可能高度依赖英伟达芯片。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T12:26:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/cnn-zhipu-cloud-nvidia-ai-training-11112f",
-      "reference": [
-        "世界日报",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 2,
       "sources": []
     },
     {
