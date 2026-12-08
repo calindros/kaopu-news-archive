@@ -1,11 +1,618 @@
 {
   "details": {
     "date": "2026-12-08",
-    "timestamp": 1796715138,
+    "timestamp": 1796717831,
     "totalPages": 1,
-    "total": 267
+    "total": 265
   },
   "stories": [
+    {
+      "id": "trump-says-russia-attend-g20-putin-attendance-uncertain-1e3cc2",
+      "title": "特朗普称泽连斯基结束战事即可获邀出席G20峰会",
+      "description": "据美国福克斯新闻频道、印度《第一邮报》报道，美国总统特朗普当地时间12月7日回应泽连斯基未获邀参加迈阿密G20峰会一事，称如果泽连斯基能让俄乌战事结束，他会是首位获得峰会邀请的人。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T07:20:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/trump-says-russia-attend-g20-putin-attendance-uncertain-1e3cc2",
+      "reference": [
+        "法广",
+        "联合早报",
+        "澎湃新闻",
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "australia-sues-four-china-linked-investors-a133ad",
+      "title": "澳大利亚起诉四名未按令售股的稀土投资方",
+      "description": "澳大利亚政府12月8日向联邦法院起诉Northern Minerals的四名投资方，指他们未按令出售股份、违反澳大利亚外资法。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:54:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/australia-sues-four-china-linked-investors-a133ad",
+      "reference": [
+        "法广",
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "ai-firms-shift-agent-commerce-ab48fe",
+      "title": "Meta向欧盟成年用户开放AI助手Muse",
+      "description": "Meta已向欧盟年满18岁的用户开放AI助手Muse。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:49:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/ai-firms-shift-agent-commerce-ab48fe",
+      "reference": [
+        "第一财经",
+        "澎湃新闻"
+      ],
+      "section": "ai",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "lg-energy-solution-cyberattack-halts-global-production-5990b9",
+      "title": "网络攻击致LG新能源全球工厂停产",
+      "description": "韩国电池企业LG新能源在12月6日凌晨约4时30分遭遇外部网络攻击。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:46:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/lg-energy-solution-cyberattack-halts-global-production-5990b9",
+      "reference": [
+        "中央通訊社",
+        "朝鲜日报",
+        "韩国国际广播电台",
+        "法广"
+      ],
+      "section": "business",
+      "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "bater-appointed-china-natural-resources-ministry-party-chief-790149",
+      "title": "巴特尔接任自然资源部党组书记职务",
+      "description": "巴特尔出任自然资源部党组书记，刘国洪被免去该职。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:40:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/bater-appointed-china-natural-resources-ministry-party-chief-790149",
+      "reference": [
+        "澎湃新闻",
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "south-korea-lowers-age-threshold-to-13-501183",
+      "title": "韩国政府决定推动触法少年年龄降至13岁",
+      "description": "韩国政府决定推动修订《刑法》和《少年法》，将触法少年年龄标准从未满14周岁下调至未满13周岁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:33:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/south-korea-lowers-age-threshold-to-13-501183",
+      "reference": [
+        "韩国国际广播电台",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "hkex-shanghai-gold-exchange-yuan-futures-573cce",
+      "title": "港交所携上金所拟推实物交割人民币黄金期货",
+      "description": "香港交易及结算所有限公司（港交所）12月7日宣布，将与上海黄金交易所合作推出以人民币计价、实物交割的黄金期货，计划于2027年下半年在香港期货交易所交易，仍待监管批准。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:30:37.270271+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/hkex-shanghai-gold-exchange-yuan-futures-573cce",
+      "reference": [
+        "中央通訊社",
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "us-voters-poll-taiwan-troop-deployment-4f95d2",
+      "title": "美国民调显示仅11%选民支持派兵保卫台湾",
+      "description": "美国外交政策网站Responsible Statecraft于12月7日公布一项美国选民调查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/us-voters-poll-taiwan-troop-deployment-4f95d2",
+      "reference": [
+        "世界日报",
+        "财新",
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "title": "纽约大陪审团以谋杀罪起诉17岁嫌疑人",
+      "description": "纽约布鲁克林地区检察官办公室12月7日宣布，大陪审团已对梁杰财遇害案中的17岁嫌疑人正式提出谋杀等指控；另外两名未成年嫌疑人当天在家庭法庭应讯。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:29:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "reference": [
+        "世界日报",
+        "澎湃新闻",
+        "星岛日报美国版",
+        "德国之声"
+      ],
+      "section": "us",
+      "sourceCount": 79,
+      "sources": []
+    },
+    {
+      "id": "trump-warns-shutdown-forces-troop-withdrawal-a71961",
+      "title": "特朗普警告停摆时美国将撤回海外驻军",
+      "description": "美国总统特朗普警告，如果民主党导致联邦政府停摆，美国将从亚洲、欧洲、非洲及其他地区撤回驻军，并停止对外援助，包括对乌克兰的援助。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:28:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/trump-warns-shutdown-forces-troop-withdrawal-a71961",
+      "reference": [
+        "世界日报",
+        "法广",
+        "韩国国际广播电台"
+      ],
+      "section": "us",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
+      "title": "众议院公布英伟达法务长闭门作证逐字稿",
+      "description": "美国众议院外交委员会和美中战略竞争特别委员会12月7日公布英伟达首席法务长蒂姆·泰特闭门作证的183页逐字稿。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:27:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-23",
+      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报",
+        "中央通訊社"
+      ],
+      "section": "us",
+      "sourceCount": 526,
+      "sources": []
+    },
+    {
+      "id": "new-york-major-crime-declines-d7dbcd",
+      "title": "纽约市前11个月重大犯罪同比下降6.2%",
+      "description": "纽约市警察局12月3日公布的统计显示，2026年前11个月全市记录重大犯罪105659起，比2025年同期少7003起，降幅为6.2%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:26:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/new-york-major-crime-declines-d7dbcd",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "us-study-finds-nonsmokers-among-lung-cancer-patients-586693",
+      "title": "美国研究发现约15%肺癌患者从未吸烟",
+      "description": "爱默蕾大学罗林斯公共卫生学院与美国癌症协会合作开展的一项研究发现，美国肺癌确诊者中约15%从未吸烟。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:25:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/us-study-finds-nonsmokers-among-lung-cancer-patients-586693",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "hochul-tax-hike-funds-universal-child-care-45286a",
+      "title": "霍楚拟向大企业及高收入者加税扩大全民托儿",
+      "description": "纽约州州长霍楚12月7日提出税制改革方案，拟提高大型企业及部分高收入者的税负，为州内全民托儿服务筹资。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:23:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/hochul-tax-hike-funds-universal-child-care-45286a",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "visually-impaired-athlete-wins-hyrox-solo-title-37ff8e",
+      "title": "视障男子李明𩧴独自完成药球掷墙并夺HYROX个人赛冠军",
+      "description": "视障男子李明𩧴2026年4月参加HYROX个人赛，选择难度较高的组别，独自完成药球掷墙项目并夺得冠军。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:23:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/visually-impaired-athlete-wins-hyrox-solo-title-37ff8e",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "sports",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "labor-department-expands-h1b-perm-audits-a4025c",
+      "title": "美国劳工部展开积极H-1B与PERM稽查",
+      "description": "美国劳工部督察长办公室4日宣布，展开针对H-1B签证和PERM劳工认证的积极稽查，重点核查持H-1B签证的外籍人士申请PERM职位时，美国劳工是否有公平竞争机会。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:22:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/labor-department-expands-h1b-perm-audits-a4025c",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "nyt-tiktok-settlement-funds-washington-project-e04557",
+      "title": "特朗普政府被曝将TikTok和解金用于华府建设",
+      "description": "特朗普政府被曝安排将TikTok儿童隐私诉讼和解款中的3亿美元存入国家公园管理局账户，用于支持特朗普推动的华盛顿项目，包括白宫宴会厅和凯旋门。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:21:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/nyt-tiktok-settlement-funds-washington-project-e04557",
+      "reference": [
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "world",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "congress-delays-snap-state-cost-sharing-bb59cb",
+      "title": "美国国会两党同意粮食券州分担措施延后两年",
+      "description": "美国国会参众两院农业委员会的共和、民主两党议员达成妥协，同意将各州分担补充营养援助计划（SNAP）支出的安排推迟两年，以推动长期受阻的农业法案。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:20:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/congress-delays-snap-state-cost-sharing-bb59cb",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "in-n-out-withdraws-offer-21m-verdict-551498",
+      "title": "陪审团判In-N-Out歧视求职者赔2110万元",
+      "description": "圣伯纳汀诺县陪审团12月4日认定，In-N-Out歧视求职者乔纳森·威廉斯，裁定公司赔偿2110万美元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:20:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/in-n-out-withdraws-offer-21m-verdict-551498",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "irs-raises-2027-retirement-plan-limits-c1b848",
+      "title": "美国国税局提高2027年职场退休计划缴存上限",
+      "description": "美国国税局公布2027年退休计划缴存新规，401(k)等职场计划的年度缴存上限将上调，部分50岁以上高收入员工的额外缴存则必须改用Roth税后方式。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:20:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/irs-raises-2027-retirement-plan-limits-c1b848",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "jeon-do-yeon-golden-globes-actress-nomination-c9224b",
+      "title": "全道嬿获金球奖剧情片最佳女主角提名",
+      "description": "第84届金球奖提名名单公布，全道嬿凭李沧东执导的《假如爱有如果》入围剧情类最佳女主角，成为首位获得金球奖该奖项提名的韩国演员。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:20:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/jeon-do-yeon-golden-globes-actress-nomination-c9224b",
+      "reference": [
+        "韩国国际广播电台",
+        "世界日报"
+      ],
+      "section": "culture",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "taiwan-ministry-considers-expanded-export-controls-d6bedb",
+      "title": "台湾经济部联手美方追查AI服务器违规转运",
+      "description": "台湾经济部正与美国及台湾检调机关合作调查高阶人工智能服务器违规转运至中国大陆案件，已有数起进入司法调查程序。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:19:17+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/taiwan-ministry-considers-expanded-export-controls-d6bedb",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "tesla-ends-spacex-merger-talks-ba108c",
+      "title": "特斯拉与SpaceX因估值分歧终止合并谈判",
+      "description": "特斯拉与SpaceX历经数月磋商后，因未能就企业估值、交易价格及其他合并条件达成一致，于12月7日宣布终止谈判。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:18:09+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/tesla-ends-spacex-merger-talks-ba108c",
+      "reference": [
+        "中央通訊社",
+        "联合早报",
+        "第一财经",
+        "法广"
+      ],
+      "section": "business",
+      "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "dorfman-questions-nvidia-ceo-huang-51bdbb",
+      "title": "据报前童星多夫曼闭门质询黄仁勋",
+      "description": "据世界日报综合英国《每日邮报》和美国娱乐媒体TMZ的报道，前童星大卫·多夫曼现任美国众议院美中战略竞争特别委员会副幕僚长兼首席法律顾问，日前在闭门访谈中质询英伟达首席执行官黄仁勋。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:18:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/dorfman-questions-nvidia-ceo-huang-51bdbb",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "ssa-opens-online-social-security-card-replacement-2f62a1",
+      "title": "美国社安局开放符合条件者在线补办社安卡",
+      "description": "美国社会安全局（SSA）12月7日宣布，居住在美国50个州及哥伦比亚特区、年满18岁且符合资格的美国公民，可以在线申请补发社会安全卡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:18:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/ssa-opens-online-social-security-card-replacement-2f62a1",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-teacher-counseling-funds-rise-f2b61d",
+      "title": "台湾教育部明年将教师心理咨询经费提高至新台币1亿元",
+      "description": "郑英耀在台湾立法院施政总质询会前受访时表示，台湾教育部2027年将教师心理咨询辅导经费提高至新台币1亿元；该项经费从2025年的600万元增至2026年的6000万元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:17:29+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/taiwan-teacher-counseling-funds-rise-f2b61d",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "life",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "ratcliffe-says-jensen-huang-should-disclose-relationship-ee1647",
+      "title": "中情局局长称黄仁勋应申报与黄乐关系",
+      "description": "美国中央情报局局长约翰·拉特克利夫12月5日在加利福尼亚州举行的里根国防论坛接受采访时，首次公开谈及英伟达首席执行官黄仁勋与中国商人黄乐的关系及其涉及的国家安全问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:17:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/ratcliffe-says-jensen-huang-should-disclose-relationship-ee1647",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报"
+      ],
+      "section": "us",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "taiwan-fisher-union-seeks-2029-wage-floor-8a41ce",
+      "title": "屏东渔工工会要求2029年前月薪达3.09万元",
+      "description": "屏东县渔工职业工会与台湾人权促进会等民间团体北上提出诉求，要求保障远洋渔工合理薪资和工时，并呼吁从2027年起实质加薪、在2029年前把月薪提高到至少新台币3.09万元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:16:26+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/taiwan-fisher-union-seeks-2029-wage-floor-8a41ce",
+      "reference": [
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "us-flu-season-at-least-3400-deaths-00300d",
+      "title": "加州流感指标提前走高已致198人死亡",
+      "description": "加州本季流感指标较往年同期更早走高，病毒检测阳性率已达“极高”水平，急诊就诊和住院人数仍在增加。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:16:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/us-flu-season-at-least-3400-deaths-00300d",
+      "reference": [
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "california-minimum-wage-rises-1740-f6b329",
+      "title": "加州将最低工资上调至每小时17.40美元",
+      "description": "加州州长纽森办公室表示，州一般最低工资将在2027年1月1日从每小时16.90美元升至17.40美元，增加50美分。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:15:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/california-minimum-wage-rises-1740-f6b329",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "california-expands-prewritten-software-tax-29460e",
+      "title": "加州将扩大预先编写软件征税范围",
+      "description": "加州将从2027年1月1日起扩大预先编写软件的征税范围，下载应用程序、浏览器软件、光盘销售的软件以及部分软件即服务订阅都将纳入。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:14:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/california-expands-prewritten-software-tax-29460e",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "hassan-charged-identity-theft-bank-fraud-3bfe77",
+      "title": "新泽西男子被控盗用身份诈骗逾520万美元",
+      "description": "新泽西州伯根郡帕利塞兹公园市31岁男子沙哈尔·哈桑被控与同伙盗用数百人的身份信息，诈骗美国各地金融机构逾520万美元，并将所得用于购买豪车和旅行。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:13:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/hassan-charged-identity-theft-bank-fraud-3bfe77",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "fox-venezuelans-charged-health-insurance-fraud-df69d3",
       "title": "福克斯称31人涉7.3亿美元医保诈骗遭起诉",
@@ -46,27 +653,6 @@
       "sources": []
     },
     {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "纽约华裔厨师遇袭身亡两少年被控谋杀",
-      "description": "42岁中国籍华裔厨师梁杰财于2026年11月25日下班回家途中，在纽约布鲁克林地铁车厢及站台遭三名未成年人殴打，12月4日伤重死亡。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T06:03:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "reference": [
-        "世界日报",
-        "澎湃新闻",
-        "星岛日报美国版",
-        "德国之声"
-      ],
-      "section": "us",
-      "sourceCount": 74,
-      "sources": []
-    },
-    {
       "id": "safe-haven-flows-gold-rebounds-four-percent-3ff5eb",
       "title": "避险资金回流推动黄金首周上涨逾4%",
       "description": "黄金在12月第一个交易周反弹，COMEX主力合约盘中最高触及每盎司3821美元，周涨4.13%；伦敦现货黄金收于3794.89美元。",
@@ -85,6 +671,42 @@
       "sources": []
     },
     {
+      "id": "christies-king-dream-manuscript-auction-e16df1",
+      "title": "佳士得确认金恩《我有一个梦》唯一存世终稿将拍卖",
+      "description": "佳士得确认，马丁·路德·金《我有一个梦》演说的七页手稿，是这篇演说唯一存世的最终手稿。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/christies-king-dream-manuscript-auction-e16df1",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "culture",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "diana-seo-fundraises-brian-patrick-57e1a6",
+      "title": "顾客为79岁拄杖外送员发起募款",
+      "description": "德州顾客Diana Seo在一段送餐监控视频走红后，为79岁的DoorDash外送员Brian Patrick发起GoFundMe募款；两人后来取得联系并成为朋友。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/diana-seo-fundraises-brian-patrick-57e1a6",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "new-york-post-nsa-staff-suicides-cd630d",
       "title": "纽约邮报称美国国家安全局今年11名员工自杀",
       "description": "据《纽约邮报》报道，美国国家安全局（NSA）今年已有11名员工自杀，国会议员因此关注情报人员的心理健康状况。",
@@ -99,6 +721,24 @@
         "世界日报"
       ],
       "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "traders-ship-us-copper-china-7fe74a",
+      "title": "华尔街日报称交易商正将美国囤铜运往中国",
+      "description": "金属交易商正将此前囤积在美国的铜转运至中国出售，全球铜贸易流向出现逆转。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/traders-ship-us-copper-china-7fe74a",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -350,27 +990,6 @@
       "sources": []
     },
     {
-      "id": "trump-urges-nvidia-board-rehire-huang-19816a",
-      "title": "美国众议院公布英伟达法务长闭门证词",
-      "description": "美国众议院外交委员会和众议院美中战略竞争特别委员会12月7日公布英伟达首席法务长蒂姆·泰特闭门作证的183页逐字稿。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T05:10:38+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-23",
-      "url": "https://kaopu.news/story/2026-11-23/trump-urges-nvidia-board-rehire-huang-19816a",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "纽约时报",
-        "中央通訊社"
-      ],
-      "section": "us",
-      "sourceCount": 525,
-      "sources": []
-    },
-    {
       "id": "china-rare-earth-exports-rise-november-a5752b",
       "title": "中国11月稀土出口环比增长16.9%",
       "description": "中国海关总署星期二（12月8日）公布，11月稀土出口5129.4公吨，环比增加16.9%，为今年5月以来最高。",
@@ -445,27 +1064,6 @@
       ],
       "section": "us",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "lg-energy-solution-cyberattack-halts-global-production-5990b9",
-      "title": "LG新能源遭网络攻击后13处工厂恢复生产",
-      "description": "LG新能源在遭遇网络攻击后暂停的全球生产正分批恢复。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T04:51:59+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/lg-energy-solution-cyberattack-halts-global-production-5990b9",
-      "reference": [
-        "中央通訊社",
-        "朝鲜日报",
-        "韩国国际广播电台",
-        "法广"
-      ],
-      "section": "business",
-      "sourceCount": 9,
       "sources": []
     },
     {
@@ -557,26 +1155,6 @@
       ],
       "section": "asia",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "trump-warns-shutdown-forces-troop-withdrawal-a71961",
-      "title": "特朗普警告政府停摆将中断援外并撤出海外驻军",
-      "description": "美国总统特朗普警告，若国会未能通过拨款、联邦政府停摆，美国将停止对外援助，并可能从亚洲、欧洲、非洲及其他地区撤出美军。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T04:30:08+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/trump-warns-shutdown-forces-troop-withdrawal-a71961",
-      "reference": [
-        "世界日报",
-        "法广",
-        "韩国国际广播电台"
-      ],
-      "section": "us",
-      "sourceCount": 5,
       "sources": []
     },
     {
@@ -711,24 +1289,6 @@
       ],
       "section": "business",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "south-korea-lowers-age-threshold-to-13-501183",
-      "title": "韩国政府决定将触法少年门槛降至未满13岁",
-      "description": "韩国政府于12月8日决定，将触法少年的适用年龄界线从未满14周岁调整为未满13周岁，并将尽快启动修法工作。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T04:01:59+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/south-korea-lowers-age-threshold-to-13-501183",
-      "reference": [
-        "韩国国际广播电台"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -1097,45 +1657,6 @@
       "sources": []
     },
     {
-      "id": "tesla-ends-spacex-merger-talks-ba108c",
-      "title": "特斯拉与SpaceX正式终止合并谈判",
-      "description": "特斯拉与SpaceX历经数月磋商，仍未能就企业估值、交易价格及其他条款达成一致，双方已终止合并谈判，并解散评估合并可能性的特别委员会。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T03:07:15+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/tesla-ends-spacex-merger-talks-ba108c",
-      "reference": [
-        "中央通訊社",
-        "联合早报",
-        "第一财经",
-        "法广"
-      ],
-      "section": "business",
-      "sourceCount": 9,
-      "sources": []
-    },
-    {
-      "id": "jeon-do-yeon-golden-globes-actress-nomination-c9224b",
-      "title": "全度妍成首位获金球奖最佳女主角提名的韩国演员",
-      "description": "韩国演员全度妍凭借李沧东执导的电影《可能的爱情》入围金球奖最佳女主角，成为首位获得该奖项这一类别提名的韩国演员。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T03:00:21+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/jeon-do-yeon-golden-globes-actress-nomination-c9224b",
-      "reference": [
-        "韩国国际广播电台"
-      ],
-      "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "huang-yanping-nature-science-influencers-0c46fa",
       "title": "黄燕萍入选《自然》2026年度十大科学人物",
       "description": "《自然》杂志公布2026年度十大科学人物名单，中国科学院高能物理研究所粒子物理学家黄燕萍因在胶球研究中发挥关键作用入选。",
@@ -1273,24 +1794,6 @@
       "sources": []
     },
     {
-      "id": "irs-raises-2027-retirement-plan-limits-c1b848",
-      "title": "美国国税局提高2027年退休计划缴款上限",
-      "description": "美国国税局公布的2027年退休计划规则将提高多类职场退休账户的年度缴款上限；据世界日报援引理财财经媒体Moneywise称，部分50岁以上高收入员工缴纳额外款项的方式也将改变。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T02:42:02+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/irs-raises-2027-retirement-plan-limits-c1b848",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "reynolds-signals-uk-china-services-trade-talks-5f15b0",
       "title": "雷诺兹暗示英国明年拟与中国谈服务贸易协议",
       "description": "英国商业和贸易部长乔纳森·雷诺兹暗示，英国正准备明年与中国就潜在服务贸易协议展开谈判。",
@@ -1360,24 +1863,6 @@
         "澎湃新闻"
       ],
       "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "taiwan-teacher-counseling-funds-rise-f2b61d",
-      "title": "郑英耀称教师心理咨询经费明年增至1亿元",
-      "description": "教育部长郑英耀表示，明年教育部将把教师心理咨询辅导经费提高到新台币1亿元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T02:27:26+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/taiwan-teacher-counseling-funds-rise-f2b61d",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "life",
       "sourceCount": 1,
       "sources": []
     },
@@ -1622,24 +2107,6 @@
       "sources": []
     },
     {
-      "id": "australia-sues-four-china-linked-investors-a133ad",
-      "title": "澳大利亚政府起诉四名涉中资投资人寻求处罚",
-      "description": "澳大利亚政府已向联邦法院起诉四名涉中资投资人，寻求处罚他们未按要求出售北方矿业股份的行为。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T01:31:43+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/australia-sues-four-china-linked-investors-a133ad",
-      "reference": [
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "taiwan-reports-seven-chinese-military-ships-three-aircraft-77fd59",
       "title": "台湾通报7艘中国军舰及3架次军机在台海活动",
       "description": "台湾国防部通报，在12月7日上午6时至12月8日上午6时的统计时段内，台海周边发现中国人民解放军军舰7艘、公务船3艘，并记录到中国人民解放军军机3架次活动。",
@@ -1674,26 +2141,6 @@
       ],
       "section": "asia",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "us-voters-poll-taiwan-troop-deployment-4f95d2",
-      "title": "美国民调显示仅11%选民支持派兵保卫台湾",
-      "description": "美国外交政策网站Responsible Statecraft于12月7日发布一项美国选民民调。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T01:22:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/us-voters-poll-taiwan-troop-deployment-4f95d2",
-      "reference": [
-        "世界日报",
-        "财新",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2128,25 +2575,6 @@
       "sources": []
     },
     {
-      "id": "us-flu-season-at-least-3400-deaths-00300d",
-      "title": "加州流感季提前加剧已致198人死亡",
-      "description": "加州本季流感活动较往年提前增强，病毒检测阳性率已达“极高”水平，急诊就诊和住院人数仍在增加。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T21:18:36+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/us-flu-season-at-least-3400-deaths-00300d",
-      "reference": [
-        "联合早报",
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "andrew-yang-warns-turbulent-18-months-051638",
       "title": "杨安泽警告未来18个月将极为动荡",
       "description": "杨安泽针对美国多项关键系统和科技服务近期接连中断发出警告，称民众应为未来18个月的动荡做好准备，并建议备好现金、更新网络账户密码和提防钓鱼信息。",
@@ -2241,24 +2669,6 @@
       "sources": []
     },
     {
-      "id": "in-n-out-withdraws-offer-21m-verdict-551498",
-      "title": "In-N-Out撤回残疾少年录用被判赔2110万美元",
-      "description": "美国加州圣伯纳汀诺县陪审团12月4日认定，汉堡连锁店In-N-Out因残疾歧视Jonathan Williams，并裁定公司赔偿2110万美元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T19:22:31+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/in-n-out-withdraws-offer-21m-verdict-551498",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "mojtaba-has-not-authorized-nuclear-talks-912e06",
       "title": "伊斯拉米称伊朗最高领袖未授权核谈判",
       "description": "伊朗原子能组织主席伊斯拉米12月7日称，最高领袖穆杰塔巴未授权核谈判，伊朗也没有相关计划；美国坚持谈判，但伊方无意参与。",
@@ -2349,24 +2759,6 @@
       "sources": []
     },
     {
-      "id": "canada-retailers-adjust-store-networks-bc07a8",
-      "title": "加拿大多家零售品牌调整门店网络",
-      "description": "加拿大多家零售品牌今年重整门店网络，童装、服装及户外品牌收缩之际，超市、服装和百货业者仍有扩店计划。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T16:28:38+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/canada-retailers-adjust-store-networks-bc07a8",
-      "reference": [
-        "星岛日报加拿大版"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "tornado-hits-siloam-springs-damages-buildings-081529",
       "title": "阿肯色州龙卷风致约30人受伤逾200栋建筑受损",
       "description": "阿肯色州西北部赛洛姆斯普林斯当地时间12月6日凌晨遭龙卷风袭击，约30人受伤并被送医，超过200栋建筑受损；相关报道发布时没有死亡报告。",
@@ -2386,24 +2778,6 @@
       "sources": []
     },
     {
-      "id": "montreal-protesters-demand-peq-reopening-6dc300",
-      "title": "近300人集会要求魁北克重开PEQ项目",
-      "description": "近300名民众上周六在蒙特利尔魁北克省移民部外集会，要求重新开放魁北克经验类移民项目（PEQ）。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T16:17:47.046000+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/montreal-protesters-demand-peq-reopening-6dc300",
-      "reference": [
-        "加拿大国际广播电台"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "medicaid-revocable-trust-homes-face-claims-bcca20",
       "title": "两州裁决显示可撤销信托房产仍可能影响白卡资格或被追索",
       "description": "马萨诸塞州和田纳西州的裁决显示，可撤销生前信托中的房产不能当然排除在联邦医疗补助计划（Medicaid，俗称白卡）的资产审核和费用追偿之外。",
@@ -2419,27 +2793,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-gold-reserves-rise-25-months-8a6684",
-      "title": "中国央行黄金储备连续25个月增加",
-      "description": "中国国家外汇管理局12月7日公布的数据显示，2026年11月末中国外汇储备为3.3841万亿美元，比10月末减少210亿美元，降幅0.62%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T15:07:49+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/china-gold-reserves-rise-25-months-8a6684",
-      "reference": [
-        "联合早报",
-        "第一财经",
-        "财新",
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 4,
       "sources": []
     },
     {
@@ -2475,43 +2828,6 @@
         "联合早报"
       ],
       "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nyt-tiktok-settlement-funds-washington-project-e04557",
-      "title": "特朗普政府拟将3亿美元TikTok和解金用于华府建设",
-      "description": "据《华盛顿邮报》6日披露，特朗普政府拟将TikTok儿童隐私诉讼和解金中的约3亿美元用于华盛顿特区建设项目。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T14:40:43+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/nyt-tiktok-settlement-funds-washington-project-e04557",
-      "reference": [
-        "联合早报",
-        "世界日报"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "european-activists-demand-data-center-pause-9e4273",
-      "title": "欧洲维权人士抗议数据中心扩建并要求暂停新建",
-      "description": "欧洲多地维权人士今年11月举行抗议，要求暂停新建数据中心，示威口号是“停建肮脏数据中心”。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T14:40:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/european-activists-demand-data-center-pause-9e4273",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -2665,24 +2981,6 @@
       "sources": []
     },
     {
-      "id": "takaichi-us-japan-yen-rate-coordination-82af9a",
-      "title": "高市早苗称日美将紧急协调日元汇率走势",
-      "description": "日本首相高市早苗12月7日表示，日本和美国将以高度紧迫感协调应对日元汇率走势。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T13:39:14+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/takaichi-us-japan-yen-rate-coordination-82af9a",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-weather-agency-launches-emergency-response-7310de",
       "title": "北京今年首场暴雪期间早高峰出现交通拥堵",
       "description": "北京于12月6日已出现降雪，至12月7日降雪达到暴雪等级，暴雪黄色预警生效。",
@@ -2702,42 +3000,6 @@
       "sources": []
     },
     {
-      "id": "malaysia-students-demand-repeal-universities-colleges-act-7f0a07",
-      "title": "马来西亚学生团体要求政府废除大专法令",
-      "description": "马来西亚学生团体要求政府废除《1971年大专法令》，而不是修订该法。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T13:08:12+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/malaysia-students-demand-repeal-universities-colleges-act-7f0a07",
-      "reference": [
-        "当今大马"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "song-yunxing-indicted-copper-secrets-china-nine-years-12a0c4",
-      "title": "云林地检署起诉涉窃铜箔机密前主管求刑9年",
-      "description": "台湾云林地检署12月7日侦查终结，起诉金居开发、台燿科技前研发主管宋云兴，指控其窃取两家公司铜箔技术商业秘密并带往中国，依违反《营业秘密法》及《刑法》背信等罪嫌求处有期徒刑9年。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T12:56:12+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/song-yunxing-indicted-copper-secrets-china-nine-years-12a0c4",
-      "reference": [
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "china-rare-earth-subsidiary-not-prosecuted-63bb2c",
       "title": "中国稀土子公司超范围采矿获检方不起诉",
       "description": "中国稀土公告显示，控股子公司中稀（湖南）稀土开发有限公司已收到江华瑶族自治县人民检察院的不起诉决定书。",
@@ -2753,45 +3015,6 @@
       ],
       "section": "china",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "bater-appointed-china-natural-resources-ministry-party-chief-790149",
-      "title": "中央决定巴特尔出任中国自然资源部党组书记",
-      "description": "中央决定由巴特尔担任中国自然资源部党组书记，刘国洪不再担任该职。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T12:28:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/bater-appointed-china-natural-resources-ministry-party-chief-790149",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "kennedy-lutnick-nvidia-export-hearing-ede3a8",
-      "title": "卢特尼克将赴参院接受英伟达芯片出口质询",
-      "description": "美国商务部长霍华德·卢特尼克定于12月17日出席美国参议院银行委员会听证会，就英伟达先进人工智能芯片流入中国及商务部出口管制执行情况接受质询。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T12:06:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/kennedy-lutnick-nvidia-export-hearing-ede3a8",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "法广",
-        "日经"
-      ],
-      "section": "us",
-      "sourceCount": 14,
       "sources": []
     },
     {
@@ -2906,60 +3129,6 @@
       "sources": []
     },
     {
-      "id": "california-storms-super-el-nino-impact-c86d8c",
-      "title": "专家称加州极端天气或只是超级厄尔尼诺前奏",
-      "description": "加州近几周连续遭遇破纪录暴雨、洪水、泥石流和巨浪，气候专家认为，近期极端天气可能只是超级厄尔尼诺影响的前奏。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/california-storms-super-el-nino-impact-c86d8c",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "heastie-shelves-rape-law-reform-bill-bf0336",
-      "title": "纽约州议长希斯特多年搁置强奸法修正案",
-      "description": "纽约州众议会议长卡尔·希斯特多年来未让一项强奸法修正案进入表决程序。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/heastie-shelves-rape-law-reform-bill-bf0336",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nyc-report-warns-2028-new-york-health-crisis-2071ed",
-      "title": "纽约市报告警告纽约州2028财年健保危机",
-      "description": "纽约市财务政策办公室12月5日发布报告，警告纽约州2028财政年度将面临严重健保危机。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/nyc-report-warns-2028-new-york-health-crisis-2071ed",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "olive-ridley-turtle-nests-torrance-beach-cdd25b",
       "title": "榄蠵龟托伦斯海滩筑巢成洛县首例",
       "description": "一只榄蠵龟周五在加州托伦斯海滩筑巢产卵。",
@@ -2974,24 +3143,6 @@
         "星岛日报美国版"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "trump-agrees-buy-newark-detention-center-cd0963",
-      "title": "特朗普政府同意收购纽瓦克德莱尼拘留中心",
-      "description": "埃塞克斯县存档的一份公开文件显示，特朗普政府已同意从GEO集团旗下子公司收购位于纽瓦克的德莱尼拘留中心。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/trump-agrees-buy-newark-detention-center-cd0963",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
       "sourceCount": 1,
       "sources": []
     },
@@ -3051,26 +3202,6 @@
       "sources": []
     },
     {
-      "id": "ratcliffe-says-jensen-huang-should-disclose-relationship-ee1647",
-      "title": "拉特克利夫称美情报机构追踪黄乐及中国获取芯片行动",
-      "description": "美国中央情报局局长约翰·拉特克利夫12月5日在加州里根国防论坛接受福克斯新闻采访，首次公开谈及英伟达首席执行官黄仁勋与中国商人黄乐相关的国家安全争议。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T10:13:50+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/ratcliffe-says-jensen-huang-should-disclose-relationship-ee1647",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "纽约时报"
-      ],
-      "section": "us",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "taiwan-transport-safety-board-fatigue-tools-e3fe50",
       "title": "台湾运安会制定疲劳驾驶评估工具",
       "description": "台湾运安会参考国际常用的Samn-Perelli疲劳指标，设计了疲劳自我评估表和疲劳症状指标，供评估驾驶员事故发生时的精神状态。",
@@ -3123,27 +3254,6 @@
       ],
       "section": "china",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "hegseth-urges-congress-approve-defense-budget-75e7b9",
-      "title": "美国防长赫格塞思敦促日本增加防卫开支",
-      "description": "美国国防部长赫格塞思12月5日在加利福尼亚州出席国防论坛时，敦促日本增加防卫开支，称日本应结合严峻的安全环境加大投入，并承担与自身利益相称的安全责任。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T09:46:55+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/hegseth-urges-congress-approve-defense-budget-75e7b9",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "共同网",
-        "澎湃新闻"
-      ],
-      "section": "us",
-      "sourceCount": 9,
       "sources": []
     },
     {
@@ -3223,24 +3333,6 @@
       "sources": []
     },
     {
-      "id": "ny-post-faa-agrees-68m-hiring-settlement-7adc83",
-      "title": "纽约邮报称FAA同意付6880万美元和解航管招聘案",
-      "description": "《世界日报》援引《纽约邮报》报道，联邦航空总署（FAA）已同意以6880万美元与1000多名求职者和解一宗航空管制员招聘诉讼。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T09:00:51+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/ny-post-faa-agrees-68m-hiring-settlement-7adc83",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "market-regulator-approves-motor-vehicle-certificate-standard-1c37e1",
       "title": "市场监管总局批准发布机动车出厂合格证强制性国标",
       "description": "《机动车出厂合格证》强制性国家标准已获市场监管总局批准发布，定于2027年7月1日起实施。",
@@ -3274,44 +3366,6 @@
       ],
       "section": "culture",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "musk-attacks-gates-usaid-aid-dispute-ae2f1f",
-      "title": "马斯克连续发帖抨击盖茨引发USAID争议",
-      "description": "埃隆·马斯克自12月5日起在社交媒体连续发帖抨击比尔·盖茨，双方围绕美国国际开发署（USAID）援助项目及其影响公开隔空交锋。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T08:18:38.050926+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/musk-attacks-gates-usaid-aid-dispute-ae2f1f",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "us-doj-probes-huang-le-agent-role-85b8e1",
-      "title": "CBS称FBI调查黄乐是否违反两项代理人法规",
-      "description": "据CBS于12月6日援引多名知情人士报道，美国联邦调查局（FBI）正在调查黄乐（Alice Huang）是否涉嫌违反《外国代理人登记法》（FARA）及美国法典第18编第951条。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T08:11:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/us-doj-probes-huang-le-agent-role-85b8e1",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "澎湃新闻"
-      ],
-      "section": "us",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -3698,24 +3752,6 @@
         "澎湃新闻"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "jiangsu-explores-human-staffing-floor-fcb793",
-      "title": "江苏探索为劳动密集行业设人工参与率下限",
-      "description": "江苏省政府近日发布《江苏省“十五五”促进高质量充分就业规划》，提出发展人机协作型工作模式，并研究为劳动密集行业设定人工参与比例下限、探索建立失业缓冲期，以减轻人工智能应用对就业的替代影响。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T03:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/jiangsu-explores-human-staffing-floor-fcb793",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
       "sourceCount": 1,
       "sources": []
     },
@@ -4231,43 +4267,6 @@
       "sources": []
     },
     {
-      "id": "stanford-study-youth-ebike-severe-injury-share-doubles-f94c77",
-      "title": "斯坦福研究发现电动自行车和滑板车重伤风险约翻倍",
-      "description": "斯坦福大学小儿外科医师史黛芬妮·赵及同事11月发表研究，比较年轻人骑乘电动自行车、电动滑板车与传统人力车辆后的受伤频率和伤势严重程度。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T06:12:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/stanford-study-youth-ebike-severe-injury-share-doubles-f94c77",
-      "reference": [
-        "星岛日报美国版",
-        "世界日报"
-      ],
-      "section": "life",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "mexico-law-requires-child-kinship-proof-41c0b7",
-      "title": "墨西哥新法要求携童旅客证明亲属关系",
-      "description": "墨西哥《观光法》（General Tourism Law）修正案于2026年11月14日生效。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T06:11:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/mexico-law-requires-child-kinship-proof-41c0b7",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "italy-cybersecurity-agency-encryption-upgrade-800f06",
       "title": "意大利国家网络安全局要求盘点加密系统并准备升级",
       "description": "意大利国家网络安全局12月4日警告，人工智能和量子计算快速发展可能削弱现有网络安全标准。",
@@ -4751,25 +4750,6 @@
       "sources": []
     },
     {
-      "id": "michael-caine-dies-london-aged-93-03c79b",
-      "title": "英国演员迈克尔·凯恩伦敦家中去世，享年93岁",
-      "description": "英国演员迈克尔·凯恩于当地时间12月1日在伦敦家中去世，享年93岁。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-02T10:33:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/michael-caine-dies-london-aged-93-03c79b",
-      "reference": [
-        "中央通訊社",
-        "澎湃新闻"
-      ],
-      "section": "culture",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "china-sports-agency-issues-elite-sports-reform-e2484a",
       "title": "中国体育总局印发竞技体育管理改革文件",
       "description": "中国国家体育总局经国务院同意，于2026年11月30日向地方政府和国务院有关部门印发竞技体育管理改革文件。",
@@ -4968,25 +4948,6 @@
       ],
       "section": "sports",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "fifa-confirms-hosts-2031-2035-womens-world-cups-e4a5f3",
-      "title": "国际足联确认四国合办2031年女足世界杯",
-      "description": "国际足联11月23日在线上特别大会确认，美国、墨西哥、哥斯达黎加和牙买加将合办2031年女足世界杯，赛事将首次由四国共同主办。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-24T06:54:46+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-23",
-      "url": "https://kaopu.news/story/2026-11-23/fifa-confirms-hosts-2031-2035-womens-world-cups-e4a5f3",
-      "reference": [
-        "澎湃新闻",
-        "公视"
-      ],
-      "section": "sports",
-      "sourceCount": 2,
       "sources": []
     }
   ]
