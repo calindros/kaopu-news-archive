@@ -1,15 +1,209 @@
 {
   "details": {
     "date": "2026-12-08",
-    "timestamp": 1796717831,
+    "timestamp": 1796722549,
     "totalPages": 1,
-    "total": 265
+    "total": 266
   },
   "stories": [
     {
+      "id": "australia-sydney-police-arrest-china-intelligence-suspect-854b58",
+      "title": "澳大利亚警方起诉悉尼会计师涉为中国搜集情报",
+      "description": "12月8日，澳大利亚联邦警察在悉尼中央商务区逮捕并起诉40岁的澳大利亚公民、会计师沈伊森。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T07:52:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/australia-sydney-police-arrest-china-intelligence-suspect-854b58",
+      "reference": [
+        "法广",
+        "联合早报",
+        "英国广播公司",
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "dario-amodei-backs-global-ai-pause-26f611",
+      "title": "阿莫迪反对美国单方面暂停人工智能研发",
+      "description": "Anthropic首席执行官达里奥·阿莫迪当地时间12月6日晚在社交平台X发文称，Anthropic和美国人工智能行业都不应单方面停止研发。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T07:51:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/dario-amodei-backs-global-ai-pause-26f611",
+      "reference": [
+        "中央通訊社",
+        "朝鲜日报",
+        "韩民族日报",
+        "澎湃新闻"
+      ],
+      "section": "ai",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "tokyo-rainfall-record-since-1875-2aca50",
+      "title": "东京都心年降水量创1875年以来新高",
+      "description": "日本气象厅数据显示，东京都心截至12月7日今年累计降水量达2230毫米，超过此前纪录，成为1875年开始统计以来最高值。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T07:42:16+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/tokyo-rainfall-record-since-1875-2aca50",
+      "reference": [
+        "法广",
+        "共同网"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "hong-kong-weekly-yuan-funding-tool-65c611",
+      "title": "香港金管局将推每周七天期离岸人民币融资工具",
+      "description": "香港金融管理局宣布，将于12月23日启动每周一次的七天期离岸人民币融资招标，额度为100亿元人民币。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T07:31:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/hong-kong-weekly-yuan-funding-tool-65c611",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "korean-professors-select-shame-of-shamelessness-fa6ea0",
+      "title": "韩国教授选出年度成语“无耻之耻”",
+      "description": "韩国《教授新闻》12月7日公布年度调查结果，韩国大学教授选出“无耻之耻”作为最能体现2026年韩国社会面貌的成语。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T07:30:02+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/korean-professors-select-shame-of-shamelessness-fa6ea0",
+      "reference": [
+        "澎湃新闻",
+        "韩民族日报"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "jiang-bin-urges-us-caution-taiwan-issue-6dba78",
+      "title": "中国国防部发言人蒋斌敦促美方审慎处理台湾问题",
+      "description": "中国国防部新闻发言人蒋斌12月8日下午回应美国国会机构涉台报告，敦促美方审慎处理台湾问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T07:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/jiang-bin-urges-us-caution-taiwan-issue-6dba78",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "liew-chin-tong-1mdb-public-losses-4d1828",
+      "title": "刘镇东称民众最终或承担近200亿令吉一马案损失",
+      "description": "马来西亚财政部副部长刘镇东在国会下议院表示，一马公司造成的损失及财务负债合计514亿令吉，政府已追回320亿令吉。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T07:26:33+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/liew-chin-tong-1mdb-public-losses-4d1828",
+      "reference": [
+        "当今大马"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "jiang-bin-says-japan-distorts-history-b2a112",
+      "title": "蒋斌称日本右翼歪曲历史为修宪扩军造势",
+      "description": "中国国防部新闻发言人蒋斌12月8日下午就有关日本长崎核爆资料馆更改南京大屠杀展陈表述的说法作出回应。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T07:25:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/jiang-bin-says-japan-distorts-history-b2a112",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "nasa-releases-roman-telescope-first-images-170cf6",
+      "title": "NASA公布罗曼望远镜首批七组宇宙影像",
+      "description": "美国国家航空航天局（NASA）12月7日在旧金山举行的美国地球物理联合会年会上，公布南希·格雷斯·罗曼太空望远镜拍摄的首批7组宇宙影像。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T07:25:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/nasa-releases-roman-telescope-first-images-170cf6",
+      "reference": [
+        "中央通訊社",
+        "法广",
+        "世界日报",
+        "公视"
+      ],
+      "section": "tech",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "china-reportedly-tests-space-weapon-6e9cbb",
+      "title": "中国据报尝试从在轨卫星发射弹体拦截地面导弹",
+      "description": "中国据报于2026年10月下旬尝试从在轨卫星发射弹体，拦截一枚从地面发射的导弹。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T07:23:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/china-reportedly-tests-space-weapon-6e9cbb",
+      "reference": [
+        "联合早报",
+        "世界日报",
+        "德国之声",
+        "英国广播公司"
+      ],
+      "section": "china",
+      "sourceCount": 19,
+      "sources": []
+    },
+    {
       "id": "trump-says-russia-attend-g20-putin-attendance-uncertain-1e3cc2",
-      "title": "特朗普称泽连斯基结束战事即可获邀出席G20峰会",
-      "description": "据美国福克斯新闻频道、印度《第一邮报》报道，美国总统特朗普当地时间12月7日回应泽连斯基未获邀参加迈阿密G20峰会一事，称如果泽连斯基能让俄乌战事结束，他会是首位获得峰会邀请的人。",
+      "title": "特朗普称泽连斯基结束战事即可获邀G20峰会",
+      "description": "美国总统特朗普当地时间12月7日回应泽连斯基未获邀参加美国主办的迈阿密G20峰会一事，称如果泽连斯基结束俄乌冲突，他将成为第一个获邀参会的领导人。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -25,6 +219,119 @@
       ],
       "section": "world",
       "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "icc-states-parties-group-seeks-us-sanctions-relief-305f72",
+      "title": "国际刑事法院缔约国会议设组争取美方解除制裁",
+      "description": "国际刑事法院缔约国会议7日决定成立最多由11个国家组成的联络小组，负责与非缔约国磋商，并争取在美国制裁全面启动前促使特朗普政府解除制裁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T07:17:14+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/icc-states-parties-group-seeks-us-sanctions-relief-305f72",
+      "reference": [
+        "共同网"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "ningde-jikeng-tunnel-truck-fire-kills-22-7d5585",
+      "title": "福建吉坑隧道货车起火致26死10伤",
+      "description": "12月5日零时许，沈海高速福建宁德福鼎段吉坑隧道内，一辆重型半挂货车轮胎起火，车载编织袋等塑料制品燃烧后产生大量浓烟。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T07:17:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-05",
+      "url": "https://kaopu.news/story/2026-12-05/ningde-jikeng-tunnel-truck-fire-kills-22-7d5585",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社",
+        "法广"
+      ],
+      "section": "china",
+      "sourceCount": 43,
+      "sources": []
+    },
+    {
+      "id": "hong-kong-foundation-funds-women-medical-scholarships-7e893d",
+      "title": "周凯旋基金会捐资1.5亿港元设女性医学奖学金",
+      "description": "周凯旋基金会12月8日宣布，向香港大学、香港中文大学和香港科技大学捐资共1.5亿港元，设立面向已取得大学学位、全日制修读第二学位医学课程女性的奖学金。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T07:15:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/hong-kong-foundation-funds-women-medical-scholarships-7e893d",
+      "reference": [
+        "财新"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "iata-partners-pilot-saf-procurement-7ca255",
+      "title": "国际航协协调伙伴试点集中采购可持续航空燃料",
+      "description": "国际航空运输协会（IATA）将协调航空及投资领域伙伴开展可持续航空燃料（SAF）联合采购试点，计划于2027年启动。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T07:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/iata-partners-pilot-saf-procurement-7ca255",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "jeon-do-yeon-golden-globes-actress-nomination-c9224b",
+      "title": "全道嬿获金球奖剧情类最佳女主角提名",
+      "description": "第84届金球奖提名名单公布，全道嬿凭李沧东执导的《假如爱有如果》（Possible Love，又译《可能的爱情》）入围剧情类最佳女主角，成为首位获得金球奖最佳女主角提名的韩国演员。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:59:47+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/jeon-do-yeon-golden-globes-actress-nomination-c9224b",
+      "reference": [
+        "韩国国际广播电台",
+        "世界日报",
+        "中央通訊社"
+      ],
+      "section": "culture",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "south-korea-intelligence-kim-ju-ae-successor-4f6294",
+      "title": "BBC称韩国情报部门认为金正恩选定金主爱接班",
+      "description": "据英国广播公司报道，韩国情报部门认为，朝鲜领导人金正恩已选定13岁的女儿金主爱作为接班人。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:58:32+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/south-korea-intelligence-kim-ju-ae-successor-4f6294",
+      "reference": [
+        "英国广播公司"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -47,6 +354,24 @@
       "sources": []
     },
     {
+      "id": "honduran-migrant-deported-liberia-returns-honduras-b873f0",
+      "title": "公视报道洪都拉斯移民被遣往利比里亚后返乡",
+      "description": "据公视报道，洪都拉斯移民艾维斯·罗德里格斯今年被美国遣送到利比里亚，之后在国际移民组织提供经费协助下返回洪都拉斯。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:49:43+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/honduran-migrant-deported-liberia-returns-honduras-b873f0",
+      "reference": [
+        "公视"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "ai-firms-shift-agent-commerce-ab48fe",
       "title": "Meta向欧盟成年用户开放AI助手Muse",
       "description": "Meta已向欧盟年满18岁的用户开放AI助手Muse。",
@@ -63,6 +388,24 @@
       ],
       "section": "ai",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "taichung-prosecutors-charge-illegal-waste-dumping-7878c1",
+      "title": "台中检方起诉两起非法处置营建废弃物案",
+      "description": "台中检警环部门破获两起利用合法业务掩护非法处置营建废弃物案件，台中地检署已对14人及4家公司提起公诉，并向法院申请没收超过新台币2亿元犯罪所得。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:47:49+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/taichung-prosecutors-charge-illegal-waste-dumping-7878c1",
+      "reference": [
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -103,6 +446,27 @@
       ],
       "section": "china",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-goods-trade-grows-20-8-percent-f542ba",
+      "title": "中国前11个月贸易顺差创历年同期新高",
+      "description": "中国海关总署12月8日公布的数据显示，2026年前11个月中国贸易顺差约1.16万亿美元，创历年同期新高，已接近2025年全年纪录。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:33:43+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/china-goods-trade-grows-20-8-percent-f542ba",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社",
+        "日经"
+      ],
+      "section": "business",
+      "sourceCount": 6,
       "sources": []
     },
     {
@@ -165,8 +529,8 @@
     },
     {
       "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "纽约大陪审团以谋杀罪起诉17岁嫌疑人",
-      "description": "纽约布鲁克林地区检察官办公室12月7日宣布，大陪审团已对梁杰财遇害案中的17岁嫌疑人正式提出谋杀等指控；另外两名未成年嫌疑人当天在家庭法庭应讯。",
+      "title": "纽约大陪审团以谋杀罪起诉涉案17岁少年",
+      "description": "纽约布鲁克林大陪审团12月7日以谋杀等罪名正式起诉一名17岁少年，他将按成人刑事司法程序受审。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -181,7 +545,7 @@
         "德国之声"
       ],
       "section": "us",
-      "sourceCount": 79,
+      "sourceCount": 80,
       "sources": []
     },
     {
@@ -316,6 +680,25 @@
       "sources": []
     },
     {
+      "id": "kpmg-estimates-china-distressed-assets-over-10-trillion-7233a9",
+      "title": "毕马威估算中国不良资产供给规模超10万亿元",
+      "description": "毕马威近日发布《中国不良资产行业发展研究（2026年）》，估算截至2025年底，中国不良资产市场供给总规模超过10万亿元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:21:15+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/kpmg-estimates-china-distressed-assets-over-10-trillion-7233a9",
+      "reference": [
+        "财新",
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
       "id": "nyt-tiktok-settlement-funds-washington-project-e04557",
       "title": "特朗普政府被曝将TikTok和解金用于华府建设",
       "description": "特朗普政府被曝安排将TikTok儿童隐私诉讼和解款中的3亿美元存入国家公园管理局账户，用于支持特朗普推动的华盛顿项目，包括白宫宴会厅和凯旋门。",
@@ -385,25 +768,6 @@
         "世界日报"
       ],
       "section": "us",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "jeon-do-yeon-golden-globes-actress-nomination-c9224b",
-      "title": "全道嬿获金球奖剧情片最佳女主角提名",
-      "description": "第84届金球奖提名名单公布，全道嬿凭李沧东执导的《假如爱有如果》入围剧情类最佳女主角，成为首位获得金球奖该奖项提名的韩国演员。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T06:20:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/jeon-do-yeon-golden-globes-actress-nomination-c9224b",
-      "reference": [
-        "韩国国际广播电台",
-        "世界日报"
-      ],
-      "section": "culture",
       "sourceCount": 2,
       "sources": []
     },
@@ -524,8 +888,8 @@
     },
     {
       "id": "taiwan-fisher-union-seeks-2029-wage-floor-8a41ce",
-      "title": "屏东渔工工会要求2029年前月薪达3.09万元",
-      "description": "屏东县渔工职业工会与台湾人权促进会等民间团体北上提出诉求，要求保障远洋渔工合理薪资和工时，并呼吁从2027年起实质加薪、在2029年前把月薪提高到至少新台币3.09万元。",
+      "title": "台湾渔工工会要求远洋渔工三年内达到最低工资",
+      "description": "屏东县渔工职业工会（FOSPI-PMFU）与台湾人权促进会12月8日在台湾立法院举行记者会，要求提高远洋渔工薪资、保障工时，并增加劳方在最低工资审议中的代表。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -534,10 +898,31 @@
       "publishedAt": "2026-12-08",
       "url": "https://kaopu.news/story/2026-12-08/taiwan-fisher-union-seeks-2029-wage-floor-8a41ce",
       "reference": [
+        "中央通訊社",
         "公视"
       ],
       "section": "asia",
-      "sourceCount": 1,
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "alibaba-happywan-45-second-video-generation-3a0ef3",
+      "title": "阿里发布HappyWan进军AI视频生成市场",
+      "description": "12月8日，阿里巴巴发布由ATH多模态生成实验室打造的视频生成模型HappyWan。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T06:16:02+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/alibaba-happywan-45-second-video-generation-3a0ef3",
+      "reference": [
+        "澎湃新闻",
+        "第一财经",
+        "中央通訊社"
+      ],
+      "section": "ai",
+      "sourceCount": 3,
       "sources": []
     },
     {
@@ -629,27 +1014,6 @@
       ],
       "section": "us",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "nasa-releases-roman-telescope-first-images-170cf6",
-      "title": "NASA公布罗曼望远镜首批七组宇宙影像",
-      "description": "美国国家航空航天局（NASA）于12月7日在旧金山举行的美国地球物理联合会年会上，公布南希·格雷斯·罗曼太空望远镜传回的首批7组宇宙影像。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T06:05:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/nasa-releases-roman-telescope-first-images-170cf6",
-      "reference": [
-        "中央通訊社",
-        "法广",
-        "世界日报",
-        "公视"
-      ],
-      "section": "tech",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -758,27 +1122,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-goods-trade-grows-20-8-percent-f542ba",
-      "title": "中国前11个月贸易顺差创纪录达1.16万亿美元",
-      "description": "12月8日，中国海关总署公布的数据显示，2026年11月以美元计出口额为4297.3亿美元，同比增长30.2%；进口额为3121.9亿美元，同比增长41.8%，增速达到2010年6月以来最高水平。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T05:58:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/china-goods-trade-grows-20-8-percent-f542ba",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社",
-        "日经"
-      ],
-      "section": "business",
-      "sourceCount": 5,
       "sources": []
     },
     {
@@ -1158,25 +1501,6 @@
       "sources": []
     },
     {
-      "id": "alibaba-happywan-45-second-video-generation-3a0ef3",
-      "title": "阿里发布HappyWan模型单次可生成45秒视频",
-      "description": "阿里巴巴12月8日发布视频生成模型HappyWan，主打更长的单次生成时长和较低的调用费用。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T04:29:39.227920+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/alibaba-happywan-45-second-video-generation-3a0ef3",
-      "reference": [
-        "澎湃新闻",
-        "第一财经"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "hong-kong-sfc-orders-share-trading-suspension-7c0991",
       "title": "香港证监会怀疑汇舸环保IPO遭操纵并勒令停牌",
       "description": "香港证监会指示香港联合交易所自2026年12月7日上午9时起暂停汇舸环保（02613.HK）股份交易，并在调查期间维持停牌。",
@@ -1497,27 +1821,6 @@
       "sources": []
     },
     {
-      "id": "ningde-jikeng-tunnel-truck-fire-kills-22-7d5585",
-      "title": "吉坑隧道货车起火致客车26人死亡",
-      "description": "12月5日零时许，沈海高速福建宁德福鼎段吉坑隧道内，一辆重型半挂货车轮胎起火。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T03:29:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/ningde-jikeng-tunnel-truck-fire-kills-22-7d5585",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社",
-        "法广"
-      ],
-      "section": "china",
-      "sourceCount": 42,
-      "sources": []
-    },
-    {
       "id": "japan-q3-gdp-contraction-revised-08-percent-f392fc",
       "title": "日本三季度GDP修正值下调至年率萎缩0.8%",
       "description": "日本内阁府12月8日公布2026年第三季度（7月至9月）国内生产总值（GDP）修正值，实际GDP较上一季度下降0.2%，按年率计算萎缩0.8%。",
@@ -1557,46 +1860,6 @@
       ],
       "section": "world",
       "sourceCount": 12,
-      "sources": []
-    },
-    {
-      "id": "australia-sydney-police-arrest-china-intelligence-suspect-854b58",
-      "title": "澳大利亚警方逮捕涉替中国国安部搜集情报男子",
-      "description": "澳大利亚联邦警察12月8日在悉尼逮捕一名40岁澳大利亚公民、会计师，并称他将面临蓄意外国干预等控罪。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T03:22:01+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/australia-sydney-police-arrest-china-intelligence-suspect-854b58",
-      "reference": [
-        "法广",
-        "联合早报",
-        "英国广播公司"
-      ],
-      "section": "world",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "dario-amodei-backs-global-ai-pause-26f611",
-      "title": "阿莫代伊主张中国参与全球暂停AI研发",
-      "description": "Anthropic首席执行官达里奥·阿莫代伊当地时间12月6日晚在社交平台X表态，Anthropic和美国AI行业不应单方面停止研发；如果能达成中国参与、执行情况可核查的全球暂停协议，他认为各方应暂停研发。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T03:19:07+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/dario-amodei-backs-global-ai-pause-26f611",
-      "reference": [
-        "中央通訊社",
-        "朝鲜日报",
-        "韩民族日报"
-      ],
-      "section": "ai",
-      "sourceCount": 4,
       "sources": []
     },
     {
@@ -1673,27 +1936,6 @@
       ],
       "section": "tech",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "china-reportedly-tests-space-weapon-6e9cbb",
-      "title": "中国据报从在轨卫星发射弹体拦截地面导弹",
-      "description": "中国据报于2026年10月下旬尝试从在轨卫星发射弹体，拦截一枚地面发射的导弹。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T02:52:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/china-reportedly-tests-space-weapon-6e9cbb",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "德国之声",
-        "英国广播公司"
-      ],
-      "section": "china",
-      "sourceCount": 18,
       "sources": []
     },
     {
@@ -2539,24 +2781,6 @@
       "sources": []
     },
     {
-      "id": "middle-east-supply-recovery-drives-oil-prices-lower-9dd406",
-      "title": "中东原油供应恢复推动国际油价下跌",
-      "description": "中东原油供应进一步恢复，国际油价下跌；近期多艘油轮遇袭带来的担忧并未改变市场跌势。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T21:54:18+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/middle-east-supply-recovery-drives-oil-prices-lower-9dd406",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "eu-copernicus-antarctic-ozone-hole-closes-ca538e",
       "title": "欧盟哥白尼大气监测局称南极臭氧空洞已闭合",
       "description": "当地时间12月7日，欧盟哥白尼大气监测局公布监测结果称，南极臭氧空洞已于12月5日闭合。",
@@ -2611,24 +2835,6 @@
       ],
       "section": "world",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "european-parliament-backs-de-cos-ecb-chief-c2f24a",
-      "title": "欧洲议会经委会支持德科斯出任欧洲央行行长",
-      "description": "当地时间12月7日，欧洲议会经济与货币事务委员会表决支持欧盟理事会提出的任命方案，拟由巴勃罗·埃尔南德斯·德科斯出任下一任欧洲央行行长。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T20:41:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/european-parliament-backs-de-cos-ecb-chief-c2f24a",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2687,24 +2893,6 @@
       "sources": []
     },
     {
-      "id": "british-columbia-revokes-ameridian-college-license-641926",
-      "title": "卑诗省撤销涉嫌伪造学生记录学院办学资格",
-      "description": "卑诗省政府已撤销私立职业学院 Ameridian Pacific College 的办学资格。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T17:52:59+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/british-columbia-revokes-ameridian-college-license-641926",
-      "reference": [
-        "星岛日报加拿大版"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "philippines-australia-defense-access-deal-8f6985",
       "title": "菲澳新版防务协议简化人员装备入菲审批",
       "description": "菲律宾与澳大利亚签署新版防务合作协议，调整澳方军事人员及装备进入菲律宾的审批机制；12月3日，菲律宾、日本、澳大利亚三国防长举行视频会谈，同意继续推进三边防务协作，并提出提升地区威慑能力和军事协同水平。",
@@ -2737,24 +2925,6 @@
         "中央通訊社"
       ],
       "section": "sports",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "environment-canada-warns-wind-outages-9c6840",
-      "title": "加拿大环境部提醒安大略省南部强风或致停电",
-      "description": "加拿大环境部周一向安大略省南部多个地区发布特别天气通告，提醒强风可能造成停电等公用事业服务中断，并呼吁居民固定容易被风吹走的户外物品。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T16:49:12+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/environment-canada-warns-wind-outages-9c6840",
-      "reference": [
-        "星岛日报加拿大版"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -2792,79 +2962,6 @@
         "世界日报"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "vietnam-approves-long-thanh-economic-zone-f2b18d",
-      "title": "越南原则批准隆城机场周边设立经济特区",
-      "description": "越南已原则上批准在隆城国际机场周边设立经济特区，新华社援引越南《青年报》报道。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T15:04:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/vietnam-approves-long-thanh-economic-zone-f2b18d",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "thailand-parliament-censure-debate-anutin-bd16e9",
-      "title": "泰国国会启动针对阿努廷及17名部长的不信任辩论",
-      "description": "泰国国会12月7日启动针对首相阿努廷及17名内阁部长的不信任动议辩论，辩论将进行至12月10日，国会计划于12月11日表决。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T14:43:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/thailand-parliament-censure-debate-anutin-bd16e9",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "police-seek-three-air-force-drug-suspects-58b3c3",
-      "title": "马来西亚警方通缉空军运毒案三名主嫌",
-      "description": "马来西亚警方通缉三名涉嫌勾结军方人员、利用军事航空设施走私毒品的嫌犯。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T14:35:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/police-seek-three-air-force-drug-suspects-58b3c3",
-      "reference": [
-        "当今大马",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "nikkei-experts-assess-taiwan-crisis-japan-economic-security-9dd77f",
-      "title": "日经专家会议评估台海危机对日本经济安全的冲击",
-      "description": "《日本经济新闻》于年末召开专家会议，通过模拟推演讨论台海紧急事态及其对日本经济与安全的影响。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T14:23:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/nikkei-experts-assess-taiwan-crisis-japan-economic-security-9dd77f",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
@@ -2959,25 +3056,6 @@
       ],
       "section": "business",
       "sourceCount": 18,
-      "sources": []
-    },
-    {
-      "id": "rfi-reports-malaysia-plans-deport-1450-myanmar-migrants-64584a",
-      "title": "马来西亚启动第二轮海路遣返1450名缅甸人",
-      "description": "马来西亚12月7日启动第二轮海路遣返，将1450名缅甸公民交由3艘缅甸海军舰艇运回。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T13:44:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/rfi-reports-malaysia-plans-deport-1450-myanmar-migrants-64584a",
-      "reference": [
-        "法广",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -3333,24 +3411,6 @@
       "sources": []
     },
     {
-      "id": "market-regulator-approves-motor-vehicle-certificate-standard-1c37e1",
-      "title": "市场监管总局批准发布机动车出厂合格证强制性国标",
-      "description": "《机动车出厂合格证》强制性国家标准已获市场监管总局批准发布，定于2027年7月1日起实施。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T08:45:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/market-regulator-approves-motor-vehicle-certificate-standard-1c37e1",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "holmes-documentary-questions-truth-boundaries-66eab2",
       "title": "《你能看见一切》以霍姆斯拍摄质疑纪录片真实边界",
       "description": "纪录片《你能看见一切》记录伊丽莎白·霍姆斯入狱前最后34天的生活，并通过导演出镜、保留创作分歧和情景再现，追问镜头能否让人确认一个人说的是真话。",
@@ -3384,25 +3444,6 @@
       ],
       "section": "ai",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "xi-jinping-hosts-economic-policy-meeting-e2720d",
-      "title": "习近平主持党外人士座谈会听取经济工作建议",
-      "description": "中共中央12月4日在中南海召开党外人士座谈会，习近平主持会议，听取各民主党派中央、全国工商联负责人和无党派人士代表对2026年经济形势及2027年经济工作的意见建议。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T07:46:50+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/xi-jinping-hosts-economic-policy-meeting-e2720d",
-      "reference": [
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -4246,24 +4287,6 @@
       ],
       "section": "sports",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "covered-california-subsidy-cuts-premiums-surge-aa7e0f",
-      "title": "加州全保将取消部分补助华人家庭保费大涨",
-      "description": "加州全保将从2027年1月1日起取消部分投保人的保费财政援助。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-06T06:17:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/covered-california-subsidy-cuts-premiums-surge-aa7e0f",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "life",
-      "sourceCount": 2,
       "sources": []
     },
     {
