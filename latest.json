@@ -1,11 +1,295 @@
 {
   "details": {
     "date": "2026-12-09",
-    "timestamp": 1796786280,
+    "timestamp": 1796794365,
     "totalPages": 1,
-    "total": 268
+    "total": 267
   },
   "stories": [
+    {
+      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "title": "纽约地铁袭击致华裔厨师梁杰财身亡",
+      "description": "42岁中国移民厨师梁杰财11月25日深夜下班后乘纽约布鲁克林地铁回家途中遭未成年人袭击，头部重伤，接受多日救治后于12月4日死亡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T04:17:02+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "reference": [
+        "世界日报",
+        "澎湃新闻",
+        "星岛日报美国版",
+        "德国之声"
+      ],
+      "section": "us",
+      "sourceCount": 111,
+      "sources": []
+    },
+    {
+      "id": "musk-spacex-uncrewed-moon-landing-2028-f8bae9",
+      "title": "马斯克称SpaceX有望2028年实现无人登月",
+      "description": "马斯克近日在一段采访视频中谈到SpaceX的月球与火星计划。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T04:01:35.252309+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/musk-spacex-uncrewed-moon-landing-2028-f8bae9",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-november-price-growth-eases-4a16fa",
+      "title": "中国11月PPI环比转为下降0.3%",
+      "description": "国家统计局12月9日公布的数据显示，2026年11月中国居民消费价格指数（CPI）同比上涨0.6%，涨幅比上月缩小0.1个百分点；环比由持平转为下降0.2%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T04:00:35.252737+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/china-november-price-growth-eases-4a16fa",
+      "reference": [
+        "财新",
+        "澎湃新闻",
+        "第一财经",
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "appliance-sellers-rush-delivery-subsidy-verification-749e92",
+      "title": "家电商年末催促配送多为赶补贴核销流程",
+      "description": "临近年底，部分家电商家催促消费者尽快收货，以便完成以旧换新补贴所需的配送、安装和资料审核。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T04:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/appliance-sellers-rush-delivery-subsidy-verification-749e92",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "microsoft-president-urges-ai-safety-action-28fcd3",
+      "title": "微软总裁呼吁加码措施防范人工智能失控",
+      "description": "微软总裁布拉德·史密斯当地时间12月8日发布长文《人工智能安全刻不容缓》，提出五项措施，呼吁社会更有力地应对人工智能快速发展带来的安全风险。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T03:59:35.253130+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/microsoft-president-urges-ai-safety-action-28fcd3",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "computing-demand-boosts-china-transformer-orders-2d61af",
+      "title": "中电联称中国变压器产能占全球六成",
+      "description": "中国电力企业联合会12月8日发布消息称，2026年前十个月，中国变压器出口总值达642亿元，同比增长23%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T03:46:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/computing-demand-boosts-china-transformer-orders-2d61af",
+      "reference": [
+        "第一财经",
+        "财新"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
+      "title": "美司法部新增起诉中国商人涉英伟达服务器转运案",
+      "description": "美国司法部12月8日公布更新后的起诉书，新增中国电子企业负责人邵树伟为被告，指他代表新加坡云计算公司Megaspeed行事，并与美超微前员工合谋，将价值超过25亿美元、搭载英伟达芯片的服务器转运至中国，规避美国出口管制。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T03:40:19+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
+      "reference": [
+        "世界日报",
+        "中央通訊社",
+        "联合早报",
+        "加拿大国际广播电台"
+      ],
+      "section": "us",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "new-energy-cars-take-nine-top-ten-spots-2e9166",
+      "title": "中国新能源乘用车11月零售渗透率首次超过七成",
+      "description": "中国新能源乘用车11月零售渗透率首次超过七成，达到72.6%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T03:39:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/new-energy-cars-take-nine-top-ten-spots-2e9166",
+      "reference": [
+        "第一财经",
+        "财新"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "singapore-police-arrest-four-seize-assets-ba6219",
+      "title": "新加坡警方逮捕四人查扣逾1100万新元资产",
+      "description": "新加坡警方逮捕三男一女，调查他们涉嫌洗钱及协助经营无牌支付服务，并查扣总值逾1100万新元的现金和加密货币。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T03:38:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/singapore-police-arrest-four-seize-assets-ba6219",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "wadephul-visits-china-ninth-strategic-dialogue-3d2482",
+      "title": "王毅与瓦德富尔举行第九轮中德战略对话",
+      "description": "中国外长王毅与德国外长约翰·瓦德富尔12月7日在北京举行第九轮中德外交与安全战略对话，讨论双边合作、贸易关系及俄乌战争。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T03:32:40+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/wadephul-visits-china-ninth-strategic-dialogue-3d2482",
+      "reference": [
+        "联合早报",
+        "德国之声",
+        "法广",
+        "中央通訊社"
+      ],
+      "section": "world",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "shandong-probes-yanggu-heating-delays-9da200",
+      "title": "山东成立联合调查组调查阳谷县供暖延误",
+      "description": "央视《焦点访谈》于12月8日晚报道阳谷县供暖问题后，山东省发改委、省能源局、省住建厅会同聊城市组建省市联合调查组，督促阳谷县推进保暖保供整改，并查明事实和原因、依法依规追责。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T03:27:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/shandong-probes-yanggu-heating-delays-9da200",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "malaysia-migrant-workers-12-percent-labor-force-9161b9",
+      "title": "马来西亚移工人数达208万占劳动人口12%",
+      "description": "马来西亚人力资源部长拉玛南在国会表示，持临时工作准证的移工共有208.1万人，占该国1700万劳动人口的12%，低于政府设定的13%上限。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T03:26:33+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/malaysia-migrant-workers-12-percent-labor-force-9161b9",
+      "reference": [
+        "当今大马"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "canada-cra-plans-higher-foreign-asset-threshold-bfa155",
+      "title": "加拿大税务局拟将海外资产简化申报门槛提至50万",
+      "description": "加拿大税务局12月7日在渥太华公布未来三年的14项改革措施，其中一项拟将海外资产T1135申报的简化申报门槛，从目前低于25万加元提高至低于50万加元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T03:18:01+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/canada-cra-plans-higher-foreign-asset-threshold-bfa155",
+      "reference": [
+        "星岛日报加拿大版"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "taiwan-us-joint-force-contract-award-ntd94m-0f633b",
+      "title": "台湾对美联合战力案中标金额达9394万元",
+      "description": "台湾国防部公布“联合战力发展案”的最新中标结果，项目由台湾参谋本部洽办，协议由台湾驻美军事代表团与美国在台协会（AIT）签署，金额为9394万元新台币。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T03:18:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/taiwan-us-joint-force-contract-award-ntd94m-0f633b",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "zhu-fenglian-rejects-dpp-taiwan-hell-plan-2635c6",
+      "title": "朱凤莲称不许民进党当局把台湾变成“地狱”",
+      "description": "国台办12月9日上午举行例行新闻发布会，发言人朱凤莲回应台湾打造以无人载具为核心的“地狱景象”防御构想。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T03:12:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/zhu-fenglian-rejects-dpp-taiwan-hell-plan-2635c6",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
     {
       "id": "xi-meets-tusk-urges-china-poland-cooperation-5cf2e4",
       "title": "图斯克访华会见习近平商谈中欧贸易",
@@ -63,6 +347,24 @@
       ],
       "section": "asia",
       "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "chen-yu-chen-meets-song-tao-beijing-c37fc7",
+      "title": "陈玉珍接县长当选证书称金门可推动两岸和平",
+      "description": "金门县长当选人陈玉珍12月9日接受台湾中央选举委员会委员李礼仲颁发当选证书。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T02:54:32+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/chen-yu-chen-meets-song-tao-beijing-c37fc7",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -143,27 +445,6 @@
       ],
       "section": "asia",
       "sourceCount": 21,
-      "sources": []
-    },
-    {
-      "id": "china-november-price-growth-eases-4a16fa",
-      "title": "中国11月CPI同比涨幅收窄至0.6%",
-      "description": "国家统计局12月9日公布的数据显示，2026年11月中国居民消费价格指数（CPI）同比上涨0.6%，涨幅较上月缩小0.1个百分点；工业生产者出厂价格指数（PPI）同比上涨5.3%，涨幅回落0.4个百分点。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T02:50:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/china-november-price-growth-eases-4a16fa",
-      "reference": [
-        "财新",
-        "澎湃新闻",
-        "第一财经",
-        "联合早报"
-      ],
-      "section": "business",
-      "sourceCount": 6,
       "sources": []
     },
     {
@@ -455,27 +736,6 @@
       "sources": []
     },
     {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "纽约地铁袭击致华裔厨师梁杰财死亡",
-      "description": "42岁华裔厨师梁杰财11月25日下班后乘纽约地铁返家，在布鲁克林一站遭三名未成年人袭击，头部重伤；经抢救后，他于12月4日去世。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T02:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "reference": [
-        "世界日报",
-        "澎湃新闻",
-        "星岛日报美国版",
-        "德国之声"
-      ],
-      "section": "us",
-      "sourceCount": 109,
-      "sources": []
-    },
-    {
       "id": "pelosi-delivers-farewell-speech-congress-career-8a31fb",
       "title": "裴洛西发表告别演说结束近40年国会生涯",
       "description": "美国前众议院议长南希·裴洛西8日晚在众议院发表告别演说，回顾近40年的国会生涯。",
@@ -697,27 +957,6 @@
       ],
       "section": "business",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
-      "title": "美检方新增中国商人指控其协助转运英伟达服务器",
-      "description": "美国纽约联邦检察官12月8日公布更新后的起诉书，新增中国电子企业负责人邵树威为被告，指控他为新加坡云计算公司Megaspeed及其客户采购搭载英伟达受管制芯片的服务器提供资金，并协调将设备转运至中国。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T01:44:14+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
-      "reference": [
-        "世界日报",
-        "中央通訊社",
-        "联合早报",
-        "加拿大国际广播电台"
-      ],
-      "section": "us",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -2349,25 +2588,6 @@
       "sources": []
     },
     {
-      "id": "taiwan-ministry-considers-expanded-export-controls-d6bedb",
-      "title": "台湾经济部联美追查AI服务器违规转运",
-      "description": "台湾经济部正与美国及台湾检调机关合作追查高阶人工智能（AI）服务器违规转运案件，已有数起进入司法调查程序。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T12:15:20+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/taiwan-ministry-considers-expanded-export-controls-d6bedb",
-      "reference": [
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
       "id": "taiwan-teacher-counseling-funds-rise-f2b61d",
       "title": "台湾教育部将2027年教师心理咨询经费增至1亿元",
       "description": "台湾教育部长郑英耀12月8日在立法院表示，教师心理咨询辅导经费将在2027年提高至新台币1亿元。",
@@ -2384,43 +2604,6 @@
       ],
       "section": "life",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "taiwan-regulator-makes-cybersecurity-2027-inspection-4e9643",
-      "title": "台湾金管会将逐步撤下网银及手机银行非约转短信OTP",
-      "description": "台湾金管会表示，计划从2027年第一季度末起，分阶段取消网络银行和手机银行非约定转账所用的短信一次性密码（OTP）验证，并研究引入人脸、指纹等生物识别方式加强身份核验。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T12:04:53+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/taiwan-regulator-makes-cybersecurity-2027-inspection-4e9643",
-      "reference": [
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "malaysia-police-dismantle-11-crime-groups-d8f300",
-      "title": "马来西亚警方瓦解11个有组织犯罪集团",
-      "description": "马来西亚警方今年依据《2012年国家安全罪行（特别措施）法令》（SOSMA），逮捕了143名涉及11个有组织犯罪集团的本地人，并瓦解这11个组织。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T11:56:19+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/malaysia-police-dismantle-11-crime-groups-d8f300",
-      "reference": [
-        "当今大马"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2536,62 +2719,6 @@
       "sources": []
     },
     {
-      "id": "whalebao-withdrawals-blocked-xiamen-police-probe-5bb34f",
-      "title": "鲸鱼宝提现受阻厦门警方立案调查",
-      "description": "厦门理财平台鲸鱼宝自10月28日起无法提现。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T11:11:36.509124+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/whalebao-withdrawals-blocked-xiamen-police-probe-5bb34f",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "cooper-orders-staff-define-iran-victory-e03109",
-      "title": "CNN称古柏要求幕僚拟定对伊战争胜利方案",
-      "description": "据CNN报道，美国中央司令部司令布拉德·古柏上周要求幕僚拟定多套方案，研判白宫可能接受的对伊战争“胜利”定义、实现目标所需行动，并评估不同结束方式下美军的战后任务。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T11:10:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/cooper-orders-staff-define-iran-victory-e03109",
-      "reference": [
-        "联合早报",
-        "世界日报"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "qatar-accuses-iran-lng-carrier-attack-d66bff",
-      "title": "卡塔尔指责伊朗袭击液化天然气运输船",
-      "description": "卡塔尔外交部指认伊朗袭击卡塔尔天然气运输公司旗下液化天然气运输船“乌姆沙拉尔号”，并予以谴责。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T11:03:48+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/qatar-accuses-iran-lng-carrier-attack-d66bff",
-      "reference": [
-        "联合早报",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "boston-chinese-adoptee-art-exhibition-7128a6",
       "title": "波士顿包氏文艺中心举办中国被领养者艺术展",
       "description": "波士顿唐人街的包氏文艺中心上月开幕《从断裂中浮现：中国被领养者之声》展览。",
@@ -2703,25 +2830,6 @@
       "sources": []
     },
     {
-      "id": "china-rare-earth-exports-rise-november-a5752b",
-      "title": "中国11月稀土出口量环比增长16.9%",
-      "description": "中国海关总署公布的初步统计显示，11月稀土出口5129.4公吨，比10月多16.9%，创今年5月以来月度新高。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T10:56:53+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/china-rare-earth-exports-rise-november-a5752b",
-      "reference": [
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "singapore-library-opens-four-classics-exhibition-07f8bc",
       "title": "新加坡国家图书馆四大名著展向公众开放",
       "description": "新加坡国家图书馆与中国国家图书馆合作举办的“四大名著：经典再叙”展览，12月8日上午10时在新加坡国家图书馆十楼开放，展期至2027年6月6日。",
@@ -2737,24 +2845,6 @@
       ],
       "section": "culture",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "japan-business-bankruptcies-hit-14-year-high-3d06e6",
-      "title": "日本企业11月破产数创2012年以来同期新高",
-      "description": "日本企业11月破产892件，同比增加14.7%，达到2012年以来同期最高水平。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T10:37:34+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/japan-business-bankruptcies-hit-14-year-high-3d06e6",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3644,24 +3734,6 @@
       "sources": []
     },
     {
-      "id": "chen-yu-chen-meets-song-tao-beijing-c37fc7",
-      "title": "陈玉珍当选金门县长后赴北京会见宋涛",
-      "description": "陈玉珍当选金门县长后前往北京，与中国大陆国台办主任宋涛会面。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T03:11:07+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/chen-yu-chen-meets-song-tao-beijing-c37fc7",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "us-congress-china-ai-chip-restrictions-defense-bill-03c51c",
       "title": "美国芯片管制推动东南亚成为中国算力枢纽",
       "description": "《纽约时报》调查称，美国限制先进人工智能芯片直接销往中国后，中国企业转而远程调用东南亚数据中心的算力训练模型，使该地区成为中国企业获取算力的重要枢纽。",
@@ -3718,42 +3790,6 @@
       ],
       "section": "ai",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "china-officials-survey-2027-trade-in-subsidies-0e07bb",
-      "title": "有关部门组织多地调研为明年以旧换新补贴作准备",
-      "description": "有关部门近期正组织多地开展调研、听取行业意见，为2027年消费品以旧换新补贴安排做准备；第一财经从多地家电行业协会及企业处了解到这一进展。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T02:44:36.636367+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/china-officials-survey-2027-trade-in-subsidies-0e07bb",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-laos-police-arrest-226-scam-suspects-986677",
-      "title": "中老警方捣毁老挝14处电诈窝点抓获226名嫌疑人",
-      "description": "自2026年10月起，中国与老挝警方依托国际打击电信网络诈骗联盟开展协作。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T02:32:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/china-laos-police-arrest-226-scam-suspects-986677",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3886,24 +3922,6 @@
       ],
       "section": "tech",
       "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "vance-huang-testimony-export-controls-01902a",
-      "title": "范斯称黄仁勋证词凸显加强出口管制必要",
-      "description": "美国副总统万斯周一（7日）表示，黄仁勋上周在美国国会作证的内容凸显加强出口管制的必要；他同时为特朗普政府支持黄仁勋重新执掌英伟达辩护。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T23:43:49+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/vance-huang-testimony-export-controls-01902a",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "ai",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -4364,24 +4382,6 @@
       "sources": []
     },
     {
-      "id": "singapore-erp-2-launches-january-2027-f9c063",
-      "title": "新加坡ERP 2定于2027年元旦全面启用",
-      "description": "新加坡陆路交通管理局宣布，新一代公路电子收费系统ERP 2将于2027年1月1日全面启用，部分车辆办理电子通行证的手续也将简化。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T02:41:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/singapore-erp-2-launches-january-2027-f9c063",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "nikkei-honda-software-chief-president-e786d0",
       "title": "日经称四灶真人将接任本田社长",
       "description": "据日经报道，本田董事四灶真人（49岁）将接任社长，负责带领公司应对汽车软件与经营转型。",
@@ -4396,24 +4396,6 @@
         "日经"
       ],
       "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "bristol-team-maps-global-canopy-atlas-ab6b91",
-      "title": "布里斯托大学团队绘制全球树冠三维图集",
-      "description": "英国布里斯托大学牵头的国际研究团队整合近3500组光达测量数据，制作出覆盖56个国家的全球树冠三维图集。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T01:01:11+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/bristol-team-maps-global-canopy-atlas-ab6b91",
-      "reference": [
-        "公视"
-      ],
-      "section": "tech",
       "sourceCount": 1,
       "sources": []
     },
