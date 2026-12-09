@@ -1,40 +1,61 @@
 {
   "details": {
     "date": "2026-12-09",
-    "timestamp": 1796772222,
+    "timestamp": 1796778983,
     "totalPages": 1,
     "total": 267
   },
   "stories": [
     {
-      "id": "new-york-subway-homicides-reach-ten-498953",
-      "title": "纽约扩大地铁节日巡逻应对致命袭击",
-      "description": "纽约市警察局在梁杰财遭袭后，每天向地铁系统增派100名警员；纽约州州长凯西·霍楚12月8日宣布，节日期间将美国国民警卫队的巡逻范围扩大到全市200座地铁站。",
+      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "title": "纽约华裔厨师遇袭身亡案两名少年被控谋杀",
+      "description": "42岁华裔厨师梁杰财11月25日下班后乘纽约地铁D线回家，在布鲁克林汉密尔顿堡公园大道站附近遭三名未成年人袭击，头部重伤，12月4日经抢救无效死亡。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-08T23:18:00+00:00",
+      "updatedAt": "2026-12-09T00:50:04+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/new-york-subway-homicides-reach-ten-498953",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
       "reference": [
-        "星岛日报美国版",
-        "联合早报",
         "世界日报",
-        "澎湃新闻"
+        "澎湃新闻",
+        "星岛日报美国版",
+        "德国之声"
       ],
       "section": "us",
-      "sourceCount": 7,
+      "sourceCount": 104,
+      "sources": []
+    },
+    {
+      "id": "australia-sydney-police-arrest-china-intelligence-suspect-854b58",
+      "title": "澳警方逮捕涉嫌为中国国安部搜集情报的会计师",
+      "description": "澳大利亚联邦警察12月8日在悉尼市中心逮捕40岁的澳大利亚公民、会计师沈伊森，指他涉嫌为中国国家安全部搜集信息。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T00:19:27+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/australia-sydney-police-arrest-china-intelligence-suspect-854b58",
+      "reference": [
+        "法广",
+        "联合早报",
+        "英国广播公司",
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 8,
       "sources": []
     },
     {
       "id": "china-aviation-industry-unveils-new-transport-aircraft-model-894305",
-      "title": "中国航展开幕展示有人无人协同反潜体系",
-      "description": "第十六届中国国际航空航天博览会12月7日在广东珠海开幕。",
+      "title": "第十六届中国国际航展在珠海正式开幕",
+      "description": "第十六届中国国际航空航天博览会12月7日在广东珠海开幕，恰逢航展创办30周年。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-08T23:16:00+00:00",
+      "updatedAt": "2026-12-09T00:19:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-08",
       "url": "https://kaopu.news/story/2026-12-08/china-aviation-industry-unveils-new-transport-aircraft-model-894305",
@@ -45,7 +66,150 @@
         "第一财经"
       ],
       "section": "china",
-      "sourceCount": 8,
+      "sourceCount": 9,
+      "sources": []
+    },
+    {
+      "id": "afd-siegmund-governor-vote-09436d",
+      "title": "德国选择党候选人当选萨克森—安哈尔特州长",
+      "description": "德国选择党（AfD）候选人乌尔里希·西格蒙德12月8日在萨克森—安哈尔特州议会投票中当选州长，并在当日宣誓就职，成为二战结束以来德国首位极右翼州长。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T00:12:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-05",
+      "url": "https://kaopu.news/story/2026-12-05/afd-siegmund-governor-vote-09436d",
+      "reference": [
+        "联合早报",
+        "德国之声",
+        "法广",
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 9,
+      "sources": []
+    },
+    {
+      "id": "supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
+      "title": "美国司法部新增起诉中国商人涉芯片服务器转运案",
+      "description": "美国司法部12月8日公布更新后的起诉书，将中国商人邵树伟列为被告，指他与美超微电脑前高管等人合作，为新加坡云计算公司Megaspeed及中国客户采购搭载受出口管制英伟达芯片的服务器，并安排设备运往中国。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T00:08:16+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
+      "reference": [
+        "世界日报",
+        "中央通訊社",
+        "联合早报",
+        "加拿大国际广播电台"
+      ],
+      "section": "us",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "china-health-insurance-fund-advances-8a6c88",
+      "title": "前11个月339个统筹地区预付医保基金927亿元",
+      "description": "2026年1月至11月，全国339个统筹地区向定点医药机构预付医保基金927亿元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T00:03:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/china-health-insurance-fund-advances-8a6c88",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-coast-guard-xiamen-patrol-diaoyu-islands-75fa6e",
+      "title": "中国海警称管控并驱离进入钓鱼岛海域的日本渔船",
+      "description": "中国海警局称，日本“瑞宝丸”号渔船12月8日进入钓鱼岛及其附属岛屿领海。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T00:02:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/china-coast-guard-xiamen-patrol-diaoyu-islands-75fa6e",
+      "reference": [
+        "日本放送协会",
+        "澎湃新闻",
+        "共同网",
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 11,
+      "sources": []
+    },
+    {
+      "id": "houthis-threaten-riyadh-faisaliah-aramco-headquarters-80f6dc",
+      "title": "胡塞武装威胁后利雅得市中心遭导弹袭击",
+      "description": "沙特首都利雅得市中心12月9日遭导弹袭击，爆炸发生后现场升起浓烟。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T23:56:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-05",
+      "url": "https://kaopu.news/story/2026-12-05/houthis-threaten-riyadh-faisaliah-aramco-headquarters-80f6dc",
+      "reference": [
+        "联合早报",
+        "澎湃新闻",
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "china-goods-trade-grows-20-8-percent-f542ba",
+      "title": "中国前11个月贸易顺差创同期历史新高",
+      "description": "中国海关总署12月8日公布的数据显示，按美元计，中国11月出口额为4297.3亿美元，同比增长30.2%，增速比10月低5个百分点；进口额为3121.9亿美元，同比增长41.8%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T23:32:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/china-goods-trade-grows-20-8-percent-f542ba",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社",
+        "日经"
+      ],
+      "section": "business",
+      "sourceCount": 11,
+      "sources": []
+    },
+    {
+      "id": "china-politburo-sets-2027-economic-agenda-95cfc2",
+      "title": "政治局会议部署2027年经济工作重点",
+      "description": "中共中央政治局于12月7日召开会议，分析研究2027年经济工作，由中共中央总书记习近平主持。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T23:31:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/china-politburo-sets-2027-economic-agenda-95cfc2",
+      "reference": [
+        "第一财经",
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 28,
       "sources": []
     },
     {
@@ -68,44 +232,21 @@
       "sources": []
     },
     {
-      "id": "china-goods-trade-grows-20-8-percent-f542ba",
-      "title": "中国前11个月贸易顺差创历史同期新高",
-      "description": "中国海关总署12月8日公布的数据显示，按美元计，11月进出口总值为7419.1亿美元，同比增长34.9%。",
+      "id": "documentary-wins-nyfcc-best-picture-f2ec7c",
+      "title": "《一切如你所见》获纽约影评人协会年度最佳影片",
+      "description": "2026年海外年度电影榜单与影评人协会奖项陆续公布，纪录片《一切如你所见》、李沧东执导的《可能的爱》和滨口龙介执导的《突如其来》均获得多项认可。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
       "updatedAt": "2026-12-08T23:08:00+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/china-goods-trade-grows-20-8-percent-f542ba",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/documentary-wins-nyfcc-best-picture-f2ec7c",
       "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社",
-        "日经"
+        "澎湃新闻"
       ],
-      "section": "business",
-      "sourceCount": 10,
-      "sources": []
-    },
-    {
-      "id": "supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
-      "title": "美司法部新增中国商人起诉美超微转运案",
-      "description": "美国司法部12月8日公布更新后的起诉书，将52岁的中国商人邵书伟列为被告，指他为采购搭载英伟达受出口管制芯片的服务器提供资金，并安排设备转运至中国。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T23:04:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
-      "reference": [
-        "世界日报",
-        "中央通訊社",
-        "联合早报"
-      ],
-      "section": "us",
-      "sourceCount": 3,
+      "section": "culture",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -412,27 +553,6 @@
       "sources": []
     },
     {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "湾区六城周末将举行梁杰财纪念日集会",
-      "description": "美国华人联盟（UCA）发起“全美梁杰财纪念日”行动，号召各地举行悼念和和平集会。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T21:16:05+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "reference": [
-        "世界日报",
-        "澎湃新闻",
-        "星岛日报美国版",
-        "德国之声"
-      ],
-      "section": "us",
-      "sourceCount": 95,
-      "sources": []
-    },
-    {
       "id": "china-tungsten-tools-exports-japan-double-022d45",
       "title": "中国钨基硬质合金刀具对日出口量翻倍",
       "description": "2026年1至10月，中国向日本出口的钨基硬质合金金属加工刀具及刀刃数量同比增至两倍。",
@@ -735,26 +855,6 @@
       "sources": []
     },
     {
-      "id": "afd-siegmund-governor-vote-09436d",
-      "title": "德国选择党候选人西格蒙德当选州长",
-      "description": "德国选择党（AfD）候选人乌尔里希·西格蒙德12月8日在萨克森—安哈尔特州议会第二轮投票中当选州长，成为德国首位AfD州长。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T15:25:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/afd-siegmund-governor-vote-09436d",
-      "reference": [
-        "联合早报",
-        "德国之声",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 7,
-      "sources": []
-    },
-    {
       "id": "taiwan-approves-lu-shan-shanghai-visit-baec5f",
       "title": "台湾联审会同意卢山率上海团访台",
       "description": "台湾内政部移民署联席审查会12月8日审议后，同意上海市副市长卢山率团赴台参加台北—上海双城论坛。",
@@ -867,27 +967,6 @@
       "sources": []
     },
     {
-      "id": "china-politburo-sets-2027-economic-agenda-95cfc2",
-      "title": "中央政治局将完善资本市场稳市机制纳入年度部署",
-      "description": "中国共产党中央政治局12月7日召开会议，分析研究2027年经济工作，将完善资本市场稳市机制、促进资本市场平稳健康发展纳入年度部署。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T14:36:35.224308+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/china-politburo-sets-2027-economic-agenda-95cfc2",
-      "reference": [
-        "第一财经",
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 27,
-      "sources": []
-    },
-    {
       "id": "german-media-assess-china-military-expansion-001ea8",
       "title": "德国媒体借珠海航展分析中国军力扩张",
       "description": "珠海航空展展出的中国新型装备，成为德国媒体观察中国军队现代化和扩军进程的窗口。",
@@ -957,27 +1036,6 @@
       ],
       "section": "ai",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "australia-sydney-police-arrest-china-intelligence-suspect-854b58",
-      "title": "澳大利亚警方逮捕并起诉涉为中国搜集情报会计师",
-      "description": "澳大利亚联邦警察12月8日在悉尼逮捕并起诉40岁的澳大利亚公民、会计师沈伊森，指控他蓄意进行外国干预，以及明知而支持外国情报机构。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T14:28:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/australia-sydney-police-arrest-china-intelligence-suspect-854b58",
-      "reference": [
-        "法广",
-        "联合早报",
-        "英国广播公司",
-        "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -1366,27 +1424,6 @@
       ],
       "section": "life",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "china-coast-guard-xiamen-patrol-diaoyu-islands-75fa6e",
-      "title": "两艘中国海警船驶入尖阁周边日本领海",
-      "description": "两艘中国海警船于8日清晨进入尖阁诸岛周边日本领海，当晚驶离领海并转入外侧毗连区。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T13:05:55+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/china-coast-guard-xiamen-patrol-diaoyu-islands-75fa6e",
-      "reference": [
-        "日本放送协会",
-        "澎湃新闻",
-        "共同网",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 10,
       "sources": []
     },
     {
@@ -2534,26 +2571,6 @@
       "sources": []
     },
     {
-      "id": "nyt-tiktok-settlement-funds-washington-project-e04557",
-      "title": "特朗普据报拟用TikTok和解金建华盛顿拱门",
-      "description": "据法广援引《纽约时报》的报道，特朗普计划动用TikTok儿童隐私诉讼和解款，在华盛顿建造一座仿照巴黎凯旋门设计的纪念拱门，拟名“特朗普门”。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T09:03:48+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/nyt-tiktok-settlement-funds-washington-project-e04557",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "ningde-jikeng-tunnel-truck-fire-kills-22-7d5585",
       "title": "最高人民检察院决定挂牌督办福鼎吉坑隧道火灾案",
       "description": "最高人民检察院决定对福建宁德福鼎段吉坑隧道货车起火事故案挂牌督办。",
@@ -3277,6 +3294,25 @@
       ],
       "section": "tech",
       "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "state-department-shifts-hack-shutdown-8630e1",
+      "title": "美国务院使馆付款系统据报遭黑客入侵",
+      "description": "美国国务院使馆付款系统SHIFTS据报遭入侵，发现后已关闭。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-08T05:00:05+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/state-department-shifts-hack-shutdown-8630e1",
+      "reference": [
+        "法广",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -4329,24 +4365,6 @@
       "sources": []
     },
     {
-      "id": "uk-england-schools-curriculum-gcse-reform-a89f2e",
-      "title": "英国政府拟改革英格兰中学课纲及GCSE考试",
-      "description": "英国政府近日提出英格兰中学课程和GCSE考试改革方案。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T01:01:11+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/uk-england-schools-curriculum-gcse-reform-a89f2e",
-      "reference": [
-        "公视"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "gaza-doctors-documentary-oscars-eligibility-3aa448",
       "title": "纪录片《美国医生》挺进奥斯卡角逐",
       "description": "纪录片《美国医生》挺进奥斯卡角逐。",
@@ -4748,27 +4766,6 @@
       ],
       "section": "culture",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-broadcast-regulator-curbs-microdrama-content-49ed0f",
-      "title": "中国广电总局部署微短剧专项治理",
-      "description": "中国国家广播电视总局12月1日召开微短剧专项治理推进会，部署八方面措施，要求整治流量至上、过度娱乐化、内容低俗和同质化等问题，并提高作品的文化内涵、艺术品质和社会价值。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T09:17:24+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/china-broadcast-regulator-curbs-microdrama-content-49ed0f",
-      "reference": [
-        "澎湃新闻",
-        "财新",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "culture",
-      "sourceCount": 10,
       "sources": []
     },
     {
