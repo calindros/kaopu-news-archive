@@ -1,11 +1,92 @@
 {
   "details": {
     "date": "2026-12-09",
-    "timestamp": 1796851125,
+    "timestamp": 1796858185,
     "totalPages": 1,
-    "total": 272
+    "total": 273
   },
   "stories": [
+    {
+      "id": "us-doj-jet-arrives-moscow-e4c110",
+      "title": "美媒称美国联邦调查局局长帕特尔秘密访俄",
+      "description": "美国联邦调查局局长帕特尔据报于12月6日至8日访问俄罗斯，并会见俄罗斯联邦安全局局长博尔特尼科夫。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T22:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/us-doj-jet-arrives-moscow-e4c110",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "法广",
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "chinese-men-posed-police-kidnap-fullerton-ransom-dfc7a4",
+      "title": "两名中国籍男子被控在富乐顿假冒警察绑架索要亿元赎金",
+      "description": "美国联邦检方指控，两名中国籍男子于2025年9月12日在加州富乐顿假冒警察拦截并绑架两名受害者，随后向其中一人索要1亿元赎金。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T21:50:55+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/chinese-men-posed-police-kidnap-fullerton-ransom-dfc7a4",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "title": "华裔厨师梁杰财纽约地铁遇袭身亡 三名少年涉案",
+      "description": "42岁的华裔厨师梁杰财11月25日晚在纽约布鲁克林乘地铁返家途中遭三名青少年袭击，头部重伤，抢救9天后于12月4日死亡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T21:48:25+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "reference": [
+        "世界日报",
+        "澎湃新闻",
+        "星岛日报美国版",
+        "德国之声"
+      ],
+      "section": "us",
+      "sourceCount": 136,
+      "sources": []
+    },
+    {
+      "id": "markets-price-fed-25-basis-point-hike-48025f",
+      "title": "美联储加息25个基点至4.25%",
+      "description": "美国联邦储备委员会12月9日宣布，将联邦基金利率目标区间从3.75%至4.00%上调25个基点，至4.00%至4.25%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T21:33:58+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/markets-price-fed-25-basis-point-hike-48025f",
+      "reference": [
+        "中央通訊社",
+        "法广",
+        "第一财经",
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 16,
+      "sources": []
+    },
     {
       "id": "rubio-urges-strict-chip-export-controls-a7c445",
       "title": "鲁比奥称美国须严格执行先进芯片出口管制",
@@ -23,27 +104,6 @@
       ],
       "section": "us",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "markets-price-fed-25-basis-point-hike-48025f",
-      "title": "美联储一致加息25个基点至4.00%至4.25%",
-      "description": "美国联邦公开市场委员会（FOMC）12月9日以12票赞成、0票反对通过加息决定，将联邦基金利率目标区间上调25个基点至4.00%至4.25%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T20:11:51+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/markets-price-fed-25-basis-point-hike-48025f",
-      "reference": [
-        "中央通訊社",
-        "法广",
-        "第一财经",
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 15,
       "sources": []
     },
     {
@@ -101,27 +161,6 @@
       ],
       "section": "us",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "华裔厨师梁杰财遭袭身亡引发纽约治安争议",
-      "description": "42岁华裔厨师梁杰财在纽约布鲁克林地铁站附近遭三名未成年人袭击，头部重伤，接受9天救治后于12月4日身亡。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T19:22:30+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "reference": [
-        "世界日报",
-        "澎湃新闻",
-        "星岛日报美国版",
-        "德国之声"
-      ],
-      "section": "us",
-      "sourceCount": 135,
       "sources": []
     },
     {
@@ -3375,24 +3414,6 @@
       "url": "https://kaopu.news/story/2026-12-09/jim-banks-senate-taiwan-caucus-cochair-6a2091",
       "reference": [
         "中央通訊社"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "yell-county-republicans-seek-hernandez-release-f465a1",
-      "title": "阿肯色州耶尔郡共和党人呼吁释放赫南德兹",
-      "description": "阿肯色州耶尔郡共和党人士罕见声援被美国移民及海关执法局（ICE）拘留的萨尔瓦多裔男子赫南德兹，呼吁释放他；当地官员也主张给他留在美国的机会。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T04:16:37+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/yell-county-republicans-seek-hernandez-release-f465a1",
-      "reference": [
-        "世界日报"
       ],
       "section": "us",
       "sourceCount": 1,
