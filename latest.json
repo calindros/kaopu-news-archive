@@ -1,19 +1,38 @@
 {
   "details": {
     "date": "2026-12-09",
-    "timestamp": 1796778983,
+    "timestamp": 1796786280,
     "totalPages": 1,
     "total": 269
   },
   "stories": [
     {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "纽约华裔厨师遇袭身亡 17岁嫌犯被控谋杀",
-      "description": "42岁华裔厨师梁杰财在纽约布鲁克林乘地铁回家途中遭三名青少年袭击，头部重伤，接受救治九天后于12月4日去世。",
+      "id": "china-humanoid-soldier-robot-prototype-debuts-112954",
+      "title": "中国兵器工业集团军用人形机器人首次亮相珠海航展",
+      "description": "中国兵器工业集团研发的军用人形机器人原型机12月7日在珠海航展首次亮相。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-09T01:19:09+00:00",
+      "updatedAt": "2026-12-09T02:21:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/china-humanoid-soldier-robot-prototype-debuts-112954",
+      "reference": [
+        "日经",
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "title": "纽约地铁袭击致华裔厨师梁杰财死亡",
+      "description": "42岁华裔厨师梁杰财11月25日下班后乘纽约地铁返家，在布鲁克林一站遭三名未成年人袭击，头部重伤；经抢救后，他于12月4日去世。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T02:15:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-01",
       "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
@@ -24,7 +43,263 @@
         "德国之声"
       ],
       "section": "us",
-      "sourceCount": 108,
+      "sourceCount": 109,
+      "sources": []
+    },
+    {
+      "id": "woolworths-cyberattack-customer-data-stolen-a45685",
+      "title": "澳大利亚邮政披露逾五百万客户信息遭访问",
+      "description": "澳大利亚邮政披露，超过500万名客户的个人信息遭到访问。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T02:03:13+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/woolworths-cyberattack-customer-data-stolen-a45685",
+      "reference": [
+        "法广",
+        "SBS",
+        "中央通訊社"
+      ],
+      "section": "world",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "anthropic-openai-ecc-flaw-discovery-6f8ac9",
+      "title": "Anthropic限制Claude开发密码破解技术",
+      "description": "Anthropic于12月8日宣布，禁止客户利用Claude开发全新的或更先进的密码破解技术。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T02:02:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/anthropic-openai-ecc-flaw-discovery-6f8ac9",
+      "reference": [
+        "联合早报",
+        "澎湃新闻",
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "ai",
+      "sourceCount": 24,
+      "sources": []
+    },
+    {
+      "id": "taiwan-approves-lu-shan-shanghai-visit-baec5f",
+      "title": "台湾批准上海副市长卢山率团赴台参加双城论坛",
+      "description": "台湾内政部移民署等单位12月8日举行联席审查，批准上海市副市长卢山以“短期专业交流”为由率团赴台。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T02:01:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/taiwan-approves-lu-shan-shanghai-visit-baec5f",
+      "reference": [
+        "联合早报",
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "megaspeed-executives-china-state-security-links-fffbf4",
+      "title": "据报Megaspeed多名高管与中国国安部有联系",
+      "description": "据《纽约时报》援引直接了解美国情报报告的美国官员报道，新加坡公司Megaspeed多名现任和前任高管与中国国家安全部有联系。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T01:58:12+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/megaspeed-executives-china-state-security-links-fffbf4",
+      "reference": [
+        "纽约时报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-reportedly-tests-space-weapon-6e9cbb",
+      "title": "中国据报尝试用在轨卫星发射弹体拦截导弹",
+      "description": "中国据报于2026年10月下旬在近地轨道进行一次拦截测试，尝试由“试验三十三号”卫星发射弹体，击中一枚从地面发射的导弹。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T01:54:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/china-reportedly-tests-space-weapon-6e9cbb",
+      "reference": [
+        "联合早报",
+        "世界日报",
+        "德国之声",
+        "英国广播公司"
+      ],
+      "section": "china",
+      "sourceCount": 20,
+      "sources": []
+    },
+    {
+      "id": "lithuania-expands-drone-defense-capabilities-cd8c5d",
+      "title": "立陶宛扩充无人机力量提升国防能力",
+      "description": "立陶宛正扩展无人机训练和研发体系，并向乌克兰军队学习现代战争战术。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T01:54:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/lithuania-expands-drone-defense-capabilities-cd8c5d",
+      "reference": [
+        "朝鲜日报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "jensen-huang-congress-testimony-questioned-a17fa3",
+      "title": "黄仁勋国会多称不知情遭《外交政策》质疑",
+      "description": "英伟达首席执行官黄仁勋在美国国会就涉中国问题多次表示不知情。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T01:52:35+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/jensen-huang-congress-testimony-questioned-a17fa3",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "volkswagen-execs-split-china-software-europe-0552de",
+      "title": "大众高层被曝对欧洲扩大采用中国架构存分歧",
+      "description": "据路透社援引两名知情人士报道，大众汽车高层对是否将与小鹏汽车共同开发的中国电子电气架构（CEA）更广泛地用于欧洲车型意见不一。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T01:46:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/volkswagen-execs-split-china-software-europe-0552de",
+      "reference": [
+        "德国之声",
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
+      "title": "美检方新增中国商人指控其协助转运英伟达服务器",
+      "description": "美国纽约联邦检察官12月8日公布更新后的起诉书，新增中国电子企业负责人邵树威为被告，指控他为新加坡云计算公司Megaspeed及其客户采购搭载英伟达受管制芯片的服务器提供资金，并协调将设备转运至中国。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T01:44:14+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
+      "reference": [
+        "世界日报",
+        "中央通訊社",
+        "联合早报",
+        "加拿大国际广播电台"
+      ],
+      "section": "us",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "zhang-guoqing-named-shanghai-party-chief-d354dd",
+      "title": "张国清兼任上海市委书记接替陈吉宁",
+      "description": "中共中央决定由国务院副总理、中央政治局委员张国清兼任上海市委委员、常委、书记，接替陈吉宁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T01:44:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/zhang-guoqing-named-shanghai-party-chief-d354dd",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社",
+        "第一财经"
+      ],
+      "section": "china",
+      "sourceCount": 15,
+      "sources": []
+    },
+    {
+      "id": "china-goods-trade-grows-20-8-percent-f542ba",
+      "title": "中国前11个月贸易顺差创同期新高",
+      "description": "中国海关总署12月8日公布的数据显示，2026年11月出口和进口均大幅增长，前11个月货物贸易顺差累计约1.16万亿美元，创历年同期新高，接近2025年全年1.19万亿美元的纪录。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T01:39:13+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/china-goods-trade-grows-20-8-percent-f542ba",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社",
+        "日经"
+      ],
+      "section": "business",
+      "sourceCount": 14,
+      "sources": []
+    },
+    {
+      "id": "china-november-price-growth-eases-4a16fa",
+      "title": "国家统计局公布11月物价同比涨幅回落",
+      "description": "国家统计局12月9日公布2026年11月份居民消费价格指数（CPI）和工业生产者出厂价格指数（PPI）数据。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T01:38:43.226567+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/china-november-price-growth-eases-4a16fa",
+      "reference": [
+        "财新",
+        "澎湃新闻",
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "wi-sung-lac-visits-us-seeks-security-progress-ce87d4",
+      "title": "魏圣洛访美寻求推动韩美安全议题取得进展",
+      "description": "韩国国家安保室长魏圣洛抵美访问，12月8日经杜勒斯国际机场入境。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T01:30:24+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/wi-sung-lac-visits-us-seeks-security-progress-ce87d4",
+      "reference": [
+        "韩国国际广播电台"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -46,24 +321,22 @@
       "sources": []
     },
     {
-      "id": "china-goods-trade-grows-20-8-percent-f542ba",
-      "title": "中国前11个月贸易顺差创历史同期新高",
-      "description": "中国海关总署12月8日公布的数据显示，按美元计，2026年11月出口额为4297.3亿美元，同比增长30.2%；进口额为3121.9亿美元，同比增长41.8%。",
+      "id": "us-senators-urge-taiwan-aid-release-07de18",
+      "title": "美两党参议员促政府加快对台军援支用",
+      "description": "美国民主党参议员迈克尔·班奈特与共和党参议员约翰·匡希恒致函美国国防部长赫塞斯和国务卿鲁比奥，敦促特朗普政府在G20峰会前推动对台军援资金支用，并向国会通报一项140亿美元对台军售案的进度。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-09T01:10:00+00:00",
+      "updatedAt": "2026-12-09T01:12:26+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/china-goods-trade-grows-20-8-percent-f542ba",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/us-senators-urge-taiwan-aid-release-07de18",
       "reference": [
-        "澎湃新闻",
-        "联合早报",
         "中央通訊社",
-        "日经"
+        "世界日报"
       ],
-      "section": "business",
-      "sourceCount": 13,
+      "section": "asia",
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -118,27 +391,6 @@
       ],
       "section": "china",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
-      "title": "美国起诉中国商人涉转运英伟达服务器",
-      "description": "美国司法部12月8日公布更新后的起诉书，新增52岁中国商人邵树伟为被告。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T00:52:34+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
-      "reference": [
-        "世界日报",
-        "中央通訊社",
-        "联合早报",
-        "加拿大国际广播电台"
-      ],
-      "section": "us",
-      "sourceCount": 6,
       "sources": []
     },
     {
@@ -219,6 +471,45 @@
       ],
       "section": "china",
       "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "schumer-declines-2028-senate-reelection-44139f",
+      "title": "奥卡西奥-科尔特斯宣布竞逐舒默参议员席位",
+      "description": "当地时间12月8日，纽约州民主党籍联邦众议员亚历山德里娅·奥卡西奥-科尔特斯宣布，将在2028年竞选联邦参议员，争取接替不再寻求连任的查克·舒默。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T00:33:45+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/schumer-declines-2028-senate-reelection-44139f",
+      "reference": [
+        "联合早报",
+        "世界日报",
+        "澎湃新闻",
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 13,
+      "sources": []
+    },
+    {
+      "id": "samsung-agrees-to-buy-modexus-582a1b",
+      "title": "三星同意以约145亿美元收购Modexus",
+      "description": "三星电子与美国冷却系统制造商Modexus Solutions达成收购协议，将以约145亿美元现金买下该公司。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T00:31:24+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/samsung-agrees-to-buy-modexus-582a1b",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -723,26 +1014,6 @@
       "sources": []
     },
     {
-      "id": "woolworths-cyberattack-customer-data-stolen-a45685",
-      "title": "伍尔沃斯发现系统疑遭入侵后关闭线上服务",
-      "description": "伍尔沃斯集团8日表示，发现网络犯罪分子可能在其他系统开展未经授权的活动，已隔离相关系统，并暂时关闭澳大利亚和新西兰的线上购物及会员积分服务。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T21:39:22+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/woolworths-cyberattack-customer-data-stolen-a45685",
-      "reference": [
-        "法广",
-        "SBS",
-        "中央通訊社"
-      ],
-      "section": "world",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "us-sanctions-iran-oil-shipping-network-76c718",
       "title": "美国制裁协助运输伊朗石油的全球网络",
       "description": "美国财政部外国资产控制办公室8日宣布制裁一个协助运输伊朗石油的全球网络，制裁范围涵盖与伊朗相关网络相联系的个人、实体和船只。",
@@ -776,27 +1047,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "zhang-guoqing-named-shanghai-party-chief-d354dd",
-      "title": "张国清兼任上海市委书记接替陈吉宁",
-      "description": "中共中央12月7日决定，由国务院副总理、中央政治局委员张国清兼任上海市委委员、常委、书记，接替陈吉宁。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T21:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/zhang-guoqing-named-shanghai-party-chief-d354dd",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社",
-        "第一财经"
-      ],
-      "section": "china",
-      "sourceCount": 14,
       "sources": []
     },
     {
@@ -929,27 +1179,6 @@
       "sources": []
     },
     {
-      "id": "schumer-declines-2028-senate-reelection-44139f",
-      "title": "奥卡西奥-科尔特斯宣布竞选舒默参议员席位",
-      "description": "纽约州民主党籍联邦众议员亚历山德里娅·奥卡西奥-科尔特斯12月8日宣布，有意在2028年竞选纽约州联邦参议员，争取接替不再寻求连任的查克·舒默。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T16:36:37+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/schumer-declines-2028-senate-reelection-44139f",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "澎湃新闻",
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 12,
-      "sources": []
-    },
-    {
       "id": "farmers-new-world-life-jury-damages-3c47f7",
       "title": "报道称陪审团判农夫新世界人寿赔1130万美元",
       "description": "据《世界日报》援引理财网站MoneyWise报道，内布拉斯加州道格拉斯郡区域法院一宗寿险纠纷的陪审团于2026年10月中旬裁定农夫新世界人寿保险违约，判令其支付1130万美元损害赔偿。",
@@ -1040,26 +1269,6 @@
       ],
       "section": "business",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "taiwan-approves-lu-shan-shanghai-visit-baec5f",
-      "title": "台湾联审会同意卢山率上海团访台",
-      "description": "台湾内政部移民署联席审查会12月8日审议后，同意上海市副市长卢山率团赴台参加台北—上海双城论坛。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T15:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/taiwan-approves-lu-shan-shanghai-visit-baec5f",
-      "reference": [
-        "联合早报",
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 5,
       "sources": []
     },
     {
@@ -1353,24 +1562,6 @@
         "联合早报"
       ],
       "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "volkswagen-execs-split-china-software-europe-0552de",
-      "title": "路透称大众高层就欧洲引入中国软件出现分歧",
-      "description": "德国之声转述路透社援引两名知情人士的消息称，大众汽车高层围绕是否把与小鹏汽车合作开发的中国电子架构（CEA）扩大用于欧洲车型出现意见分歧。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T13:47:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/volkswagen-execs-split-china-software-europe-0552de",
-      "reference": [
-        "德国之声"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -2457,42 +2648,6 @@
       "sources": []
     },
     {
-      "id": "rfi-india-telangana-nipah-deaths-fb30d0",
-      "title": "法广称印度泰伦加纳省疑似立百疫情致两死",
-      "description": "据法广报道，印度泰伦加纳省出现两起疑似与立百病毒有关的死亡病例，多人已被隔离；体液样本已送往印度西部实验室，检验结果仍待确认。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T10:05:42+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/rfi-india-telangana-nipah-deaths-fb30d0",
-      "reference": [
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "toyama-court-shimazu-death-sentence-024e09",
-      "title": "富山地方法院判处前自卫官岛津慧大死刑",
-      "description": "日本富山地方法院8日对前陆上自卫官岛津慧大的发回重审案件宣判，认定抢劫杀人罪成立，并按检方求刑判处死刑。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T09:59:12+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/toyama-court-shimazu-death-sentence-024e09",
-      "reference": [
-        "共同网"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "taiwan-november-cpi-rises-253-percent-1f2060",
       "title": "11月CPI同比涨2.53%连续七个月高于警戒线",
       "description": "台湾主计总处公布，11月消费者物价指数（CPI）同比上涨2.53%，涨幅较10月扩大，连续第七个月高于2%的通胀警戒线。",
@@ -2526,25 +2681,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "lu-shiow-yen-plans-2028-presidential-bid-4802ea",
-      "title": "黄健豪称卢秀燕整合后将宣布承担重任",
-      "description": "黄健豪表示，卢秀燕会在完成整合、认为时机合适后宣布承担重任，但具体时间尚未确定。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T09:58:04+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/lu-shiow-yen-plans-2028-presidential-bid-4802ea",
-      "reference": [
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -2582,26 +2718,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "takaichi-tops-forbes-most-powerful-women-list-5c1c52",
-      "title": "高市早苗登顶福布斯全球女性影响力榜单",
-      "description": "《福布斯》12月7日公布2026年全球最具影响力女性榜单，100名入选者中，日本首相高市早苗位居第一；她从去年的第三名升至榜首。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T09:45:13+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/takaichi-tops-forbes-most-powerful-women-list-5c1c52",
-      "reference": [
-        "日经",
-        "共同网",
-        "日本放送协会"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2644,26 +2760,6 @@
       "sources": []
     },
     {
-      "id": "hong-kong-sfc-orders-share-trading-suspension-7c0991",
-      "title": "香港证监会因疑似IPO操纵指令汇舸环保停牌",
-      "description": "香港证监会指令港交所暂停汇舸环保（02613.HK）股份交易，停牌自2026年12月7日上午9时起生效。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T08:56:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/hong-kong-sfc-orders-share-trading-suspension-7c0991",
-      "reference": [
-        "澎湃新闻",
-        "财新",
-        "联合早报"
-      ],
-      "section": "business",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "south-korea-expands-autonomous-driving-tests-8ba098",
       "title": "韩国政府扩大自动驾驶测试追赶中美",
       "description": "韩国政府正扩大自动驾驶示范项目和测试规模，目标是在2027年实现L4级自动驾驶商业化，并通过增加示范城市、测试车辆和训练数据，追赶美国和中国。",
@@ -2698,24 +2794,6 @@
       ],
       "section": "life",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "ubs-report-billionaire-wealth-record-2d1d7d",
-      "title": "瑞银报告显示全球亿万富豪财富创新高",
-      "description": "瑞银集团发布的《亿万富豪报告》显示，2026年全球亿万富豪增至3302人，较上年增加13%，人数增幅为五年来最高。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T08:30:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/ubs-report-billionaire-wealth-record-2d1d7d",
-      "reference": [
-        "瑞士新闻简讯"
-      ],
-      "section": "business",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2828,27 +2906,6 @@
       ],
       "section": "china",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-reportedly-tests-space-weapon-6e9cbb",
-      "title": "中国据报尝试从在轨卫星发射弹体拦截地面导弹",
-      "description": "中国据报于2026年10月下旬尝试从在轨卫星发射弹体，拦截一枚从地面发射的导弹。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T07:23:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/china-reportedly-tests-space-weapon-6e9cbb",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "德国之声",
-        "英国广播公司"
-      ],
-      "section": "china",
-      "sourceCount": 19,
       "sources": []
     },
     {
@@ -3295,24 +3352,6 @@
       "sources": []
     },
     {
-      "id": "china-humanoid-soldier-robot-prototype-debuts-112954",
-      "title": "中国兵器工业集团人形机器人士兵原型机亮相",
-      "description": "中国兵器工业集团研发的军用人形士兵原型机在广东珠海国际航空航天展上首次亮相。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T05:52:33+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/china-humanoid-soldier-robot-prototype-debuts-112954",
-      "reference": [
-        "日经"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "lilly-trial-retatrutide-outperforms-zepbound-4e56e5",
       "title": "礼来三期试验显示在研减重药优于Zepbound",
       "description": "礼来当地时间12月7日公布TRIUMPH-5三期临床试验顶线结果。",
@@ -3587,27 +3626,6 @@
       ],
       "section": "tech",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "anthropic-openai-ecc-flaw-discovery-6f8ac9",
-      "title": "Anthropic、OpenAI被曝发现ECC弱点",
-      "description": "据《纽约时报》援引知情人士报道，Anthropic于2026年10月发现椭圆曲线密码学（ECC）弱点，OpenAI在11月基本复现。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T02:47:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/anthropic-openai-ecc-flaw-discovery-6f8ac9",
-      "reference": [
-        "联合早报",
-        "澎湃新闻",
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "ai",
-      "sourceCount": 22,
       "sources": []
     },
     {
@@ -3921,24 +3939,6 @@
       ],
       "section": "tech",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "bloomberg-intelligence-us-ai-lead-widening-1edc04",
-      "title": "彭博行业研究预计美国AI优势明年扩大",
-      "description": "彭博行业研究预计，2027年美国AI实验室对中国竞争者的领先优势将进一步扩大，芯片限制与市场竞争正挤压中国AI领军企业的利润率。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T11:53:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/bloomberg-intelligence-us-ai-lead-widening-1edc04",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
       "sources": []
     },
     {
