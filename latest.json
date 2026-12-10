@@ -1,19 +1,82 @@
 {
   "details": {
     "date": "2026-12-10",
-    "timestamp": 1796858185,
+    "timestamp": 1796867081,
     "totalPages": 1,
     "total": 273
   },
   "stories": [
     {
-      "id": "markets-price-fed-25-basis-point-hike-48025f",
-      "title": "美联储一致加息25个基点至4.00%—4.25%",
-      "description": "当地时间12月9日，美国联邦公开市场委员会以12票赞成、0票反对通过加息决定，将联邦基金利率目标区间上调25个基点至4.00%—4.25%。",
+      "id": "japan-says-north-korea-fired-suspected-missile-775b82",
+      "title": "朝鲜向东部海域发射多枚短程弹道导弹",
+      "description": "朝鲜于当地时间12月9日下午约4时30分从平壤附近向朝鲜半岛东部海域发射数枚短程弹道导弹。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-09T23:11:00+00:00",
+      "updatedAt": "2026-12-10T00:50:48+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/japan-says-north-korea-fired-suspected-missile-775b82",
+      "reference": [
+        "共同网",
+        "韩国国际广播电台",
+        "法广",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "us-doj-jet-arrives-moscow-e4c110",
+      "title": "美媒称帕特尔秘密访莫斯科会见博尔特尼科夫",
+      "description": "美国新闻网站Axios援引四名知情人士披露，美国联邦调查局局长卡什·帕特尔近日秘密访问莫斯科，并会见俄罗斯联邦安全局局长亚历山大·博尔特尼科夫。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T00:35:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/us-doj-jet-arrives-moscow-e4c110",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "法广",
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "us-lawmakers-propose-china-chip-controls-ed9ac6",
+      "title": "美国国会拟借国防法案收紧对华芯片管制",
+      "description": "美国国会两院协商形成的年度《国防授权法案》最终文本纳入三项获两党支持的对华出口管制法案，国会预计将在未来几天表决通过。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T00:35:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/us-lawmakers-propose-china-chip-controls-ed9ac6",
+      "reference": [
+        "中央通訊社",
+        "法广",
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "china",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "markets-price-fed-25-basis-point-hike-48025f",
+      "title": "美联储全票加息25个基点至4.00%—4.25%",
+      "description": "美东时间12月9日，美联储联邦公开市场委员会（FOMC）以12票赞成、0票反对通过加息决定，将联邦基金利率目标区间上调25个基点至4.00%—4.25%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T00:26:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-08",
       "url": "https://kaopu.news/story/2026-12-08/markets-price-fed-25-basis-point-hike-48025f",
@@ -24,7 +87,243 @@
         "澎湃新闻"
       ],
       "section": "business",
-      "sourceCount": 19,
+      "sourceCount": 29,
+      "sources": []
+    },
+    {
+      "id": "us-congress-funding-deal-shutdown-deadline-63af17",
+      "title": "美国众议院通过临时拨款案将经费延至明年3月",
+      "description": "美国众议院当地时间12月9日以344票赞成、74票反对通过临时拨款法案，将联邦政府经费延长至2027年3月19日。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T00:21:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/us-congress-funding-deal-shutdown-deadline-63af17",
+      "reference": [
+        "世界日报",
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "moscow-court-rejects-journalist-detention-appeal-612023",
+      "title": "扎哈罗娃称北海道新闻记者已因间谍罪被起诉",
+      "description": "俄罗斯外交部发言人扎哈罗娃12月9日在记者会上表示，《北海道新闻》记者今井裕纪已因间谍罪被起诉。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T00:17:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/moscow-court-rejects-journalist-detention-appeal-612023",
+      "reference": [
+        "日本放送协会",
+        "共同网"
+      ],
+      "section": "world",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "nvidia-board-questions-rushed-filing-bdbec3",
+      "title": "英伟达补交季报披露财务内控重大缺陷",
+      "description": "英伟达于12月9日向美国证券交易委员会（SEC）提交延期的10-Q季度报告，披露财务报告内部控制存在重大缺陷，并称正在审查向一名台湾客户交付受出口管制产品的情况。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T00:14:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/nvidia-board-questions-rushed-filing-bdbec3",
+      "reference": [
+        "中央通訊社",
+        "世界日报",
+        "联合早报",
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "title": "纽约地铁袭击致华裔厨师梁杰财身亡",
+      "description": "中国公民、42岁的华裔厨师梁杰财11月25日晚在纽约布鲁克林搭地铁返家途中遭三名未成年人殴打，头部重伤，经抢救后于12月4日死亡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T00:01:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "reference": [
+        "世界日报",
+        "澎湃新闻",
+        "星岛日报美国版",
+        "德国之声"
+      ],
+      "section": "us",
+      "sourceCount": 137,
+      "sources": []
+    },
+    {
+      "id": "us-military-kadena-parachute-training-04127a",
+      "title": "嘉手纳町长称美军伞降训练常态化致信赖崩溃",
+      "description": "嘉手纳町长当山宏12月9日接受媒体采访时称，嘉手纳基地伞降训练已由日美协议中的例外变成常态，与美军的信赖关系“已经崩溃”。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T00:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-05",
+      "url": "https://kaopu.news/story/2026-12-05/us-military-kadena-parachute-training-04127a",
+      "reference": [
+        "共同网"
+      ],
+      "section": "asia",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "china-approves-yongzhou-qingyuan-guangzhou-railway-431000",
+      "title": "国家发改委批复永州至清远至广州铁路项目建议书",
+      "description": "新建永州至清远至广州铁路项目建议书近日获国家发展改革委批复。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T23:58:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/china-approves-yongzhou-qingyuan-guangzhou-railway-431000",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "rubio-says-russia-ukraine-war-wont-end-soon-40bea2",
+      "title": "鲁比奥称俄乌冲突短期内难以结束",
+      "description": "美国国务卿鲁比奥9日在美国国务院新闻发布会上表示，俄乌冲突未来两三周内不会结束。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T23:54:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/rubio-says-russia-ukraine-war-wont-end-soon-40bea2",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "netanyahu-eisenkot-agree-power-sharing-3d6874",
+      "title": "以色列正直党与圣经犹太教联盟签署执政协议",
+      "description": "当地时间12月9日，加迪·埃森科特领导的以色列正直党与圣经犹太教联盟签署联合执政协议，打破了该联盟与看守政府总理内塔尼亚胡长期保持的政治联盟。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T23:41:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-28",
+      "url": "https://kaopu.news/story/2026-11-28/netanyahu-eisenkot-agree-power-sharing-3d6874",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "财新",
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 36,
+      "sources": []
+    },
+    {
+      "id": "trump-urges-fed-steep-rate-cuts-821607",
+      "title": "美联储已将联邦基金利率上调至4%至4.25%",
+      "description": "美国联邦储备委员会12月9日宣布，将联邦基金利率目标区间上调25个基点，至4%—4.25%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T23:35:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-06",
+      "url": "https://kaopu.news/story/2026-12-06/trump-urges-fed-steep-rate-cuts-821607",
+      "reference": [
+        "澎湃新闻",
+        "世界日报",
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "wi-sung-lac-visits-us-seeks-security-progress-ce87d4",
+      "title": "魏圣洛接受东亚日报采访称韩美核谈判一年多无明显进展",
+      "description": "韩国国家安保室长魏圣洛访美期间接受《东亚日报》采访时表示，韩美就韩国建造核动力潜艇、开展铀浓缩及乏核燃料后处理的磋商，一年多来没有明显进展。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T23:31:04+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/wi-sung-lac-visits-us-seeks-security-progress-ce87d4",
+      "reference": [
+        "韩国国际广播电台",
+        "东亚日报"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
+      "title": "韩国五党向国会提交曹喜大弹劾案",
+      "description": "韩国共同民主党、祖国革新党、进步党、基本收入党和社会民主党于12月9日向国会提交针对大法院院长曹喜大的弹劾案，获180名议员联署。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T23:30:43+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
+      "reference": [
+        "韩国国际广播电台",
+        "韩民族日报",
+        "澎湃新闻",
+        "东亚日报"
+      ],
+      "section": "asia",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "south-korea-gdp-growth-revised-higher-cc3378",
+      "title": "韩国三季度实际GDP环比增长1.1%",
+      "description": "12月9日，韩国银行公布第三季度国民收入初步统计。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T23:30:33+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/south-korea-gdp-growth-revised-higher-cc3378",
+      "reference": [
+        "韩国国际广播电台",
+        "中央通訊社",
+        "东亚日报"
+      ],
+      "section": "business",
+      "sourceCount": 3,
       "sources": []
     },
     {
@@ -82,24 +381,21 @@
       "sources": []
     },
     {
-      "id": "us-doj-jet-arrives-moscow-e4c110",
-      "title": "美媒称美国联邦调查局局长帕特尔秘密访俄",
-      "description": "美国联邦调查局局长帕特尔据报于12月6日至8日访问俄罗斯，并会见俄罗斯联邦安全局局长博尔特尼科夫。",
+      "id": "spotify-cuts-400-jobs-restructuring-d63bc3",
+      "title": "Spotify宣布裁员约400人推进业务重组",
+      "description": "Spotify宣布，为推进业务重组，将裁减约5%的员工，约400人。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-09T22:00:00+00:00",
+      "updatedAt": "2026-12-09T21:54:02+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/us-doj-jet-arrives-moscow-e4c110",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/spotify-cuts-400-jobs-restructuring-d63bc3",
       "reference": [
-        "世界日报",
-        "联合早报",
-        "法广",
-        "澎湃新闻"
+        "中央通訊社"
       ],
-      "section": "world",
-      "sourceCount": 4,
+      "section": "business",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -118,27 +414,6 @@
       ],
       "section": "us",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "华裔厨师梁杰财纽约地铁遇袭身亡 三名少年涉案",
-      "description": "42岁的华裔厨师梁杰财11月25日晚在纽约布鲁克林乘地铁返家途中遭三名青少年袭击，头部重伤，抢救9天后于12月4日死亡。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T21:48:25+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "reference": [
-        "世界日报",
-        "澎湃新闻",
-        "星岛日报美国版",
-        "德国之声"
-      ],
-      "section": "us",
-      "sourceCount": 136,
       "sources": []
     },
     {
@@ -427,27 +702,6 @@
       ],
       "section": "world",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "us-lawmakers-propose-china-chip-controls-ed9ac6",
-      "title": "美国众院共和党公布国防法案拟收紧对华芯片管制",
-      "description": "美国众议院军事委员会主席、共和党议员迈克·罗杰斯于12月8日公布2027财年国防授权法案文本，篇幅超过4000页。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T16:07:29+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/us-lawmakers-propose-china-chip-controls-ed9ac6",
-      "reference": [
-        "中央通訊社",
-        "法广",
-        "联合早报",
-        "世界日报"
-      ],
-      "section": "china",
-      "sourceCount": 4,
       "sources": []
     },
     {
@@ -1265,27 +1519,6 @@
       "sources": []
     },
     {
-      "id": "japan-says-north-korea-fired-suspected-missile-775b82",
-      "title": "朝鲜从平壤附近发射数枚短程弹道导弹",
-      "description": "朝鲜于12月9日下午从平壤附近向日本海方向发射数枚短程弹道导弹。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T12:58:28+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/japan-says-north-korea-fired-suspected-missile-775b82",
-      "reference": [
-        "共同网",
-        "韩国国际广播电台",
-        "法广",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
       "id": "bohai-bank-shanghai-branch-fined-3400000-yuan-adb338",
       "title": "渤海银行上海分行被罚340万元",
       "description": "12月8日，国家金融监督管理总局上海监管局披露处罚信息，渤海银行上海分行被罚款340万元。",
@@ -1895,24 +2128,6 @@
       "sources": []
     },
     {
-      "id": "france-cuts-2026-2027-growth-forecasts-82c7cf",
-      "title": "法国政府下调今明两年经济增长预测",
-      "description": "法国财政部长莱斯屈尔12月9日宣布下调2026年和2027年的经济增长预测，同时维持将财政赤字占GDP比重从今年预计的5.4%降至2027年5.0%的计划。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T11:12:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/france-cuts-2026-2027-growth-forecasts-82c7cf",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "short-drama-growth-game-makers-interactive-content-225545",
       "title": "短剧争夺用户时间促游戏厂商试水互动内容",
       "description": "短剧用户和使用时长迅速攀升，游戏企业担忧用户注意力被分流、商业化竞争加剧；网易已推出包含互动剧和短剧的独立应用，尝试把游戏式选择机制带入内容消费。",
@@ -2054,24 +2269,6 @@
       ],
       "section": "asia",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "middle-east-war-flights-add-73-million-km-b0a9b5",
-      "title": "中东战事致航班绕道累计多飞7330万公里",
-      "description": "国际航空运输协会（IATA）12月8日发布报告，分析美国和以色列2月28日空袭伊朗、引发中东战事后区域民航网络受到的影响。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T10:59:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/middle-east-war-flights-add-73-million-km-b0a9b5",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2411,25 +2608,6 @@
       "sources": []
     },
     {
-      "id": "australia-warns-platforms-youth-ban-enforcement-f8a3b8",
-      "title": "澳大利亚警告社媒平台禁令执行不力将加强监管",
-      "description": "澳大利亚政府称，针对16岁以下人群的社交媒体禁令实施近一年仍未有效落实，绝大多数青少年仍能使用相关平台。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T09:45:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/australia-warns-platforms-youth-ban-enforcement-f8a3b8",
-      "reference": [
-        "联合早报",
-        "SBS"
-      ],
-      "section": "world",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "automakers-driving-fees-spark-debate-84bf5d",
       "title": "车企智能驾驶收费方案引发重复付费质疑",
       "description": "多家车企推出智能驾驶收费方案后，公众围绕是否重复付费、发生事故由谁负责等问题展开讨论。",
@@ -2712,25 +2890,6 @@
       "sources": []
     },
     {
-      "id": "anthony-loke-resumes-transport-minister-role-885578",
-      "title": "陆兆福重返马来西亚交通部恢复部长职责",
-      "description": "马来西亚交通部长、民主行动党秘书长陆兆福于12月9日恢复履行部长职责。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T08:31:51+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/anthony-loke-resumes-transport-minister-role-885578",
-      "reference": [
-        "当今大马",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
       "id": "mao-ning-responds-megaspeed-server-transfer-accusation-21a62c",
       "title": "毛宁回应美司法部对Megaspeed高管的指控",
       "description": "美国司法部的指控涉及Megaspeed高管，称他们曾尝试帮助中国转移计算机服务器。",
@@ -2764,43 +2923,6 @@
       ],
       "section": "culture",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "malaysia-government-fails-bill-second-reading-280ef9",
-      "title": "马来西亚政府推迟律检分权修宪案二读",
-      "description": "马来西亚联邦政府未能在2026年12月8日结束的国会下议院会议上对总检察长与检控权分权修宪案进行二读。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T08:12:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/malaysia-government-fails-bill-second-reading-280ef9",
-      "reference": [
-        "当今大马"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "japan-growth-strategy-draft-investment-targets-2f676e",
-      "title": "日本政府提出增长战略草案设定产业目标",
-      "description": "日本政府2026年12月8日提出“日本成长战略执行计划”草案，为半导体、物理AI和内容产业等设定发展目标，并把下一财年起约5年定为集中投资期。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T08:11:38+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/japan-growth-strategy-draft-investment-targets-2f676e",
-      "reference": [
-        "共同网",
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2838,64 +2960,6 @@
       ],
       "section": "tech",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "trump-urges-fed-steep-rate-cuts-821607",
-      "title": "据报特朗普助理哈普致信美联储理事要求降息",
-      "description": "CNBC援引两名知情人士报道，特朗普助理娜塔莉·哈普在美联储年内最后一次利率决策会议前，向美联储理事发送电子邮件，传达特朗普要求降息的信息。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T07:46:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/trump-urges-fed-steep-rate-cuts-821607",
-      "reference": [
-        "澎湃新闻",
-        "世界日报",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 8,
-      "sources": []
-    },
-    {
-      "id": "china-dairy-industry-upgrade-guidance-f5d204",
-      "title": "五部门印发乳制品产业提质升级指导意见",
-      "description": "12月8日，中国工业和信息化部、国家发展改革委、农业农村部、国家卫生健康委、国家市场监督管理总局印发《乳制品产业提质升级指导意见》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T07:44:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/china-dairy-industry-upgrade-guidance-f5d204",
-      "reference": [
-        "财新",
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "china-industry-ministry-seeks-lithium-battery-standards-bd809c",
-      "title": "工信部就三项电池强制国标征求意见",
-      "description": "工信部近日就三项电池强制性国家标准公开征求意见，征求意见期从2026年12月8日至2027年2月5日。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T07:31:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/china-industry-ministry-seeks-lithium-battery-standards-bd809c",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3083,25 +3147,6 @@
       ],
       "section": "life",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "us-congress-funding-deal-shutdown-deadline-63af17",
-      "title": "美国国会推动拨款延至明年3月避免政府停摆",
-      "description": "美国国会正推动一项临时拨款方案，将联邦政府经费延至2027年3月19日，避免现有拨款在美东时间12月12日凌晨到期后政府停摆。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T06:17:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/us-congress-funding-deal-shutdown-deadline-63af17",
-      "reference": [
-        "世界日报",
-        "联合早报"
-      ],
-      "section": "us",
-      "sourceCount": 4,
       "sources": []
     },
     {
@@ -3526,26 +3571,6 @@
       "sources": []
     },
     {
-      "id": "xi-meets-tusk-urges-china-poland-cooperation-5cf2e4",
-      "title": "图斯克访华会见习近平商谈中欧贸易",
-      "description": "波兰总理唐纳德·图斯克12月8日在北京人民大会堂会见中国国家主席习近平，讨论中波合作、中欧贸易关系和俄乌战争。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T03:10:07+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/xi-meets-tusk-urges-china-poland-cooperation-5cf2e4",
-      "reference": [
-        "联合早报",
-        "法广",
-        "纽约时报"
-      ],
-      "section": "china",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "anthropic-openai-ecc-flaw-discovery-6f8ac9",
       "title": "Anthropic禁止用户用Claude研发密码破解技术",
       "description": "Anthropic于12月8日调整Claude使用政策，禁止用户借助模型开发破解广泛使用的密码技术的新方法或改进方法，也不得用模型求解密码学安全机制所依赖的数学难题。",
@@ -3951,24 +3976,6 @@
         "联合早报"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "openai-anthropic-reveal-ai-development-metrics-1a97a4",
-      "title": "OpenAI与Anthropic公开模型研发速度指标",
-      "description": "OpenAI和Anthropic近日公开各自衡量模型研发进度的指标，并讨论建立共同标准，以判断何时应放慢开发。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T14:03:46+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/openai-anthropic-reveal-ai-development-metrics-1a97a4",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "ai",
       "sourceCount": 1,
       "sources": []
     },
