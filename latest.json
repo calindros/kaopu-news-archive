@@ -1,11 +1,226 @@
 {
   "details": {
     "date": "2026-12-10",
-    "timestamp": 1796881476,
+    "timestamp": 1796883944,
     "totalPages": 1,
     "total": 268
   },
   "stories": [
+    {
+      "id": "japan-says-north-korea-fired-suspected-missile-775b82",
+      "title": "朝鲜向东部海域发射多枚短程弹道导弹",
+      "description": "朝鲜于12月9日下午从平壤一带向朝鲜半岛东部海域发射数枚短程弹道导弹。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T05:03:20+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/japan-says-north-korea-fired-suspected-missile-775b82",
+      "reference": [
+        "共同网",
+        "韩国国际广播电台",
+        "法广",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "chinese-sturgeon-breeds-chishui-river-hatches-larvae-4d03af",
+      "title": "中华鲟时隔九年在赤水河自然繁殖并孵出仔鱼",
+      "description": "中国农业农村部组织科研团队在赤水河天然水域开展中华鲟自然繁殖试验，成功孵出仔鱼。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:55:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/chinese-sturgeon-breeds-chishui-river-hatches-larvae-4d03af",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "south-korea-population-falls-2075-ab559d",
+      "title": "韩国总人口预计到2075年降至3691万",
+      "description": "韩国国家数据处最新人口预测显示，韩国总人口将从去年的5182万降至2075年的3691万。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:47:41+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/south-korea-population-falls-2075-ab559d",
+      "reference": [
+        "韩国国际广播电台"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "south-korea-gdp-growth-revised-higher-cc3378",
+      "title": "韩国第三季度名义GDP同比增长29.7%",
+      "description": "韩国银行12月9日公布2026年第三季度国民收入初步核算结果。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:47:32+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/south-korea-gdp-growth-revised-higher-cc3378",
+      "reference": [
+        "韩国国际广播电台",
+        "中央通訊社",
+        "东亚日报",
+        "朝鲜日报"
+      ],
+      "section": "business",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "greenland-premier-lacks-us-base-details-55b4b9",
+      "title": "尼尔森称美未说明格陵兰两座基地规模用途",
+      "description": "格陵兰自治政府总理尼尔森接受法新社采访时说，美国依据今年9月签署的安全协议，计划在格陵兰南部纳尔萨克和东部梅斯特斯维格新建两座军事基地；格陵兰尚不清楚基地的规模和用途。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:39:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/greenland-premier-lacks-us-base-details-55b4b9",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "title": "纽约地铁袭击致中国移民厨师梁杰财死亡",
+      "description": "42岁的中国移民厨师梁杰财在纽约布鲁克林地铁站遭青少年袭击，头部重伤，接受9天救治后于12月4日死亡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:38:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "reference": [
+        "世界日报",
+        "澎湃新闻",
+        "星岛日报美国版",
+        "德国之声"
+      ],
+      "section": "us",
+      "sourceCount": 146,
+      "sources": []
+    },
+    {
+      "id": "us-congress-funding-deal-shutdown-deadline-63af17",
+      "title": "美国众议院通过临时拨款法案延长政府资金期限",
+      "description": "美国国会众议院9日以344票赞成、74票反对通过一项临时拨款法案，拟在现有资金到期前避免联邦政府部分停摆。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:33:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/us-congress-funding-deal-shutdown-deadline-63af17",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "澎湃新闻"
+      ],
+      "section": "us",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "okinawa-governor-opposes-nuclear-import-exception-e4a1b3",
+      "title": "日本政府拟在安保战略明确无核三原则立场",
+      "description": "日本政府正协调在修订后的《国家安全保障战略》中明确无核三原则立场，并计划年内完成安全保障相关三份文件的修订。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:28:54+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/okinawa-governor-opposes-nuclear-import-exception-e4a1b3",
+      "reference": [
+        "共同网",
+        "日本放送协会"
+      ],
+      "section": "asia",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "japan-deploys-type-25-high-speed-glide-missile-429a42",
+      "title": "俄外交部抗议日本北海道部署远程导弹计划",
+      "description": "俄罗斯外交部12月8日发表声明，抗议日本计划在北海道上富良野陆上自卫队驻地部署“25式高速滑翔弹”，并警告若计划实施，俄方将采取反制措施。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:27:58+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/japan-deploys-type-25-high-speed-glide-missile-429a42",
+      "reference": [
+        "共同网",
+        "澎湃新闻",
+        "日本放送协会"
+      ],
+      "section": "asia",
+      "sourceCount": 9,
+      "sources": []
+    },
+    {
+      "id": "markets-price-fed-25-basis-point-hike-48025f",
+      "title": "美联储全票加息25个基点至4.00%—4.25%",
+      "description": "美联储联邦公开市场委员会（FOMC）在年内最后一次货币政策会议上以12票赞成、0票反对通过加息25个基点的决定，将联邦基金利率目标区间上调至4.00%—4.25%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:27:53+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/markets-price-fed-25-basis-point-hike-48025f",
+      "reference": [
+        "中央通訊社",
+        "法广",
+        "第一财经",
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 36,
+      "sources": []
+    },
+    {
+      "id": "rubio-trump-xi-talks-manage-differences-097663",
+      "title": "鲁比奥称特习会谈有助管控美中分歧",
+      "description": "美国国务卿鲁比奥12月9日在国务院年终记者会上谈及特朗普与习近平预计下周在佛罗里达州举行的会谈，称领导人直接对话本身具有积极意义。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:27:49+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/rubio-trump-xi-talks-manage-differences-097663",
+      "reference": [
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "moscow-court-rejects-journalist-detention-appeal-612023",
       "title": "莫斯科法院将《北海道新闻》记者拘留延至明年3月",
@@ -26,24 +241,166 @@
       "sources": []
     },
     {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "纽约华裔厨师地铁遇袭后伤重身亡",
-      "description": "42岁的中国移民厨师梁杰财在纽约布鲁克林乘地铁回家途中遭青少年袭击，头部重伤，抢救9天后于12月4日去世。",
+      "id": "malaysia-airasia-aid-limited-local-operations-8b810a",
+      "title": "马来西亚财政部称若援助亚航仅限其马来西亚业务",
+      "description": "马来西亚财政部在12月8日提交国会的书面答复中表示，政府处理亚航问题时将以国家和公众利益为先，而非优先考虑股东利益。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-10T04:13:00+00:00",
+      "updatedAt": "2026-12-10T04:25:58+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/malaysia-airasia-aid-limited-local-operations-8b810a",
       "reference": [
-        "世界日报",
-        "澎湃新闻",
-        "星岛日报美国版",
-        "德国之声"
+        "当今大马"
       ],
-      "section": "us",
-      "sourceCount": 145,
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "afp-australia-china-missile-test-concerns-30fb2c",
+      "title": "法新社披露澳大利亚文件记录对中国南太导弹测试的担忧",
+      "description": "法新社依据澳大利亚《信息自由法》取得的政府文件披露，堪培拉曾怀疑中国在南太平洋试射洲际弹道导弹，是在测试大规模杀伤性武器运载系统，并担心中国在区域内的军事活动增加、透明度不足。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:25:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/afp-australia-china-missile-test-concerns-30fb2c",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "xu-run-san-dies-aged-100-fc98dc",
+      "title": "国医大师许润三因病逝世，享年100岁",
+      "description": "第三届国医大师、著名中医妇科专家许润三于2026年12月8日8时57分在北京因病逝世，享年100岁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:18:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/xu-run-san-dies-aged-100-fc98dc",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "oxford-dictionary-adds-people-mountain-people-sea-bcc586",
+      "title": "牛津英语词典首次收录“人山人海”英文短语",
+      "description": "《牛津英语词典》（OED）于2026年12月首次收录英文短语“people mountain people sea”，将其列在 people 词条之下，而非设为独立词条。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:16:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/oxford-dictionary-adds-people-mountain-people-sea-bcc586",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "culture",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "honda-names-new-president-570c5e",
+      "title": "本田任命49岁董事四灶真人接任社长",
+      "description": "本田董事会于12月10日决定，董事四灶真人将于2027年4月1日接任社长，现任社长三部敏宏转任无代表权董事长。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:12:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/honda-names-new-president-570c5e",
+      "reference": [
+        "中央通訊社",
+        "共同网"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "nvidia-hackers-data-third-party-supplier-f26a78",
+      "title": "辉达称绅士公布的信息多来自第三方供应商",
+      "description": "辉达称，勒索组织“绅士”公开的相关材料主要是第三方供应商系统中的技术数据，公司目前没有发现客户或员工数据落入该组织手中。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:08:49+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/nvidia-hackers-data-third-party-supplier-f26a78",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "greenaway-film-investor-recut-rights-deadlock-04c53c",
+      "title": "据英媒报道投资方另剪格林纳威新片陷入僵局",
+      "description": "据多家英国媒体报道，彼得·格林纳威执导的《卢卡死亡之旅》出现两个剪辑版本：投资制作方瑞士公司面向东方电影公司未征求导演意见，另行剪出一版影片。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:06:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/greenaway-film-investor-recut-rights-deadlock-04c53c",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "culture",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "prabowo-attends-indonesia-ev-battery-plant-launch-f72219",
+      "title": "普拉博沃出席印尼合建电动车电池厂投产仪式",
+      "description": "印尼总统普拉博沃星期三（12月9日）在西爪哇省卡拉旺产业园区出席一座电动汽车电池工厂的投产仪式。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:02:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/prabowo-attends-indonesia-ev-battery-plant-launch-f72219",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-energy-agency-plans-renewable-policy-package-c1daab",
+      "title": "国家能源局谋划出台新能源发展一揽子政策",
+      "description": "12月10日，中国国家能源局和工业和信息化部在四川宜宾举行的2026光伏行业年度大会上，分别介绍新能源政策筹划和光伏产业治理安排。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T04:01:38.835498+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/china-energy-agency-plans-renewable-policy-package-c1daab",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 3,
       "sources": []
     },
     {
@@ -65,6 +422,42 @@
       ],
       "section": "business",
       "sourceCount": 15,
+      "sources": []
+    },
+    {
+      "id": "taiwan-central-bank-tokenization-plan-8b05b1",
+      "title": "杨金龙称央行将与金管会共规划代币化路径",
+      "description": "台湾央行行长杨金龙12月10日表示，央行将与台湾金融监督管理委员会共同规划代币化金融发展路径，并推动金融联盟链于2027年试办黄金代币。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T03:55:32+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/taiwan-central-bank-tokenization-plan-8b05b1",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "zhou-tong-tsinghua-professor-dies-f07305",
+      "title": "澎湃新闻称清华自动化系教授周彤因突发意外逝世",
+      "description": "澎湃新闻援引相关方面消息称，清华大学自动化系教授周彤于2026年11月14日因突发意外逝世，终年62岁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T03:55:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/zhou-tong-tsinghua-professor-dies-f07305",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -105,24 +498,21 @@
       "sources": []
     },
     {
-      "id": "markets-price-fed-25-basis-point-hike-48025f",
-      "title": "美联储全票加息25个基点利率目标区间升至4.00%—4.25%",
-      "description": "美联储当地时间12月9日公布年内最后一次利率决议，联邦公开市场委员会12名有投票权委员一致赞成加息25个基点，将联邦基金利率目标区间调至4.00%—4.25%。",
+      "id": "gigabyte-vows-pursue-illegal-transshipment-fc0306",
+      "title": "技嘉回应辉达重审台湾出货称违规转运将追责",
+      "description": "针对辉达近期重新审查台湾受管制产品出货，技嘉董事长叶培城在技钢科技GAIFA算力中心启用暨技算力正式运营记者会上表示，技嘉按各国规定安排出货，合同明确禁止转运，货物发往哪个国家就只能送达该国。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-10T03:40:36.141936+00:00",
+      "updatedAt": "2026-12-10T03:37:13+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/markets-price-fed-25-basis-point-hike-48025f",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/gigabyte-vows-pursue-illegal-transshipment-fc0306",
       "reference": [
-        "中央通訊社",
-        "法广",
-        "第一财经",
-        "澎湃新闻"
+        "中央通訊社"
       ],
-      "section": "business",
-      "sourceCount": 35,
+      "section": "tech",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -922,27 +1312,6 @@
       "sources": []
     },
     {
-      "id": "south-korea-gdp-growth-revised-higher-cc3378",
-      "title": "韩国央行上调三季度GDP增速至1.1%",
-      "description": "韩国银行公布第三季度国民收入初步统计，将韩国实际GDP环比增幅修正为1.1%，比10月速报估算高0.1个百分点；同比增长3.5%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T01:01:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/south-korea-gdp-growth-revised-higher-cc3378",
-      "reference": [
-        "韩国国际广播电台",
-        "中央通訊社",
-        "东亚日报",
-        "朝鲜日报"
-      ],
-      "section": "business",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "us-strategic-assets-absent-korean-peninsula-652cd3",
       "title": "朝鲜日报称美战略资产今年未公开部署至韩半岛",
       "description": "朝鲜日报根据采访称，截至12月9日，美国核动力航母、战略轰炸机和核潜艇等战略资产今年没有公开部署到韩半岛。",
@@ -1013,27 +1382,6 @@
       ],
       "section": "us",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "japan-says-north-korea-fired-suspected-missile-775b82",
-      "title": "朝鲜向东部海域发射多枚短程弹道导弹",
-      "description": "朝鲜于当地时间12月9日下午约4时30分从平壤附近向朝鲜半岛东部海域发射数枚短程弹道导弹。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T00:50:48+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/japan-says-north-korea-fired-suspected-missile-775b82",
-      "reference": [
-        "共同网",
-        "韩国国际广播电台",
-        "法广",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -1110,25 +1458,6 @@
       ],
       "section": "asia",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "us-congress-funding-deal-shutdown-deadline-63af17",
-      "title": "美国众议院通过临时拨款案将经费延至明年3月",
-      "description": "美国众议院当地时间12月9日以344票赞成、74票反对通过临时拨款法案，将联邦政府经费延长至2027年3月19日。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T00:21:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/us-congress-funding-deal-shutdown-deadline-63af17",
-      "reference": [
-        "世界日报",
-        "联合早报"
-      ],
-      "section": "us",
-      "sourceCount": 5,
       "sources": []
     },
     {
@@ -1622,24 +1951,6 @@
       ],
       "section": "world",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "greenland-premier-lacks-us-base-details-55b4b9",
-      "title": "格陵兰总理称美方未交代两座基地建设详情",
-      "description": "格陵兰自治政府总理尼尔森接受法新社采访时表示，美国尚未向格陵兰方面提供依据9月安全协议兴建两座军事基地的具体安排。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T16:03:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/greenland-premier-lacks-us-base-details-55b4b9",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2178,24 +2489,6 @@
       "sources": []
     },
     {
-      "id": "okinawa-governor-opposes-nuclear-import-exception-e4a1b3",
-      "title": "日本安保战略草案被曝拟设核武入境例外",
-      "description": "日本政府修订《国家安全保障战略》的草案被曝拟为核武器进入日本设定紧急例外。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T13:27:53+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/okinawa-governor-opposes-nuclear-import-exception-e4a1b3",
-      "reference": [
-        "共同网"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "china-becomes-central-asia-top-investor-ade73f",
       "title": "欧亚开发银行报告称，中国已成为中亚地区最大外国投资者",
       "description": "欧亚开发银行发布的报告称，截至2026年上半年，中国对中亚各国的各类投资已超过430亿美元，成为中亚地区最大的外国投资者。",
@@ -2460,25 +2753,6 @@
       "sources": []
     },
     {
-      "id": "honduran-migrant-deported-liberia-returns-honduras-b873f0",
-      "title": "美国最高法院已听取特朗普政府第三国遣返案辩论",
-      "description": "美国最高法院9日就特朗普政府把移民送往与其原籍国无关的第三国是否合法，听取集体诉讼“国土安全部诉D.V.D.案”的口头辩论。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T12:54:21+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/honduran-migrant-deported-liberia-returns-honduras-b873f0",
-      "reference": [
-        "公视",
-        "世界日报"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "cheng-li-wun-seeks-blue-white-2028-candidate-c19ae5",
       "title": "郑丽文称将整合蓝白最强人选迎战2028大选",
       "description": "台湾国民党主席郑丽文表示，国民党将以诚意和善意继续同台湾民众党沟通合作，并以无私立场整合最强候选人，争取在2028年总统选举中重返执政。",
@@ -2593,24 +2867,6 @@
       "sources": []
     },
     {
-      "id": "taiwan-agencies-consider-foreign-caregiver-dispatch-17bc54",
-      "title": "台湾两部门研议机构聘外籍看护派员到宅",
-      "description": "台湾失能者家庭雇主近日因外籍看护怀孕、离职或失联造成照护中断而接连陈情。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T12:00:11+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/taiwan-agencies-consider-foreign-caregiver-dispatch-17bc54",
-      "reference": [
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "pelosi-delivers-farewell-speech-congress-career-8a31fb",
       "title": "佩洛西发表告别演说呼吁国会推动变革",
       "description": "美国前众议院议长南希·佩洛西12月8日晚在众议院发表约20分钟的告别演说，回顾近40年的国会生涯，并敦促议员运用选民赋予的权力改善政府、回应民众需要。",
@@ -2706,43 +2962,6 @@
       "sources": []
     },
     {
-      "id": "jin-air-pilots-suspended-after-cockpit-fight-533354",
-      "title": "真航空正副驾驶降落前冲突后据报双双停飞",
-      "description": "据公视援引韩国媒体报道，真航空一架载有187名乘客、从台北飞往釜山的客机，上周末在距地约8000英尺、准备降落时，正驾驶与副驾驶发生肢体冲突；涉事两人据报均已停飞。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T11:43:29+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/jin-air-pilots-suspended-after-cockpit-fight-533354",
-      "reference": [
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "dpp-launches-legislative-byelection-nominations-f72aec",
-      "title": "台湾民进党启动立委补选提名工作",
-      "description": "台湾民进党中执会12月9日通过立委补选征召办法，并成立协调小组，为九合一选举后出现的8个区域立委空缺征询人选，其中7席属于民进党。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T11:40:05+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/dpp-launches-legislative-byelection-nominations-f72aec",
-      "reference": [
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "wang-yi-russia-mongolia-security-meeting-583b3f",
       "title": "中俄北京磋商达成制止日本再武装共识",
       "description": "中共中央政治局委员、中央外办主任王毅与俄罗斯联邦安全会议秘书绍伊古12月8日在北京共同主持中俄第二十一轮战略安全磋商。",
@@ -2797,24 +3016,6 @@
         "澎湃新闻"
       ],
       "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "zhongzhi-liquidator-auctions-mygym-stake-43beb0",
-      "title": "中植集团破产清算管理人将拍卖美吉姆约三成股份",
-      "description": "中植集团破产清算管理人定于2026年12月21日10时至22日10时，拍卖珠海融诚投资中心（有限合伙）持有的美吉姆2.48亿股，占公司总股本约30.18%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T11:22:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/zhongzhi-liquidator-auctions-mygym-stake-43beb0",
-      "reference": [
-        "财新"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -2982,43 +3183,6 @@
       "sources": []
     },
     {
-      "id": "taiwan-exports-imports-hit-record-highs-742743",
-      "title": "台湾前11个月进出口额双双创历史新高",
-      "description": "台湾财政部12月9日公布2026年11月及前11个月海关贸易数据，累计出口和进口金额均创历史新高。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T10:59:03+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/taiwan-exports-imports-hit-record-highs-742743",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "zhuhai-huafa-misses-trust-payment-seeks-loan-extension-e97e58",
-      "title": "华发被曝偿债困难引发中国债券取消潮",
-      "description": "珠海市属国企华发集团被曝未能兑付上月到期的一款信托产品，并申请部分银行贷款展期。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T10:44:56+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/zhuhai-huafa-misses-trust-payment-seeks-loan-extension-e97e58",
-      "reference": [
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "luo-lin-expelled-from-party-and-office-c93390",
       "title": "重庆原常委罗蔺被开除党籍和公职",
       "description": "经中共中央批准，中央纪委国家监委给予重庆市委原常委、两江新区区委原书记罗蔺开除党籍和公职处分，并将其涉嫌犯罪问题及所涉财物移送检察机关审查起诉。",
@@ -3090,26 +3254,6 @@
       ],
       "section": "life",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "cho-jung-tai-sets-conditions-payout-funding-review-30635b",
-      "title": "卓荣泰决定不副署普发两万元特别条例",
-      "description": "台湾行政院长卓荣泰12月4日决定不为立法院通过的普发新台币2万元特别条例副署。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T10:30:46+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/cho-jung-tai-sets-conditions-payout-funding-review-30635b",
-      "reference": [
-        "中央通訊社",
-        "公视",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 23,
       "sources": []
     },
     {
@@ -3761,27 +3905,6 @@
       "sources": []
     },
     {
-      "id": "anthropic-openai-ecc-flaw-discovery-6f8ac9",
-      "title": "Anthropic禁止用户用Claude研发密码破解技术",
-      "description": "Anthropic于12月8日调整Claude使用政策，禁止用户借助模型开发破解广泛使用的密码技术的新方法或改进方法，也不得用模型求解密码学安全机制所依赖的数学难题。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T03:02:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/anthropic-openai-ecc-flaw-discovery-6f8ac9",
-      "reference": [
-        "联合早报",
-        "澎湃新闻",
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "ai",
-      "sourceCount": 25,
-      "sources": []
-    },
-    {
       "id": "ustc-silicon-valley-gathers-tech-talent-9ccf31",
       "title": "科大硅谷集聚逾7万创新创业就业人员",
       "description": "科大硅谷通过招引、资本投入、产业链衔接和应用场景对接，吸引科研团队与科技企业落户合肥，支持硬科技成果转化。",
@@ -3933,24 +4056,6 @@
       "sources": []
     },
     {
-      "id": "ministry-expands-graduate-employment-channels-70c4ff",
-      "title": "教育部发文拓宽2027届毕业生就业渠道",
-      "description": "中国教育部12月7日印发2027届全国普通高校毕业生就业工作通知，提出拓展毕业生就业渠道。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T22:53:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/ministry-expands-graduate-employment-channels-70c4ff",
-      "reference": [
-        "财新"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "us-child-cap002-gene-therapy-death-ca2243",
       "title": "美国3岁女童接受基因治疗后因脑水肿死亡",
       "description": "美国一名3岁女童参加基因治疗临床试验并接受CAP-002后，出现致命脑水肿，治疗后65小时死亡。",
@@ -4001,24 +4106,6 @@
         "纽约时报"
       ],
       "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "bike-social-enterprises-expand-ridership-24ea7a",
-      "title": "美国自行车社企用低价服务扩大骑行群体",
-      "description": "美国多地自行车社会企业通过免费或低价提供自行车、维修教学和社区项目，帮助更多人参与骑行。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T16:45:14+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/bike-social-enterprises-expand-ridership-24ea7a",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "life",
       "sourceCount": 1,
       "sources": []
     },
@@ -4391,45 +4478,6 @@
       "sources": []
     },
     {
-      "id": "bernstein-cuts-storage-targets-stocks-fall-2aac43",
-      "title": "伯恩斯坦下调存储股目标价后板块下跌",
-      "description": "伯恩斯坦在最新研报中警告，存储行业价格周期或早于市场预期见顶，并下调美光、三星、SK海力士和铠侠的目标价。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T00:21:41.229355+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/bernstein-cuts-storage-targets-stocks-fall-2aac43",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "justice-department-investigates-nvidia-no-crime-evidence-4c986c",
-      "title": "美司法部长称英伟达及黄仁勋暂无犯罪证据",
-      "description": "美国司法部长托德·布兰奇12月6日表示，司法部目前没有证据认定英伟达或其首席执行官黄仁勋涉嫌犯罪。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T00:20:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/justice-department-investigates-nvidia-no-crime-evidence-4c986c",
-      "reference": [
-        "第一财经",
-        "联合早报",
-        "澎湃新闻",
-        "日经"
-      ],
-      "section": "tech",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
       "id": "jordan-donates-20-million-nba-retired-players-46fb6b",
       "title": "乔丹捐2000万美元支持NBA退役球员基金",
       "description": "NBA与NBA球员工会宣布，迈克尔·乔丹向NBA球员传承基金捐赠2000万美元，约合新台币6亿3700万元。",
@@ -4444,24 +4492,6 @@
         "中央通訊社"
       ],
       "section": "sports",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "cas-reports-fast-telescope-paid-visit-probe-94af74",
-      "title": "中科院公布“中国天眼”付费参观调查处理结果",
-      "description": "中国科学院12月7日公布调查通报称，针对游客付费入住特定酒店后进入“中国天眼”基地参观的反映，调查确认国家天文台监管失职，所属天宇公司违规安排游客有偿入基地；基地办公室的参观审批和安检把关不严，安全管理不到位。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-07T12:02:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/cas-reports-fast-telescope-paid-visit-probe-94af74",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "tech",
       "sourceCount": 1,
       "sources": []
     },
@@ -4790,45 +4820,6 @@
       ],
       "section": "culture",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "north-korea-taekwondo-unesco-intangible-heritage-listed-569589",
-      "title": "朝鲜单独申报的跆拳道列入联合国非遗名录",
-      "description": "联合国教科文组织保护非物质文化遗产政府间委员会12月3日在中国厦门决定，将朝鲜申报的“朝鲜民主主义人民共和国的传统武术——跆拳道”列入《人类非物质文化遗产代表作名录》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T14:50:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/north-korea-taekwondo-unesco-intangible-heritage-listed-569589",
-      "reference": [
-        "韩国国际广播电台",
-        "共同网",
-        "法广",
-        "德国之声"
-      ],
-      "section": "culture",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "crown-magazine-ends-after-final-issue-3d0b8d",
-      "title": "《皇冠杂志》将于12月发行最后一期后停刊",
-      "description": "创办于1954年的《皇冠杂志》计划在2026年12月推出最后一期特大典藏号，随后正式停刊，结束72年的出版历程。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T12:50:58+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/crown-magazine-ends-after-final-issue-3d0b8d",
-      "reference": [
-        "公视"
-      ],
-      "section": "culture",
-      "sourceCount": 1,
       "sources": []
     },
     {
