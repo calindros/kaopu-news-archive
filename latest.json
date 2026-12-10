@@ -1,15 +1,210 @@
 {
   "details": {
     "date": "2026-12-10",
-    "timestamp": 1796890910,
+    "timestamp": 1796895304,
     "totalPages": 1,
-    "total": 267
+    "total": 266
   },
   "stories": [
     {
+      "id": "moreno-congress-vote-chinese-connected-car-ban-6fe710",
+      "title": "美国众议院通过联网汽车安全法案",
+      "description": "美国众议院周三（12月9日）以口头表决方式一致通过《2026年联网汽车安全法案》，拟限制中国等相关国家背景的联网汽车进入美国市场。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T08:19:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-02",
+      "url": "https://kaopu.news/story/2026-12-02/moreno-congress-vote-chinese-connected-car-ban-6fe710",
+      "reference": [
+        "联合早报",
+        "朝鲜日报",
+        "财新",
+        "韩民族日报"
+      ],
+      "section": "us",
+      "sourceCount": 13,
+      "sources": []
+    },
+    {
+      "id": "japan-says-north-korea-fired-suspected-missile-775b82",
+      "title": "朝鲜短程导弹飞行距离超过800公里",
+      "description": "韩国联合参谋本部称，朝鲜9日下午4时30分左右从平壤一带向东海发射数枚短程弹道导弹。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T08:12:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/japan-says-north-korea-fired-suspected-missile-775b82",
+      "reference": [
+        "共同网",
+        "韩国国际广播电台",
+        "法广",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 11,
+      "sources": []
+    },
+    {
+      "id": "china-auto-exports-top-ten-million-518b38",
+      "title": "中国汽车出口前11个月首次突破千万辆",
+      "description": "中国汽车工业协会公布，2026年1至11月中国汽车出口1030.3万辆，首次超过1000万辆，同比增长62.4%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T08:10:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/china-auto-exports-top-ten-million-518b38",
+      "reference": [
+        "澎湃新闻",
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "malaysia-teachers-charged-spm-leak-5693c7",
+      "title": "安华拒绝以预考成绩取代SPM泄题科目重考",
+      "description": "马来西亚联邦政府决定，2026年SPM六科八份泄题试卷仍须重考，拒绝以考生预考成绩替代，受影响考生超过42万人。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T08:08:02+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/malaysia-teachers-charged-spm-leak-5693c7",
+      "reference": [
+        "当今大马",
+        "联合早报",
+        "财新"
+      ],
+      "section": "asia",
+      "sourceCount": 21,
+      "sources": []
+    },
+    {
+      "id": "brazilian-dwarf-octopus-shelters-plastic-waste-4882fc",
+      "title": "巴西侏儒章鱼改用垃圾栖身令科学家担忧",
+      "description": "巴西沿海受污染海域中，巴西侏儒章鱼开始把废弃塑料瓶和铝罐当作庇护所，也会在其中产卵。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T08:04:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/brazilian-dwarf-octopus-shelters-plastic-waste-4882fc",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
+      "title": "美国司法部新增起诉邵树伟涉英伟达服务器转运",
+      "description": "美国司法部12月8日公布更新起诉书，新增中国商人邵树伟为被告。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T08:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
+      "reference": [
+        "世界日报",
+        "中央通訊社",
+        "联合早报",
+        "加拿大国际广播电台"
+      ],
+      "section": "us",
+      "sourceCount": 20,
+      "sources": []
+    },
+    {
+      "id": "macron-nunez-negotiate-election-date-a57dc8",
+      "title": "马克龙要求磋商总统选举日期",
+      "description": "马克龙要求内政部长努内兹与总统候选人及各政党磋商，讨论调整2027年总统选举日期。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T07:54:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/macron-nunez-negotiate-election-date-a57dc8",
+      "reference": [
+        "法广",
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "li-chenggang-china-imports-trade-balance-745848",
+      "title": "李成钢称中国愿扩大进口共促贸易平衡",
+      "description": "中华人民共和国国际贸易谈判代表（正部长级）兼商务部副部长李成钢12月10日在国务院新闻办公室举行的新闻发布会上谈及中国货物贸易顺差，表示中国是“超级买家”，愿增加进口，并与贸易伙伴拓展共同利益，推动双方实现更高水平的贸易平衡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T07:51:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/li-chenggang-china-imports-trade-balance-745848",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "tencent-invests-ubisoft-turnaround-232bd9",
+      "title": "腾讯签署协议拟投4.48亿欧元支持育碧转型",
+      "description": "育碧于北京时间12月10日公告称，已与腾讯签订一项新的具约束力投资安排。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T07:43:42.300435+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/tencent-invests-ubisoft-turnaround-232bd9",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "morris-chang-says-tsmc-core-remains-taiwan-014be8",
+      "title": "台湾经济部称供电规划可满足半导体需求",
+      "description": "台湾经济部12月10日回应张忠谋有关台湾电力不足的说法，称没有听到台积电反映台湾无法提供水、电或土地，并表示现有供电规划可满足民生、半导体及人工智能供应链需求。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T07:31:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/morris-chang-says-tsmc-core-remains-taiwan-014be8",
+      "reference": [
+        "中央通訊社",
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "business",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
       "id": "china-wto-25-years-economic-trade-growth-892870",
-      "title": "国新办通报中国入世25年经贸发展成果",
-      "description": "中国国务院新闻办公室10日举行新闻发布会，介绍中国加入世界贸易组织25年来经济、贸易和投资的发展情况。",
+      "title": "国新办发布会介绍中国入世25年经贸开放成果",
+      "description": "中国国务院新闻办公室12月10日举行新闻发布会，介绍中国加入世界贸易组织25年来的开放进展和经贸变化。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -22,6 +217,99 @@
       ],
       "section": "china",
       "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "dutch-minister-urges-us-congress-drop-asml-bill-701ab2",
+      "title": "美国国会已MATCH条款纳入国防授权法案",
+      "description": "美国国会已将《硬件技术管制多边协调法案》（MATCH法案）的部分条款纳入国防授权法案，相关法案最快本周表决。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T07:19:33+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/dutch-minister-urges-us-congress-drop-asml-bill-701ab2",
+      "reference": [
+        "德国之声",
+        "世界日报"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "malik-beasley-pleads-guilty-game-manipulation-7957e8",
+      "title": "前NBA球员毕斯利认罪共谋操纵比赛数据",
+      "description": "前NBA球员马利克·毕斯利2026年12月9日在纽约联邦法院对一项共谋罪认罪。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T07:18:47+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/malik-beasley-pleads-guilty-game-manipulation-7957e8",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "sports",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "singapore-police-scam-mules-collect-valuables-f2bd4f",
+      "title": "新加坡警方称逾千起假冒政府官员骗局借钱骡收财物",
+      "description": "新加坡警方数据显示，今年以来，超过1100起假冒政府官员骗局中，受害者被要求把现金或贵重物品交给钱骡，涉款至少8000万元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T07:12:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/singapore-police-scam-mules-collect-valuables-f2bd4f",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "japan-deploys-type-25-high-speed-glide-missile-429a42",
+      "title": "日本陆自将于12月11日在北海道部署高速滑翔弹",
+      "description": "日本陆上自卫队定于12月11日在北海道上富良野驻地部署“25式高速滑翔弹”，这将是该型装备在日本的第二处部署地。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T07:10:43+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/japan-deploys-type-25-high-speed-glide-missile-429a42",
+      "reference": [
+        "共同网",
+        "澎湃新闻",
+        "日本放送协会"
+      ],
+      "section": "asia",
+      "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "fan-yaping-lanzhou-university-professor-dies-2a1d1b",
+      "title": "澎湃新闻称兰州大学教授樊亚平逝世，终年57岁",
+      "description": "澎湃新闻援引相关方面消息称，樊亚平因病于2026年12月10日在兰州去世，享年57岁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T07:10:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/fan-yaping-lanzhou-university-professor-dies-2a1d1b",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "culture",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -42,6 +330,42 @@
       ],
       "section": "us",
       "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "lee-jae-myung-us-peru-trip-0e686c",
+      "title": "李在明定于13日至19日出访美国和秘鲁",
+      "description": "韩国总统李在明定于12月13日至19日出访，先赴美国迈阿密参加G20领导人峰会，随后对秘鲁进行正式访问，并经停加拿大温哥华返程。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T07:07:17+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/lee-jae-myung-us-peru-trip-0e686c",
+      "reference": [
+        "韩国国际广播电台"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "nvidia-reviews-chip-shipments-export-controls-b4b877",
+      "title": "辉达重审芯片出货令市场担忧美国收紧出口管制",
+      "description": "据《国会山报》报道，美国国会正在调查辉达先进人工智能芯片是否被非法转运至中国，并审查相关国家安全风险。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T07:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/nvidia-reviews-chip-shipments-export-controls-b4b877",
+      "reference": [
+        "端传媒"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -87,8 +411,8 @@
     },
     {
       "id": "markets-price-fed-25-basis-point-hike-48025f",
-      "title": "美联储一致加息25个基点并暗示明年再加两次",
-      "description": "美国联邦公开市场委员会12名投票委员于12月9日一致通过加息25个基点，将联邦基金利率目标区间调至4.00%至4.25%。",
+      "title": "美联储一致加息25个基点至4.00%—4.25%",
+      "description": "美国联邦公开市场委员会（FOMC）在12月9日的政策会议上以12票赞成、0票反对，通过将联邦基金利率目标区间上调25个基点至4.00%—4.25%。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -141,6 +465,42 @@
       ],
       "section": "asia",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "hong-kong-passes-fund-tax-bill-519207",
+      "title": "香港立法会通过基金税制修订条例草案",
+      "description": "香港立法会12月9日通过《2026年税务（修订）（关于基金、家族投资控权工具及附带权益的优惠税制）条例草案》，修订自2025/26课税年度起生效。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T06:48:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/hong-kong-passes-fund-tax-bill-519207",
+      "reference": [
+        "财新"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-high-speed-rail-orders-n700st-trains-1c7cd0",
+      "title": "台湾高铁追加采购12组N700ST列车",
+      "description": "台湾高铁12月9日宣布，将以约1247亿日元向日立制作所和东芝公司增购12组N700ST列车。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T06:41:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/taiwan-high-speed-rail-orders-n700st-trains-1c7cd0",
+      "reference": [
+        "共同网"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -510,26 +870,6 @@
       "sources": []
     },
     {
-      "id": "morris-chang-says-tsmc-core-remains-taiwan-014be8",
-      "title": "张忠谋不认同台积电能充当台湾硅盾",
-      "description": "台积电创办人张忠谋在《哈佛商业评论》播客《HBR IdeaCast》12月8日播出的专访中表示，他不认为台积电能够成为保护台湾免受中国大陆武力进犯的“硅盾”，并怀疑中国大陆高层是否也持这种看法。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T06:17:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/morris-chang-says-tsmc-core-remains-taiwan-014be8",
-      "reference": [
-        "中央通訊社",
-        "联合早报",
-        "世界日报"
-      ],
-      "section": "business",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "nantou-farmer-ai-loquat-scam-e731b4",
       "title": "公视报道南投果农肖像遭盗用推销假枇杷干",
       "description": "公视报道，南投县国姓乡果农黄耀德的影像和声音被不肖业者盗用制作AI视频，视频还合成艺人陈美凤、康康的画面，推销枇杷干并宣称有润喉功效。",
@@ -721,21 +1061,22 @@
       "sources": []
     },
     {
-      "id": "china-auto-exports-top-ten-million-518b38",
-      "title": "中国汽车2026年前11月出口量首次突破千万辆",
-      "description": "中国汽车工业协会公布，2026年1至11月，中国汽车出口1030.3万辆，较上年同期增长62.4%，首次超过1000万辆。",
+      "id": "us-south-korea-hold-nuclear-consultative-meeting-224a40",
+      "title": "美韩举行第七次核咨商会议商讨强化延伸威慑",
+      "description": "美韩于12月7日至8日在美国国防部举行第七次核咨商小组会议，重申朝鲜半岛无核化是共同目标，并同意研究让韩国常规力量在美国延伸威慑框架下更切实协助遏制朝鲜核威胁的办法。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-10T06:01:00+00:00",
+      "updatedAt": "2026-12-10T06:01:51+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/china-auto-exports-top-ten-million-518b38",
+      "url": "https://kaopu.news/story/2026-12-10/us-south-korea-hold-nuclear-consultative-meeting-224a40",
       "reference": [
-        "澎湃新闻"
+        "韩国国际广播电台",
+        "法广"
       ],
-      "section": "business",
-      "sourceCount": 1,
+      "section": "world",
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -776,8 +1117,8 @@
     },
     {
       "id": "moscow-court-rejects-journalist-detention-appeal-612023",
-      "title": "莫斯科法院将日本记者今井裕纪拘留延至明年3月",
-      "description": "莫斯科列福尔托沃区法院12月9日裁定，将因涉嫌间谍活动被拘押的《北海道新闻》记者今井裕纪继续羁押至2027年3月13日，期限延长约3个月。",
+      "title": "莫斯科法院将日本记者今井裕纪拘留期延至明年3月",
+      "description": "莫斯科列福尔托沃区法院9日裁定，将日本《北海道新闻》记者今井裕纪的拘留期限延长约三个月，至2027年3月13日。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -790,7 +1131,7 @@
         "共同网"
       ],
       "section": "world",
-      "sourceCount": 11,
+      "sourceCount": 12,
       "sources": []
     },
     {
@@ -927,6 +1268,25 @@
       "sources": []
     },
     {
+      "id": "afp-australia-china-missile-test-concerns-30fb2c",
+      "title": "澳大利亚文件显示堪培拉曾怀疑中国测试大规模杀伤性武器运载系统",
+      "description": "中国一艘潜艇于2026年7月6日在南太平洋发射一枚洲际弹道导弹，弹头为模拟弹头，并未装载实弹弹头；导弹落入吐瓦鲁和诺鲁附近的太平洋国际水域。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-10T05:31:49+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/afp-australia-china-missile-test-concerns-30fb2c",
+      "reference": [
+        "联合早报",
+        "法广"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
       "id": "woolworths-cyberattack-customer-data-stolen-a45685",
       "title": "澳大利亚多家企业遭网攻客户资料大规模外泄",
       "description": "澳大利亚多家大型企业近日接连发生网络安全事件。",
@@ -1023,24 +1383,22 @@
       "sources": []
     },
     {
-      "id": "japan-says-north-korea-fired-suspected-missile-775b82",
-      "title": "朝鲜向东部海域发射多枚短程弹道导弹",
-      "description": "朝鲜于12月9日下午从平壤一带向朝鲜半岛东部海域发射数枚短程弹道导弹。",
+      "id": "colombia-president-drone-attack-kills-one-injures-one-d2002e",
+      "title": "哥伦比亚无人机袭击造成5人死亡",
+      "description": "哥伦比亚帕斯托和埃尔塔拉发生无人机袭击，已造成5人死亡；埃尔塔拉另有12人受伤。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-10T05:03:20+00:00",
+      "updatedAt": "2026-12-10T05:01:53+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/japan-says-north-korea-fired-suspected-missile-775b82",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/colombia-president-drone-attack-kills-one-injures-one-d2002e",
       "reference": [
-        "共同网",
-        "韩国国际广播电台",
-        "法广",
-        "联合早报"
+        "联合早报",
+        "法广"
       ],
-      "section": "asia",
-      "sourceCount": 8,
+      "section": "world",
+      "sourceCount": 3,
       "sources": []
     },
     {
@@ -1138,26 +1496,6 @@
       "sources": []
     },
     {
-      "id": "japan-deploys-type-25-high-speed-glide-missile-429a42",
-      "title": "俄外交部抗议日本北海道部署远程导弹计划",
-      "description": "俄罗斯外交部12月8日发表声明，抗议日本计划在北海道上富良野陆上自卫队驻地部署“25式高速滑翔弹”，并警告若计划实施，俄方将采取反制措施。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T04:27:58+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/japan-deploys-type-25-high-speed-glide-missile-429a42",
-      "reference": [
-        "共同网",
-        "澎湃新闻",
-        "日本放送协会"
-      ],
-      "section": "asia",
-      "sourceCount": 9,
-      "sources": []
-    },
-    {
       "id": "taiwan-population-declines-35th-month-de1de4",
       "title": "台湾总人口已连续35个月出现负增长",
       "description": "台湾内政部12月10日公布的2026年11月人口统计显示，台湾总人口连续第35个月负增长。",
@@ -1190,24 +1528,6 @@
         "当今大马"
       ],
       "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "afp-australia-china-missile-test-concerns-30fb2c",
-      "title": "法新社披露澳大利亚文件记录对中国南太导弹测试的担忧",
-      "description": "法新社依据澳大利亚《信息自由法》取得的政府文件披露，堪培拉曾怀疑中国在南太平洋试射洲际弹道导弹，是在测试大规模杀伤性武器运载系统，并担心中国在区域内的军事活动增加、透明度不足。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T04:25:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/afp-australia-china-missile-test-concerns-30fb2c",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -1626,24 +1946,6 @@
       "sources": []
     },
     {
-      "id": "colombia-president-drone-attack-kills-one-injures-one-d2002e",
-      "title": "哥伦比亚总统称无人机袭击致一死一重伤",
-      "description": "哥伦比亚总统德拉埃斯普里利亚说，12月9日，纳里尼奥省首府帕斯托发生无人机袭击，一名女子死亡、另一人重伤。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T02:40:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/colombia-president-drone-attack-kills-one-injures-one-d2002e",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-regulators-issue-revised-electricity-retailer-rules-3485fc",
       "title": "三部门修订售电公司管理办法强化市场监管",
       "description": "中国国家发展改革委、国家能源局和市场监管总局12月9日联合印发修订版《售电公司管理办法》。",
@@ -1660,27 +1962,6 @@
       ],
       "section": "china",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "moreno-congress-vote-chinese-connected-car-ban-6fe710",
-      "title": "美国众议院通过法案拟限制中资联网汽车销售",
-      "description": "美国众议院12月9日以口头表决通过跨党派《2026年联网汽车安全法案》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T02:28:21+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-02",
-      "url": "https://kaopu.news/story/2026-12-02/moreno-congress-vote-chinese-connected-car-ban-6fe710",
-      "reference": [
-        "联合早报",
-        "朝鲜日报",
-        "财新",
-        "韩民族日报"
-      ],
-      "section": "us",
-      "sourceCount": 11,
       "sources": []
     },
     {
@@ -1778,26 +2059,6 @@
       ],
       "section": "ai",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "malaysia-teachers-charged-spm-leak-5693c7",
-      "title": "马来西亚SPM六科八份试卷泄题逾42万人须重考",
-      "description": "马来西亚2026年度教育文凭考试（SPM）六个科目的八份试卷泄题，超过42万名考生须于2027年1月11日至18日重考。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T02:02:38+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/malaysia-teachers-charged-spm-leak-5693c7",
-      "reference": [
-        "当今大马",
-        "联合早报",
-        "财新"
-      ],
-      "section": "asia",
-      "sourceCount": 20,
       "sources": []
     },
     {
@@ -1926,25 +2187,6 @@
       ],
       "section": "ai",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "lu-shiow-yen-plans-2028-presidential-bid-4802ea",
-      "title": "黄健豪称卢秀燕已拜会党内潜在人选",
-      "description": "台湾国民党立法委员黄健豪12月9日表示，台中市长卢秀燕已开始拜会党内可能参加2028年总统选举的人选，听取各方对整合方式的意见。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T01:36:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-06",
-      "url": "https://kaopu.news/story/2026-12-06/lu-shiow-yen-plans-2028-presidential-bid-4802ea",
-      "reference": [
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2091,42 +2333,6 @@
         "纽约时报"
       ],
       "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "us-strategic-assets-absent-korean-peninsula-652cd3",
-      "title": "朝鲜日报称美战略资产今年未公开部署至韩半岛",
-      "description": "朝鲜日报根据采访称，截至12月9日，美国核动力航母、战略轰炸机和核潜艇等战略资产今年没有公开部署到韩半岛。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T01:01:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/us-strategic-assets-absent-korean-peninsula-652cd3",
-      "reference": [
-        "朝鲜日报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "us-south-korea-hold-nuclear-consultative-meeting-224a40",
-      "title": "韩美举行第七次核咨商会议讨论延伸威慑",
-      "description": "韩国与美国举行第七次核咨商小组会议，会议于当地时间12月7日至8日在美国国防部举行，双方形成联合媒体声明。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T01:00:26+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/us-south-korea-hold-nuclear-consultative-meeting-224a40",
-      "reference": [
-        "韩国国际广播电台"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -2371,27 +2577,6 @@
       ],
       "section": "world",
       "sourceCount": 12,
-      "sources": []
-    },
-    {
-      "id": "supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
-      "title": "美国司法部起诉中国商人涉转运英伟达服务器",
-      "description": "美国司法部12月8日公布更新起诉书，新增中国商人邵树伟为被告，指控他与美超微电脑（Super Micro Computer）共同创办人廖益贤、台湾区销售经理张瑞沧等人合谋，通过新加坡云计算公司Megaspeed等渠道，将搭载英伟达（Nvidia）先进芯片的服务器非法转运至中国。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T19:10:53+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
-      "reference": [
-        "世界日报",
-        "中央通訊社",
-        "联合早报",
-        "加拿大国际广播电台"
-      ],
-      "section": "us",
-      "sourceCount": 18,
       "sources": []
     },
     {
@@ -2703,25 +2888,6 @@
       "sources": []
     },
     {
-      "id": "afghanistan-reports-pakistan-airstrike-kills-three-5fa827",
-      "title": "阿富汗称空袭巴基斯坦情报设施致24人死伤",
-      "description": "阿富汗军方称，阿军于12月8日约22时30分袭击巴基斯坦俾路支省努什基地区一处与三军情报局有关的设施，并表示行动是回应巴方前一晚对阿富汗的空袭。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T15:03:48+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/afghanistan-reports-pakistan-airstrike-kills-three-5fa827",
-      "reference": [
-        "联合早报",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "costa-arrested-deported-seattle-airport-2d6125",
       "title": "自称已入籍的巴西男子在西雅图被捕后遣返",
       "description": "巴西出生的55岁男子亨里克·罗德里格斯·瓦斯孔塞洛斯·科斯塔11月10日从夏威夷飞抵西雅图后，在机场空桥被美国移民和海关执法局（ICE）人员逮捕，随后被遣返回巴西。",
@@ -2736,24 +2902,6 @@
         "世界日报"
       ],
       "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "dutch-minister-urges-us-congress-drop-asml-bill-701ab2",
-      "title": "荷兰大臣赴美游说国会放弃阿斯麦对华限制法案",
-      "description": "荷兰外贸与发展合作大臣舍尔茨玛周三（12月9日）前往华盛顿，试图说服美国国会议员放弃《硬件技术管制多边协调法案》（MATCH Act）。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T14:45:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/dutch-minister-urges-us-congress-drop-asml-bill-701ab2",
-      "reference": [
-        "德国之声"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -3023,42 +3171,6 @@
       "sources": []
     },
     {
-      "id": "vietnam-us-conclude-reciprocal-trade-talks-92a004",
-      "title": "越南总理宣布越美完成互惠贸易协定谈判",
-      "description": "越南总理黎明兴12月9日在河内一场商业论坛上宣布，越南与美国已完成互惠贸易协定谈判，并称双方很快公布成果。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T12:59:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/vietnam-us-conclude-reciprocal-trade-talks-92a004",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "bohai-bank-shanghai-branch-fined-3400000-yuan-adb338",
-      "title": "渤海银行上海分行被罚340万元",
-      "description": "12月8日，国家金融监督管理总局上海监管局披露处罚信息，渤海银行上海分行被罚款340万元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T12:57:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/bohai-bank-shanghai-branch-fined-3400000-yuan-adb338",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-reportedly-tests-space-weapon-6e9cbb",
       "title": "路透称中国曾用在轨卫星尝试拦截地面导弹",
       "description": "中国据报于2026年10月下旬进行在轨武器试验，试图由“试验三十三号”卫星发射弹体，拦截一枚从地面发射的导弹。",
@@ -3096,24 +3208,6 @@
       ],
       "section": "culture",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "huatai-shanghai-branch-fined-1100000-yuan-0e05f6",
-      "title": "华泰财险及上海分公司因违规被罚110万元",
-      "description": "上海金融监管局12月8日披露处罚信息，华泰财产保险有限公司及其上海分公司因多项违规被警告，并分别罚款85万元和25万元，罚款合计110万元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T12:55:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/huatai-shanghai-branch-fined-1100000-yuan-0e05f6",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3639,24 +3733,6 @@
       "sources": []
     },
     {
-      "id": "mao-ning-responds-megaspeed-server-transfer-accusation-21a62c",
-      "title": "毛宁回应美司法部对Megaspeed高管的指控",
-      "description": "美国司法部的指控涉及Megaspeed高管，称他们曾尝试帮助中国转移计算机服务器。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T08:29:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/mao-ning-responds-megaspeed-server-transfer-accusation-21a62c",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "yan-chongnian-publishes-qing-history-360134",
       "title": "阎崇年推出《清史》重新审视清朝功过",
       "description": "92岁的学者阎崇年推出新作《清史》，由生活·读书·新知三联书店出版，全书逾42万字。",
@@ -3874,43 +3950,6 @@
         "世界日报"
       ],
       "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "bytedance-restructures-liang-rubo-oversees-ai-models-c93a8b",
-      "title": "字节跳动调整架构由梁汝波直管大模型业务",
-      "description": "字节跳动12月8日宣布打破BU（事业部）制并调整架构。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T05:32:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/bytedance-restructures-liang-rubo-oversees-ai-models-c93a8b",
-      "reference": [
-        "财新",
-        "联合早报"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "china-expands-long-term-care-insurance-5479a2",
-      "title": "国家医保局推动长护险迈向全国全面实施",
-      "description": "国家医保局正依照《关于加快建立长期护理保险制度的意见》，推动长期护理保险由试点阶段转入全国范围的制度建设与实施。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T04:52:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/china-expands-long-term-care-insurance-5479a2",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "life",
       "sourceCount": 1,
       "sources": []
     },
@@ -4374,26 +4413,6 @@
       "sources": []
     },
     {
-      "id": "tianwen-2-collects-asteroid-sample-71d233",
-      "title": "天问二号首次尝试成功采集小行星样品",
-      "description": "中国国家航天局宣布，天问二号探测器于2026年12月5日首次尝试即从近地小行星2016 HO3取得样品。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T03:43:18+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/tianwen-2-collects-asteroid-sample-71d233",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "纽约时报"
-      ],
-      "section": "tech",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "eslite-bookstore-sales-top-ten-million-e42c64",
       "title": "诚品书店2026年图书销量首次突破千万册",
       "description": "诚品生活董事长吴旻洁12月8日宣布，诚品书店2026年出版物全年销量首次超过1000万册。",
@@ -4427,25 +4446,6 @@
       ],
       "section": "sports",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "huang-yanping-nature-science-influencers-0c46fa",
-      "title": "黄燕萍入选《自然》2026年度十大科学人物",
-      "description": "《自然》杂志公布2026年度十大科学人物名单，中国科学院高能物理研究所粒子物理学家黄燕萍因在胶球研究中发挥关键作用入选。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-08T02:57:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/huang-yanping-nature-science-influencers-0c46fa",
-      "reference": [
-        "澎湃新闻",
-        "财新"
-      ],
-      "section": "tech",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -4791,24 +4791,6 @@
       ],
       "section": "culture",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "yingda-confirms-na-wei-death-330307",
-      "title": "主持人演员那威因病去世享年58岁",
-      "description": "主持人、演员那威于2026年12月3日去世，享年58岁。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-03T15:04:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/yingda-confirms-na-wei-death-330307",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "culture",
-      "sourceCount": 2,
       "sources": []
     },
     {
