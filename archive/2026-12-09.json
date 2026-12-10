@@ -2,7 +2,7 @@
   "details": {
     "date": "2026-12-09",
     "totalPages": 0,
-    "total": 224
+    "total": 214
   },
   "stories": [
     {
@@ -198,22 +198,6 @@
       "sources": []
     },
     {
-      "id": "ice-detains-asian-nail-worker-san-diego-273bdc",
-      "title": "报道称ICE在圣迭戈美甲店带走亚裔女员工",
-      "description": "据圣迭戈公共广播电台KPBS报道，ICE近日在加州莱蒙格罗夫市Peacock Nails美甲店外带走一名亚裔女子。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T19:39:03+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/ice-detains-asian-nail-worker-san-diego-273bdc",
-      "reference": [],
-      "section": "us",
-      "sourceCount": "",
-      "sources": []
-    },
-    {
       "id": "supermicro-shuwei-shao-server-smuggling-indictment-616bf3",
       "title": "美国司法部起诉中国商人涉转运英伟达服务器",
       "description": "美国司法部12月8日公布更新起诉书，新增中国商人邵树伟为被告，指控他与美超微电脑（Super Micro Computer）共同创办人廖益贤、台湾区销售经理张瑞沧等人合谋，通过新加坡云计算公司Megaspeed等渠道，将搭载英伟达（Nvidia）先进芯片的服务器非法转运至中国。",
@@ -294,6 +278,22 @@
       "sources": []
     },
     {
+      "id": "minimax-delays-latest-model-parameters-3b0955",
+      "title": "AI实验室发现加密弱点促企业转向后量子加密",
+      "description": "美国人工智能实验室发现先进模型能够提出攻击椭圆曲线加密（ECC）的方法后，美国国家安全局（NSA）要求限制相关后续研究，并与科技公司推动转向后量子加密。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T17:47:26+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/minimax-delays-latest-model-parameters-3b0955",
+      "reference": [],
+      "section": "ai",
+      "sourceCount": "",
+      "sources": []
+    },
+    {
       "id": "canada-shooting-families-sue-openai-191b80",
       "title": "遇难者家属称OpenAI两度拒报可信威胁",
       "description": "遇难教育助理Shannda Aviugana-Durand的丈夫Mark Stacey在加州法院提交针对OpenAI的修订诉状，称公司受过专门训练的审查人员认定枪手Jesse Van Rootselaar可能对现实中的人造成严重伤害，且威胁可信。",
@@ -306,6 +306,22 @@
       "url": "https://kaopu.news/story/2026-12-09/canada-shooting-families-sue-openai-191b80",
       "reference": [],
       "section": "world",
+      "sourceCount": "",
+      "sources": []
+    },
+    {
+      "id": "steven-cheung-announces-white-house-departure-f2df7a",
+      "title": "白宫通讯主任张振熙宣布明年初离职",
+      "description": "美国白宫通讯主任张振熙（Steven Cheung）12月8日在社交平台X宣布，将于明年初离开白宫，转往私营部门并专注其他项目。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-09T17:25:59+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/steven-cheung-announces-white-house-departure-f2df7a",
+      "reference": [],
+      "section": "us",
       "sourceCount": "",
       "sources": []
     },
@@ -368,22 +384,6 @@
       "occurredAt": "",
       "publishedAt": "2026-12-08",
       "url": "https://kaopu.news/story/2026-12-08/us-ukraine-europe-nato-brussels-security-talks-8cf71a",
-      "reference": [],
-      "section": "world",
-      "sourceCount": "",
-      "sources": []
-    },
-    {
-      "id": "greenland-premier-lacks-us-base-details-55b4b9",
-      "title": "格陵兰总理称美方未交代两座基地建设详情",
-      "description": "格陵兰自治政府总理尼尔森接受法新社采访时表示，美国尚未向格陵兰方面提供依据9月安全协议兴建两座军事基地的具体安排。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T16:03:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/greenland-premier-lacks-us-base-details-55b4b9",
       "reference": [],
       "section": "world",
       "sourceCount": "",
@@ -838,22 +838,6 @@
       "sources": []
     },
     {
-      "id": "okinawa-governor-opposes-nuclear-import-exception-e4a1b3",
-      "title": "日本安保战略草案被曝拟设核武入境例外",
-      "description": "日本政府修订《国家安全保障战略》的草案被曝拟为核武器进入日本设定紧急例外。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T13:27:53+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/okinawa-governor-opposes-nuclear-import-exception-e4a1b3",
-      "reference": [],
-      "section": "asia",
-      "sourceCount": "",
-      "sources": []
-    },
-    {
       "id": "china-becomes-central-asia-top-investor-ade73f",
       "title": "欧亚开发银行报告称，中国已成为中亚地区最大外国投资者",
       "description": "欧亚开发银行发布的报告称，截至2026年上半年，中国对中亚各国的各类投资已超过430亿美元，成为中亚地区最大的外国投资者。",
@@ -1078,38 +1062,6 @@
       "sources": []
     },
     {
-      "id": "honduran-migrant-deported-liberia-returns-honduras-b873f0",
-      "title": "美国最高法院已听取特朗普政府第三国遣返案辩论",
-      "description": "美国最高法院9日就特朗普政府把移民送往与其原籍国无关的第三国是否合法，听取集体诉讼“国土安全部诉D.V.D.案”的口头辩论。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T12:54:21+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/honduran-migrant-deported-liberia-returns-honduras-b873f0",
-      "reference": [],
-      "section": "world",
-      "sourceCount": "",
-      "sources": []
-    },
-    {
-      "id": "cheng-li-wun-seeks-blue-white-2028-candidate-c19ae5",
-      "title": "郑丽文称将整合蓝白最强人选迎战2028大选",
-      "description": "台湾国民党主席郑丽文表示，国民党将以诚意和善意继续同台湾民众党沟通合作，并以无私立场整合最强候选人，争取在2028年总统选举中重返执政。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T12:52:16+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/cheng-li-wun-seeks-blue-white-2028-candidate-c19ae5",
-      "reference": [],
-      "section": "asia",
-      "sourceCount": "",
-      "sources": []
-    },
-    {
       "id": "australian-open-announces-2027-main-draw-4952da",
       "title": "澳网公布2027年正赛名单八名中国选手入围",
       "description": "澳网于12月9日公布2027年男女单打正赛名单，8名中国选手入围；正赛定于2027年1月17日至31日在墨尔本公园举行。",
@@ -1154,22 +1106,6 @@
       "url": "https://kaopu.news/story/2026-12-09/hong-kong-december-thunderstorm-record-4fb635",
       "reference": [],
       "section": "life",
-      "sourceCount": "",
-      "sources": []
-    },
-    {
-      "id": "woolworths-cyberattack-customer-data-stolen-a45685",
-      "title": "伍尔沃斯遭网攻最多1400万顾客记录外泄",
-      "description": "伍尔沃斯集团近日披露，黑客入侵其一处数据库，涉及最多1400万条顾客会员记录；实际受影响人数仍在核查。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T12:31:20+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/woolworths-cyberattack-customer-data-stolen-a45685",
-      "reference": [],
-      "section": "world",
       "sourceCount": "",
       "sources": []
     },
@@ -1846,22 +1782,6 @@
       "sources": []
     },
     {
-      "id": "taiwan-reserve-callups-14-days-annually-d272fd",
-      "title": "台湾军方明年教召改为每年一次每次14天",
-      "description": "台湾国防部表示，台湾军方从2027年起将后备军人教育召集安排为每年一次、每次14天。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T09:50:53+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/taiwan-reserve-callups-14-days-annually-d272fd",
-      "reference": [],
-      "section": "asia",
-      "sourceCount": "",
-      "sources": []
-    },
-    {
       "id": "automakers-driving-fees-spark-debate-84bf5d",
       "title": "车企智能驾驶收费方案引发重复付费质疑",
       "description": "多家车企推出智能驾驶收费方案后，公众围绕是否重复付费、发生事故由谁负责等问题展开讨论。",
@@ -2050,22 +1970,6 @@
       "url": "https://kaopu.news/story/2026-12-07/trump-warns-shutdown-forces-troop-withdrawal-a71961",
       "reference": [],
       "section": "us",
-      "sourceCount": "",
-      "sources": []
-    },
-    {
-      "id": "taiwan-watchdog-ends-candidate-donation-time-limit-0e0126",
-      "title": "监察院建议取消拟参选人收受献金期限",
-      "description": "民进党立委沈伯洋的直播节目12月8日晚首播，最高同时在线人数超过14万，收到的新台币打赏款超过200万元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T08:53:48+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/taiwan-watchdog-ends-candidate-donation-time-limit-0e0126",
-      "reference": [],
-      "section": "asia",
       "sourceCount": "",
       "sources": []
     },
@@ -2454,22 +2358,6 @@
       "sources": []
     },
     {
-      "id": "taiwan-teacher-counseling-funds-rise-f2b61d",
-      "title": "台湾立法院教委会通过暂缓教育部2027年度预算审查",
-      "description": "台湾立法院教育及文化委员会审查教育部2027年度预算时，通过一项暂缓当日审查的临时提案。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T06:23:18+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/taiwan-teacher-counseling-funds-rise-f2b61d",
-      "reference": [],
-      "section": "life",
-      "sourceCount": "",
-      "sources": []
-    },
-    {
       "id": "wired-flags-huang-nvidia-legal-risks-da5aef",
       "title": "WIRED分析称黄仁勋与英伟达面临四类法律风险",
       "description": "美国科技媒体WIRED分析认为，黄仁勋和英伟达面临证券欺诈、违反出口管制、向国会作伪证以及安全许可申报不实四类法律风险，并将英伟达董事会也纳入相关诉讼和调查的风险范围。",
@@ -2758,22 +2646,6 @@
       "sources": []
     },
     {
-      "id": "us-congress-negotiators-drop-war-department-renaming-a5b00f",
-      "title": "美国国会谈判代表删去国防部更名条款",
-      "description": "美国国会两党谈判代表8日公布2027财年《国防授权法案》妥协文本，拟拨款1.15万亿美元；文本没有纳入把美国国防部正式改称“战争部”的条款。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T05:42:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/us-congress-negotiators-drop-war-department-renaming-a5b00f",
-      "reference": [],
-      "section": "us",
-      "sourceCount": "",
-      "sources": []
-    },
-    {
       "id": "us-treasury-cuts-iran-oil-exports-6ea6ae",
       "title": "美国财政部称已切断伊朗石油出口",
       "description": "美国财政部12月8日称，旨在经济孤立伊朗的行动启动满百日，伊朗石油出口已被切断，并宣布行动事实上取得胜利。",
@@ -2850,22 +2722,6 @@
       "url": "https://kaopu.news/story/2026-12-09/japan-navy-chief-attends-pearl-harbor-ceremony-20d636",
       "reference": [],
       "section": "world",
-      "sourceCount": "",
-      "sources": []
-    },
-    {
-      "id": "minimax-delays-latest-model-parameters-3b0955",
-      "title": "美国国家安全局警告人工智能可能威胁加密技术",
-      "description": "美国国家安全局近日警告，先进人工智能的发展可能威胁现行数字加密技术。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T05:02:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/minimax-delays-latest-model-parameters-3b0955",
-      "reference": [],
-      "section": "ai",
       "sourceCount": "",
       "sources": []
     },
@@ -3266,22 +3122,6 @@
       "url": "https://kaopu.news/story/2026-12-09/brazil-plans-yuan-sovereign-panda-bond-5-billion-cc7cfd",
       "reference": [],
       "section": "business",
-      "sourceCount": "",
-      "sources": []
-    },
-    {
-      "id": "houthis-threaten-riyadh-faisaliah-aramco-headquarters-80f6dc",
-      "title": "利雅得王国塔遭飞行物击中民防称13人受伤",
-      "description": "利雅得市中心王国中心（王国塔）低楼层遭飞行物击中。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-09T02:31:45+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-05",
-      "url": "https://kaopu.news/story/2026-12-05/houthis-threaten-riyadh-faisaliah-aramco-headquarters-80f6dc",
-      "reference": [],
-      "section": "world",
       "sourceCount": "",
       "sources": []
     },
