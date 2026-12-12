@@ -3,9 +3,238 @@
     "date": "2026-12-12",
     "timestamp": 1797046824,
     "totalPages": 1,
-    "total": 270
+    "total": 269
   },
   "stories": [
+    {
+      "id": "central-eastern-china-faces-cold-snow-ice-4240ae",
+      "title": "中央气象台预报中东部将迎两轮低温雨雪冰冻天气",
+      "description": "中央气象台预计，12月12日至15日、17日至20日，中国中东部将先后出现两轮大范围雨雪天气，部分地区有暴雪、冻雨和积冰。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T03:21:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/central-eastern-china-faces-cold-snow-ice-4240ae",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "openai-launches-gpt-6-3-astra-model-655029",
+      "title": "OpenAI发布GPT-6.3 Astra新模型",
+      "description": "OpenAI于2026年12月11日发布旗舰模型GPT-6.3 Astra，重点提升代码开发、音视频理解和长时间处理复杂任务的能力，并将ChatGPT Plus、Pro和Business用户的使用额度提高至上一代GPT-6.2 Astra的三倍。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T03:11:35.882877+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-11",
+      "url": "https://kaopu.news/story/2026-12-11/openai-launches-gpt-6-3-astra-model-655029",
+      "reference": [
+        "中央通訊社",
+        "第一财经"
+      ],
+      "section": "ai",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-politburo-sets-2027-economic-agenda-95cfc2",
+      "title": "中央经济工作会议部署2027年经济重点任务",
+      "description": "中央经济工作会议12月9日至10日在北京举行，习近平出席并发表重要讲话，回顾2026年经济工作、分析当前形势，并部署2027年经济工作。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T03:04:50.602178+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/china-politburo-sets-2027-economic-agenda-95cfc2",
+      "reference": [
+        "第一财经",
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 99,
+      "sources": []
+    },
+    {
+      "id": "us-congress-funding-deal-shutdown-deadline-63af17",
+      "title": "美国参议院通过临时拨款案为避免停摆扫清障碍",
+      "description": "美国参议院周五（12月11日）晚以82票赞成、14票反对通过临时拨款法案。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T03:02:19+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/us-congress-funding-deal-shutdown-deadline-63af17",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "法广",
+        "澎湃新闻"
+      ],
+      "section": "us",
+      "sourceCount": 11,
+      "sources": []
+    },
+    {
+      "id": "xu-zhijun-huawei-business-scale-trillion-a2365a",
+      "title": "徐直军称华为经营规模有望超万亿元",
+      "description": "华为轮值董事长徐直军在2026全球核心供应伙伴大会上表示，华为今年经营规模预计超过人民币1万亿元，创历年新高，整体表现好于预期。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T02:44:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/xu-zhijun-huawei-business-scale-trillion-a2365a",
+      "reference": [
+        "第一财经",
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-health-agency-backs-commercial-health-insurance-06df97",
+      "title": "国家医保局将支持职工医保个账购买商保",
+      "description": "国家医保局在2026年全国医疗保障工作会议上提出，将继续探索拓宽职工医保个人账户用途，支持参保人员用账户资金购买符合条件的商业健康险。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T02:41:37.464057+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/china-health-agency-backs-commercial-health-insurance-06df97",
+      "reference": [
+        "澎湃新闻",
+        "第一财经"
+      ],
+      "section": "life",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "modi-toronto-rally-expected-over-30000-0ed468",
+      "title": "莫迪多伦多集会吸引约三万人到场",
+      "description": "印度总理纳伦德拉·莫迪12月11日开启为期两天的加拿大访问，并在多伦多罗杰斯中心参加支持者集会，寻求推进贸易协议、修复双边关系。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T02:36:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-11",
+      "url": "https://kaopu.news/story/2026-12-11/modi-toronto-rally-expected-over-30000-0ed468",
+      "reference": [
+        "星岛日报加拿大版",
+        "加拿大国际广播电台",
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "ucla-aliso-canyon-blowout-blood-cancer-cases-8f357d",
+      "title": "UCLA研究称阿利索峡谷井喷后血癌病例超预期",
+      "description": "加州大学洛杉矶分校（UCLA）研究人员近日在波特牧场的一场社区会议上公布初步分析，称阿利索峡谷天然气井喷后，当地两类血液癌症病例数高于预期。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T02:34:32+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/ucla-aliso-canyon-blowout-blood-cancer-cases-8f357d",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "san-francisco-metro-costs-rank-highest-224b28",
+      "title": "旧金山都会区2025年生活成本居全美首位",
+      "description": "美国经济分析局最新数据显示，旧金山都会区2025年生活成本居全美各地之首，整体物价水平比全国平均高近17%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T02:34:17+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/san-francisco-metro-costs-rank-highest-224b28",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "ai-attacks-hit-us-unemployment-systems-3b5c86",
+      "title": "马里兰州因失业保险系统遇袭宣布紧急状态",
+      "description": "美国至少17个州的失业保险系统自12月4日起遭遇网络攻击。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T02:32:25+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/ai-attacks-hit-us-unemployment-systems-3b5c86",
+      "reference": [
+        "法广",
+        "世界日报",
+        "中央通訊社"
+      ],
+      "section": "us",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "xiamen-xiang-an-airport-launch-4273a8",
+      "title": "厦门翔安国际机场定于2027年1月21日投运",
+      "description": "厦门翔业集团宣布，翔安国际机场已具备运营条件，计划于2027年1月21日零时启用；届时，厦门高崎国际机场将关闭。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T02:28:01+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/xiamen-xiang-an-airport-launch-4273a8",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "bay-area-weekend-cold-snap-freeze-ab9211",
+      "title": "旧金山湾区周末降温内陆山谷夜间或低于冰点",
+      "description": "旧金山湾区周末将明显降温，内陆山谷夜间气温可能低于冰点；《世界日报》援引《旧金山纪事报》报道了这项天气预报。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T02:27:01+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/bay-area-weekend-cold-snap-freeze-ab9211",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "china-drug-payment-standards-rollout-93f82e",
       "title": "国家医保局提出用五年左右时间落实集采药支付标准",
@@ -61,6 +290,42 @@
       ],
       "section": "china",
       "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "hadi-awang-lowest-malaysia-parliament-attendance-db331c",
+      "title": "哈迪阿旺国会出席率在222名议员中最低",
+      "description": "伊党主席哈迪阿旺今年在马来西亚国会下议院举行的73场会议中参加了12场。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T02:12:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/hadi-awang-lowest-malaysia-parliament-attendance-db331c",
+      "reference": [
+        "当今大马"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "gates-criticizes-trump-nvidia-ceo-reinstatement-d54462",
+      "title": "盖茨批特朗普施压董事会推动黄仁勋复职",
+      "description": "微软共同创办人比尔·盖茨在美国消费者新闻与商业频道（CNBC）11日播出的专访中，批评特朗普政府推动英伟达首席执行官黄仁勋复职。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T02:09:34+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/gates-criticizes-trump-nvidia-ceo-reinstatement-d54462",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -135,24 +400,6 @@
       "occurredAt": "",
       "publishedAt": "2026-12-12",
       "url": "https://kaopu.news/story/2026-12-12/china-sets-resident-health-fee-400-yuan-b03e0a",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-health-agency-backs-commercial-health-insurance-06df97",
-      "title": "国家医保局支持职工医保个账购买符合条件商保",
-      "description": "国家医保局提出，将继续探索扩大职工医保个人账户资金的适用范围，并支持职工使用账户资金购买符合条件的商业健康保险。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-12T01:37:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-12",
-      "url": "https://kaopu.news/story/2026-12-12/china-health-agency-backs-commercial-health-insurance-06df97",
       "reference": [
         "澎湃新闻"
       ],
@@ -255,26 +502,6 @@
       "sources": []
     },
     {
-      "id": "ai-attacks-hit-us-unemployment-systems-3b5c86",
-      "title": "马里兰州长宣布紧急状态应对失业保险系统资安事件",
-      "description": "美国马里兰州州长韦斯·摩尔12月11日宣布该州进入紧急状态。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-12T01:16:34+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/ai-attacks-hit-us-unemployment-systems-3b5c86",
-      "reference": [
-        "法广",
-        "世界日报",
-        "中央通訊社"
-      ],
-      "section": "us",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "hikvision-ends-hikrobot-chinext-listing-1082a2",
       "title": "海康威视决定终止海康机器人分拆上市",
       "description": "海康威视董事会于12月11日晚通过终止分拆杭州海康机器人股份有限公司赴深交所创业板上市的议案，并拟撤回相关申请文件。",
@@ -367,27 +594,6 @@
       ],
       "section": "us",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-politburo-sets-2027-economic-agenda-95cfc2",
-      "title": "中央经济工作会议把扩大内需置于突出位置",
-      "description": "中央经济工作会议在北京举行，习近平出席并发表重要讲话，回顾2026年经济工作，分析当前经济形势，并部署2027年重点任务。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-12T00:29:38.828467+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/china-politburo-sets-2027-economic-agenda-95cfc2",
-      "reference": [
-        "第一财经",
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 98,
       "sources": []
     },
     {
@@ -630,25 +836,6 @@
       "sources": []
     },
     {
-      "id": "modi-toronto-rally-expected-over-30000-0ed468",
-      "title": "莫迪多伦多集会吸引约三万人场外一度对峙",
-      "description": "当地时间12月11日晚，印度总理纳伦德拉·莫迪在多伦多罗杰斯中心参加大型集会，现场约有3万人。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T22:59:59.636000+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/modi-toronto-rally-expected-over-30000-0ed468",
-      "reference": [
-        "星岛日报加拿大版",
-        "加拿大国际广播电台"
-      ],
-      "section": "world",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "us-chinese-political-participation-decade-15ac95",
       "title": "端传媒借梁彼得梁杰财讨论美国华人十年政治参与",
       "description": "端传媒的编辑导读以梁彼得和梁杰财为线索，讨论十年间美国华人的政治参与。",
@@ -761,24 +948,6 @@
       ],
       "section": "world",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "openai-launches-gpt-6-3-astra-model-655029",
-      "title": "OpenAI发布GPT-6.3 Astra模型",
-      "description": "OpenAI于2026年12月11日发布旗舰模型GPT-6.3 Astra，并称在提升效率的同时将安全置于优先位置。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T20:29:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/openai-launches-gpt-6-3-astra-model-655029",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "ai",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2003,24 +2172,6 @@
       "sources": []
     },
     {
-      "id": "central-eastern-china-faces-cold-snow-ice-4240ae",
-      "title": "多部门会商部署应对中东部两轮雨雪冰冻",
-      "description": "国家防灾减灾救灾委员会办公室、应急管理部12月11日组织专题会商，交通运输部、中国气象局、国家能源局等部门及安徽、河南、湖北等14个重点省份参加。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T11:38:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/central-eastern-china-faces-cold-snow-ice-4240ae",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "who-malaria-report-funding-gap-3381bc",
       "title": "世卫报告显示全球抗疟资金缺口达57.5亿美元",
       "description": "世界卫生组织近日发布《世界疟疾报告2026》。",
@@ -2298,24 +2449,6 @@
       ],
       "section": "asia",
       "sourceCount": 19,
-      "sources": []
-    },
-    {
-      "id": "us-official-says-china-nuclear-forces-opaque-36bb15",
-      "title": "美国助理国务卿称中国核力量不透明",
-      "description": "美国负责核军控与防扩散事务的助理国务卿克里斯托弗·耶奥12月10日在东京演讲，称中国核力量“完全不透明”，并主张继续开展核军控对话。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T10:28:52+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/us-official-says-china-nuclear-forces-opaque-36bb15",
-      "reference": [
-        "日本放送协会"
-      ],
-      "section": "world",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2675,27 +2808,6 @@
       "sources": []
     },
     {
-      "id": "us-congress-funding-deal-shutdown-deadline-63af17",
-      "title": "美国参议院将推动审议临时拨款案避免停摆",
-      "description": "美国参议院准备于12月11日推动审议众议院通过的临时拨款法案，争取在联邦资金期限届满前维持政府运作。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T09:39:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/us-congress-funding-deal-shutdown-deadline-63af17",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "法广",
-        "澎湃新闻"
-      ],
-      "section": "us",
-      "sourceCount": 9,
-      "sources": []
-    },
-    {
       "id": "kospi-losses-widen-five-percent-4cb21f",
       "title": "亚洲股市普遍收跌日韩指数大幅下挫",
       "description": "12月11日，亚洲多地股市收跌，日韩市场跌幅居前。",
@@ -2789,24 +2901,6 @@
       ],
       "section": "asia",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "tokyo-track-death-chinese-residents-fear-backlash-4ce412",
-      "title": "东京推人落轨致死案后在日华人担忧排外言论",
-      "description": "中国籍留学生张雨轩于11月30日傍晚在东京马喰町站将19岁的日本女大学生簗瀬遥推下铁轨，致其死亡。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T09:01:26+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/tokyo-track-death-chinese-residents-fear-backlash-4ce412",
-      "reference": [
-        "英国广播公司"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3178,24 +3272,6 @@
       "sources": []
     },
     {
-      "id": "blanche-urges-mamdani-federal-agents-nyc-subway-2c27be",
-      "title": "布兰奇致信曼达尼要求联邦执法人员进驻纽约地铁",
-      "description": "纽约地铁近期发生两起命案后，美国司法部长布兰奇于12月9日致信市长曼达尼，要求纽约市接受联邦执法人员进入地铁系统，称联邦力量可以帮助改善治安。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T06:27:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/blanche-urges-mamdani-federal-agents-nyc-subway-2c27be",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "openai-anthropic-san-francisco-housing-fund-3dccbf",
       "title": "两家AI公司承诺支持旧金山住房催化基金",
       "description": "旧金山住房催化基金目前获得约2.4亿美元资金承诺，目标是在三年内推动最多2500套住房项目。",
@@ -3242,24 +3318,6 @@
       "occurredAt": "",
       "publishedAt": "2026-12-11",
       "url": "https://kaopu.news/story/2026-12-11/lansner-california-u6-unemployment-highest-e3989d",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "boston-university-projects-42-million-deficit-7f5488",
-      "title": "波士顿大学预计本财年缺口达4200万美元",
-      "description": "波士顿大学预计本财年将出现4200万美元财务缺口。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T06:10:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/boston-university-projects-42-million-deficit-7f5488",
       "reference": [
         "世界日报"
       ],
@@ -3470,24 +3528,6 @@
         "第一财经"
       ],
       "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-urges-farmland-management-mechanism-0be678",
-      "title": "中央经济工作会议要求健全高标准农田全链条机制",
-      "description": "中国中央经济工作会议12月9日至10日在北京举行，部署明年经济工作时提出，要健全高标准农田建设、运营和管护机制；王振宇建议充分体现全生命周期。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T04:39:35.530776+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/china-urges-farmland-management-mechanism-0be678",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "china",
       "sourceCount": 1,
       "sources": []
     },
@@ -3882,43 +3922,6 @@
       "sources": []
     },
     {
-      "id": "touch-n-go-charges-merchants-payment-fee-9b9447",
-      "title": "一触即通2027年起向商家收取0.5%手续费",
-      "description": "一触即通（TNG）将从2027年1月1日零时起，对商家经二维码或电子钱包链接收取的款项按笔征收0.5%手续费，并从结算款中扣除。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T14:40:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/touch-n-go-charges-merchants-payment-fee-9b9447",
-      "reference": [
-        "当今大马",
-        "联合早报"
-      ],
-      "section": "life",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "pumc-four-four-reopens-25-seats-e27f74",
-      "title": "协和医学院“4+4”试点重启招生仅招25人",
-      "description": "北京协和医学院临床医学专业培养模式改革试点班（“4+4”试点班）近日公布2027年招生规则并重启招生，计划招收25人，报名已于12月10日截止。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T14:33:39.383952+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/pumc-four-four-reopens-25-seats-e27f74",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "nvidia-huang-forfeits-stock-awards-6cf064",
       "title": "英伟达将黄仁勋年基本薪资降至1美元",
       "description": "英伟达12月9日公布截至10月25日的第三季度业绩，并向美国证券交易委员会提交文件。",
@@ -3972,26 +3975,6 @@
       ],
       "section": "ai",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "lingang-launches-ai-overseas-service-system-a86e2e",
-      "title": "临港推出覆盖合规与交付的AI出海服务体系",
-      "description": "上海自贸试验区临港新片区12月9日在2026临港新片区AI出海服务合作大会上推出数据跨境2.0人工智能出海服务体系，并上线“滴水智航”一站式合规服务平台。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T13:04:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/lingang-launches-ai-overseas-service-system-a86e2e",
-      "reference": [
-        "财新",
-        "第一财经",
-        "澎湃新闻"
-      ],
-      "section": "ai",
-      "sourceCount": 5,
       "sources": []
     },
     {
