@@ -1,19 +1,37 @@
 {
   "details": {
     "date": "2026-12-12",
-    "timestamp": 1797046824,
+    "timestamp": 1797053321,
     "totalPages": 1,
     "total": 269
   },
   "stories": [
     {
-      "id": "central-eastern-china-faces-cold-snow-ice-4240ae",
-      "title": "中央气象台预报中东部将迎两轮低温雨雪冰冻天气",
-      "description": "中央气象台预计，12月12日至15日、17日至20日，中国中东部将先后出现两轮大范围雨雪天气，部分地区有暴雪、冻雨和积冰。",
+      "id": "guangzhou-zhuhai-macau-railway-construction-begins-7577ff",
+      "title": "广珠（澳）高铁鹤洲至横琴段正式开工",
+      "description": "广珠（澳）高铁鹤洲至横琴段12日上午在横琴粤澳深度合作区启动建设。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-12T03:21:00+00:00",
+      "updatedAt": "2026-12-12T04:02:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/guangzhou-zhuhai-macau-railway-construction-begins-7577ff",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "central-eastern-china-faces-cold-snow-ice-4240ae",
+      "title": "中国气象局启动暴雪低温冰冻三级应急响应",
+      "description": "中国气象局于12月12日10时40分启动重大气象灾害暴雪、低温、冰冻三级应急响应。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T03:59:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-10",
       "url": "https://kaopu.news/story/2026-12-10/central-eastern-china-faces-cold-snow-ice-4240ae",
@@ -21,7 +39,120 @@
         "澎湃新闻"
       ],
       "section": "china",
-      "sourceCount": 3,
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "li-qiang-state-council-deploys-economic-work-b86c57",
+      "title": "国常会要求政策靠前发力保持2027年经济平稳运行",
+      "description": "国务院总理李强12月11日主持召开国务院常务会议，研究落实中央经济工作会议部署。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T03:50:34.842740+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-11",
+      "url": "https://kaopu.news/story/2026-12-11/li-qiang-state-council-deploys-economic-work-b86c57",
+      "reference": [
+        "第一财经",
+        "澎湃新闻",
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "china-politburo-sets-2027-economic-agenda-95cfc2",
+      "title": "中央经济工作会议部署2027年经济任务",
+      "description": "中央经济工作会议于12月9日至10日在北京举行。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T03:31:41.818736+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/china-politburo-sets-2027-economic-agenda-95cfc2",
+      "reference": [
+        "第一财经",
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 100,
+      "sources": []
+    },
+    {
+      "id": "four-brokerages-face-compliance-action-e58403",
+      "title": "四家券商一周内因合规问题受监管处置",
+      "description": "12月6日至11日，至少4家券商因合规问题受到监管或自律监管处置，问题涉及投资者适当性、投资顾问业务管理、客户尽职调查和履职责任。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T03:31:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/four-brokerages-face-compliance-action-e58403",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "tibet-bans-illegal-qiangtang-reserve-crossings-0f2d3e",
+      "title": "西藏两地发布公告严禁非法穿越羌塘保护区",
+      "description": "西藏那曲市林草部门和阿里地区林业和草原局近日发布公告，未经西藏羌塘国家级自然保护区管理机构批准，任何单位和个人不得进入保护区。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T03:23:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/tibet-bans-illegal-qiangtang-reserve-crossings-0f2d3e",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "us-launches-battery-storage-security-probe-241cd4",
+      "title": "美国商务部启动电池及储能系统国家安全调查",
+      "description": "美国商务部于12月11日宣布，依“232条款”对进口电池、高性能储能系统及相关组件启动国家安全调查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T03:22:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/us-launches-battery-storage-security-probe-241cd4",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "supreme-procuratorate-appeal-acquittal-ce2631",
+      "title": "最高检抗诉后王某禹等三人再审获判无罪",
+      "description": "王某禹及其儿子、儿媳在诈骗案再审中被山东省高级人民法院改判无罪，判决书于2026年6月12日送达。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T03:15:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/supreme-procuratorate-appeal-acquittal-ce2631",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -44,24 +175,23 @@
       "sources": []
     },
     {
-      "id": "china-politburo-sets-2027-economic-agenda-95cfc2",
-      "title": "中央经济工作会议部署2027年经济重点任务",
-      "description": "中央经济工作会议12月9日至10日在北京举行，习近平出席并发表重要讲话，回顾2026年经济工作、分析当前形势，并部署2027年经济工作。",
+      "id": "liang-jiecai-eileen-gu-response-criticism-1b3849",
+      "title": "梁杰财案争议中波司登撤下谷爱凌宣传封面",
+      "description": "42岁的广东籍厨师梁杰财在纽约布鲁克林搭乘地铁时遭围殴，住院多日后于12月4日伤重不治。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-12T03:04:50.602178+00:00",
+      "updatedAt": "2026-12-12T03:03:19+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/china-politburo-sets-2027-economic-agenda-95cfc2",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/liang-jiecai-eileen-gu-response-criticism-1b3849",
       "reference": [
-        "第一财经",
-        "澎湃新闻",
+        "英国广播公司",
         "联合早报",
         "中央通訊社"
       ],
-      "section": "china",
-      "sourceCount": 99,
+      "section": "life",
+      "sourceCount": 3,
       "sources": []
     },
     {
@@ -83,6 +213,25 @@
       ],
       "section": "us",
       "sourceCount": 11,
+      "sources": []
+    },
+    {
+      "id": "kyiv-car-blast-kills-four-general-reported-dead-0ce0ab",
+      "title": "基辅汽车爆炸致四死 乌军准将据报遇难",
+      "description": "12月11日，基辅市中心靠近各国使馆区及餐厅的地段发生汽车爆炸，造成4人死亡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-12T02:54:58+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-11",
+      "url": "https://kaopu.news/story/2026-12-11/kyiv-car-blast-kills-four-general-reported-dead-0ce0ab",
+      "reference": [
+        "联合早报",
+        "公视"
+      ],
+      "section": "world",
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -517,25 +666,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "liang-jiecai-eileen-gu-response-criticism-1b3849",
-      "title": "波司登天猫店撤下谷爱凌宣传封面 抖音店未见相关内容",
-      "description": "波司登天猫和抖音旗舰店已不显示谷爱凌相关宣传及同款商品内容。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-12T00:55:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/liang-jiecai-eileen-gu-response-criticism-1b3849",
-      "reference": [
-        "英国广播公司",
-        "联合早报"
-      ],
-      "section": "life",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -1173,8 +1303,8 @@
     },
     {
       "id": "us-lawmakers-propose-green-cards-hong-kongers-a72350",
-      "title": "美民主党议员提案为受保护港人开辟绿卡途径",
-      "description": "美国民主党参议员杰夫·默克利和众议员吉姆·麦戈文于2026年10月6日公布《香港人庇护承诺法案》，拟为符合条件、目前受“延迟强制离境”（DED）保护的香港居民及其合资格家属提供申请美国合法永久居留权的途径。",
+      "title": "美民主党议员提案为受保护港人提供绿卡申请途径",
+      "description": "美国民主党参议员杰夫·默克利和马萨诸塞州民主党众议员吉姆·麦戈文提出《香港人庇护承诺法案》，拟为符合条件、受递解延期执行（DED）保障的香港居民及其家属提供申请美国永久居留权的渠道。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -1186,7 +1316,7 @@
         "星岛日报加拿大版"
       ],
       "section": "us",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -1209,8 +1339,8 @@
     },
     {
       "id": "hong-kong-groups-urge-trump-extend-ded-6e60f8",
-      "title": "香港监察联同逾40团体致信特朗普促延长DED保障",
-      "description": "香港监察与美国各地逾40个香港裔组织及社区团体12月8日联名致信美国总统特朗普、国务卿马可·鲁比奥和国土安全部长马克韦恩·穆林，要求把香港居民适用的“延迟强制离境”（DED）安排延长12个月，并继续提供工作许可。",
+      "title": "逾40个团体致信特朗普促延长港人DED保障",
+      "description": "香港监察与美国各地逾40个香港裔组织及社区团体于12月8日致信美国总统特朗普、国务卿马可·鲁比奥和国土安全部长马克韦恩·穆林，要求把港人的“延迟强制离境”（DED）保障延长12个月，并在审议期间不把DED持有人列为移民执法优先对象。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -1222,7 +1352,7 @@
         "星岛日报加拿大版"
       ],
       "section": "asia",
-      "sourceCount": 2,
+      "sourceCount": 4,
       "sources": []
     },
     {
@@ -1557,24 +1687,6 @@
         "澎湃新闻"
       ],
       "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "kyiv-car-blast-kills-four-general-reported-dead-0ce0ab",
-      "title": "基辅汽车爆炸致四人死亡准将据报遇难",
-      "description": "乌克兰首都基辅市中心12月11日发生汽车爆炸，造成四人死亡。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T14:09:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/kyiv-car-blast-kills-four-general-reported-dead-0ce0ab",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -2091,26 +2203,6 @@
       ],
       "section": "tech",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "li-qiang-state-council-deploys-economic-work-b86c57",
-      "title": "李强主持国常会部署经济工作落实",
-      "description": "国务院总理李强12月11日主持召开国务院常务会议，研究部署贯彻落实中央经济工作会议决策。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T12:14:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/li-qiang-state-council-deploys-economic-work-b86c57",
-      "reference": [
-        "第一财经",
-        "澎湃新闻",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 4,
       "sources": []
     },
     {
@@ -3254,24 +3346,6 @@
       "sources": []
     },
     {
-      "id": "aajc-report-us-anti-asian-crime-above-prepandemic-5f913c",
-      "title": "AAJC报告称美国仇亚犯罪仍为疫情前年均值2.5倍",
-      "description": "亚美公义促进中心（AAJC）12月9日发布报告称，2025年美国仇亚犯罪数量较前一年减少，但仍为新冠疫情前年均水平的2.5倍。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T06:28:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/aajc-report-us-anti-asian-crime-above-prepandemic-5f913c",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "openai-anthropic-san-francisco-housing-fund-3dccbf",
       "title": "两家AI公司承诺支持旧金山住房催化基金",
       "description": "旧金山住房催化基金目前获得约2.4亿美元资金承诺，目标是在三年内推动最多2500套住房项目。",
@@ -3304,24 +3378,6 @@
         "世界日报"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "lansner-california-u6-unemployment-highest-e3989d",
-      "title": "兰斯纳称加州U6失业率达10.3%居各州之首",
-      "description": "南加州新闻集团财经专栏作家乔纳森·兰斯纳在《世界日报》的分析中指出，截至2026年第三季度的一年间，加州传统失业率为5.1%，高于全美4.2%的平均水平，在各州中排名第六；按覆盖范围更广的U6指标计算，加州失业率为10.3%，居各州首位，全美平均为7.4%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T06:12:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/lansner-california-u6-unemployment-highest-e3989d",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -3381,24 +3437,6 @@
       "sources": []
     },
     {
-      "id": "guangdong-energy-plan-floating-nuclear-power-c4580a",
-      "title": "广东能源规划提出开展海上浮动堆应用",
-      "description": "广东省发展和改革委员会、广东省能源局12月10日公布的《广东省能源发展“十五五”规划》提出，将海上浮动堆纳入技术应用部署，并推动沿海新一代核电按建设、开工、纳入规划和储备等阶段接续推进。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T05:41:35.348951+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/guangdong-energy-plan-floating-nuclear-power-c4580a",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "malaysia-bars-foreign-vehicles-with-unpaid-fines-72087f",
       "title": "马来西亚将禁止欠罚单新加坡车辆离境",
       "description": "马来西亚陆路交通局宣布，2027年1月4日起，欠缴该局罚单的新加坡注册车辆须缴清罚款才能离境，首阶段执法针对新加坡车辆。",
@@ -3453,45 +3491,6 @@
       ],
       "section": "tech",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "barrot-visit-china-december-29ba3f",
-      "title": "巴罗访华呼吁欧中贸易关系实质性再平衡",
-      "description": "法国外交部长巴罗访华期间，12月11日会见中共中央对外联络部部长刘海星，呼吁推动欧盟与中国贸易关系实现实质性再平衡。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T05:07:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/barrot-visit-china-december-29ba3f",
-      "reference": [
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "hong-kong-press-freedom-rating-hits-record-low-54b71f",
-      "title": "香港市民新闻自由评分降至调查启动以来最低",
-      "description": "香港记者协会12月10日公布的调查显示，香港市民对新闻自由的平均评分为40.2分（满分100分），较2023年调查低2分，是该调查2013年启动以来的最低值。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-11T05:05:52+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/hong-kong-press-freedom-rating-hits-record-low-54b71f",
-      "reference": [
-        "中央通訊社",
-        "联合早报",
-        "日本放送协会"
-      ],
-      "section": "china",
-      "sourceCount": 4,
       "sources": []
     },
     {
