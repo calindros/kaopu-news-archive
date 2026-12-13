@@ -1,11 +1,71 @@
 {
   "details": {
     "date": "2026-12-13",
-    "timestamp": 1797175632,
+    "timestamp": 1797183550,
     "totalPages": 1,
-    "total": 268
+    "total": 267
   },
   "stories": [
+    {
+      "id": "serbia-baric-arms-factory-blast-600-treated-6c4e0e",
+      "title": "塞尔维亚炸药厂连环爆炸致13人死亡",
+      "description": "塞尔维亚巴里奇镇普尔瓦·伊斯克拉炸药厂12日凌晨约3时30分发生连环爆炸，地点距首都贝尔格莱德约30公里。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-13T15:51:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/serbia-baric-arms-factory-blast-600-treated-6c4e0e",
+      "reference": [
+        "法广",
+        "联合早报",
+        "澎湃新闻",
+        "中央通訊社"
+      ],
+      "section": "world",
+      "sourceCount": 25,
+      "sources": []
+    },
+    {
+      "id": "rubio-trump-xi-talks-manage-differences-097663",
+      "title": "习近平启程赴美出席迈阿密G20峰会",
+      "description": "中国国家主席习近平13日上午乘专机离开北京，前往美国迈阿密出席二十国集团（G20）峰会。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-13T15:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-10",
+      "url": "https://kaopu.news/story/2026-12-10/rubio-trump-xi-talks-manage-differences-097663",
+      "reference": [
+        "日本放送协会",
+        "联合早报",
+        "世界日报",
+        "法广"
+      ],
+      "section": "world",
+      "sourceCount": 20,
+      "sources": []
+    },
+    {
+      "id": "cctv-finds-pregabalin-illegal-sales-bfe597",
+      "title": "吴江药店违规售普瑞巴林被立案调查",
+      "description": "苏州市吴江区市场监督管理局联合区公安分局，已对苏州开开心心大药房吴江盛兴店立案调查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-13T15:29:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-13",
+      "url": "https://kaopu.news/story/2026-12-13/cctv-finds-pregabalin-illegal-sales-bfe597",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "life",
+      "sourceCount": 2,
+      "sources": []
+    },
     {
       "id": "jiangxi-official-lu-xiaoqing-probed-823075",
       "title": "卢小青涉嫌严重违纪违法接受审查调查",
@@ -60,6 +120,25 @@
       ],
       "section": "world",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "boj-weighs-rate-hike-to-1-5-percent-c89c6d",
+      "title": "日本央行本周将讨论是否上调政策利率",
+      "description": "日本金融市场本周将聚焦日本央行货币政策会议。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-13T15:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/boj-weighs-rate-hike-to-1-5-percent-c89c6d",
+      "reference": [
+        "共同网",
+        "日本放送协会"
+      ],
+      "section": "business",
+      "sourceCount": 3,
       "sources": []
     },
     {
@@ -364,24 +443,6 @@
       "sources": []
     },
     {
-      "id": "cctv-finds-pregabalin-illegal-sales-bfe597",
-      "title": "央视调查发现普瑞巴林仍被违规销售",
-      "description": "澎湃新闻转述央视《财经调查》称，央视记者调查发现，苏州、包头部分药店和卫生室未查验当日有效处方便出售普瑞巴林；成品药还经批发商和社交平台流转，高风险原料则经化学试剂代购渠道在未核验购买资质的情况下售出。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-13T13:01:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-13",
-      "url": "https://kaopu.news/story/2026-12-13/cctv-finds-pregabalin-illegal-sales-bfe597",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "ato-proposes-tianqi-subsidiary-tax-239m-aud-d2def6",
       "title": "澳税局拟对天齐锂业子公司征税2.39亿澳元",
       "description": "天齐锂业的两家子公司TLEA与TLH于2026年12月8日分别收到澳大利亚税务局（ATO）的审查决定文件。",
@@ -496,8 +557,8 @@
     },
     {
       "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "美加逾百场集会悼念遇害华裔厨师梁杰财",
-      "description": "美国华人联合会将12月12日定为“全国梁杰财日”。",
+      "title": "全美逾百场集会悼念遇害华裔厨师梁杰财",
+      "description": "12月12日，美国多地举行集会、游行和守夜活动，悼念在纽约地铁遇袭身亡的华裔厨师梁杰财，并呼吁追究涉案人员责任、改善公共安全。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -512,7 +573,7 @@
         "德国之声"
       ],
       "section": "us",
-      "sourceCount": 248,
+      "sourceCount": 249,
       "sources": []
     },
     {
@@ -1103,27 +1164,6 @@
       "sources": []
     },
     {
-      "id": "rubio-trump-xi-talks-manage-differences-097663",
-      "title": "特朗普定于G20后与习近平举行年内第四次会晤",
-      "description": "美国白宫宣布，特朗普定于12月15日迈阿密G20领导人峰会结束后设小型双边晚宴，款待中国国家主席习近平。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-13T09:47:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/rubio-trump-xi-talks-manage-differences-097663",
-      "reference": [
-        "日本放送协会",
-        "联合早报",
-        "世界日报",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 19,
-      "sources": []
-    },
-    {
       "id": "hainan-launches-compute-vouchers-ai-services-cbcb6d",
       "title": "海南推出算力券企业年度最高可获补贴200万元",
       "description": "海南省发展和改革委员会近日印发《海南省算力券管理办法（试行）》，企业购买智能算力服务可按合同实际结算金额的20%获得财政奖励。",
@@ -1305,27 +1345,6 @@
       ],
       "section": "us",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "serbia-baric-arms-factory-blast-600-treated-6c4e0e",
-      "title": "塞尔维亚炸药厂连环爆炸致至少13死逾1800人伤",
-      "description": "塞尔维亚首都贝尔格莱德西南约30公里的巴里奇镇，Prva Iskra炸药厂一处仓库于当地时间12月12日凌晨约3时30分发生连环爆炸。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-13T08:58:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-12",
-      "url": "https://kaopu.news/story/2026-12-12/serbia-baric-arms-factory-blast-600-treated-6c4e0e",
-      "reference": [
-        "法广",
-        "联合早报",
-        "澎湃新闻",
-        "中央通訊社"
-      ],
-      "section": "world",
-      "sourceCount": 24,
       "sources": []
     },
     {
@@ -3288,24 +3307,6 @@
       "sources": []
     },
     {
-      "id": "chilean-cherry-prices-fall-china-market-899ccb",
-      "title": "智利车厘子上市后中国市场价格同比下滑",
-      "description": "智利新产季车厘子首船于12月1日抵达广州港，货量约3700吨，中国市场由此进入大量上市阶段。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-12T06:53:41.880160+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-12",
-      "url": "https://kaopu.news/story/2026-12-12/chilean-cherry-prices-fall-china-market-899ccb",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "anthropic-ai-training-risk-uncertain-70f4f2",
       "title": "Anthropic将AI自动化研发风险改列不确定",
       "description": "Anthropic于2026年12月10日将利用AI模型训练下一代模型所涉灾难性风险，从“低”调整为“不确定”。",
@@ -3487,25 +3488,6 @@
         "日本放送协会"
       ],
       "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "boj-weighs-rate-hike-to-1-5-percent-c89c6d",
-      "title": "据报日本银行将讨论加息至约1.5%",
-      "description": "日本银行定于12月17日至18日召开货币政策会议。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-12T05:25:38+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-12",
-      "url": "https://kaopu.news/story/2026-12-12/boj-weighs-rate-hike-to-1-5-percent-c89c6d",
-      "reference": [
-        "共同网",
-        "日本放送协会"
-      ],
-      "section": "business",
       "sourceCount": 2,
       "sources": []
     },
