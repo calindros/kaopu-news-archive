@@ -1,15 +1,131 @@
 {
   "details": {
     "date": "2026-12-14",
-    "timestamp": 1797244508,
+    "timestamp": 1797248722,
     "totalPages": 1,
-    "total": 267
+    "total": 268
   },
   "stories": [
     {
+      "id": "china-earthquake-networks-center-gansu-huining-quake-c75eef",
+      "title": "甘肃会宁5.8级地震已致62人遇难",
+      "description": "甘肃省白银市会宁县12月14日5时13分发生5.8级地震，震源深度10公里，震中位于会宁县老君坡镇。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T10:21:49.003824+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-13",
+      "url": "https://kaopu.news/story/2026-12-13/china-earthquake-networks-center-gansu-huining-quake-c75eef",
+      "reference": [
+        "纽约时报",
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 49,
+      "sources": []
+    },
+    {
+      "id": "microsoft-azure-outage-eight-hours-f41ff4",
+      "title": "微软Azure存储故障持续超11小时后恢复",
+      "description": "微软Azure部分存储基础设施发生大规模故障，多个地区的存储资源及依赖服务受到影响。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T10:09:43.318753+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/microsoft-azure-outage-eight-hours-f41ff4",
+      "reference": [
+        "澎湃新闻",
+        "法广",
+        "第一财经"
+      ],
+      "section": "tech",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "national-fire-rescue-bureau-exposes-safety-risks-c92b3f",
+      "title": "消防暗访组查出昆明小区消防控制室夜间无人值守",
+      "description": "国家消防救援局暗访检查组近日在昆明市华侨大厦小区开展夜间检查，发现消防控制室无人值守、楼间违规搭建彩钢板房，以及电动自行车停放充电管理存在隐患。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T10:04:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-13",
+      "url": "https://kaopu.news/story/2026-12-13/national-fire-rescue-bureau-exposes-safety-risks-c92b3f",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "kyodo-japan-dual-use-market-13-trillion-yen-fcf93d",
+      "title": "共同社称日本防卫产业战略草案设定市场目标",
+      "description": "据共同社报道，相关人士14日透露了日本政府为配合修改三份安全保障文件而首次制定的《防卫产业基础战略》草案内容。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T10:03:59+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/kyodo-japan-dual-use-market-13-trillion-yen-fcf93d",
+      "reference": [
+        "共同网"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "hualien-election-recount-result-unchanged-b2273d",
+      "title": "花莲地院公布重计结果游淑贞领先238票",
+      "description": "花莲地方法院12月14日公布花莲县长选举重新计票结果，国民党候选人游淑贞获得62,786张有效票，无党籍候选人张峻获得62,548票，游淑贞以238票优势胜出，原当选结果没有改变。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T10:01:12+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-11",
+      "url": "https://kaopu.news/story/2026-12-11/hualien-election-recount-result-unchanged-b2273d",
+      "reference": [
+        "中央通訊社",
+        "公视",
+        "端传媒"
+      ],
+      "section": "asia",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "us-labor-department-raises-visa-immigration-wage-threshold-f9ff3a",
+      "title": "美国劳工部提高H-1B等签证工资门槛",
+      "description": "美国劳工部公布最终规则，提高雇主为部分外籍劳工支付的现行工资标准。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T09:39:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-11",
+      "url": "https://kaopu.news/story/2026-12-11/us-labor-department-raises-visa-immigration-wage-threshold-f9ff3a",
+      "reference": [
+        "世界日报",
+        "德国之声"
+      ],
+      "section": "us",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
       "id": "china-adjusts-consumption-tax-collection-stages-d01181",
-      "title": "三部门调整五类消费品消费税征收环节",
-      "description": "中国财政部、海关总署、国家税务总局12月14日公布消费税调整安排，定于2027年1月1日起实施。",
+      "title": "三部门调整部分消费税征收环节和税率",
+      "description": "中国财政部、海关总署和国家税务总局12月14日发布公告，调整部分消费税品目的征收环节、税目和税率，相关规定自2027年1月1日起实施。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -27,8 +143,8 @@
     },
     {
       "id": "china-politburo-sets-2027-economic-agenda-95cfc2",
-      "title": "中央财办称2027年财政支出规模只增不减",
-      "description": "中央经济工作会议在北京召开两天，为2027年经济工作确定部署。",
+      "title": "中央经济工作会议部署2027年经济工作",
+      "description": "中共中央经济工作会议12月9日至10日在北京举行，习近平出席并发表重要讲话。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -47,24 +163,158 @@
       "sources": []
     },
     {
-      "id": "china-earthquake-networks-center-gansu-huining-quake-c75eef",
-      "title": "甘肃会宁5.8级地震已致62人遇难",
-      "description": "甘肃省白银市会宁县12月14日5时13分发生5.8级地震，震中位于老君坡镇一带，震源深度10公里。",
+      "id": "faraday-future-evergrande-dreame-exit-car-making-118559",
+      "title": "法拉第未来宣布出售整车业务退出制造",
+      "description": "法拉第未来（FF）12月14日宣布，计划整体出售整车业务及相关资产，退出整车制造，转而聚焦机器人产业链AI技术、AI视舱应用和物理AI投资控股业务。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-14T09:34:00+00:00",
+      "updatedAt": "2026-12-14T09:35:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/faraday-future-evergrande-dreame-exit-car-making-118559",
+      "reference": [
+        "第一财经",
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "trump-putin-zoom-g20-summit-0f16ec",
+      "title": "普京将以视频方式参加迈阿密G20峰会",
+      "description": "二十国集团领导人峰会定于12月14日至15日在美国佛罗里达州迈阿密举行，为期两天。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T09:26:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-13",
-      "url": "https://kaopu.news/story/2026-12-13/china-earthquake-networks-center-gansu-huining-quake-c75eef",
+      "url": "https://kaopu.news/story/2026-12-13/trump-putin-zoom-g20-summit-0f16ec",
       "reference": [
-        "纽约时报",
-        "澎湃新闻",
+        "法广",
+        "英国广播公司",
         "联合早报",
-        "中央通訊社"
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "astellas-employee-released-returns-japan-9be68b",
+      "title": "安斯泰来日籍员工刑满获释并返回日本",
+      "description": "安斯泰来制药一名60多岁的日本籍员工在中国服满刑期后，于12月14日获释并返回日本。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T09:25:20+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/astellas-employee-released-returns-japan-9be68b",
+      "reference": [
+        "共同网",
+        "联合早报",
+        "法广",
+        "日本放送协会"
       ],
       "section": "china",
-      "sourceCount": 46,
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "japan-upper-house-panel-rejects-tax-cut-bill-e62b53",
+      "title": "日本参议院通过食品消费税减税法案",
+      "description": "日本参议院全体会议12月14日以126票赞成、117票反对通过食品消费税减税及就业者负担减轻支援金法案，法案正式成为法律。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T09:25:10+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-11",
+      "url": "https://kaopu.news/story/2026-12-11/japan-upper-house-panel-rejects-tax-cut-bill-e62b53",
+      "reference": [
+        "联合早报",
+        "日本放送协会",
+        "共同网",
+        "澎湃新闻"
+      ],
+      "section": "asia",
+      "sourceCount": 9,
+      "sources": []
+    },
+    {
+      "id": "central-finance-office-improve-business-environment-451ac6",
+      "title": "中央财办将以多项举措优化企业发展环境",
+      "description": "中央财办有关负责同志提出多项优化企业发展环境的举措，并表示将支持大中小企业协同发展。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T09:25:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/central-finance-office-improve-business-environment-451ac6",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-capital-market-stability-mechanism-04835b",
+      "title": "中央财办提出完善资本市场稳市机制安排",
+      "description": "中央财办有关负责同志在接受中央主要媒体采访时介绍了完善资本市场稳定机制的政策安排，提出将逆周期调节与改革工作一并推进，提升市场抵御波动的能力和自身稳定性。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T09:24:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-13",
+      "url": "https://kaopu.news/story/2026-12-13/china-capital-market-stability-mechanism-04835b",
+      "reference": [
+        "第一财经",
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "singapore-ministry-updates-shortage-occupation-list-425a84",
+      "title": "新加坡人力部首次全面检讨后更新紧缺职业清单",
+      "description": "新加坡人力部完成互补专才评估框架（COMPASS）实施以来首次全面检讨，并公布调整后的紧缺职业清单。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T09:23:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/singapore-ministry-updates-shortage-occupation-list-425a84",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "nigeria-conflict-deaths-rank-second-d7f850",
+      "title": "尼日利亚冲突死亡人数居全球第二",
+      "description": "武装冲突地点与事件数据库（ACLED）12月14日发布报告称，截至2026年11月的12个月内，尼日利亚有超过1.54万人死于冲突，死亡人数仅次于乌克兰。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T09:17:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/nigeria-conflict-deaths-rank-second-d7f850",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -109,6 +359,24 @@
       "sources": []
     },
     {
+      "id": "star-market-mergers-reach-244-deals-e09534",
+      "title": "科八条后科创板公司并购累计达244单",
+      "description": "“科八条”“并购六条”推出后，科创板公司并购活动增多。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T09:08:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/star-market-mergers-reach-244-deals-e09534",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "wei-jizhong-dies-at-90-2c0c58",
       "title": "中国奥委会原秘书长魏纪中逝世享年90岁",
       "description": "中国奥委会原秘书长魏纪中于12月13日逝世，享年90岁。",
@@ -125,6 +393,27 @@
       ],
       "section": "sports",
       "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "netanyahu-eisenkot-agree-power-sharing-3d6874",
+      "title": "艾森科特政府批准调查十月七日袭击国家委员会",
+      "description": "以色列内阁12月14日一致批准成立国家调查委员会，调查2023年10月7日哈马斯跨境袭击及以方相关失误。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T09:01:52+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-28",
+      "url": "https://kaopu.news/story/2026-11-28/netanyahu-eisenkot-agree-power-sharing-3d6874",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "财新",
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 80,
       "sources": []
     },
     {
@@ -205,24 +494,59 @@
       "sources": []
     },
     {
-      "id": "netanyahu-eisenkot-agree-power-sharing-3d6874",
-      "title": "以色列议会批准艾森科特组建新政府",
-      "description": "以色列议会12月10日以58票赞成、50票反对通过加迪·艾森科特组建的第38届政府方案，另有12名议员弃权或缺席。",
+      "id": "market-regulator-releases-six-local-competition-cases-e7f8a4",
+      "title": "市场监管总局公布六起地方部门限制竞争案件",
+      "description": "市场监管总局公布专项行动中查处的六起地方政府部门滥用行政权力、妨碍统一市场和公平竞争案件。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-14T08:32:00+00:00",
+      "updatedAt": "2026-12-14T08:46:00+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-11-28",
-      "url": "https://kaopu.news/story/2026-11-28/netanyahu-eisenkot-agree-power-sharing-3d6874",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/market-regulator-releases-six-local-competition-cases-e7f8a4",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "hu-xijin-deletes-post-over-health-insurance-4d23c9",
+      "title": "胡锡进劝老人别耗医保续命后删除贴文",
+      "description": "胡锡进12月10日深夜在微博建议老人不要用社会医保和原可留给子女的积蓄支撑痛苦中的生命。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T08:44:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/hu-xijin-deletes-post-over-health-insurance-4d23c9",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "jiangxi-official-lu-xiaoqing-probed-823075",
+      "title": "江西省委常委会通报卢小青涉嫌严重违纪违法",
+      "description": "江西省委常委会12月13日召开会议，通报卢小青涉嫌严重违纪违法、正接受纪律审查和监察调查的决定。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T08:41:14+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/jiangxi-official-lu-xiaoqing-probed-823075",
       "reference": [
         "澎湃新闻",
         "联合早报",
-        "财新",
-        "日本放送协会"
+        "中央通訊社"
       ],
-      "section": "world",
-      "sourceCount": 79,
+      "section": "china",
+      "sourceCount": 5,
       "sources": []
     },
     {
@@ -242,6 +566,24 @@
       ],
       "section": "asia",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "liang-huiling-becomes-womens-federation-party-secretary-0bf3e8",
+      "title": "梁惠玲已任中华全国妇女联合会党组书记",
+      "description": "中华全国妇女联合会官网近日更新领导信息，将梁惠玲列为该会党组书记。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T08:24:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/liang-huiling-becomes-womens-federation-party-secretary-0bf3e8",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -520,27 +862,6 @@
       "sources": []
     },
     {
-      "id": "japan-upper-house-panel-rejects-tax-cut-bill-e62b53",
-      "title": "日本参议院通过食品消费税减税法案",
-      "description": "日本参议院全体会议通过食品饮料消费税减税及就业者负担减轻支援金法案，赞成126票、反对117票，法案正式成为法律。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T07:37:25+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/japan-upper-house-panel-rejects-tax-cut-bill-e62b53",
-      "reference": [
-        "联合早报",
-        "日本放送协会",
-        "共同网",
-        "澎湃新闻"
-      ],
-      "section": "asia",
-      "sourceCount": 8,
-      "sources": []
-    },
-    {
       "id": "wmo-reports-strongest-el-nino-since-1950-ede737",
       "title": "厄瓜多宣布全国进入90天紧急状态应对圣婴灾害",
       "description": "厄瓜多政府宣布全国进入为期90天的紧急状态，以应对圣婴现象相关灾害。",
@@ -557,26 +878,6 @@
       ],
       "section": "world",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "astellas-employee-released-returns-japan-9be68b",
-      "title": "安斯泰来日籍员工刑满获释后返回日本",
-      "description": "曾任安斯泰来制药中国当地法人高管的一名60多岁日本籍员工，在中国服刑期满后于12月14日获释并返回日本。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T07:33:52+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/astellas-employee-released-returns-japan-9be68b",
-      "reference": [
-        "共同网",
-        "联合早报",
-        "法广"
-      ],
-      "section": "china",
-      "sourceCount": 5,
       "sources": []
     },
     {
@@ -876,25 +1177,6 @@
       "sources": []
     },
     {
-      "id": "microsoft-azure-outage-eight-hours-f41ff4",
-      "title": "微软Azure全球故障致靛蓝航空取消逾250航班",
-      "description": "微软Azure全球云服务故障波及印度靛蓝航空，导致该公司取消逾250个航班并出现延误。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T06:31:51+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/microsoft-azure-outage-eight-hours-f41ff4",
-      "reference": [
-        "澎湃新闻",
-        "法广"
-      ],
-      "section": "tech",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "malaysia-east-coast-rail-link-first-section-opens-1b44d9",
       "title": "马来西亚东铁首阶段正式开通运营",
       "description": "马来西亚东海岸铁路（ECRL）哥打巴鲁至鹅唛首阶段于2026年12月12日正式开通运营。",
@@ -1154,24 +1436,6 @@
         "世界日报"
       ],
       "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "kyodo-japan-dual-use-market-13-trillion-yen-fcf93d",
-      "title": "共同社称日本拟将军民两用市场扩至13万亿日元",
-      "description": "据共同社报道，相关人士于12月14日披露，日本政府为配合修改三份安全保障相关文件而制定的《防卫产业基础战略》草案提出，力争到2035年度前后，将包括小型无人机在内的军民两用领域市场规模扩大至约13万亿日元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T06:13:25+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/kyodo-japan-dual-use-market-13-trillion-yen-fcf93d",
-      "reference": [
-        "共同网"
-      ],
-      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
@@ -1584,25 +1848,6 @@
       "sources": []
     },
     {
-      "id": "jiangxi-official-lu-xiaoqing-probed-823075",
-      "title": "江西省委常委会表态拥护对卢小青的审查调查",
-      "description": "江西省委常委会于12月13日举行会议，传达中央纪委国家监委对卢小青涉嫌严重违纪违法开展纪律审查和监察调查的决定。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T05:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-12",
-      "url": "https://kaopu.news/story/2026-12-12/jiangxi-official-lu-xiaoqing-probed-823075",
-      "reference": [
-        "澎湃新闻",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "taiwan-reserve-callups-14-days-annually-d272fd",
       "title": "台湾后备军人教召2027年起改为连训四年",
       "description": "台湾国防部将从2027年起调整后备军人教育召集安排：后备人员固定编组，连续四年每年接受一次、每次14天的训练；完成四次召集后，将解除教育召集编管，次年由新人员递补。",
@@ -1698,24 +1943,6 @@
       ],
       "section": "business",
       "sourceCount": 58,
-      "sources": []
-    },
-    {
-      "id": "faraday-future-evergrande-dreame-exit-car-making-118559",
-      "title": "多家跨界企业相继退出整车制造领域",
-      "description": "12月14日，法拉第未来宣布拟整体出售整车业务及相关资产，退出整车制造；恒大汽车的上市地位于当日上午9时起被港交所取消。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T04:31:08.284594+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/faraday-future-evergrande-dreame-exit-car-making-118559",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2236,24 +2463,6 @@
       "sources": []
     },
     {
-      "id": "japan-launches-animal-cafe-survey-030b7b",
-      "title": "日本政府首度启动全国动物咖啡厅调查",
-      "description": "日本政府已启动首次全国性动物咖啡厅调查，将店内动物种类、饲养环境及顾客与动物的互动方式纳入评估，猫狗咖啡厅也在加强监管范围内。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T01:00:20+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/japan-launches-animal-cafe-survey-030b7b",
-      "reference": [
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "british-charity-recreates-voices-seven-mnd-patients-377194",
       "title": "英国慈善机构助七名渐冻症患者重建声音",
       "description": "英国慈善机构Challenging MND与一家人工智能语音公司合作，利用7名渐冻症患者生活视频中的零星语音片段，重建接近本人音色的声音，并配上模拟影像，让患者共同演唱1994年圣诞歌曲《Stay Another Day》。",
@@ -2324,26 +2533,6 @@
       ],
       "section": "business",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "trump-putin-zoom-g20-summit-0f16ec",
-      "title": "普京将视频连线参加迈阿密G20峰会",
-      "description": "二十国集团领导人峰会定于12月14日在美国佛罗里达州迈阿密举行。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T00:52:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-13",
-      "url": "https://kaopu.news/story/2026-12-13/trump-putin-zoom-g20-summit-0f16ec",
-      "reference": [
-        "法广",
-        "英国广播公司",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2877,24 +3066,6 @@
       "sources": []
     },
     {
-      "id": "china-capital-market-stability-mechanism-04835b",
-      "title": "多部门推动资本市场稳市机制走向制度化",
-      "description": "11月6日至12月11日，中国多个部门和会议接连部署完善资本市场稳市机制，相关安排覆盖股市稳定、资金支持及宏观政策协同，目标是促进资本市场平稳运行。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-13T13:40:49.987103+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-13",
-      "url": "https://kaopu.news/story/2026-12-13/china-capital-market-stability-mechanism-04835b",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-health-agency-backs-commercial-health-insurance-06df97",
       "title": "国家医保局支持职工医保个账购买商业健康险",
       "description": "国家医保局在2026年全国医疗保障工作会议上提出，将继续拓展职工医保个人账户资金使用范围，并支持职工用账户资金购买符合条件的商业健康保险。",
@@ -2929,24 +3100,6 @@
         "联合早报"
       ],
       "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "ato-proposes-tianqi-subsidiary-tax-239m-aud-d2def6",
-      "title": "澳税局拟对天齐锂业子公司征税2.39亿澳元",
-      "description": "天齐锂业的两家子公司TLEA与TLH于2026年12月8日分别收到澳大利亚税务局（ATO）的审查决定文件。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-13T12:54:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-13",
-      "url": "https://kaopu.news/story/2026-12-13/ato-proposes-tianqi-subsidiary-tax-239m-aud-d2def6",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -3475,24 +3628,6 @@
       "sources": []
     },
     {
-      "id": "usda-confirms-us-sorghum-sale-china-3e19cc",
-      "title": "美国农业部证实美国出口商售华35.1万吨高粱",
-      "description": "美国农业部证实，美国私人出口商已向中国售出35.1万吨高粱，是至少11个月来对华最大的一笔高粱交易。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-13T06:17:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-13",
-      "url": "https://kaopu.news/story/2026-12-13/usda-confirms-us-sorghum-sale-china-3e19cc",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "us-congress-funding-deal-shutdown-deadline-63af17",
       "title": "特朗普签署拨款法案避免联邦政府停摆",
       "description": "美国总统特朗普签署短期拨款法案，为联邦政府大多数机构提供经费至2027年3月19日，避免政府因资金到期而停摆。",
@@ -3511,61 +3646,6 @@
       ],
       "section": "us",
       "sourceCount": 16,
-      "sources": []
-    },
-    {
-      "id": "sanders-wyden-propose-medicare-for-all-dbf5cc",
-      "title": "桑德斯与魏登宣布明年初提出全民医保法案",
-      "description": "美国无党籍佛蒙特州联邦参议员伯尼·桑德斯和俄勒冈州联邦参议员罗恩·魏登12月9日宣布，计划于2027年初提交“全民医保”法案，推动单一支付方医疗保障制度，并调查保险公司、制药企业在医疗领域获取高额利润的情况。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-13T06:14:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/sanders-wyden-propose-medicare-for-all-dbf5cc",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "china-navy-debuts-carrier-trainer-c5f656",
-      "title": "中国海军首次公开展示舰载教练机教-15",
-      "description": "在12月7日至13日举行的第十六届中国航展期间，中国海军首次公开展示舰载高级教练机教-15，并安排该机进行平飞展示。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-13T06:12:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-13",
-      "url": "https://kaopu.news/story/2026-12-13/china-navy-debuts-carrier-trainer-c5f656",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "state-grid-exam-paid-question-bank-overlap-faceab",
-      "title": "国家电网决定重考电工类本科招聘笔试",
-      "description": "国家电网有限公司决定尽快重新组织2027届第一批招聘电工类本科专业笔试。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-13T05:30:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/state-grid-exam-paid-question-bank-overlap-faceab",
-      "reference": [
-        "澎湃新闻",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 8,
       "sources": []
     },
     {
@@ -3821,44 +3901,6 @@
       ],
       "section": "tech",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "naomi-whitehead-oldest-living-supercentenarian-dda891",
-      "title": "英国史上最长寿者卡特勒姆去世享年117岁",
-      "description": "英国人埃塞尔·卡特勒姆于12月10日在英格兰一家养老院去世，享年117岁又111天。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-12T11:59:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-12",
-      "url": "https://kaopu.news/story/2026-12-12/naomi-whitehead-oldest-living-supercentenarian-dda891",
-      "reference": [
-        "世界日报",
-        "法广",
-        "联合早报"
-      ],
-      "section": "life",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "hangzhou-college-teacher-organ-donation-exam-eligibility-65985c",
-      "title": "杭州商学院教师被指要求交器官捐赠截图恢复考资格",
-      "description": "海峡都市报和经视直播报道，网民发帖指称，浙江工商大学杭州商学院一名教师要求违规学生提交自愿捐赠器官的截图，作为恢复考试资格的条件。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-12T11:28:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-12",
-      "url": "https://kaopu.news/story/2026-12-12/hangzhou-college-teacher-organ-donation-exam-eligibility-65985c",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "life",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -4976,24 +5018,6 @@
       "url": "https://kaopu.news/story/2026-12-01/knicks-reportedly-skip-white-house-visit-877691",
       "reference": [
         "中央通訊社"
-      ],
-      "section": "sports",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "yan-ziyi-wins-world-athletics-womens-rising-star-b1983e",
-      "title": "严子怡当选世界田联年度女子希望之星",
-      "description": "2026年度世界田联颁奖典礼11月29日在摩纳哥举行，中国女子标枪选手严子怡获年度女子希望之星。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-11-30T09:03:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-30",
-      "url": "https://kaopu.news/story/2026-11-30/yan-ziyi-wins-world-athletics-womens-rising-star-b1983e",
-      "reference": [
-        "澎湃新闻"
       ],
       "section": "sports",
       "sourceCount": 1,
