@@ -1,11 +1,502 @@
 {
   "details": {
     "date": "2026-12-15",
-    "timestamp": 1797316294,
+    "timestamp": 1797319539,
     "totalPages": 1,
-    "total": 273
+    "total": 271
   },
   "stories": [
+    {
+      "id": "lutnick-shifts-blame-bessent-chip-hearing-cd8e0e",
+      "title": "知情人士称卢特尼克将对华芯片漏洞归责贝森特",
+      "description": "美国商务部长霍华德·卢特尼克定于12月17日出席参议院银行委员会听证会，回应英伟达先进人工智能芯片流入中国以及商务部执行出口管制等问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T06:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/lutnick-shifts-blame-bessent-chip-hearing-cd8e0e",
+      "reference": [
+        "世界日报",
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "royal-cathay-moves-us-operations-irvine-35d103",
+      "title": "Royal Cathay将美国总部及运营部门迁往尔湾",
+      "description": "美国精品茶品牌Royal Cathay宣布，自2027年2月1日起，将美国总部、仓储设施、订单配送中心及主要运营部门从纽约迁至加州尔湾。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T06:23:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/royal-cathay-moves-us-operations-irvine-35d103",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "deepseek-updates-v41-flash-model-bb6faa",
+      "title": "DeepSeek联合英伟达与昇腾训练Flash模型",
+      "description": "DeepSeek于12月14日推出V4.1-Flash-1214，并表示该模型经英伟达GPU与华为昇腾950DT联合训练迭代。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T06:15:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/deepseek-updates-v41-flash-model-bb6faa",
+      "reference": [
+        "第一财经",
+        "澎湃新闻",
+        "财新",
+        "联合早报"
+      ],
+      "section": "ai",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "wang-habeas-petition-challenges-detention-eb8190",
+      "title": "联邦法院裁定王春明须获个别化保释听证",
+      "description": "华盛顿西区联邦地区法院曾裁定，王春明长期遭移民拘留却没有获得个别化保释听证，违反美国宪法第五修正案的正当程序保障。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T06:14:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/wang-habeas-petition-challenges-detention-eb8190",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-november-economy-data-release-4cbac1",
+      "title": "中国11月零售额同比增长0.5%不及预期",
+      "description": "中国国家统计局12月15日公布，2026年11月社会消费品零售总额为44096亿元，同比增长0.5%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T06:10:52.210760+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/china-november-economy-data-release-4cbac1",
+      "reference": [
+        "第一财经",
+        "澎湃新闻",
+        "财新",
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 15,
+      "sources": []
+    },
+    {
+      "id": "china-assesses-us-quantum-chip-export-controls-ed0039",
+      "title": "美国扩大量子与半导体物项出口管制",
+      "description": "美国商务部工业与安全局（BIS）于当地时间12月11日在《联邦纪事》提前公布新规，对量子和半导体领域四类物项增加出口限制。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T06:07:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/china-assesses-us-quantum-chip-export-controls-ed0039",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "财新"
+      ],
+      "section": "china",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "arizona-taiwanese-firms-bilingual-talent-shortage-3fbe7f",
+      "title": "台积电赴美扩大投资带动台湾供应链遭遇双语人才短缺",
+      "description": "台积电扩大在美国亚利桑那州的投资，带动台湾半导体供应链企业赴当地设点经营；一些企业反映，招聘兼具中英文能力的人才并不容易。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/arizona-taiwanese-firms-bilingual-talent-shortage-3fbe7f",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "food-companies-warn-food-price-hikes-be4ce3",
+      "title": "食品企业警告成本缓冲消退将推高食品价格",
+      "description": "美国食品企业和零售商警告，固定价格合约陆续到期、关税退款带来的缓冲作用减弱，食品成本压力将在新年及2027年加大。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/food-companies-warn-food-price-hikes-be4ce3",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "los-angeles-mayor-signs-disaster-preparedness-order-8c84eb",
+      "title": "洛杉矶市长签署防灾令强化应急准备",
+      "description": "洛杉矶市长拉曼于12月14日签署防灾行政命令，要求市政府各部门加强防洪和灾害应急准备，并任命地震专家章光月（Lucy Jones）为市政府高级应急顾问。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/los-angeles-mayor-signs-disaster-preparedness-order-8c84eb",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "new-york-forum-taiwan-resilience-strategy-a33d63",
+      "title": "纽约论坛探讨美中竞争下台湾如何构建韧性",
+      "description": "亚太坚韧研究基金会（CAPRI）与亚洲协会近日在纽约联合举办论坛，讨论美中竞争背景下台湾的战略定位和构建亚太韧性的路径。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/new-york-forum-taiwan-resilience-strategy-a33d63",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "torrance-police-find-remains-stolen-uhaul-d6e70b",
+      "title": "托伦斯警方在失窃搬家车内发现遗骸和骨灰坛",
+      "description": "美国加州托伦斯警方在一辆被弃置、此前报失的U-Haul搬家货车内发现人体遗骸和骨灰坛。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/torrance-police-find-remains-stolen-uhaul-d6e70b",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "trump-says-russia-attend-g20-putin-attendance-uncertain-1e3cc2",
+      "title": "二十国集团领导人峰会在迈阿密开幕",
+      "description": "迈阿密当地时间12月14日迎来二十国集团第二十一次领导人峰会，会议为期两天，由美国担任轮值主席国。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:48:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/trump-says-russia-attend-g20-putin-attendance-uncertain-1e3cc2",
+      "reference": [
+        "法广",
+        "联合早报",
+        "澎湃新闻",
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 118,
+      "sources": []
+    },
+    {
+      "id": "tokyo-court-sentences-luffy-gang-leader-death-200fd1",
+      "title": "东京地方法院判处犯罪团伙头目渡边优树死刑",
+      "description": "东京地方法院12月14日判处42岁的渡边优树死刑，并采纳检方的量刑要求。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:47:37+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/tokyo-court-sentences-luffy-gang-leader-death-200fd1",
+      "reference": [
+        "共同网",
+        "法广",
+        "公视",
+        "日本放送协会"
+      ],
+      "section": "asia",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "kim-jung-kwan-us-tariff-talks-d8e13f",
+      "title": "金正官称美方加税主张须沟通解决",
+      "description": "韩国产业通商部长官金正官赴美前在仁川国际机场接受记者采访时表示，美国贸易代表办公室近期为将关税上调至25%保留余地，美方相关主张有可讨论之处，也存在误解，需要通过沟通解决。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:43:48+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/kim-jung-kwan-us-tariff-talks-d8e13f",
+      "reference": [
+        "韩国国际广播电台"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "putin-denies-invading-ukraine-g20-address-6ba2c2",
+      "title": "普京在G20峰会否认入侵乌克兰遭多国反驳",
+      "description": "二十国集团（G20）峰会12月14日在美国迈阿密开幕，为期两天。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:43:33+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/putin-denies-invading-ukraine-g20-address-6ba2c2",
+      "reference": [
+        "法广",
+        "英国广播公司",
+        "公视"
+      ],
+      "section": "world",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "meta-mass-account-bans-victims-seek-government-help-42e93d",
+      "title": "Meta平台大规模封禁账号受害者向政府求助",
+      "description": "Meta旗下社交平台近期出现大规模、未事先通知的账号封禁，超过1万名受影响者组成自救团体，向台湾立法机构议员求助，并向数位发展部陈情。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:37:56+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/meta-mass-account-bans-victims-seek-government-help-42e93d",
+      "reference": [
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "li-qiang-to-visit-uk-next-month-0284bf",
+      "title": "英国首相府宣布李强将于下月访问英国",
+      "description": "英国首相府12月15日宣布，中国总理李强将于下月访问英国，但未说明具体日期。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:35:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/li-qiang-to-visit-uk-next-month-0284bf",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-reserve-callups-14-days-annually-d272fd",
+      "title": "台湾国防部公布教召新制明年起连训四年",
+      "description": "台湾国防部全民防卫动员署12月15日公布后备军人教育召集新制细节：自2027年起实行固定编组，部队每年召训一次，入选人员每次训练14天，最多连续受召4年。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:34:01+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/taiwan-reserve-callups-14-days-annually-d272fd",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 14,
+      "sources": []
+    },
+    {
+      "id": "australia-faces-second-heatwave-4ce518",
+      "title": "澳大利亚多地热浪气温突破40摄氏度",
+      "description": "12月13日，澳大利亚多地发布热浪警报，昆士兰州东南部、新南威尔士州北部及南澳内陆出现严重热浪，局部气温超过40摄氏度。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:31:09+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-13",
+      "url": "https://kaopu.news/story/2026-12-13/australia-faces-second-heatwave-4ce518",
+      "reference": [
+        "联合早报",
+        "SBS"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "nvidia-pauses-china-ai-chip-shipments-b8c3ea",
+      "title": "据报英伟达暂停向中国交付多款AI芯片",
+      "description": "据路透社援引两名知情人士报道，英伟达已通知中国客户暂停供应L20、RTX Pro 5000和RTX Pro 6000D等符合美国出口管制规定的AI芯片，并取消RTX Pro 5500原定本月进行的小批量出货安排。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:29:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/nvidia-pauses-china-ai-chip-shipments-b8c3ea",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "us-tech-selloff-drags-taiwan-stocks-down-0416a2",
+      "title": "美股收跌拖累台股盘中失守36000点",
+      "description": "美国四大指数前一交易日全面收跌，费城半导体指数跌逾3%，拖累台股开低走低。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:28:06+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/us-tech-selloff-drags-taiwan-stocks-down-0416a2",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "raoni-metuktire-dies-aged-94-d6aff2",
+      "title": "巴西卡雅波族领袖拉奥尼病逝享年94岁",
+      "description": "巴西卡雅波族原住民领袖、亚马逊雨林保护运动代表人物拉奥尼于2026年12月14日下午去世，享年94岁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:17:57+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/raoni-metuktire-dies-aged-94-d6aff2",
+      "reference": [
+        "公视"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "cic-2025-profit-rises-23-percent-536721",
+      "title": "中投公司2025年净利润同比增长23.43%",
+      "description": "中国投资有限责任公司（中投公司）于2026年12月14日发布2025年度报告。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:12:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/cic-2025-profit-rises-23-percent-536721",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "kaohsiung-court-revokes-lin-chenyu-bail-remand-02d358",
+      "title": "桥头地院重开羁押庭审议林宸佑是否改为羁押",
+      "description": "桥头地方法院12月15日上午重开羁押庭，审查前电视台主播林宸佑在检方抗告成功、原交保裁定被撤销发回后，是否继续交保或改为羁押。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:10:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/kaohsiung-court-revokes-lin-chenyu-bail-remand-02d358",
+      "reference": [
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "takaichi-meloni-agree-nuclear-cooperation-9e5d4f",
+      "title": "高市早苗与梅洛尼同意推进新一代核电合作",
+      "description": "日本首相高市早苗与意大利总理梅洛尼当地时间12月14日在美国迈阿密会谈，确认合作推进引进小型模块化反应堆（SMR）等新一代核电设施。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:06:28+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/takaichi-meloni-agree-nuclear-cooperation-9e5d4f",
+      "reference": [
+        "共同网"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
+      "title": "韩国宪法法院启动曹喜大弹劾案审理准备",
+      "description": "韩国国会12月10日以无记名投票通过对大法院院长曹喜大的弹劾案，180张选票中169票赞成、4票反对、3票弃权、4票无效。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:04:25+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
+      "reference": [
+        "韩国国际广播电台",
+        "韩民族日报",
+        "澎湃新闻",
+        "东亚日报"
+      ],
+      "section": "asia",
+      "sourceCount": 31,
+      "sources": []
+    },
     {
       "id": "ap-norc-poll-americans-prioritize-living-costs-87415f",
       "title": "美联社民调显示美国民众盼2027年优先降生活成本",
@@ -44,6 +535,24 @@
       "sources": []
     },
     {
+      "id": "taiwan-three-northeast-monsoons-bring-cooling-c947f0",
+      "title": "台湾冷空气20日起南下中北部低温约12至14°C",
+      "description": "台湾气象署预报，北方冷空气将于12月20日起南下，影响至少持续至22日左右。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T05:00:16+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-13",
+      "url": "https://kaopu.news/story/2026-12-13/taiwan-three-northeast-monsoons-bring-cooling-c947f0",
+      "reference": [
+        "公视"
+      ],
+      "section": "life",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
       "id": "china-november-industrial-output-growth-slows-ff9555",
       "title": "中国11月规上工业增加值同比增速放缓至4.6%",
       "description": "国家统计局12月15日公布的数据显示，2026年11月中国规模以上工业增加值同比实际增长4.6%，增速较上月回落0.2个百分点，略低于此前市场预期。",
@@ -58,6 +567,24 @@
         "财新"
       ],
       "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "korean-police-probe-submarine-torpedo-tubes-taiwan-fbcba9",
+      "title": "韩媒称韩警方调查潜艇鱼雷管疑运台湾案",
+      "description": "有媒体援引韩国《经济新闻》等报道说，韩国警方正调查一宗涉嫌将韩制潜艇鱼雷发射管等装备非法运往台湾的案件，警方怀疑此案可能与台湾首艘自制潜艇“海鲲号”有关。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-15T04:58:43+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/korean-police-probe-submarine-torpedo-tubes-taiwan-fbcba9",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
@@ -102,24 +629,21 @@
       "sources": []
     },
     {
-      "id": "trump-says-russia-attend-g20-putin-attendance-uncertain-1e3cc2",
-      "title": "G20峰会在迈阿密开幕并讨论经济增长",
-      "description": "二十国集团第二十一次领导人峰会于当地时间12月14日在美国佛罗里达州迈阿密开幕，为期两天。",
+      "id": "eu-parliament-committee-passes-japan-car-exclusion-plan-6aa7c7",
+      "title": "高市要求欧盟平等对待日本出口电动汽车",
+      "description": "欧洲议会国际贸易委员会等于12月14日通过一项议会方案，拟将日本等地组装的汽车排除在欧盟电动汽车优待范围外；欧洲组装车辆使用的日本零部件，电池相关部分除外，拟按欧洲零部件同等对待。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-15T04:57:48+00:00",
+      "updatedAt": "2026-12-15T04:56:00+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/trump-says-russia-attend-g20-putin-attendance-uncertain-1e3cc2",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/eu-parliament-committee-passes-japan-car-exclusion-plan-6aa7c7",
       "reference": [
-        "法广",
-        "联合早报",
-        "澎湃新闻",
-        "日本放送协会"
+        "共同网"
       ],
       "section": "world",
-      "sourceCount": 116,
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -178,24 +702,6 @@
       "sources": []
     },
     {
-      "id": "china-fixed-asset-investment-falls-bdb008",
-      "title": "国家统计局称全年发展目标具备较好基础和条件",
-      "description": "国家统计局新闻发言人、总经济师、国民经济综合统计司司长付凌晖12月15日在国务院新闻办公室举行的发布会上介绍2026年前11个月经济运行情况，并称全年经济社会发展主要预期目标任务具备较好基础和条件。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T04:43:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/china-fixed-asset-investment-falls-bdb008",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "malaysia-agrees-review-gig-platform-algorithms-2d5dcf",
       "title": "马来西亚政府同意检视零工平台算法透明度",
       "description": "马来西亚政府已同意检视零工经济平台供应商的系统及算法透明度，以了解相关数字系统的运作方式。",
@@ -211,45 +717,6 @@
       ],
       "section": "asia",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "eu-parliament-committee-passes-japan-car-exclusion-plan-6aa7c7",
-      "title": "欧洲议会委员会通过拟排除日本组装车优待方案",
-      "description": "欧洲议会国际贸易委员会等于12月14日通过一项议会方案，拟将日本等地组装的车辆排除在欧盟考虑给予欧洲产电动汽车等的优待范围之外。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T04:42:05+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/eu-parliament-committee-passes-japan-car-exclusion-plan-6aa7c7",
-      "reference": [
-        "共同网"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-november-economy-data-release-4cbac1",
-      "title": "中国11月零售额同比增长0.5%不及预期",
-      "description": "中国国家统计局12月15日公布，2026年11月社会消费品零售总额为44096亿元，同比增长0.5%，增速比10月高0.1个百分点，但仍低于市场预期。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T04:41:34+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/china-november-economy-data-release-4cbac1",
-      "reference": [
-        "第一财经",
-        "澎湃新闻",
-        "财新",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 10,
       "sources": []
     },
     {
@@ -305,25 +772,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "putin-denies-invading-ukraine-g20-address-6ba2c2",
-      "title": "普京在G20视频发言否认入侵乌克兰",
-      "description": "俄罗斯总统普京在迈阿密G20峰会上通过视频连线发言，否认俄罗斯入侵乌克兰，并为俄军行动辩护。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T04:27:03+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/putin-denies-invading-ukraine-g20-address-6ba2c2",
-      "reference": [
-        "法广",
-        "英国广播公司"
-      ],
-      "section": "world",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -422,23 +870,21 @@
       "sources": []
     },
     {
-      "id": "tokyo-court-sentences-luffy-gang-leader-death-200fd1",
-      "title": "东京法院判处“路飞”集团首脑渡边优树死刑",
-      "description": "东京地方法院12月14日判处42岁的“路飞”犯罪集团首脑渡边优树死刑，刑罚与检方求刑一致。",
+      "id": "google-upgrades-gemini-live-background-tasks-7b9c55",
+      "title": "Google升级Gemini Live支持后台办事",
+      "description": "Google宣布升级多模态AI助理Gemini Live，使其能在语音交流过程中接收并处理多项任务；用户结束对话或锁定手机后，系统仍会在后台工作，并在任务有进展时反馈。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-15T03:50:22+00:00",
+      "updatedAt": "2026-12-15T03:53:49+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/tokyo-court-sentences-luffy-gang-leader-death-200fd1",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/google-upgrades-gemini-live-background-tasks-7b9c55",
       "reference": [
-        "共同网",
-        "法广",
-        "公视"
+        "中央通訊社"
       ],
-      "section": "asia",
-      "sourceCount": 4,
+      "section": "ai",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -532,24 +978,6 @@
         "星岛日报加拿大版"
       ],
       "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "arizona-taiwanese-firms-bilingual-talent-shortage-3fbe7f",
-      "title": "亚利桑那台商反映双语人才短缺",
-      "description": "台积电继续扩大在美国亚利桑那州的投资，带动台湾半导体供应链企业前往当地设点经营。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T03:27:47+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/arizona-taiwanese-firms-bilingual-talent-shortage-3fbe7f",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -648,24 +1076,6 @@
         "中央通訊社"
       ],
       "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "us-tech-selloff-drags-taiwan-stocks-down-0416a2",
-      "title": "美股科技股下跌拖累台股跌逾千点",
-      "description": "美股走弱拖累台湾股市下跌逾千点，台积电盘中一度跌破2000元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T03:06:41+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/us-tech-selloff-drags-taiwan-stocks-down-0416a2",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -795,26 +1205,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "deepseek-updates-v41-flash-model-bb6faa",
-      "title": "DeepSeek更新英伟达与升腾联合训练模型",
-      "description": "DeepSeek于12月14日将V4.1-Flash更新为V4.1-Flash-1214，并称新版本由英伟达GPU与华为升腾950DT联合训练迭代。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T02:26:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/deepseek-updates-v41-flash-model-bb6faa",
-      "reference": [
-        "第一财经",
-        "澎湃新闻",
-        "财新"
-      ],
-      "section": "ai",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -1062,25 +1452,6 @@
       ],
       "section": "world",
       "sourceCount": 19,
-      "sources": []
-    },
-    {
-      "id": "taiwan-reserve-callups-14-days-annually-d272fd",
-      "title": "台湾行政院长卓荣泰要求教召选员公平并提前通知",
-      "description": "台湾行政院长卓荣泰12月15日要求台湾国防部完善后备军人教育召集（教召）的选员公平机制，并尽可能提前告知召集安排。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T01:54:52+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/taiwan-reserve-callups-14-days-annually-d272fd",
-      "reference": [
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 10,
       "sources": []
     },
     {
@@ -1411,25 +1782,6 @@
       "sources": []
     },
     {
-      "id": "lutnick-shifts-blame-bessent-chip-hearing-cd8e0e",
-      "title": "卢特尼克被曝拟将芯片管制责任推给贝森特",
-      "description": "美国商务部长霍华德·卢特尼克定于12月17日出席美国参议院银行委员会听证会，回答议员关于对华芯片出口管制及先进芯片流入中国的问题。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T00:25:03+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-12",
-      "url": "https://kaopu.news/story/2026-12-12/lutnick-shifts-blame-bessent-chip-hearing-cd8e0e",
-      "reference": [
-        "世界日报",
-        "联合早报"
-      ],
-      "section": "us",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "sk-hynix-japan-first-wafer-fab-d00b8b",
       "title": "日经称SK海力士拟赴日建首座晶圆厂",
       "description": "据中央社转述的路透社报道，《日本经济新闻》称，SK海力士计划在日本建设集团首座晶圆厂，并在东京附近设立研发中心，以应对人工智能需求增长。",
@@ -1577,27 +1929,6 @@
       ],
       "section": "ai",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
-      "title": "韩国宪法法院启动曹喜大弹劾案审理准备",
-      "description": "韩国宪法法院已着手准备审理大法院院长曹喜大的弹劾案。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T23:31:25+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
-      "reference": [
-        "韩国国际广播电台",
-        "韩民族日报",
-        "澎湃新闻",
-        "东亚日报"
-      ],
-      "section": "asia",
-      "sourceCount": 30,
       "sources": []
     },
     {
@@ -1773,24 +2104,6 @@
       "sources": []
     },
     {
-      "id": "royal-cathay-moves-us-operations-irvine-35d103",
-      "title": "皇家契丹计划将美国总部从纽约迁至尔湾",
-      "description": "美国精品茶品牌Royal Cathay计划自2027年2月1日起，将美国总部、仓储设施、订单配送中心和主要运营部门从纽约迁至加州橙县尔湾。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T19:48:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/royal-cathay-moves-us-operations-irvine-35d103",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "life",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "ecb-endorses-three-leadership-candidates-eb48b9",
       "title": "欧洲央行认可三名新一届领导层候选人",
       "description": "欧洲央行管理委员会当地时间12月14日认可欧盟理事会提出的三名领导层人选，分别对应欧洲央行行长和两名执行委员会成员职位。",
@@ -1821,24 +2134,6 @@
       "url": "https://kaopu.news/story/2026-12-14/california-court-hears-newsom-death-row-commutations-5ec13f",
       "reference": [
         "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "wang-habeas-petition-challenges-detention-eb8190",
-      "title": "王春明申请人身保护令质疑长期拘留",
-      "description": "中国籍投资人王春明于2026年12月9日向华盛顿西区联邦地区法院申请人身保护令，要求审查美国移民当局持续拘留他的合法性。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T19:16:56+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/wang-habeas-petition-challenges-detention-eb8190",
-      "reference": [
-        "世界日报"
       ],
       "section": "us",
       "sourceCount": 1,
@@ -1882,24 +2177,6 @@
       "sources": []
     },
     {
-      "id": "ontario-court-rules-school-drug-ban-unconstitutional-fe37f0",
-      "title": "安省政府将上诉监管吸毒中心限址违宪裁决",
-      "description": "安省高等法院12月11日裁定，《2024年社区护理及康复法》第2条违宪。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T18:46:39+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-12",
-      "url": "https://kaopu.news/story/2026-12-12/ontario-court-rules-school-drug-ban-unconstitutional-fe37f0",
-      "reference": [
-        "星岛日报加拿大版"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "us-winter-storm-threatens-25-states-3e4cc0",
       "title": "美国强冬季风暴将影响25州逾2.1亿人",
       "description": "美国国家气象局预报，一股强冬季风暴将在12月16日上午前给美国多地带来强雷暴、严重山洪风险、降雪和明显气温变化。",
@@ -1912,6 +2189,24 @@
       "url": "https://kaopu.news/story/2026-12-14/us-winter-storm-threatens-25-states-3e4cc0",
       "reference": [
         "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "liang-jiecai-dies-after-assault-904097",
+      "title": "梁杰财感恩节前夕遇袭身亡引出亚裔非人化讨论",
+      "description": "华裔厨师梁杰财在感恩节前夕回家途中遭袭，之后去世。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-14T17:50:31+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/liang-jiecai-dies-after-assault-904097",
+      "reference": [
+        "纽约时报"
       ],
       "section": "us",
       "sourceCount": 1,
@@ -1932,24 +2227,6 @@
         "中央通訊社"
       ],
       "section": "sports",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "british-columbia-targets-extortion-gang-leaders-f1c3e4",
-      "title": "卑诗省拟追缉勒索帮派中高层成员",
-      "description": "卑诗省新任公共安全及法务厅长沙哲思表示，省政府正在制定反勒索计划，拟将追查涉及勒索及相关犯罪的帮派中高层成员列为重点。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T17:45:50+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/british-columbia-targets-extortion-gang-leaders-f1c3e4",
-      "reference": [
-        "星岛日报加拿大版"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -1992,42 +2269,6 @@
       "sources": []
     },
     {
-      "id": "canada-declares-eskimo-curlew-extinct-705495",
-      "title": "加拿大委员会宣布爱斯基摩杓鹬全球灭绝",
-      "description": "加拿大濒危野生动物状况委员会近日宣布，爱斯基摩杓鹬已在全球灭绝。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T17:02:47.303000+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/canada-declares-eskimo-curlew-extinct-705495",
-      "reference": [
-        "加拿大国际广播电台"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "chicago-latest-first-snowfall-record-217267",
-      "title": "芝加哥初雪打破27年最晚纪录",
-      "description": "芝加哥地区12月14日迎来本季初雪，打破1999年12月5日创下的最晚初雪纪录。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T16:43:32+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/chicago-latest-first-snowfall-record-217267",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "us-struggles-replicate-taiwan-chip-ecosystem-99b393",
       "title": "美国难以复制台湾芯片制造生态体系",
       "description": "美国追赶台湾芯片制造业，难以复制以新竹科学工业园区和台积电为核心的产业体系。",
@@ -2044,24 +2285,6 @@
       ],
       "section": "tech",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "parking-sg-portal-data-leak-74881d",
-      "title": "Parking.sg门户泄露逾4.7万条停车记录",
-      "description": "Parking.sg内部管理门户遭未经授权访问，超过4.7万份停车记录泄露。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T16:21:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/parking-sg-portal-data-leak-74881d",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2155,25 +2378,6 @@
       "sources": []
     },
     {
-      "id": "china-assesses-us-quantum-chip-export-controls-ed0039",
-      "title": "中国商务部批评美国收紧关键技术出口管制",
-      "description": "中国商务部12月14日回应美国新增关键技术出口限制，称将评估相关影响，并采取必要措施维护中方正当权益。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T14:44:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/china-assesses-us-quantum-chip-export-controls-ed0039",
-      "reference": [
-        "澎湃新闻",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "thai-border-mines-permanently-disable-soldiers-45e91c",
       "title": "泰军称边境地雷致15名士兵永久伤残",
       "description": "泰国军方官员指责柬埔寨在泰柬边境埋设地雷，并称泰方在2025年至2026年间发现、清除了822枚PMN-2型杀伤人员地雷。",
@@ -2189,45 +2393,6 @@
       ],
       "section": "asia",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-capital-market-stability-mechanism-04835b",
-      "title": "中央财办与证监会部署完善资本市场稳市机制",
-      "description": "12月14日，中央财办就完善资本市场稳市机制作出说明，中国证监会公布五方面、十六项贯彻落实举措，内容包括加强跨部门协作、支持中长期资金入市、深化投融资改革和强化市场监管。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T14:17:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-13",
-      "url": "https://kaopu.news/story/2026-12-13/china-capital-market-stability-mechanism-04835b",
-      "reference": [
-        "第一财经",
-        "澎湃新闻",
-        "财新"
-      ],
-      "section": "business",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "huang-zheng-pinduoduo-planned-share-sale-1bde27",
-      "title": "黄峥关联主体拟售拼多多股份估值约5.6亿元",
-      "description": "黄峥关联持股主体Walnut Street Investment,Ltd拟出售95万份拼多多美国存托股份（ADS），折合约380万股A类普通股。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T14:03:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/huang-zheng-pinduoduo-planned-share-sale-1bde27",
-      "reference": [
-        "第一财经",
-        "财新"
-      ],
-      "section": "business",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2289,25 +2454,6 @@
       "sources": []
     },
     {
-      "id": "anwar-malaysia-leaders-declare-wealth-940110",
-      "title": "安华主张政府行政领袖强制申报资产",
-      "description": "马来西亚首相安华在“2026年吉隆坡正义与信任峰会”发表主题演讲，主张包括政府首脑在内的行政领袖都必须申报财产和财富状况。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T13:50:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/anwar-malaysia-leaders-declare-wealth-940110",
-      "reference": [
-        "当今大马",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "attack-12-debuts-zhuhai-airshow-f2287c",
       "title": "攻击-12无人机在珠海航展首次公开亮相",
       "description": "第十六届中国航展正在广东珠海举行，中国航空工业集团首次公开展出攻击-12无人机。",
@@ -2362,82 +2508,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "tokyo-track-death-chinese-residents-fear-backlash-4ce412",
-      "title": "东京检方对推人致死案嫌疑人实施鉴定拘留",
-      "description": "东京地方检察厅12月14日开始对涉嫌将女大学生推下站台致死的中国籍嫌疑人张雨轩实施鉴定拘留，以查明其精神状态并判断其是否具有刑事责任能力。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T12:44:01+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/tokyo-track-death-chinese-residents-fear-backlash-4ce412",
-      "reference": [
-        "英国广播公司",
-        "联合早报",
-        "共同网"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "malaysia-minister-singapore-regional-cybersecurity-talks-98dfac",
-      "title": "新马同意加强儿童青少年网络安全合作",
-      "description": "马来西亚通讯部长法米与新加坡数码发展及新闻部长杨莉明12月14日会面，同意加强网络安全合作，重点保护儿童和青少年免受网络威胁及诈骗。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T12:35:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-13",
-      "url": "https://kaopu.news/story/2026-12-13/malaysia-minister-singapore-regional-cybersecurity-talks-98dfac",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "kaohsiung-court-revokes-lin-chenyu-bail-remand-02d358",
-      "title": "高雄高分院撤销林宸佑保释裁定发回重审",
-      "description": "台湾高雄高分院接受检方抗告，撤销桥头地院此前对林宸佑作出的50万元保释裁定，并将案件退回桥头地院重审。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T12:34:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/kaohsiung-court-revokes-lin-chenyu-bail-remand-02d358",
-      "reference": [
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "hualien-election-recount-result-unchanged-b2273d",
-      "title": "花莲县长重计票后游淑贞仍领先238票",
-      "description": "台湾花莲地方法院12月14日公布花莲县长选举重新计票结果：无党籍候选人张峻获得有效票62,548张，中国国民党候选人游淑贞获得62,786张，游淑贞仍以238票领先，选举结果没有翻转。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T12:33:40+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/hualien-election-recount-result-unchanged-b2273d",
-      "reference": [
-        "中央通訊社",
-        "公视",
-        "端传媒"
-      ],
-      "section": "asia",
-      "sourceCount": 8,
       "sources": []
     },
     {
@@ -3353,24 +3423,6 @@
       "sources": []
     },
     {
-      "id": "georgia-law-raises-hoa-foreclosure-threshold-0b70f5",
-      "title": "乔治亚州新法抬高业主协会启动法拍门槛",
-      "description": "乔治亚州《屋主权利法案》大部分条款将于2027年1月1日生效。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T06:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/georgia-law-raises-hoa-foreclosure-threshold-0b70f5",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-models-outpace-us-33-weeks-863b78",
       "title": "中国大模型调用量连续33周超过美国",
       "description": "OpenRouter于12月14日更新周度模型调用数据：在12月7日至13日调用量前十的模型中，中国模型合计调用130.85万亿Token，占平台总量的52.3%，是美国上榜模型合计调用量的3.4倍。",
@@ -3386,25 +3438,6 @@
       ],
       "section": "ai",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "grand-jury-indicts-six-in-cannabis-money-laundering-0c9570",
-      "title": "联邦及加州执法部门突袭河滨县非法大麻场拘留180人",
-      "description": "美国联邦及加州执法机构在河滨县梅卡地区突袭一处大型非法大麻种植和加工设施，拘留180人，查获超过38万5200株大麻、6800多磅加工大麻、100万美元现金及非法农药。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T06:11:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-10",
-      "url": "https://kaopu.news/story/2026-12-10/grand-jury-indicts-six-in-cannabis-money-laundering-0c9570",
-      "reference": [
-        "星岛日报美国版",
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 5,
       "sources": []
     },
     {
@@ -3440,24 +3473,6 @@
         "澎湃新闻"
       ],
       "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "ali-fani-ice-detainee-burns-hands-bdc08d",
-      "title": "ICE拘留者法尼修理排气扇电线时双手严重烧伤",
-      "description": "《世界日报》查阅的记录显示，26岁的阿里·法尼被美国移民与海关执法局（ICE）拘留近两年后，于10月21日在密西西比州亚当斯郡拘留中心修理厨房排气扇线路时双手严重烧伤。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T06:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/ali-fani-ice-detainee-burns-hands-bdc08d",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
       "sourceCount": 1,
       "sources": []
     },
@@ -3515,44 +3530,6 @@
       ],
       "section": "sports",
       "sourceCount": 7,
-      "sources": []
-    },
-    {
-      "id": "china-leaders-warn-ai-investment-risks-34ae5b",
-      "title": "中国领导层警告人工智能投资过热风险",
-      "description": "据彭博社报道，中国领导层在10月和12月先后就人工智能相关的无序发展、高风险融资及系统性风险发出警示。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T05:02:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/china-leaders-warn-ai-investment-risks-34ae5b",
-      "reference": [
-        "朝鲜日报"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "anthropic-ai-training-risk-uncertain-70f4f2",
-      "title": "阿莫戴称人工智能模型内部运作难以预测",
-      "description": "Anthropic首席执行官达里奥·阿莫戴12月13日接受美国哥伦比亚广播公司《60分钟》专访时说，开发者并不清楚人工智能模型内部如何运作，因此难以预测其行为，也难以确保系统安全。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T04:27:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/anthropic-ai-training-risk-uncertain-70f4f2",
-      "reference": [
-        "中央通訊社",
-        "世界日报",
-        "联合早报"
-      ],
-      "section": "ai",
-      "sourceCount": 4,
       "sources": []
     },
     {
@@ -3940,26 +3917,6 @@
       ],
       "section": "life",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "china-cinemas-pivot-box-office-slump-b3b484",
-      "title": "中国票房低迷促使院线探索影院新业务",
-      "description": "中国电影市场今年票房明显走弱，影院开始用演唱会、电竞观赛和冥想活动拓展放映厅用途；麦特文化创办人陈砺志宣布暂停投资新导演作品，并称公司“先要争取活下去”。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-13T10:22:26+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-13",
-      "url": "https://kaopu.news/story/2026-12-13/china-cinemas-pivot-box-office-slump-b3b484",
-      "reference": [
-        "第一财经",
-        "中央通訊社",
-        "联合早报"
-      ],
-      "section": "life",
-      "sourceCount": 4,
       "sources": []
     },
     {
