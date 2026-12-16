@@ -1,15 +1,409 @@
 {
   "details": {
     "date": "2026-12-16",
-    "timestamp": 1797392406,
+    "timestamp": 1797399808,
     "totalPages": 1,
-    "total": 268
+    "total": 270
   },
   "stories": [
     {
+      "id": "tsmc-invests-226-billion-texas-semiconductor-park-34ea86",
+      "title": "台积电拟投226亿美元在德州建半导体园区",
+      "description": "美国得克萨斯州州长格雷格·阿博特12月15日宣布，州政府将向台积电提供超过2.61亿美元补助，支持其在布拉索斯郡兴建半导体制造园区。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T04:26:59+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/tsmc-invests-226-billion-texas-semiconductor-park-34ea86",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "business",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "taiwan-approves-lu-shan-shanghai-visit-baec5f",
+      "title": "台北上海双城论坛签署两项合作备忘录",
+      "description": "第17届台北上海城市论坛于12月16日上午在台北晶华酒店举行，主题为“城市的未来：前瞻创新、永续发展”。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T04:26:15+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/taiwan-approves-lu-shan-shanghai-visit-baec5f",
+      "reference": [
+        "联合早报",
+        "中央通訊社",
+        "公视",
+        "德国之声"
+      ],
+      "section": "asia",
+      "sourceCount": 36,
+      "sources": []
+    },
+    {
+      "id": "california-police-recover-stolen-nvidia-chips-537e66",
+      "title": "加州警方追回价值逾2亿美元英伟达芯片",
+      "description": "加利福尼亚州警方从两辆被盗半挂卡车中追回英伟达芯片，估算零售总价超过2亿美元，并逮捕两名男子。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T04:25:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/california-police-recover-stolen-nvidia-chips-537e66",
+      "reference": [
+        "世界日报",
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "xi-jinping-trump-miami-meeting-agreement-458028",
+      "title": "中方称习近平与特朗普迈阿密会晤达成重要共识",
+      "description": "中国国家主席习近平应美国总统特朗普邀请，于当地时间12月15日晚在迈阿密多拉尔庄园出席晚宴。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T04:22:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/xi-jinping-trump-miami-meeting-agreement-458028",
+      "reference": [
+        "联合早报",
+        "中央通訊社",
+        "共同网",
+        "世界日报"
+      ],
+      "section": "china",
+      "sourceCount": 11,
+      "sources": []
+    },
+    {
+      "id": "hunan-raises-winter-weather-response-level-9ea483",
+      "title": "暴雪冻雨天气致中国多地交通受阻",
+      "description": "暴雪、冻雨及低温天气令中国多地交通运行受限，航班取消、列车临时停运，部分高速公路入口关闭或采取分车型管控。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T04:16:11.859416+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/hunan-raises-winter-weather-response-level-9ea483",
+      "reference": [
+        "澎湃新闻",
+        "第一财经"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "taiwan-affairs-office-backs-kinmen-xiamen-airport-7707ce",
+      "title": "国台办支持金门共用厦门翔安机场",
+      "description": "中国大陆国台办发言人陈斌华在例行记者会上表示，国台办支持金门共用厦门翔安机场。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T04:15:08+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/taiwan-affairs-office-backs-kinmen-xiamen-airport-7707ce",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "cheng-li-wun-plans-home-loan-party-wages-1b861d",
+      "title": "台媒称郑丽文考虑抵押房产贷款2500万元筹党工薪资",
+      "description": "联合早报转述台湾中时新闻网报道，国民党主席郑丽文考虑以自有房产作担保，向银行贷款新台币2500万元筹措党工薪资，相关申贷手续据称正在办理。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T04:15:02+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/cheng-li-wun-plans-home-loan-party-wages-1b861d",
+      "reference": [
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "nvidia-stock-drops-below-pre-return-close-694267",
+      "title": "英伟达股价下跌创2025年5月以来新低",
+      "description": "英伟达股价在12月15日的美股交易中下跌3.56%，收报每股119.22美元，收盘价为2025年5月以来最低。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T04:14:11.859880+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/nvidia-stock-drops-below-pre-return-close-694267",
+      "reference": [
+        "中央通訊社",
+        "第一财经"
+      ],
+      "section": "ai",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "taiwan-warns-gnss-stations-may-aid-strikes-01f0c3",
+      "title": "台湾国安局掌握47处RTK站点并启动联合查察",
+      "description": "台湾国家安全局局长蔡明彦12月16日表示，国安局已掌握相关业者在台湾招募设置的47处RTK卫星定位基准站的具体位置，包括门牌地址。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T04:11:56+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-13",
+      "url": "https://kaopu.news/story/2026-12-13/taiwan-warns-gnss-stations-may-aid-strikes-01f0c3",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "peru-declares-90-day-health-emergency-502135",
+      "title": "秘鲁宣布全国进入90天卫生紧急状态",
+      "description": "秘鲁政府12月13日宣布，全国24个省和卡亚俄直辖区进入为期90天的卫生紧急状态，以应对厄尔尼诺带来的强降雨、洪涝风险及登革热等传染病威胁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T04:07:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/peru-declares-90-day-health-emergency-502135",
+      "reference": [
+        "联合早报",
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-adjusts-consumption-tax-collection-stages-d01181",
+      "title": "三部门将部分消费税征收环节后移至零售端",
+      "description": "中国财政部、海关总署、国家税务总局12月14日发布公告，决定从2027年起调整部分消费税的征收环节、范围和税率。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T04:04:45.904947+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/china-adjusts-consumption-tax-collection-stages-d01181",
+      "reference": [
+        "澎湃新闻",
+        "第一财经",
+        "财新"
+      ],
+      "section": "business",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "csrc-probes-gcl-integration-group-zhu-gongshan-754a9e",
+      "title": "证监会对协鑫集成、协鑫集团及朱共山立案调查",
+      "description": "中国证监会因涉嫌信息披露违法违规，对协鑫集成、其控股股东协鑫集团及实际控制人朱共山立案调查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T03:57:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/csrc-probes-gcl-integration-group-zhu-gongshan-754a9e",
+      "reference": [
+        "澎湃新闻",
+        "财新"
+      ],
+      "section": "business",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
+      "title": "韩国国会通过大法院院长曹喜大弹劾案",
+      "description": "韩国国会12月10日以无记名投票方式通过对大法院院长曹喜大的弹劾案。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T03:55:20+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
+      "reference": [
+        "韩国国际广播电台",
+        "韩民族日报",
+        "澎湃新闻",
+        "东亚日报"
+      ],
+      "section": "asia",
+      "sourceCount": 32,
+      "sources": []
+    },
+    {
+      "id": "markets-price-fed-25-basis-point-hike-48025f",
+      "title": "美联储全票加息并释放2027年继续收紧信号",
+      "description": "美国联邦公开市场委员会12月9日以12票赞成、0票反对通过加息决议，将联邦基金利率目标区间上调25个基点至4.00%—4.25%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T03:53:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-08",
+      "url": "https://kaopu.news/story/2026-12-08/markets-price-fed-25-basis-point-hike-48025f",
+      "reference": [
+        "中央通訊社",
+        "法广",
+        "第一财经",
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 61,
+      "sources": []
+    },
+    {
+      "id": "china-tourism-ministry-orders-snow-safety-checks-eb31d2",
+      "title": "文旅部要求排查黄河以南景区安全隐患",
+      "description": "文化和旅游部市场管理司16日发布旅游安全提示，要求相关地区加强景区安全检查和风险管控。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T03:49:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/china-tourism-ministry-orders-snow-safety-checks-eb31d2",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "trump-says-russia-attend-g20-putin-attendance-uncertain-1e3cc2",
+      "title": "白宫发布获多数支持的迈阿密G20峰会宣言",
+      "description": "二十国集团第二十一次领导人峰会于2026年12月14日至15日在美国佛罗里达州迈阿密举行，并于15日闭幕。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T03:45:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-03",
+      "url": "https://kaopu.news/story/2026-12-03/trump-says-russia-attend-g20-putin-attendance-uncertain-1e3cc2",
+      "reference": [
+        "法广",
+        "联合早报",
+        "澎湃新闻",
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 182,
+      "sources": []
+    },
+    {
+      "id": "lee-jae-myung-trump-miami-summit-e8c9d9",
+      "title": "李在明将与特朗普会谈商讨韩美合作议题",
+      "description": "韩国总统李在明定于美国当地时间12月18日在迈阿密与美国总统特朗普举行会谈，韩国时间为19日上午。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T03:39:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/lee-jae-myung-trump-miami-summit-e8c9d9",
+      "reference": [
+        "韩国国际广播电台",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "trump-xi-discuss-jensen-huang-allegations-032ffb",
+      "title": "特朗普称黄仁勋风波已损害美国经济",
+      "description": "美国总统特朗普在佛罗里达州二十国集团峰会闭幕记者会上说，围绕英伟达首席执行官黄仁勋的风波已经伤害美国经济。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T03:33:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/trump-xi-discuss-jensen-huang-allegations-032ffb",
+      "reference": [
+        "联合早报",
+        "世界日报",
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "feng-ji-tests-gpt-6-3-astra-animation-f2f65f",
+      "title": "OpenAI发布GPT-6.3 Astra展示代码制片能力",
+      "description": "OpenAI发布多模态通用大模型GPT-6.3 Astra，称这是Astra系列首个能直接感知声音和动态画面的旗舰模型，也能从长视频中筛选关键片段。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T03:32:51.291819+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-13",
+      "url": "https://kaopu.news/story/2026-12-13/feng-ji-tests-gpt-6-3-astra-animation-f2f65f",
+      "reference": [
+        "第一财经",
+        "澎湃新闻"
+      ],
+      "section": "ai",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "ai-chip-selling-drags-japan-korea-stocks-lower-a2f13c",
+      "title": "日经指数早盘一度跌破57000点",
+      "description": "东京股市日经指数12月16日早盘一度下挫逾1300点，约三周来首次跌破57000点。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T03:31:44+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/ai-chip-selling-drags-japan-korea-stocks-lower-a2f13c",
+      "reference": [
+        "澎湃新闻",
+        "中央通訊社",
+        "共同网",
+        "法广"
+      ],
+      "section": "business",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
       "id": "china-earthquake-networks-center-gansu-huining-quake-c75eef",
-      "title": "会宁5.8级地震造成62人遇难147人受伤",
-      "description": "甘肃省白银市会宁县12月14日5时13分发生5.8级地震，震中位于老君坡镇一带，震源深度10公里。",
+      "title": "会宁5.8级地震已致至少62人遇难",
+      "description": "甘肃省白银市会宁县12月14日5时13分发生5.8级地震，震源深度10公里。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -28,21 +422,77 @@
       "sources": []
     },
     {
-      "id": "csrc-probes-gcl-integration-group-zhu-gongshan-754a9e",
-      "title": "证监会因涉嫌信披违规对协鑫集成等立案调查",
-      "description": "中国证监会因涉嫌信息披露违法违规，对协鑫集成、控股股东协鑫集团及实际控制人朱共山立案调查。",
+      "id": "bc-premier-amend-law-remove-sogi-materials-792ef0",
+      "title": "卑诗省长称必要时将立法撤除SOGI教材",
+      "description": "卑诗省长杜朗恩表示，如有需要，省政府会修改《学校法》，以法律手段确保全省学校撤除性倾向及性别认同（SOGI）教材。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-16T03:21:00+00:00",
+      "updatedAt": "2026-12-16T03:24:40+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/bc-premier-amend-law-remove-sogi-materials-792ef0",
+      "reference": [
+        "星岛日报加拿大版"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "tainan-pleistocene-saltwater-crocodile-fossil-e5b022",
+      "title": "台南发现数十万年前咸水鳄下颌化石",
+      "description": "台湾大学研究团队报告，台南发现一件距今约40万至80万年的咸水鳄下颌化石。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T03:22:57+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/tainan-pleistocene-saltwater-crocodile-fossil-e5b022",
+      "reference": [
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "trump-xi-erdogan-g20-photo-61a3b0",
+      "title": "G20多国领导人趁特朗普不在与习近平交谈",
+      "description": "G20第二天议程开始前，日本首相高市早苗、德国总理默茨、加拿大总理卡尼和英国首相安迪·伯纳姆与中国国家主席习近平交谈，美国总统特朗普当时不在场。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T03:22:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/trump-xi-erdogan-g20-photo-61a3b0",
+      "reference": [
+        "朝鲜日报",
+        "世界日报"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "taiwan-school-affairs-meeting-exit-plan-b15f04",
+      "title": "台湾教育部将讨论校事会议退场改革方案",
+      "description": "台湾教育部定于12月17日召开咨询会议，讨论校事会议改革，由副部长张廖万坚主持。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T03:20:56+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/csrc-probes-gcl-integration-group-zhu-gongshan-754a9e",
+      "url": "https://kaopu.news/story/2026-12-15/taiwan-school-affairs-meeting-exit-plan-b15f04",
       "reference": [
-        "澎湃新闻"
+        "公视",
+        "中央通訊社"
       ],
-      "section": "business",
-      "sourceCount": 3,
+      "section": "asia",
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -65,22 +515,40 @@
       "sources": []
     },
     {
-      "id": "taiwan-affairs-office-backs-kinmen-xiamen-airport-7707ce",
-      "title": "国台办支持金门共用厦门翔安机场",
-      "description": "中国国务院台湾事务办公室发言人陈斌华12月16日在例行记者会上表示，支持金门共用厦门翔安国际机场。",
+      "id": "us-tech-selloff-drags-taiwan-stocks-down-0416a2",
+      "title": "台股早盘跌逾千点后获电子权值股带动翻红",
+      "description": "台湾股市16日早盘一度跌至34847.88点，下跌1254.18点，失守35000点。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-16T03:15:00+00:00",
+      "updatedAt": "2026-12-16T03:12:52+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/us-tech-selloff-drags-taiwan-stocks-down-0416a2",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "business",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "imf-approves-argentina-900-million-loan-5b306c",
+      "title": "IMF批准向阿根廷拨付约9亿美元贷款",
+      "description": "国际货币基金组织（IMF）12月15日宣布，将依照现有融资安排向阿根廷拨付约9亿美元；路透社报道，IMF通过声明公布了这一决定。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T03:12:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/taiwan-affairs-office-backs-kinmen-xiamen-airport-7707ce",
+      "url": "https://kaopu.news/story/2026-12-16/imf-approves-argentina-900-million-loan-5b306c",
       "reference": [
-        "澎湃新闻",
         "联合早报"
       ],
-      "section": "china",
-      "sourceCount": 2,
+      "section": "world",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -103,6 +571,42 @@
       "sources": []
     },
     {
+      "id": "qiu-jiang-jilin-official-investigation-5874ea",
+      "title": "吉林省委常委邱江因涉嫌严重违纪违法接受调查",
+      "description": "吉林省委常委、统战部部长邱江正接受纪律审查和监察调查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T03:01:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/qiu-jiang-jilin-official-investigation-5874ea",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "us-china-expand-trade-restrictions-tech-supply-chain-467989",
+      "title": "中美加码贸易限制扩大关键技术供应链壁垒",
+      "description": "中美近期分别收紧贸易和出口限制，美国针对中国汽车、芯片获取及相关供应链采取措施，中国则限制关键材料和前沿技术出口。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T02:54:47+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/us-china-expand-trade-restrictions-tech-supply-chain-467989",
+      "reference": [
+        "纽约时报"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "takaichi-trump-security-talks-6918f9",
       "title": "高市与特朗普会谈介绍日本安保文件修订情况",
       "description": "日本首相高市早苗12月15日在美国佛罗里达州迈阿密与美国总统唐纳德·特朗普举行约35分钟会谈，介绍日本《国家安全保障战略》等三份安保相关文件的修改情况。",
@@ -119,6 +623,24 @@
       ],
       "section": "asia",
       "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "taiwan-security-bureau-patrols-military-area-hotspots-d499ca",
+      "title": "台湾国安局巡查营区周边630余处问题场所",
+      "description": "台湾国家安全局局长蔡明彦12月16日表示，该局在2025年初对全国营区进行盘点，范围包括台湾国防部和海巡署营区，发现周边约有630处问题场所。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-16T02:36:22+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/taiwan-security-bureau-patrols-military-area-hotspots-d499ca",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -161,24 +683,21 @@
       "sources": []
     },
     {
-      "id": "trump-says-russia-attend-g20-putin-attendance-uncertain-1e3cc2",
-      "title": "迈阿密G20峰会闭幕白宫发布多罗宣言",
-      "description": "二十国集团第二十一次领导人峰会于12月14日至15日在美国佛罗里达州迈阿密举行并闭幕。",
+      "id": "lawrence-wong-urges-faster-ai-adoption-6ed759",
+      "title": "黄循财在G20峰会呼吁加快人工智能应用",
+      "description": "新加坡总理黄循财美东时间12月15日在美国迈阿密举行的二十国集团（G20）领导人峰会第二场全体会议上发言，呼吁加快人工智能（AI）应用，以提升生产力、推动经济增长并改善民众生活。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-16T02:28:54+00:00",
+      "updatedAt": "2026-12-16T02:30:00+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-03",
-      "url": "https://kaopu.news/story/2026-12-03/trump-says-russia-attend-g20-putin-attendance-uncertain-1e3cc2",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/lawrence-wong-urges-faster-ai-adoption-6ed759",
       "reference": [
-        "法广",
-        "联合早报",
-        "澎湃新闻",
-        "日本放送协会"
+        "联合早报"
       ],
-      "section": "world",
-      "sourceCount": 181,
+      "section": "ai",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -242,8 +761,8 @@
     },
     {
       "id": "zelensky-offers-resignation-end-war-renounce-reelection-ef7a25",
-      "title": "泽连斯基称愿辞职以促成俄乌停战",
-      "description": "乌克兰总统弗拉基米尔·泽连斯基12月15日接受路透社专访时表示，若辞职有助于结束俄乌战争，他愿立即离任，并放弃参加今后选举。",
+      "title": "泽连斯基称愿为停战辞职并放弃连任",
+      "description": "乌克兰总统泽连斯基12月15日接受路透社专访时表示，若辞职能促成俄乌战争结束，他愿立即离任，并承诺不再参加选举。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -279,25 +798,6 @@
       "sources": []
     },
     {
-      "id": "taiwan-warns-gnss-stations-may-aid-strikes-01f0c3",
-      "title": "台湾已发现47座GNSS定位基准站",
-      "description": "台湾全境已发现47座全球导航卫星系统（GNSS）基准站。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T02:16:09+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-13",
-      "url": "https://kaopu.news/story/2026-12-13/taiwan-warns-gnss-stations-may-aid-strikes-01f0c3",
-      "reference": [
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "un-secretary-general-selection-deadlock-vote-c3f1ea",
       "title": "安理会秘书长遴选僵局待第11轮投票破解",
       "description": "联合国安理会秘书长遴选至今未能形成推荐人选，第11轮非正式投票定于当地时间12月16日举行。",
@@ -313,27 +813,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "ai-chip-selling-drags-japan-korea-stocks-lower-a2f13c",
-      "title": "日经早盘一度跌破57000点为近三周首次",
-      "description": "12月15日，受美国科技股走弱及AI、半导体股卖压影响，东京与首尔股市收跌。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T02:09:35+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/ai-chip-selling-drags-japan-korea-stocks-lower-a2f13c",
-      "reference": [
-        "澎湃新闻",
-        "中央通訊社",
-        "共同网",
-        "法广"
-      ],
-      "section": "business",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -375,24 +854,6 @@
       "sources": []
     },
     {
-      "id": "tsmc-invests-226-billion-texas-semiconductor-park-34ea86",
-      "title": "台积电确定投资226亿美元在德州建半导体园区",
-      "description": "美国得克萨斯州州长格雷格·阿博特12月15日宣布，台积电选定布拉佐斯郡建设半导体制造园区，计划投资226亿美元（约新台币7485亿元）。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T02:00:58+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/tsmc-invests-226-billion-texas-semiconductor-park-34ea86",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "fahmi-denies-gps-abandoning-anwar-a36eab",
       "title": "法米否认砂盟决定停止支持安华传闻",
       "description": "希盟发言人法米否认砂盟已决定停止支持首相安华的传闻。",
@@ -405,24 +866,6 @@
       "url": "https://kaopu.news/story/2026-12-16/fahmi-denies-gps-abandoning-anwar-a36eab",
       "reference": [
         "当今大马"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "lee-jae-myung-trump-miami-summit-e8c9d9",
-      "title": "李在明将于迈阿密与特朗普举行会谈",
-      "description": "韩国总统李在明计划在赴美出席二十国集团（G20）领导人峰会期间，于美国当地时间12月18日在迈阿密与美国总统特朗普举行会谈，韩国时间为19日上午。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T01:56:19+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/lee-jae-myung-trump-miami-summit-e8c9d9",
-      "reference": [
-        "韩国国际广播电台"
       ],
       "section": "asia",
       "sourceCount": 1,
@@ -520,26 +963,6 @@
       ],
       "section": "us",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "trump-xi-discuss-jensen-huang-allegations-032ffb",
-      "title": "特朗普称黄仁勋风波损害美国经济",
-      "description": "美国总统唐纳德·特朗普在佛罗里达州举行的二十国集团（G20）峰会后记者会上表示，围绕英伟达首席执行官黄仁勋的争议已经损害美国经济。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T01:29:28+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/trump-xi-discuss-jensen-huang-allegations-032ffb",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 4,
       "sources": []
     },
     {
@@ -670,43 +1093,6 @@
       ],
       "section": "asia",
       "sourceCount": 7,
-      "sources": []
-    },
-    {
-      "id": "us-tech-selloff-drags-taiwan-stocks-down-0416a2",
-      "title": "美科技股下跌拖累台股重挫逾九百点",
-      "description": "台湾股市加权指数12月15日受美股走弱及人工智能产业疑虑影响，下跌926.11点，收于36102.06点，跌幅2.5%，成交金额新台币6019.83亿元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T01:06:11+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/us-tech-selloff-drags-taiwan-stocks-down-0416a2",
-      "reference": [
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "business",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "trump-xi-erdogan-g20-photo-61a3b0",
-      "title": "特朗普在G20合影中与习近平、埃尔多安并肩",
-      "description": "美国总统唐纳德·特朗普在佛罗里达州迈阿密附近的特朗普国家多拉尔度假村参加G20峰会期间，于当地时间12月14日前往合影场地时停步等候中国国家主席习近平走近，随后与他并肩前行。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T01:06:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/trump-xi-erdogan-g20-photo-61a3b0",
-      "reference": [
-        "朝鲜日报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -935,27 +1321,6 @@
       ],
       "section": "ai",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "taiwan-approves-lu-shan-shanghai-visit-baec5f",
-      "title": "上海副市长卢山率团赴台参加台北双城论坛",
-      "description": "台北—上海双城论坛定于12月16日在台北举行，由上海市副市长卢山率团赴台出席。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T00:23:50+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/taiwan-approves-lu-shan-shanghai-visit-baec5f",
-      "reference": [
-        "联合早报",
-        "中央通訊社",
-        "公视",
-        "德国之声"
-      ],
-      "section": "asia",
-      "sourceCount": 33,
       "sources": []
     },
     {
@@ -1298,45 +1663,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nvidia-stock-drops-below-pre-return-close-694267",
-      "title": "辉达股价较10月高点下跌约50%",
-      "description": "辉达股价延续跌势，12月15日收跌3.56%，报每股119.22美元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T22:21:35+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/nvidia-stock-drops-below-pre-return-close-694267",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "markets-price-fed-25-basis-point-hike-48025f",
-      "title": "威廉斯称美联储2027年进一步加息适当",
-      "description": "纽约联邦储备银行行长约翰·威廉斯在彭博主办的一场活动中谈及2027年经济前景。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T21:31:52+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-08",
-      "url": "https://kaopu.news/story/2026-12-08/markets-price-fed-25-basis-point-hike-48025f",
-      "reference": [
-        "中央通訊社",
-        "法广",
-        "第一财经",
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 60,
       "sources": []
     },
     {
@@ -1858,24 +2184,6 @@
       "sources": []
     },
     {
-      "id": "uk-cma-meta-whatsapp-ai-access-aa2e1d",
-      "title": "英国要求Meta允许竞品AI接入WhatsApp",
-      "description": "英国竞争与市场管理局（CMA）12月14日向Meta发出临时指令，要求其维持竞争对手AI代理在WhatsApp上的运行权限。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T13:50:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/uk-cma-meta-whatsapp-ai-access-aa2e1d",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "tianzhun-founder-xu-yihua-dies-186306",
       "title": "天准科技创始人徐一华因病去世，终年48岁",
       "description": "苏州天准科技股份有限公司公告称，公司接到徐一华家属通知，创始人、实际控制人徐一华于2026年12月15日因病去世，享年48岁。",
@@ -1908,42 +2216,6 @@
         "联合早报"
       ],
       "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "uk-sanctions-russian-fsb-center-16-8aa995",
-      "title": "英国制裁被指攻击能源设施的俄联邦安全局第16中心",
-      "description": "英国首相伯纳姆称，英国能源领域今年6月遭到网络攻击，英国几乎可以确定攻击由俄罗斯联邦安全局实施，并将行动归于该局第16中心。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T13:36:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/uk-sanctions-russian-fsb-center-16-8aa995",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nato-allies-buy-patriot-interceptors-920b1a",
-      "title": "北约国家采购近27亿美元爱国者拦截导弹",
-      "description": "北约国家采购了价值近27亿美元的爱国者拦截导弹，其中包括可用于拦截弹道导弹的GEM-T型拦截弹。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T13:33:54+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/nato-allies-buy-patriot-interceptors-920b1a",
-      "reference": [
-        "法广"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -2107,24 +2379,6 @@
         "公视"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "hunan-raises-winter-weather-response-level-9ea483",
-      "title": "湖南省气象局将低温雨雪冰冻应急响应升至三级",
-      "description": "湖南省气象局于12月15日15时将低温雨雪冰冻气象灾害四级应急响应提升至三级。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T12:48:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/hunan-raises-winter-weather-response-level-9ea483",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
       "sourceCount": 1,
       "sources": []
     },
@@ -2320,24 +2574,6 @@
       "sources": []
     },
     {
-      "id": "taiwan-school-affairs-meeting-exit-plan-b15f04",
-      "title": "教育部研议校事会议制度退场方案",
-      "description": "教育部确认将于12月17日举行咨询会议，讨论校事会议改革。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T12:26:11+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/taiwan-school-affairs-meeting-exit-plan-b15f04",
-      "reference": [
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "taiwan-health-ministry-pharmacist-emergency-contraception-9983a4",
       "title": "台湾卫福部拟试办药师指示事后避孕药",
       "description": "台湾卫生福利部计划在部分社区药房试行药师指示使用事后避孕药，与现行经医生诊疗、凭处方取药的方式并行。",
@@ -2414,24 +2650,6 @@
       "sources": []
     },
     {
-      "id": "rare-disease-drugs-china-launch-coverage-4616f5",
-      "title": "罕见病创新药在华加快上市并进入医保",
-      "description": "近日举行的2026罕见病大会上，药企和行业人士讨论罕见病药物研发、商业运营以及从研发到支付的保障安排。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T11:51:49.735029+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/rare-disease-drugs-china-launch-coverage-4616f5",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "taiwan-codifies-three-shift-nurse-ratios-176d9a",
       "title": "台湾卫福部将三班护病比纳入法规",
       "description": "台湾卫福部修订《医疗机构设置标准》，将各层级医院急性一般病床的三班护病比正式纳入法规，修正规定于2026年12月11日公布，并按医院层级分阶段实施。",
@@ -2466,62 +2684,6 @@
       ],
       "section": "china",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-property-investment-record-drop-d940dc",
-      "title": "中国前11个月房地产投资同比降幅扩大至22.1%",
-      "description": "中国国家统计局12月15日公布，2026年1月至11月全国房地产开发投资为6.08万亿元人民币，同比下降22.1%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T11:28:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/china-property-investment-record-drop-d940dc",
-      "reference": [
-        "中央通訊社",
-        "联合早报"
-      ],
-      "section": "business",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "kadena-assembly-protests-us-parachute-training-5d0177",
-      "title": "嘉手纳町议会一致通过抗议美军常态化伞降训练决议",
-      "description": "冲绳县嘉手纳町议会15日一致通过决议和意见书，抗议美军在嘉手纳基地反复实施伞降训练，并要求废除例外措施。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T11:06:50+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/kadena-assembly-protests-us-parachute-training-5d0177",
-      "reference": [
-        "共同网"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "thailand-approves-foreign-tourist-entry-fee-9c7564",
-      "title": "泰国内阁批准向外国游客收取450泰铢入境费",
-      "description": "泰国内阁于12月15日批准向外国游客征收每人450泰铢的旅游入境费。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T11:01:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/thailand-approves-foreign-tourist-entry-fee-9c7564",
-      "reference": [
-        "联合早报",
-        "澎湃新闻"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -2691,25 +2853,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "gps-wins-sarawak-majority-retains-power-2044ab",
-      "title": "砂盟赢得77席继续执掌砂拉越政府",
-      "description": "马来西亚砂拉越第13届议会选举于12月12日举行，砂拉越政党联盟（砂盟）赢得77席，继续执政。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T10:55:50+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-12",
-      "url": "https://kaopu.news/story/2026-12-12/gps-wins-sarawak-majority-retains-power-2044ab",
-      "reference": [
-        "当今大马",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 14,
       "sources": []
     },
     {
@@ -3267,24 +3410,6 @@
       "sources": []
     },
     {
-      "id": "states-national-guard-troops-withdraw-washington-6e0dac",
-      "title": "多州国民兵撤离华府联邦部署出现变化",
-      "description": "美国多州开始撤回派驻华盛顿特区的国民兵。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T06:13:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/states-national-guard-troops-withdraw-washington-6e0dac",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "california-new-york-restrict-ai-toys-52f7cb",
       "title": "加州纽约州立法限制AI聊天玩具销售",
       "description": "据《世界日报》援引《纽约邮报》加州版报道，加州和纽约州已在圣诞节前签署法案，限制带有人工智能聊天机器人功能的玩具销售。",
@@ -3506,26 +3631,6 @@
       "sources": []
     },
     {
-      "id": "cas-removes-chen-xuesi-xu-hongxing-profiles-1af184",
-      "title": "中科院官网撤下徐红星陈学思院士信息",
-      "description": "中国科学院官网“学部与院士”栏目已查不到徐红星、陈学思的个人资料；截至2026年12月12日，官网“全体院士名单”也无法检索到两人。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T02:03:56+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/cas-removes-chen-xuesi-xu-hongxing-profiles-1af184",
-      "reference": [
-        "联合早报",
-        "财新",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "changi-passenger-data-breach-before-august-flights-ced1b5",
       "title": "樟宜机场集团称个资外泄涉及8月1日前部分航班",
       "description": "樟宜机场集团12月15日公布调查进展称，遭窃个人资料涉及2026年8月1日前完成的部分航班；此后完成的航班未受影响，失窃数据不含图像文件。",
@@ -3541,25 +3646,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "yu-lijun-named-united-front-federation-chief-161354",
-      "title": "于立军出任中央统战部副部长、全国工商联党组书记",
-      "description": "于立军已出任中央统战部副部长，同时担任全国工商联党组书记，职级为正部长级。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-15T02:01:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/yu-lijun-named-united-front-federation-chief-161354",
-      "reference": [
-        "澎湃新闻",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -3657,26 +3743,6 @@
       "sources": []
     },
     {
-      "id": "xi-meets-merz-china-germany-manufacturing-cooperation-82a21b",
-      "title": "习近平会见欧盟领导人讨论贸易摩擦",
-      "description": "中国国家主席习近平12月13日在美国迈阿密二十国集团峰会期间会见欧盟委员会主席乌尔苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔，讨论中欧贸易紧张局势及合作。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T22:59:05+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/xi-meets-merz-china-germany-manufacturing-cooperation-82a21b",
-      "reference": [
-        "财新",
-        "联合早报",
-        "纽约时报"
-      ],
-      "section": "china",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "alysa-liu-wins-ap-female-athlete-year-7b7002",
       "title": "刘美贤以一票优势当选美联社年度最佳女运动员",
       "description": "美国华裔花样滑冰选手刘美贤当选美联社年度最佳女运动员。",
@@ -3729,25 +3795,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "chen-jining-probe-shanghai-ai-policy-b46a0b",
-      "title": "美媒称陈吉宁被查与上海人工智能路线有关",
-      "description": "11月24日，中共方面宣布上海市委书记陈吉宁涉嫌严重违纪违法，正接受中央纪委国家监委审查调查，未公布具体案情。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-14T14:01:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/chen-jining-probe-shanghai-ai-policy-b46a0b",
-      "reference": [
-        "中央通訊社",
-        "德国之声"
-      ],
-      "section": "china",
-      "sourceCount": 2,
       "sources": []
     },
     {
