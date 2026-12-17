@@ -1,11 +1,239 @@
 {
   "details": {
     "date": "2026-12-17",
-    "timestamp": 1797478230,
+    "timestamp": 1797484822,
     "totalPages": 1,
     "total": 266
   },
   "stories": [
+    {
+      "id": "police-seek-three-air-force-drug-suspects-58b3c3",
+      "title": "空军运毒案主嫌大卫乌丁被押返马来西亚",
+      "description": "马来西亚空军运毒案主嫌大卫乌丁于12月17日上午被押送回马来西亚，警方将对他展开进一步调查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T04:04:53+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/police-seek-three-air-force-drug-suspects-58b3c3",
+      "reference": [
+        "当今大马",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 19,
+      "sources": []
+    },
+    {
+      "id": "new-york-attorney-general-subpoenas-nvidia-8b791c",
+      "title": "纽约时报称纽约州检方向英伟达发出传票",
+      "description": "据《纽约时报》援引三名知情人士报道，纽约州总检察长莱蒂西亚·詹姆斯办公室在11月向英伟达发出传票，并对这家芯片公司展开调查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T04:01:05+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-17",
+      "url": "https://kaopu.news/story/2026-12-17/new-york-attorney-general-subpoenas-nvidia-8b791c",
+      "reference": [
+        "纽约时报"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "lutnick-shifts-blame-bessent-chip-hearing-cd8e0e",
+      "title": "卢特尼克将赴参院回应英伟达芯片流入中国",
+      "description": "美国商务部长霍华德·卢特尼克定于12月17日出席美国参议院银行委员会听证会，接受两党议员关于英伟达先进芯片流入中国大陆及出口管制执行情况的质询。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T03:46:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/lutnick-shifts-blame-bessent-chip-hearing-cd8e0e",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "公视"
+      ],
+      "section": "us",
+      "sourceCount": 12,
+      "sources": []
+    },
+    {
+      "id": "takaichi-trump-security-talks-6918f9",
+      "title": "高市结束迈阿密G20行程返回东京",
+      "description": "日本首相高市早苗结束在美国迈阿密出席二十国集团（G20）首脑会议的行程，12月17日乘政府专机抵达东京羽田机场。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T03:46:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/takaichi-trump-security-talks-6918f9",
+      "reference": [
+        "共同网",
+        "日本放送协会",
+        "法广"
+      ],
+      "section": "asia",
+      "sourceCount": 12,
+      "sources": []
+    },
+    {
+      "id": "lawrence-wong-canada-visit-deepen-bilateral-cooperation-9cc6d7",
+      "title": "黄循财称新加坡与加拿大可携手塑造新秩序",
+      "description": "新加坡总理黄循财在访问加拿大期间表示，新加坡与加拿大无法各自决定国际体系的走向，但可以携手并联合志同道合国家，共同塑造变革时期的新国际秩序。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T03:43:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/lawrence-wong-canada-visit-deepen-bilateral-cooperation-9cc6d7",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "kuomintang-caucus-sets-2028-nomination-deadline-91e60a",
+      "title": "国民党立法院党团要求2027年3月中旬前提名总统人选",
+      "description": "台湾国民党立法院党团在九合一地方选举后的首次党团大会上通过共同声明，要求党中央在2027年3月中旬前确定2028年总统候选人。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T03:41:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/kuomintang-caucus-sets-2028-nomination-deadline-91e60a",
+      "reference": [
+        "中央通訊社",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "spacex-broadcom-develop-ai-chip-reduce-nvidia-reliance-60299f",
+      "title": "SpaceX被曝与博通研发地面AI芯片",
+      "description": "当地时间12月16日，SpaceX正与博通联合设计一款供地面数据中心使用的人工智能芯片，并计划交由台积电制造。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T03:40:43.111356+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/spacex-broadcom-develop-ai-chip-reduce-nvidia-reliance-60299f",
+      "reference": [
+        "中央通訊社",
+        "第一财经"
+      ],
+      "section": "ai",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "merdeka-center-anwar-approval-rises-56-percent-8f3c6d",
+      "title": "安华满意度升至56%居受调查领袖之首",
+      "description": "马来西亚默迪卡民调中心最新调查显示，首相安华的满意度升至56%，高于2026年8月的50%，在受调查政治领袖中排名第一。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T03:34:24+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/merdeka-center-anwar-approval-rises-56-percent-8f3c6d",
+      "reference": [
+        "当今大马",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "senate-passes-china-auto-ban-through-2042-334140",
+      "title": "美国参议院通过法案拟禁中国汽车至2042年",
+      "description": "美国参议院12月16日一致通过一项法案，拟禁止中国汽车进口、销售或在美国制造，禁令期限至2042年；美国商务部可基于国家安全理由无限期延长。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T03:25:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-17",
+      "url": "https://kaopu.news/story/2026-12-17/senate-passes-china-auto-ban-through-2042-334140",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "california-medicaid-eligibility-rules-534162",
+      "title": "加州推出多语网站协助民众应对福利新规",
+      "description": "加州卫生及公共服务局与多家基金会推出“Keep What Matters”多语计划，帮助居民了解白卡（Medi-Cal）和粮食券（CalFresh）新规、确认自己是否受影响并寻找支援。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T03:24:51+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/california-medicaid-eligibility-rules-534162",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "harbin-dying-pigs-fake-tags-slaughter-sale-3ed4ff",
+      "title": "媒体曝光哈尔滨两家屠宰场涉嫌宰销病猪",
+      "description": "媒体调查指称，哈尔滨两家屠宰企业涉嫌收购并屠宰濒死或患病生猪，再将猪肉销往市场及加工企业。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T03:23:50+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/harbin-dying-pigs-fake-tags-slaughter-sale-3ed4ff",
+      "reference": [
+        "财新",
+        "联合早报",
+        "第一财经",
+        "澳大利亚广播公司"
+      ],
+      "section": "china",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "koizumi-launches-special-inspection-soldier-death-da8c64",
+      "title": "日本警方逮捕五名涉嫌殴打陆上自卫队员者",
+      "description": "日本长野县警方12月17日以伤害嫌疑逮捕5名男性，指他们在松本市山中的私人训练期间殴打陆上自卫队一名三等陆尉，致其受伤。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T03:21:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/koizumi-launches-special-inspection-soldier-death-da8c64",
+      "reference": [
+        "共同网",
+        "日本放送协会"
+      ],
+      "section": "asia",
+      "sourceCount": 7,
+      "sources": []
+    },
     {
       "id": "hubei-regulator-proposes-fine-nenter-tech-22c97f",
       "title": "湖北证监局拟对能特科技罚款1000万元",
@@ -22,6 +250,27 @@
       ],
       "section": "business",
       "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "trump-xi-erdogan-g20-photo-61a3b0",
+      "title": "特朗普与习近平会晤未公布重大具体协议",
+      "description": "美国总统特朗普与中国国家主席习近平在二十国集团（G20）峰会期间举行年内第四次会晤。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T03:00:16+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/trump-xi-erdogan-g20-photo-61a3b0",
+      "reference": [
+        "朝鲜日报",
+        "世界日报",
+        "澎湃新闻",
+        "韩民族日报"
+      ],
+      "section": "world",
+      "sourceCount": 30,
       "sources": []
     },
     {
@@ -66,6 +315,26 @@
       "sources": []
     },
     {
+      "id": "hualien-election-recount-result-unchanged-b2273d",
+      "title": "张峻就花莲县长选举提起无效诉讼",
+      "description": "无党籍候选人张峻12月17日向花莲地方法院提起选举无效及当选无效之诉，并与律师前往花莲地检署提出刑事告诉，指控涉及妨害投票、违反选举罢免法等。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T02:48:05+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-11",
+      "url": "https://kaopu.news/story/2026-12-11/hualien-election-recount-result-unchanged-b2273d",
+      "reference": [
+        "中央通訊社",
+        "公视",
+        "端传媒"
+      ],
+      "section": "asia",
+      "sourceCount": 9,
+      "sources": []
+    },
+    {
       "id": "japan-targets-nuclear-submarine-decision-2027-34a73c",
       "title": "日政府据报力争2027年度内决定核动力潜艇引进与否",
       "description": "据共同社援引相关人士报道，日本政府12月17日在与自民党、日本维新会举行的安保三文件修订工作磋商中，提出一项表述方案，力争在2027年度内就是否引进核动力潜艇作出结论。",
@@ -85,46 +354,6 @@
       "sources": []
     },
     {
-      "id": "merdeka-center-anwar-approval-rises-56-percent-8f3c6d",
-      "title": "安华支持率升至56%居受评政治领袖之首",
-      "description": "马来西亚默迪卡民调中心12月16日公布调查，首相安华满意度升至56%，高于2026年8月的50%，在受调查的五名政治领袖中居首。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T02:46:54+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/merdeka-center-anwar-approval-rises-56-percent-8f3c6d",
-      "reference": [
-        "当今大马",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "trump-xi-erdogan-g20-photo-61a3b0",
-      "title": "特朗普与习近平晚宴未达成重大协议",
-      "description": "美国总统特朗普与中国国家主席习近平12月15日在佛罗里达州多拉尔共进私人晚宴，这是两人2026年的第四次面对面会晤。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T02:38:30+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/trump-xi-erdogan-g20-photo-61a3b0",
-      "reference": [
-        "朝鲜日报",
-        "世界日报",
-        "澎湃新闻",
-        "韩民族日报"
-      ],
-      "section": "world",
-      "sourceCount": 29,
-      "sources": []
-    },
-    {
       "id": "california-sushi-owners-tax-fraud-sentenced-aa3360",
       "title": "南加州两名寿司店主因税务保险诈骗认罪获刑",
       "description": "在南加州经营约40家寿司餐厅的张炳河（Byung Ha Chang）和李英俊（Young Jun Lee）于12月10日在洛杉矶县高等法院承认多项重罪。",
@@ -140,6 +369,24 @@
       ],
       "section": "us",
       "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-fund-proposes-one-trillion-twd-2dd1b3",
+      "title": "国安基金建议将可运用资金提高至1万亿元",
+      "description": "台湾立法院财政委员会12月17日就《国家金融安定基金设置及管理条例修法》举行公听会。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T02:32:54+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-17",
+      "url": "https://kaopu.news/story/2026-12-17/taiwan-fund-proposes-one-trillion-twd-2dd1b3",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -219,6 +466,24 @@
       "sources": []
     },
     {
+      "id": "blue-jays-sign-nine-international-players-2676e7",
+      "title": "蓝鸟队签下9名国际球员雷皓博签约金最高",
+      "description": "多伦多蓝鸟队宣布签下9名国际球员，球员来自多米尼加、韩国、墨西哥、荷兰和台湾。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-17T02:19:48+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-17",
+      "url": "https://kaopu.news/story/2026-12-17/blue-jays-sign-nine-international-players-2676e7",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "sports",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "un-secretary-general-selection-deadlock-vote-c3f1ea",
       "title": "安理会第十一轮投票仍未敲定秘书长继任人选",
       "description": "联合国安理会12月16日举行第十一轮秘书长遴选意向性投票，仍没有候选人达到获至少九票“鼓励”、且不受任何常任理事国“劝阻”的条件。",
@@ -235,26 +500,6 @@
       ],
       "section": "world",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "takaichi-trump-security-talks-6918f9",
-      "title": "高市请求特朗普促俄释放日本记者获积极回应",
-      "description": "日本首相高市早苗于2026年12月15日在美国佛罗里达州迈阿密与美国总统唐纳德·特朗普会谈，历时约35分钟。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T02:17:01+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/takaichi-trump-security-talks-6918f9",
-      "reference": [
-        "共同网",
-        "日本放送协会",
-        "法广"
-      ],
-      "section": "asia",
-      "sourceCount": 11,
       "sources": []
     },
     {
@@ -426,44 +671,6 @@
       ],
       "section": "china",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "lutnick-shifts-blame-bessent-chip-hearing-cd8e0e",
-      "title": "卢特尼克将赴参院银行委员会接受对华芯片质询",
-      "description": "美国商务部长霍华德·卢特尼克定于美东时间12月17日出席参议院银行委员会听证会，接受两党议员对美国对华先进芯片出口管制执行情况，以及英伟达芯片涉嫌经第三地转运至中国问题的质询。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T01:55:08+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-12",
-      "url": "https://kaopu.news/story/2026-12-12/lutnick-shifts-blame-bessent-chip-hearing-cd8e0e",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "公视"
-      ],
-      "section": "us",
-      "sourceCount": 11,
-      "sources": []
-    },
-    {
-      "id": "senate-passes-china-auto-ban-through-2042-334140",
-      "title": "美国参议院通过拟禁中国汽车输美至2042年法案",
-      "description": "美国参议院当地时间12月16日一致通过一项法案，拟将中国汽车排除在美国市场之外，禁令期限至2042年。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T01:48:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/senate-passes-china-auto-ban-through-2042-334140",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -895,24 +1102,6 @@
       "sources": []
     },
     {
-      "id": "spacex-broadcom-develop-ai-chip-reduce-nvidia-reliance-60299f",
-      "title": "路透称SpaceX与博通合作研发AI芯片",
-      "description": "据路透社独家报道，SpaceX正与博通合作开发自研人工智能芯片，并计划委托台积电代工，供地球上的数据中心使用。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T00:31:51+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/spacex-broadcom-develop-ai-chip-reduce-nvidia-reliance-60299f",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "china-hong-kong-australia-tobacco-smuggling-bust-7a6767",
       "title": "中澳港执法部门查获逾亿支走私卷烟",
       "description": "中国海关缉私部门、香港海关和澳大利亚边境执法署近日联合破获一起跨境烟草走私案，查获卷烟逾1亿支、烟叶1万余公斤及电子烟2.1万余支，并打断一条从东南亚经中国大陆和香港转运至澳大利亚的走私线路。",
@@ -965,24 +1154,6 @@
       ],
       "section": "tech",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "lawrence-wong-canada-visit-deepen-bilateral-cooperation-9cc6d7",
-      "title": "黄循财宣布新加坡将在渥太华设最高专员公署",
-      "description": "新加坡总理黄循财当地时间12月16日下午在渥太华宣布，新加坡计划于2027年在加拿大首都设立最高专员公署。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T00:18:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/lawrence-wong-canada-visit-deepen-bilateral-cooperation-9cc6d7",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -2004,25 +2175,6 @@
       "sources": []
     },
     {
-      "id": "kuomintang-caucus-sets-2028-nomination-deadline-91e60a",
-      "title": "国民党立院党团要求2027年3月中旬前提名总统人选",
-      "description": "台湾国民党立法院党团在地方“九合一”选举后的首次党团会议结束后，发布题为《台湾必须赢》的决议，要求党中央在2027年3月中旬前完成2028年总统候选人提名，并推动国民党与台湾民众党合作，共同推出胜选机会最大的正、副总统候选人。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T15:11:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/kuomintang-caucus-sets-2028-nomination-deadline-91e60a",
-      "reference": [
-        "中央通訊社",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "musk-china-solar-surpass-coal-power-0ef041",
       "title": "马斯克称中国太阳能发电三至四年内将超煤电",
       "description": "特斯拉首席执行官埃隆·马斯克15日在社交媒体发文称，依照中国太阳能发电目前的增长速度，其发电量将在三至四年内超过煤电。",
@@ -2074,25 +2226,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "police-seek-three-air-force-drug-suspects-58b3c3",
-      "title": "马来西亚警方推迟押送大卫乌丁返国",
-      "description": "马来西亚警方因出现未能预料的情况，将涉嫌为空军运毒案团伙主谋的大卫乌丁押返马来西亚的行程从12月16日晚改至12月17日。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T14:36:49+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/police-seek-three-air-force-drug-suspects-58b3c3",
-      "reference": [
-        "当今大马",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 18,
       "sources": []
     },
     {
@@ -2347,26 +2480,6 @@
       "sources": []
     },
     {
-      "id": "us-core-ppi-beats-expectations-stocks-fall-cc2bbc",
-      "title": "美股三大股指收跌道指纳指年内转跌",
-      "description": "美东时间12月15日，美国三大股指收盘全线下跌，道指和纳指年内涨幅归零并转为下跌，标普500年内涨幅不足1%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T13:27:47.573279+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/us-core-ppi-beats-expectations-stocks-fall-cc2bbc",
-      "reference": [
-        "中央通訊社",
-        "第一财经",
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "huang-meets-lu-2028-turnover-5fb82b",
       "title": "黄国昌证实会见卢秀燕称共识是2028轮替",
       "description": "台湾民众党主席黄国昌12月16日接受中央社采访时证实，他上周与台中市长卢秀燕见面。",
@@ -2555,24 +2668,6 @@
       ],
       "section": "asia",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "umc-approves-capacity-expansion-budget-299487",
-      "title": "联电批准1389亿元资本预算用于扩充产能",
-      "description": "联电董事会于12月16日通过资本支出方案，预算总额为新台币1389.26亿元，用于产能建设。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T12:52:39+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/umc-approves-capacity-expansion-budget-299487",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3055,26 +3150,6 @@
       "sources": []
     },
     {
-      "id": "harbin-dying-pigs-fake-tags-slaughter-sale-3ed4ff",
-      "title": "哈尔滨两家企业被曝宰杀濒死病猪 福润销售猪胴体",
-      "description": "媒体调查称，哈尔滨福润食品有限公司和哈尔滨华康肉制品加工有限责任公司接收并屠宰濒死病猪；交易记录显示，福润公司销售相关猪胴体。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T10:42:46.747716+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/harbin-dying-pigs-fake-tags-slaughter-sale-3ed4ff",
-      "reference": [
-        "财新",
-        "联合早报",
-        "第一财经"
-      ],
-      "section": "china",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "sanae-takaichi-targets-2031-minamitorishima-rare-earth-00e556",
       "title": "高市早苗提出南鸟岛稀土2031年商用生产目标",
       "description": "日本首相高市早苗12月16日在X发文，将南鸟岛近海海底稀土转入商业化生产的目标年份定为2031年。",
@@ -3129,45 +3204,6 @@
       "sources": []
     },
     {
-      "id": "lee-jae-myung-xi-talks-korean-peninsula-peace-00fc45",
-      "title": "李在明与习近平会晤并同意加强韩中交流",
-      "description": "韩国总统李在明与中国国家主席习近平当地时间12月15日在美国迈阿密举行的二十国集团（G20）领导人峰会期间单独会晤，围绕韩中关系和朝鲜半岛局势交换意见，谈了约16分钟。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T10:28:08+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/lee-jae-myung-xi-talks-korean-peninsula-peace-00fc45",
-      "reference": [
-        "韩国国际广播电台",
-        "联合早报",
-        "韩民族日报",
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "japan-ev-weight-tax-plan-ea4d4d",
-      "title": "读卖新闻称日本拟对电动车按车重加税",
-      "description": "据中央社援引《读卖新闻》报道，日本政府与执政党计划从2028年5月起，对电动汽车等按车身重量加征汽车重量税，并将方案纳入2027年度税制改革大纲。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T10:08:45+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/japan-ev-weight-tax-plan-ea4d4d",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "xianyang-police-open-newborn-abuse-probe-06682f",
       "title": "咸阳警方对月子中心护工涉虐待案立案侦查",
       "description": "澎湃新闻报道，陕西咸阳市公安局秦都分局已对月子中心护工辛某涉嫌虐待被监护、看护人案立案侦查。",
@@ -3201,27 +3237,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "ai-chip-selling-drags-japan-korea-stocks-lower-a2f13c",
-      "title": "美股下跌拖累日经指数收跌0.28%",
-      "description": "东京股市日经225指数收盘下跌165.10点，报58033.11点，跌幅0.28%；东证指数下跌37.50点，收于3748.34点，跌幅0.99%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T09:30:10+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/ai-chip-selling-drags-japan-korea-stocks-lower-a2f13c",
-      "reference": [
-        "澎湃新闻",
-        "中央通訊社",
-        "共同网",
-        "法广"
-      ],
-      "section": "business",
-      "sourceCount": 11,
       "sources": []
     },
     {
@@ -3508,24 +3523,6 @@
       ],
       "section": "us",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "fema-orders-halt-minnesota-disaster-aid-spending-b77295",
-      "title": "FEMA下令暂停明州联邦灾难援助支出",
-      "description": "美国联邦紧急事务管理署（FEMA）第五区代理主管弗雷德·卡勒14日通过电子邮件要求资深工作人员立即停止对明尼苏达州的任何联邦灾难援助义务性支出。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T06:14:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/fema-orders-halt-minnesota-disaster-aid-spending-b77295",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
       "sources": []
     },
     {
