@@ -1,11 +1,415 @@
 {
   "details": {
     "date": "2026-12-18",
-    "timestamp": 1797564503,
+    "timestamp": 1797572093,
     "totalPages": 1,
-    "total": 262
+    "total": 264
   },
   "stories": [
+    {
+      "id": "bessent-bars-china-advanced-chip-exports-094654",
+      "title": "贝森特称H200是美国对华芯片出口上限",
+      "description": "美国财政部长斯科特·贝森特12月16日在迈阿密举行的美国商业论坛上表示，美国不会向中国出售性能高于英伟达H200的人工智能芯片。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T04:17:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-17",
+      "url": "https://kaopu.news/story/2026-12-17/bessent-bars-china-advanced-chip-exports-094654",
+      "reference": [
+        "联合早报",
+        "中央通訊社",
+        "韩民族日报",
+        "财新"
+      ],
+      "section": "ai",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "french-born-panda-twins-return-china-207b78",
+      "title": "旅法双胞胎大熊猫启程回国次日抵达成都",
+      "description": "旅法大熊猫双胞胎“欢黎黎”和“圆嘟嘟”于2026年12月17日从巴黎戴高乐机场搭乘包机返回中国，次日7时04分抵达四川成都，中法专家团队全程陪同。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T04:10:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-17",
+      "url": "https://kaopu.news/story/2026-12-17/french-born-panda-twins-return-china-207b78",
+      "reference": [
+        "澎湃新闻",
+        "联合早报"
+      ],
+      "section": "life",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "jensen-huang-admits-affair-security-lapse-0ff8d9",
+      "title": "英伟达被曝拟保留服务器所有权并分享租金",
+      "description": "英伟达正向区域云服务商提出一种新的合作方案：由英伟达保留数据中心服务器所有权，并与服务商分配GPU算力租赁收入。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T04:02:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-11",
+      "url": "https://kaopu.news/story/2026-12-11/jensen-huang-admits-affair-security-lapse-0ff8d9",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "第一财经",
+        "纽约时报"
+      ],
+      "section": "us",
+      "sourceCount": 25,
+      "sources": []
+    },
+    {
+      "id": "lawrence-wong-singapore-nuclear-learning-437a72",
+      "title": "黄循财称新加坡将广泛借鉴核能经验避免过度依赖单方",
+      "description": "新加坡总理黄循财表示，新加坡将向多个拥有核能经验的国家学习，避免过度依赖任何一方。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T04:01:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/lawrence-wong-singapore-nuclear-learning-437a72",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "senate-passes-china-auto-ban-through-2042-334140",
+      "title": "美国国会通过法案限制中国联网汽车入美",
+      "description": "美国国会通过《2026年联网汽车安全法》，限制与中国等国有关的联网汽车及相关技术进入美国市场。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T04:00:38+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-17",
+      "url": "https://kaopu.news/story/2026-12-17/senate-passes-china-auto-ban-through-2042-334140",
+      "reference": [
+        "联合早报",
+        "中央通訊社",
+        "日本放送协会",
+        "德国之声"
+      ],
+      "section": "china",
+      "sourceCount": 9,
+      "sources": []
+    },
+    {
+      "id": "lawrence-wong-canada-visit-deepen-bilateral-cooperation-9cc6d7",
+      "title": "黄循财宣布新加坡明年将在渥太华设最高专员公署",
+      "description": "新加坡计划于2027年在加拿大首都渥太华设立最高专员公署。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T04:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/lawrence-wong-canada-visit-deepen-bilateral-cooperation-9cc6d7",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "lawrence-wong-singapore-probes-megaspeed-bd563e",
+      "title": "黄循财称新加坡将继续调查超速国际",
+      "description": "新加坡总理黄循财在当地时间12月17日结束加拿大工作访问前接受随行新加坡记者采访时表示，政府正继续调查总部位于新加坡的云服务商超速国际（Megaspeed）及其他可能违反新加坡法律的相关公司，据《联合早报》报道。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T04:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/lawrence-wong-singapore-probes-megaspeed-bd563e",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "trump-xi-erdogan-g20-photo-61a3b0",
+      "title": "美国官员称中方引述特朗普涉台表态不准确",
+      "description": "美国官员17日表示，中国方面会后发布的特朗普涉台表态“不准确”，并重申美国对台政策没有变化。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:58:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/trump-xi-erdogan-g20-photo-61a3b0",
+      "reference": [
+        "朝鲜日报",
+        "世界日报",
+        "澎湃新闻",
+        "韩民族日报"
+      ],
+      "section": "world",
+      "sourceCount": 50,
+      "sources": []
+    },
+    {
+      "id": "china-sets-nuclear-zero-carbon-certificate-rules-b2346e",
+      "title": "中国核电发电量将自2027年获零碳电力证书",
+      "description": "中国国家发展改革委和中国国家能源局于12月17日联合印发通知，规定自2027年起为核电发电量核发零碳电力证书。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:52:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/china-sets-nuclear-zero-carbon-certificate-rules-b2346e",
+      "reference": [
+        "财新"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "fahmi-denies-gps-abandoning-anwar-a36eab",
+      "title": "安华称倒阁行动支持不足未能推翻团结政府",
+      "description": "马来西亚首相安华说，近日有人企图以不经选举的政治操作推翻团结政府，俗称“穿屋顶”，但行动未能获得足够支持。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:51:55+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/fahmi-denies-gps-abandoning-anwar-a36eab",
+      "reference": [
+        "当今大马",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "korea-us-committee-approves-texas-funding-49c84f",
+      "title": "韩美委员会批准向得州电厂拨付76亿美元",
+      "description": "韩国韩美战略投资运营委员会12月18日召开第九次会议，审议通过向美国得州燃气联合循环发电项目拨付第二笔76亿美元投资款。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:45:34+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/korea-us-committee-approves-texas-funding-49c84f",
+      "reference": [
+        "韩民族日报",
+        "中央通訊社"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "richard-glossip-released-after-35-year-sentence-935c15",
+      "title": "奥克拉荷马前死囚获判35年后当庭获释",
+      "description": "奥克拉荷马郡地方法院法官娜塔莉·梅17日判处理查德·格洛西普35年监禁，刑期折抵他已服刑的时间并附加缓刑，格洛西普因此当庭获释。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:44:51+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/richard-glossip-released-after-35-year-sentence-935c15",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "trump-says-disappointed-fed-urges-rate-cuts-795d5c",
+      "title": "特朗普称对美联储失望并要求降息",
+      "description": "美国总统特朗普12月17日在佛罗里达州出席美国商业论坛期间接受前福克斯新闻记者玛丽亚·巴蒂罗莫采访，称自己对美联储“非常失望”，并再次敦促其降息。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:42:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/trump-says-disappointed-fed-urges-rate-cuts-795d5c",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "japan-security-strategy-china-russia-north-korea-cooperation-351327",
+      "title": "日本政府拟敲定新版安保文件并设核潜艇结论期限",
+      "description": "日本政府计划于12月18日傍晚召开内阁会议，通过新版《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:40:16+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-27",
+      "url": "https://kaopu.news/story/2026-11-27/japan-security-strategy-china-russia-north-korea-cooperation-351327",
+      "reference": [
+        "共同网",
+        "联合早报",
+        "德国之声",
+        "日本放送协会"
+      ],
+      "section": "asia",
+      "sourceCount": 37,
+      "sources": []
+    },
+    {
+      "id": "white-house-lawsuits-delay-congress-probes-8c4db9",
+      "title": "美国国会推翻特朗普否决 爱泼斯坦档案法案生效",
+      "description": "美国国会众议院和参议院12月17日先后以压倒性多数推翻总统唐纳德·特朗普对《爱泼斯坦档案透明法案II》的否决，法案因此无需总统签署即成为法律。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:35:12+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/white-house-lawsuits-delay-congress-probes-8c4db9",
+      "reference": [
+        "联合早报",
+        "世界日报",
+        "法广",
+        "公视"
+      ],
+      "section": "us",
+      "sourceCount": 15,
+      "sources": []
+    },
+    {
+      "id": "gps-wins-sarawak-majority-retains-power-2044ab",
+      "title": "砂盟赢得砂拉越州选77席蝉联执政",
+      "description": "12月12日举行的第13届砂拉越州选正式计票结果显示，砂拉越政党联盟（砂盟）赢得州议会82席中的77席，继续执政；联盟主席阿邦佐哈里随后连任砂拉越总理。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:35:10+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/gps-wins-sarawak-majority-retains-power-2044ab",
+      "reference": [
+        "当今大马",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 15,
+      "sources": []
+    },
+    {
+      "id": "holmes-seeks-vacate-four-fraud-convictions-ea1988",
+      "title": "霍姆斯向法院申请撤销四项诈骗定罪",
+      "description": "Theranos创始人伊丽莎白·霍姆斯周四向美国加州北区联邦地区法院申请撤销诈骗定罪，称检方在审判期间扣留关键证据，使她没有获得公平审判。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:30:40+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/holmes-seeks-vacate-four-fraud-convictions-ea1988",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "us-house-passes-porcupine-act-decd21",
+      "title": "台湾空军第三批首波三架F-16V抵达台东志航基地",
+      "description": "台湾空军“凤翔专案”第三批首波3架全新F-16V（Block 70）战机于12月18日飞抵台东志航基地，机号分别为6736、6726和6724。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:29:25+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-17",
+      "url": "https://kaopu.news/story/2026-12-17/us-house-passes-porcupine-act-decd21",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "le-monde-china-underused-data-centers-grow-5a4e47",
+      "title": "《世界报》称中国低负荷数据中心增多",
+      "description": "中央社转述法国国际广播电台（RFI）援引《世界报》的报道说，中国低负荷运行或被废弃的数据中心增多。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:25:21+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/le-monde-china-underused-data-centers-grow-5a4e47",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-tourism-ministry-orders-snow-safety-checks-eb31d2",
+      "title": "中央气象台发布暴雪橙色预警覆盖多地",
+      "description": "中央气象台12月18日10时发布暴雪橙色预警，预警时段为当日14时至19日14时。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:25:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/china-tourism-ministry-orders-snow-safety-checks-eb31d2",
+      "reference": [
+        "澎湃新闻",
+        "财新"
+      ],
+      "section": "china",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "boj-discusses-rate-hike-to-1-5-0b8a56",
+      "title": "日本央行加息至1.5%创31年高位",
+      "description": "日本央行18日决定将政策利率上调0.25个百分点至约1.5%，达到31年来高位。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:22:14+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-17",
+      "url": "https://kaopu.news/story/2026-12-17/boj-discusses-rate-hike-to-1-5-0b8a56",
+      "reference": [
+        "共同网",
+        "澎湃新闻",
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 7,
+      "sources": []
+    },
     {
       "id": "lutnick-shifts-blame-bessent-chip-hearing-cd8e0e",
       "title": "卢特尼克在参院否认对华芯片管制失职",
@@ -28,6 +432,78 @@
       "sources": []
     },
     {
+      "id": "mcgill-students-win-cal-hacks-second-place-4df32e",
+      "title": "麦吉尔大学团队凭助声工具获黑客马拉松二等奖",
+      "description": "2026年10月底，麦吉尔大学四名电子与计算机工程专业学生在加州大学伯克利分校主办的 Cal Hacks 黑客马拉松中，用36小时完成辅助失声者发声的原型“Silent Voice”，获得全场第二名和 Cartesia 最佳应用奖。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:18:59.442000+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/mcgill-students-win-cal-hacks-second-place-4df32e",
+      "reference": [
+        "加拿大国际广播电台"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-mainland-affairs-council-macau-security-report-9c19ae",
+      "title": "台湾陆委会报告指澳门国安成社会重要准则",
+      "description": "台湾陆委会12月18日公布《澳门移交27周年情势研析报告》，称澳门特区政府仍在完善维护国家安全委员会及《司法组织纲要法》等相关制度。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:16:08+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/taiwan-mainland-affairs-council-macau-security-report-9c19ae",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "novo-nordisk-glemway-fda-approval-dd8bd1",
+      "title": "诺和诺德新一代减重药获美国FDA批准",
+      "description": "诺和诺德的新一代减重药Glemway周四获得美国食品药品管理局（FDA）批准，计划于2027年1月在美国全面上市。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:10:10+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/novo-nordisk-glemway-fda-approval-dd8bd1",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "sigmaintell-panelmakers-plan-lunar-new-year-cuts-0479d2",
+      "title": "群智咨询称三大面板厂酝酿春节控产",
+      "description": "据第一财经报道，群智咨询12月17日晚发布的研报称，京东方、TCL华星和惠科正在考虑在2027年春节期间减少液晶电视面板生产。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T03:09:48.872797+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/sigmaintell-panelmakers-plan-lunar-new-year-cuts-0479d2",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "korea-recommends-provisional-antidumping-tariffs-chinese-17c3f5",
       "title": "韩国贸易委员会建议对华乙酸乙酯征临时反倾销税",
       "description": "韩国贸易委员会完成对中国原产乙酸乙酯反倾销案的初步审查，建议韩国财政经济部对相关产品征收4.12%至16.22%的临时反倾销税。",
@@ -46,22 +522,21 @@
       "sources": []
     },
     {
-      "id": "boj-discusses-rate-hike-to-1-5-0b8a56",
-      "title": "日本央行将政策利率上调至1.5%",
-      "description": "日本央行12月18日决定将政策利率上调25个基点至1.5%，符合市场预期。",
+      "id": "taiwan-china-talks-without-1992-consensus-f9f079",
+      "title": "沈有忠称两岸民生事务不必以九二共识为前提",
+      "description": "台湾陆委会副主委沈有忠近日在台北一场座谈会前接受中央社采访时表示，两岸不可能完全没有往来；他以金门与厦门机场协调协议为例，称民生及具体事务不必一概以“九二共识”为协商前提。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-18T03:01:00+00:00",
+      "updatedAt": "2026-12-18T03:00:59+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/boj-discusses-rate-hike-to-1-5-0b8a56",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/taiwan-china-talks-without-1992-consensus-f9f079",
       "reference": [
-        "共同网",
-        "澎湃新闻"
+        "中央通訊社"
       ],
       "section": "asia",
-      "sourceCount": 5,
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -124,6 +599,26 @@
       "sources": []
     },
     {
+      "id": "micron-forecasts-memory-shortages-through-2028-f5f725",
+      "title": "美光预计次季营收达680亿美元",
+      "description": "美光科技于当地时间12月17日公布2027财年第一季度业绩，并预测第二财季营收将达到680亿美元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-18T02:43:46+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/micron-forecasts-memory-shortages-through-2028-f5f725",
+      "reference": [
+        "中央通訊社",
+        "第一财经",
+        "澎湃新闻"
+      ],
+      "section": "tech",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
       "id": "trump-xi-china-oil-refining-deal-a0725e",
       "title": "美国能源部长称美中初步磋商原油输华炼制",
       "description": "美国能源部长克里斯·莱特12月17日表示，美国与中国正就将美国原油运往中国炼制展开初步磋商，相关讨论旨在鼓励能源企业参与。",
@@ -141,25 +636,6 @@
       ],
       "section": "world",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "fahmi-denies-gps-abandoning-anwar-a36eab",
-      "title": "安华称推翻政府行动失败短期内不构成威胁",
-      "description": "马来西亚首相安华称，近期有人试图以不经选举的“穿屋顶”方式推翻其政府，但因未能取得足够支持而失败。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T02:36:38+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/fahmi-denies-gps-abandoning-anwar-a36eab",
-      "reference": [
-        "当今大马",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -181,41 +657,20 @@
       "sources": []
     },
     {
-      "id": "japan-security-strategy-china-russia-north-korea-cooperation-351327",
-      "title": "自民党与维新会就安保三文件修订草案达成一致",
-      "description": "日本自民党与日本维新会于12月17日就修订《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》的政府草案达成一致。",
+      "id": "hong-kong-government-condemns-us-report-08f69f",
+      "title": "港府强烈谴责美国报告批评香港国安治理",
+      "description": "美国国会及行政部门中国问题委员会发布2026年度报告，批评国家安全在香港治理中居于核心位置。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-18T02:30:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/japan-security-strategy-china-russia-north-korea-cooperation-351327",
-      "reference": [
-        "共同网",
-        "联合早报",
-        "德国之声",
-        "日本放送协会"
-      ],
-      "section": "asia",
-      "sourceCount": 36,
-      "sources": []
-    },
-    {
-      "id": "china-sets-nuclear-zero-carbon-certificate-rules-b2346e",
-      "title": "中国两部门明确2027年起核发核电零碳电力证书",
-      "description": "中国国家发展改革委、国家能源局于12月17日联合印发《关于核发核电零碳电力证书的通知》，明确自2027年起为核电发电量核发证书。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T02:25:00+00:00",
+      "updatedAt": "2026-12-18T02:29:35+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/china-sets-nuclear-zero-carbon-certificate-rules-b2346e",
+      "url": "https://kaopu.news/story/2026-12-18/hong-kong-government-condemns-us-report-08f69f",
       "reference": [
-        "财新"
+        "中央通訊社"
       ],
-      "section": "business",
+      "section": "china",
       "sourceCount": 1,
       "sources": []
     },
@@ -427,67 +882,6 @@
       "sources": []
     },
     {
-      "id": "jensen-huang-admits-affair-security-lapse-0ff8d9",
-      "title": "英伟达据报拟与海外云商分享GPU租金",
-      "description": "据《世界日报》援引彭博社报道，英伟达已向美国以外的区域云服务商提出一套新安排：以多年期合约提供Vera Rubin 200系统，由英伟达保留设备所有权，并按云服务商向客户收取的GPU租金分成。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T01:45:49.689499+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-11",
-      "url": "https://kaopu.news/story/2026-12-11/jensen-huang-admits-affair-security-lapse-0ff8d9",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "第一财经",
-        "纽约时报"
-      ],
-      "section": "us",
-      "sourceCount": 24,
-      "sources": []
-    },
-    {
-      "id": "micron-forecasts-memory-shortages-through-2028-f5f725",
-      "title": "美光公布创纪录业绩后股价盘后一度跌9%",
-      "description": "美光科技当地时间12月17日公布2027财年第一季度业绩，营收创纪录，并给出高于市场平均预期的下一季度指引。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T01:38:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/micron-forecasts-memory-shortages-through-2028-f5f725",
-      "reference": [
-        "中央通訊社",
-        "第一财经",
-        "澎湃新闻"
-      ],
-      "section": "tech",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "bessent-bars-china-advanced-chip-exports-094654",
-      "title": "贝森特称美国对华芯片出口上限为英伟达H200",
-      "description": "美国财政部长斯 Scott·贝森特12月16日在迈阿密举行的美国商业论坛访谈中表示，英伟达H200是美国对华出口芯片的上限，美国不会向中国提供更先进的产品。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T01:36:20+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/bessent-bars-china-advanced-chip-exports-094654",
-      "reference": [
-        "联合早报",
-        "中央通訊社",
-        "韩民族日报"
-      ],
-      "section": "ai",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "japan-november-core-cpi-rises-2-6-percent-22dabb",
       "title": "日本11月核心通胀同比加快至2.6%",
       "description": "日本总务省18日公布，2026年11月剔除生鲜食品后的全国消费者物价指数为103.7（2025年为100），同比上涨2.6%，高于10月的2.2%，符合市场预期。",
@@ -508,27 +902,6 @@
       "sources": []
     },
     {
-      "id": "senate-passes-china-auto-ban-through-2042-334140",
-      "title": "美国国会通过法案拟禁中国相关汽车至2042年",
-      "description": "美国国会众议院12月17日以405票赞成、7票反对通过《2026年联网汽车安全法》，参议院前一天已一致通过。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T01:31:59+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/senate-passes-china-auto-ban-through-2042-334140",
-      "reference": [
-        "联合早报",
-        "中央通訊社",
-        "日本放送协会",
-        "德国之声"
-      ],
-      "section": "china",
-      "sourceCount": 8,
-      "sources": []
-    },
-    {
       "id": "china-gaming-studios-hire-african-delta-force-players-31a5a4",
       "title": "中国游戏工作室赴非洲雇人代跑刀拓展业务",
       "description": "中国游戏工作室在肯尼亚等非洲国家招募年轻人，为中国玩家在《三角洲行动》中搜集装备，以较低的人力成本经营“跑刀”服务。",
@@ -544,27 +917,6 @@
       ],
       "section": "tech",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "white-house-lawsuits-delay-congress-probes-8c4db9",
-      "title": "美国国会推翻特朗普否决 爱泼斯坦法案生效",
-      "description": "当地时间12月17日，美国国会众参两院以跨党派多数推翻特朗普对《爱泼斯坦档案透明法案》的否决，法案正式生效。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T01:20:48+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/white-house-lawsuits-delay-congress-probes-8c4db9",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "法广",
-        "公视"
-      ],
-      "section": "us",
-      "sourceCount": 13,
       "sources": []
     },
     {
@@ -660,27 +1012,6 @@
       "sources": []
     },
     {
-      "id": "trump-xi-erdogan-g20-photo-61a3b0",
-      "title": "美国国务院称中方引述特朗普涉台言论不准确",
-      "description": "美国国务院表示，中国外交部对美国总统唐纳德·特朗普涉台言论的引述不准确，并重申美国对台政策没有改变。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T00:53:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/trump-xi-erdogan-g20-photo-61a3b0",
-      "reference": [
-        "朝鲜日报",
-        "世界日报",
-        "澎湃新闻",
-        "韩民族日报"
-      ],
-      "section": "world",
-      "sourceCount": 47,
-      "sources": []
-    },
-    {
       "id": "trump-cuba-military-plan-awaits-approval-07e43a",
       "title": "古巴更新防御计划应对潜在军事攻击",
       "description": "古巴宣布更新防御计划并加强军事准备，以应对潜在空袭或其他攻击。",
@@ -759,24 +1090,6 @@
       ],
       "section": "world",
       "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "french-born-panda-twins-return-china-207b78",
-      "title": "旅法大熊猫双胞胎平安抵达成都回国",
-      "description": "旅法大熊猫双胞胎“欢黎黎”和“圆嘟嘟”于12月18日7时04分乘包机平安抵达四川成都，结束五年旅法生涯。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T00:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/french-born-panda-twins-return-china-207b78",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "life",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -930,25 +1243,6 @@
       "sources": []
     },
     {
-      "id": "lutnick-says-trade-team-paused-china-export-controls-e5df1c",
-      "title": "卢特尼克称美贸易团队为稀土供应暂停对华出口管制",
-      "description": "美国商务部长霍华德·卢特尼克12月17日在参议院银行委员会作证说，特朗普政府贸易团队为维持中国稀土供应，在对华谈判期间暂停了一项出口管制规定。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T23:19:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/lutnick-says-trade-team-paused-china-export-controls-e5df1c",
-      "reference": [
-        "世界日报",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "russian-zaporizhzhia-image-ai-watermark-3e3749",
       "title": "网传俄军抵达扎波罗热地标图片被检出AI痕迹",
       "description": "一张声称俄罗斯第45独立近卫特种侦察旅已抵达扎波罗热市入口地标的照片，被澎湃新闻核查发现带有谷歌AI生成内容的标识，且画面与实景存在差异。",
@@ -1084,25 +1378,6 @@
       ],
       "section": "china",
       "sourceCount": 9,
-      "sources": []
-    },
-    {
-      "id": "china-tourism-ministry-orders-snow-safety-checks-eb31d2",
-      "title": "中央气象台发布三项预警多地将有强降雪和冰冻",
-      "description": "中央气象台12月18日6时发布暴雪黄色预警、冰冻黄色预警，并继续发布低温蓝色预警。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T22:50:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/china-tourism-ministry-orders-snow-safety-checks-eb31d2",
-      "reference": [
-        "澎湃新闻",
-        "财新"
-      ],
-      "section": "china",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -2201,43 +2476,6 @@
       "sources": []
     },
     {
-      "id": "bank-of-england-holds-rate-four-percent-9e0694",
-      "title": "英国央行以5比4票维持基准利率在4.0%",
-      "description": "英国央行货币政策委员会12月17日以5票赞成、4票反对，决定将基准利率维持在4.0%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T13:02:04+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/bank-of-england-holds-rate-four-percent-9e0694",
-      "reference": [
-        "中央通訊社",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "peru-residents-sue-rwe-flood-costs-dde647",
-      "title": "秘鲁四名居民起诉RWE分摊防洪费用",
-      "description": "4名秘鲁居民在德国环保组织Germanwatch协助下，已向德国能源企业RWE提告，要求其按排放比例分担安第斯山脉冰河湖的防洪工程费用。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T13:01:02+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/peru-residents-sue-rwe-flood-costs-dde647",
-      "reference": [
-        "公视"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "liu-flexible-silicon-solar-cells-orbit-e93106",
       "title": "刘文柱团队柔性硅电池在轨运行近半年",
       "description": "中国科学院上海微系统与信息技术研究所刘文柱团队研发的柔性单晶硅太阳电池组件，已在距地面500千米的轨道连续运行近六个月，原始下传数据显示衰减不足2%。",
@@ -2426,100 +2664,6 @@
       ],
       "section": "asia",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "us-house-passes-porcupine-act-decd21",
-      "title": "台湾空军第三批F-16V首波3架将于18日抵台",
-      "description": "台湾空军向美国采购的第三批F-16V战机共6架，交付安排定于12月18日展开。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T12:23:11+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/us-house-passes-porcupine-act-decd21",
-      "reference": [
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "taiwan-school-affairs-meeting-exit-plan-b15f04",
-      "title": "教育部推动校事会议退场并简化案件处理程序",
-      "description": "台湾教育部12月17日召集教师、家长、校长及儿童与青少年团体等20多个团体举行咨询会。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T12:22:09+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/taiwan-school-affairs-meeting-exit-plan-b15f04",
-      "reference": [
-        "公视",
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "police-seek-three-air-force-drug-suspects-58b3c3",
-      "title": "马来西亚警方押回德卫乌丁后获准延扣六天",
-      "description": "马来西亚警方17日早上将空军贩毒案关键涉案者德卫乌丁从印尼押送回国，沙亚南推事庭随后批准延扣他六天协助调查。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T12:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/police-seek-three-air-force-drug-suspects-58b3c3",
-      "reference": [
-        "当今大马",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 20,
-      "sources": []
-    },
-    {
-      "id": "south-korea-plans-coal-power-phaseout-30d00c",
-      "title": "韩国政府计划2040年前停运全部大型燃煤机组",
-      "description": "韩国气候与环境部门12月17日公布燃煤发电中长期路线图。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T12:10:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/south-korea-plans-coal-power-phaseout-30d00c",
-      "reference": [
-        "朝鲜日报",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "taiwan-life-cyberattack-data-leak-f49de1",
-      "title": "台湾人寿遭网络攻击逾54万人个人信息外泄",
-      "description": "台湾人寿和新光人寿近期发生信息安全事件。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T12:01:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/taiwan-life-cyberattack-data-leak-f49de1",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2713,24 +2857,6 @@
       ],
       "section": "us",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "los-angeles-protects-mixed-status-housing-subsidies-bd9bb3",
-      "title": "洛杉矶联合援助混合身份家庭保住房补助资格",
-      "description": "洛杉矶市长拉曼与市府、县府相关机构宣布整合法律行动、居民宣导和社区资源，帮助受联邦住房新规影响的混合身份家庭继续获得住房补助。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/los-angeles-protects-mixed-status-housing-subsidies-bd9bb3",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3107,24 +3233,6 @@
       ],
       "section": "ai",
       "sourceCount": 7,
-      "sources": []
-    },
-    {
-      "id": "meta-launches-teen-safety-protections-cc34c5",
-      "title": "Meta在美国推出首批青少年平台保护措施",
-      "description": "Meta周三在美国为Instagram和Facebook推出首批青少年保护设置。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-17T06:45:47+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/meta-launches-teen-safety-protections-cc34c5",
-      "reference": [
-        "英国广播公司"
-      ],
-      "section": "us",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3652,25 +3760,6 @@
       "sources": []
     },
     {
-      "id": "caijing-forum-addresses-ai-power-demand-d99af5",
-      "title": "《财经》年会圆桌讨论算力用电保障方案",
-      "description": "《财经》年会近日举行人工智能与能源议题圆桌，多位行业人士围绕算力增长带来的电力需求，讨论电力规划、投资机制和数据中心供电方式。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T23:17:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/caijing-forum-addresses-ai-power-demand-d99af5",
-      "reference": [
-        "第一财经",
-        "澎湃新闻"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "wang-feiteng-warns-china-glacier-tipping-point-e34638",
       "title": "澎湃新闻年会聚焦气候风险与绿色转型",
       "description": "澎湃新闻于12月16日在北京举办“澎湃地球·2026责任践行者年会”，政府及国际组织代表、科研机构、企业和公益组织代表围绕气候风险、绿色转型与社会责任交流行动方案。",
@@ -3946,24 +4035,6 @@
       "sources": []
     },
     {
-      "id": "vaxart-norovirus-vaccine-asia-license-d6bb86",
-      "title": "高端疫苗获Vaxart诺罗病毒疫苗亚洲授权",
-      "description": "高端疫苗于12月15日宣布与美国生物技术公司Vaxart达成协议，获得其口服诺罗病毒疫苗在亚洲15个市场的独家开发和商业化权利。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T11:11:45+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/vaxart-norovirus-vaccine-asia-license-d6bb86",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "hochul-funds-subway-gate-upgrades-200-stations-cf3e1f",
       "title": "胡楚追加3.5亿美元将新闸门计划扩至200站",
       "description": "纽约州州长胡楚12月15日宣布，州政府将追加3.5亿美元，支持大都会运输署（MTA）在原定改装的150座地铁站之外，再增加50座。",
@@ -3981,24 +4052,6 @@
       ],
       "section": "life",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "meta-bangkok-bans-245000-scam-accounts-417668",
-      "title": "Meta在曼谷行动封禁24.5万个疑似诈骗账号",
-      "description": "Meta在12月2日至4日于曼谷开展的第五次跨国联合执法行动中，关闭脸书和Instagram上超过24.5万个与诈骗团伙有关的账号。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/meta-bangkok-bans-245000-scam-accounts-417668",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "tech",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -4034,24 +4087,6 @@
         "中央通訊社"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "foxconn-dell-ai-computing-equipment-purchase-25bb1d",
-      "title": "亚湾超算斥资273.26亿元向戴尔购置算力设备",
-      "description": "鸿海代子公司亚湾超算公告，向荷兰商戴尔企业台湾分公司取得算力集群及配套设备，投资额为新台币273.26亿元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T10:47:19+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/foxconn-dell-ai-computing-equipment-purchase-25bb1d",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "tech",
       "sourceCount": 1,
       "sources": []
     },
