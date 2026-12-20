@@ -1,28 +1,281 @@
 {
   "details": {
     "date": "2026-12-20",
-    "timestamp": 1797744030,
+    "timestamp": 1797747396,
     "totalPages": 1,
-    "total": 272
+    "total": 271
   },
   "stories": [
     {
-      "id": "japan-kanto-koshin-heavy-snow-warning-c26e7a",
-      "title": "日本气象厅发布关东甲信地区大雪预警",
-      "description": "日本气象厅12月20日发布大雪预警，称受日本以南低压系统向东北移动影响，东京所在的关东地区及长野、山梨县自当日下午起将有降雪。",
+      "id": "nvidia-board-reinstates-huang-after-security-assurance-cb9e79",
+      "title": "英伟达董事会投票让黄仁勋复任首席执行官",
+      "description": "英伟达董事会于11月23日全体表决，同意黄仁勋重新担任首席执行官。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-20T04:16:00+00:00",
+      "updatedAt": "2026-12-20T05:20:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-19",
+      "url": "https://kaopu.news/story/2026-12-19/nvidia-board-reinstates-huang-after-security-assurance-cb9e79",
+      "reference": [
+        "世界日报",
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "hokkaido-offshore-earthquake-magnitude-7-2-a3947a",
+      "title": "日本地震调查委员会提醒民众防范北海道后续强震",
+      "description": "日本政府地震调查委员会评估认为，北海道东部近海发生7.4级地震后，未来一周左右仍须防范后续强震及海啸。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T05:17:32+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/hokkaido-offshore-earthquake-magnitude-7-2-a3947a",
+      "reference": [
+        "澎湃新闻",
+        "共同网",
+        "联合早报",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "japan-security-strategy-china-russia-north-korea-cooperation-351327",
+      "title": "日本敲定安保三文件防卫预算增至66.3万亿日元",
+      "description": "日本政府12月18日敲定新版《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T05:17:23+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-27",
+      "url": "https://kaopu.news/story/2026-11-27/japan-security-strategy-china-russia-north-korea-cooperation-351327",
+      "reference": [
+        "共同网",
+        "联合早报",
+        "德国之声",
+        "日本放送协会"
+      ],
+      "section": "asia",
+      "sourceCount": 66,
+      "sources": []
+    },
+    {
+      "id": "us-adds-megaspeed-indonesia-export-control-list-ef08cd",
+      "title": "美国商务部将47个实体列入出口管制清单",
+      "description": "美国商务部工业与安全局（BIS）12月18日宣布，将来自12个国家和地区的47个实体列入出口管制清单，称这些对象参与或可能参与把用于开发先进人工智能技术的芯片和服务器转交给未经授权的最终用户。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T05:17:12+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/us-adds-megaspeed-indonesia-export-control-list-ef08cd",
+      "reference": [
+        "世界日报",
+        "中央通訊社",
+        "当今大马",
+        "公视"
+      ],
+      "section": "world",
+      "sourceCount": 11,
+      "sources": []
+    },
+    {
+      "id": "world-ai-cooperation-organization-launches-956783",
+      "title": "世界人工智能合作组织在上海启动实体运营",
+      "description": "世界人工智能合作组织12月19日在上海举行理事会首次全体会议，并宣布启动实体化运行。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T05:17:05+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-19",
+      "url": "https://kaopu.news/story/2026-12-19/world-ai-cooperation-organization-launches-956783",
+      "reference": [
+        "联合早报",
+        "第一财经",
+        "中央通訊社",
+        "日本放送协会"
+      ],
+      "section": "ai",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "japan-kanto-koshin-heavy-snow-warning-c26e7a",
+      "title": "日本气象厅预报关东甲信等地将出现大雪",
+      "description": "日本气象厅预测，受低气压影响，关东甲信地区和静冈县山区从12月20日午后至21日早晨将有大雪，东京23区及关东南部平原也可能积雪。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T05:16:49+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-20",
       "url": "https://kaopu.news/story/2026-12-20/japan-kanto-koshin-heavy-snow-warning-c26e7a",
       "reference": [
         "共同网",
+        "联合早报",
+        "日本放送协会"
+      ],
+      "section": "asia",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "us-house-passes-porcupine-act-taiwan-arms-sales-2eb0e0",
+      "title": "美国国会通过法案要求扩大对台民用太空合作",
+      "description": "美国国会参众两院先后通过《2026年美国国家航空暨太空总署授权法案》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T05:05:25+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/us-house-passes-porcupine-act-taiwan-arms-sales-2eb0e0",
+      "reference": [
+        "世界日报",
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "us",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "taiwan-ai-government-network-over-100-million-intrusions-e1bbf9",
+      "title": "台湾资安署称AI助长网攻政府网络7月受侵逾亿次",
+      "description": "台湾数位发展部资安署指出，AI工具降低网络攻击成本并扩大攻击规模。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T05:04:26+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/taiwan-ai-government-network-over-100-million-intrusions-e1bbf9",
+      "reference": [
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "netanyahu-calls-protests-oust-eisenkot-government-777499",
+      "title": "特拉维夫亲内塔尼亚胡示威者与警方发生冲突",
+      "description": "12月19日晚，数千名亲内塔尼亚胡示威者聚集在特拉维夫市中心卡普兰街一带，抗议艾森科特领导的新政府。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T05:03:25+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-17",
+      "url": "https://kaopu.news/story/2026-12-17/netanyahu-calls-protests-oust-eisenkot-government-777499",
+      "reference": [
+        "联合早报",
+        "澎湃新闻",
+        "公视"
+      ],
+      "section": "world",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "huang-kuo-chang-reelected-tpp-chair-fec4b4",
+      "title": "黄国昌成功连任台湾民众党党主席",
+      "description": "台湾民众党12月19日举行党主席和党员代表选举，采用党员线上投票。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T05:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/huang-kuo-chang-reelected-tpp-chair-fec4b4",
+      "reference": [
+        "中央通訊社",
         "联合早报"
       ],
       "section": "asia",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "moutai-2027-consignment-competition-commission-incentives-e35263",
+      "title": "茅台2027年代售将推赛马并实行超额累进佣金激励",
+      "description": "茅台集团党委副书记、总经理王莉于12月16日至18日在广州、郑州主持茅台酒渠道商座谈会，近300名来自广东、河南、山东、北京、湖北和陕西的渠道商代表参加。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T04:57:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/moutai-2027-consignment-competition-commission-incentives-e35263",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "zto-suspends-branch-international-business-e2a9f1",
+      "title": "中通暂停涉事网点国际业务并配合调查",
+      "description": "中通12月20日宣布，针对部分线上女装店把青岛发货伪装成韩国直邮的问题，已成立专项组开展自查，并将配合相关部门调查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T04:54:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/zto-suspends-branch-international-business-e2a9f1",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "life",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "han-wenshu-sets-local-debt-deadlines-7d4edb",
+      "title": "韩文秀提出地方政府隐性债务2028年底前清零",
+      "description": "第18届中国经济年会于2026年12月20日在北京举行。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T04:47:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/han-wenshu-sets-local-debt-deadlines-7d4edb",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "malaysia-government-raises-cybersecurity-readiness-42f7b8",
+      "title": "马来西亚政府提高网络安全戒备应对威胁",
+      "description": "马来西亚政府提高了防范网络威胁的戒备水平。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T04:24:57+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/malaysia-government-raises-cybersecurity-readiness-42f7b8",
+      "reference": [
+        "当今大马"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -80,24 +333,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "han-wenshu-sets-local-debt-deadlines-7d4edb",
-      "title": "韩文秀明确地方政府债务化解期限要求",
-      "description": "第18届中国经济年会12月20日在北京举行。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T03:57:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/han-wenshu-sets-local-debt-deadlines-7d4edb",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 5,
       "sources": []
     },
     {
@@ -173,25 +408,6 @@
       ],
       "section": "china",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "netanyahu-calls-protests-oust-eisenkot-government-777499",
-      "title": "特拉维夫反政府示威冲突致六名警察受伤",
-      "description": "12月19日晚，数千名示威者聚集在特拉维夫市中心反对艾森科特政府，数百名示威者与警方发生冲突，造成6名警察受伤。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T03:26:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/netanyahu-calls-protests-oust-eisenkot-government-777499",
-      "reference": [
-        "联合早报",
-        "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -541,27 +757,6 @@
       "sources": []
     },
     {
-      "id": "japan-security-strategy-china-russia-north-korea-cooperation-351327",
-      "title": "日本通过新版安保三文件将五年防卫费定为66万亿日元",
-      "description": "日本政府12月18日在临时内阁会议上通过新版“安保三文件”，将2027至2031财年的防卫费总额定为约66.3万亿日元，较上一轮五年计划的约43万亿日元增加约54%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T00:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/japan-security-strategy-china-russia-north-korea-cooperation-351327",
-      "reference": [
-        "共同网",
-        "联合早报",
-        "德国之声",
-        "日本放送协会"
-      ],
-      "section": "asia",
-      "sourceCount": 65,
-      "sources": []
-    },
-    {
       "id": "trump-extends-china-election-probe-january-2027-793ccd",
       "title": "特朗普延长中国干预美国大选调查期限",
       "description": "特朗普宣布将白宫政府透明度专案小组的工作期限从原定的2026年12月31日延至2027年1月28日。",
@@ -575,45 +770,6 @@
       "reference": [
         "世界日报",
         "联合早报"
-      ],
-      "section": "us",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "world-ai-cooperation-organization-launches-956783",
-      "title": "世界人工智能合作组织在上海正式投入实体化运行",
-      "description": "世界人工智能合作组织理事会全体会议12月19日在上海举行。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T23:42:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/world-ai-cooperation-organization-launches-956783",
-      "reference": [
-        "联合早报",
-        "第一财经",
-        "中央通訊社"
-      ],
-      "section": "ai",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "us-house-passes-porcupine-act-taiwan-arms-sales-2eb0e0",
-      "title": "美国国会通过法案寻求扩大对台太空合作",
-      "description": "美国国会众参两院先后通过《2026年美国国家航空暨太空总署授权法案》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T23:37:01+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/us-house-passes-porcupine-act-taiwan-arms-sales-2eb0e0",
-      "reference": [
-        "世界日报",
-        "中央通訊社"
       ],
       "section": "us",
       "sourceCount": 3,
@@ -1594,27 +1750,6 @@
       "sources": []
     },
     {
-      "id": "us-adds-megaspeed-indonesia-export-control-list-ef08cd",
-      "title": "美国将47个实体列入出口管制清单",
-      "description": "美国商务部工业与安全局（BIS）于当地时间12月18日公布出口管制措施，将涉及12个国家和地区的47个实体列入实体清单，措施于12月19日生效。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T11:15:46+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/us-adds-megaspeed-indonesia-export-control-list-ef08cd",
-      "reference": [
-        "世界日报",
-        "中央通訊社",
-        "当今大马",
-        "公视"
-      ],
-      "section": "world",
-      "sourceCount": 10,
-      "sources": []
-    },
-    {
       "id": "urumqi-confirms-three-mers-cases-ff134f",
       "title": "乌鲁木齐确诊3例MERS病例一人死亡",
       "description": "新疆乌鲁木齐市确诊3例中东呼吸综合征（MERS）病例，其中1人死亡。",
@@ -2195,27 +2330,6 @@
       "sources": []
     },
     {
-      "id": "hokkaido-offshore-earthquake-magnitude-7-2-a3947a",
-      "title": "日本发布北海道及三陆近海后发地震提醒",
-      "description": "日本北海道东部外海12月18日21时55分左右发生地震。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T08:32:02+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/hokkaido-offshore-earthquake-magnitude-7-2-a3947a",
-      "reference": [
-        "澎湃新闻",
-        "共同网",
-        "联合早报",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 9,
-      "sources": []
-    },
-    {
       "id": "state-department-somali-refugees-deportation-bbd264",
       "title": "美国国务院认定无绿卡索马里难民可被遣返",
       "description": "美国国务院认定，未取得合法永久居留身份的索马里难民对美国外交政策造成严重不利后果，为美国国土安全部启动遣返程序提供依据。",
@@ -2421,43 +2535,6 @@
       ],
       "section": "business",
       "sourceCount": 20,
-      "sources": []
-    },
-    {
-      "id": "miller-deploys-europe-visa-review-teams-95b488",
-      "title": "据报米勒派60名移民官赴欧复审全球签证",
-      "description": "据世界日报报道，POLITICO取得的一份标注为8月的美国官方内部电邮显示，时任美国国土安全顾问兼白宫副幕僚长、现任白宫幕僚长Stephen Miller下令，在伦敦、罗马和巴黎设立三个“签证诚信小组”。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T06:30:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/miller-deploys-europe-visa-review-teams-95b488",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nvidia-board-reinstates-huang-after-security-assurance-cb9e79",
-      "title": "英伟达董事会解释黄仁勋复职决定",
-      "description": "英伟达董事会在12月16日致美国民主党参议员科里·布克的信中解释，黄仁勋回任首席执行官，是因为当时没有明显的接替人选，董事会也担心公司失去他后的发展前景。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T06:27:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/nvidia-board-reinstates-huang-after-security-assurance-cb9e79",
-      "reference": [
-        "世界日报",
-        "联合早报"
-      ],
-      "section": "us",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -3214,42 +3291,6 @@
       "sources": []
     },
     {
-      "id": "yukio-hatoyama-worries-japan-military-expansion-e05d9d",
-      "title": "鸠山由纪夫担忧日本政府扩充军力",
-      "description": "日本前首相鸠山由纪夫近日在马来西亚参加活动期间接受总台记者采访，表达了对日本政府相关军事举措的担忧。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T15:54:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/yukio-hatoyama-worries-japan-military-expansion-e05d9d",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "hatoyama-rejects-nanjing-incident-label-8eda92",
-      "title": "鸠山由纪夫就日军南京暴行向中国民众致歉",
-      "description": "日本前首相鸠山由纪夫近日在马来西亚槟城举行的国际和平论坛上，就日军在南京犯下的暴行向中国民众致歉，并敦促日本首相高市早苗及日本政府尽早认识并纠正错误言论。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T15:53:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/hatoyama-rejects-nanjing-incident-label-8eda92",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "liang-chaoping-expelled-party-membership-7088d8",
       "title": "中国民航局原纪检组组长梁潮平被开除党籍",
       "description": "中国民用航空局原党组成员、纪检组组长梁潮平被开除党籍。",
@@ -3321,47 +3362,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "taiwan-justice-agencies-delay-flight-prevention-bill-f331f9",
-      "title": "桥头地院裁定延长涉共谍案主播林宸佑羁押",
-      "description": "台湾桥头地方法院12月17日裁定延长前中天新闻主播林宸佑的羁押，并禁止会见。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T14:09:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/taiwan-justice-agencies-delay-flight-prevention-bill-f331f9",
-      "reference": [
-        "公视",
-        "中央通訊社",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "boj-discusses-rate-hike-to-1-5-0b8a56",
-      "title": "日本央行加息至1.5%创31年新高",
-      "description": "日本央行12月18日决定将政策利率上调25个基点，从约1.25%升至约1.5%，表决结果为7票赞成、2票反对。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T14:05:59+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/boj-discusses-rate-hike-to-1-5-0b8a56",
-      "reference": [
-        "共同网",
-        "澎湃新闻",
-        "中央通訊社",
-        "法广"
-      ],
-      "section": "asia",
-      "sourceCount": 16,
       "sources": []
     },
     {
@@ -3998,24 +3998,6 @@
         "世界日报"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "openai-anthropic-fund-san-francisco-housing-2aad09",
-      "title": "OpenAI与Anthropic出资助旧金山住宅项目开工",
-      "description": "OpenAI和Anthropic于12月10日宣布，承诺合计投入2亿美元，参与一项总规模为2.4亿美元的旧金山住房基金。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T06:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/openai-anthropic-fund-san-francisco-housing-2aad09",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "ai",
       "sourceCount": 1,
       "sources": []
     },
