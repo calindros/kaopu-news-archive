@@ -1,19 +1,58 @@
 {
   "details": {
     "date": "2026-12-20",
-    "timestamp": 1797755944,
+    "timestamp": 1797759094,
     "totalPages": 1,
-    "total": 269
+    "total": 270
   },
   "stories": [
     {
-      "id": "han-wenshu-sets-local-debt-deadlines-7d4edb",
-      "title": "韩文秀介绍2027年经济政策安排",
-      "description": "第18届中国经济年会（2026—2027）在北京举行。",
+      "id": "us-adds-megaspeed-indonesia-export-control-list-ef08cd",
+      "title": "美国将47个实体列入出口管制清单",
+      "description": "美国商务部工业与安全局（BIS）12月18日宣布，将47个企业及个人列入出口管制实体清单，涉及12个国家和地区，包括台湾、日本及多个东南亚国家和地区。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-20T07:34:00+00:00",
+      "updatedAt": "2026-12-20T08:14:52+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/us-adds-megaspeed-indonesia-export-control-list-ef08cd",
+      "reference": [
+        "世界日报",
+        "中央通訊社",
+        "当今大马",
+        "公视"
+      ],
+      "section": "world",
+      "sourceCount": 12,
+      "sources": []
+    },
+    {
+      "id": "malaysia-raises-cyber-threat-alert-level-205431",
+      "title": "马来西亚收紧三类电子支付单笔限额至1万令吉",
+      "description": "马来西亚自12月19日起对三类电子支付和即时转账实施临时限额，个人及企业客户每笔交易不得超过1万令吉，措施持续至另行通知。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T08:11:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-19",
+      "url": "https://kaopu.news/story/2026-12-19/malaysia-raises-cyber-threat-alert-level-205431",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "han-wenshu-sets-local-debt-deadlines-7d4edb",
+      "title": "韩文秀介绍中国2027年经济政策部署",
+      "description": "第18届中国经济年会12月20日在北京举行。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T08:06:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-20",
       "url": "https://kaopu.news/story/2026-12-20/han-wenshu-sets-local-debt-deadlines-7d4edb",
@@ -24,7 +63,104 @@
         "联合早报"
       ],
       "section": "china",
-      "sourceCount": 12,
+      "sourceCount": 13,
+      "sources": []
+    },
+    {
+      "id": "hu-bing-former-deputy-director-probed-901698",
+      "title": "国家文物局原党组成员、副局长胡冰正接受审查调查",
+      "description": "胡冰曾在国家文物局担任党组成员、副局长。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T08:01:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/hu-bing-former-deputy-director-probed-901698",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "japan-security-strategy-china-russia-north-korea-cooperation-351327",
+      "title": "日本敲定新版安保三文件并扩充防卫预算",
+      "description": "日本政府12月18日敲定新版《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》，确定扩大防卫投入，并加强远程打击和持续作战能力。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T07:50:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-27",
+      "url": "https://kaopu.news/story/2026-11-27/japan-security-strategy-china-russia-north-korea-cooperation-351327",
+      "reference": [
+        "共同网",
+        "联合早报",
+        "德国之声",
+        "日本放送协会"
+      ],
+      "section": "asia",
+      "sourceCount": 68,
+      "sources": []
+    },
+    {
+      "id": "china-snow-ice-cancels-flights-d580f3",
+      "title": "长三角及华中多地机场航班运行逐步恢复",
+      "description": "经历一轮雨雪冰冻天气后，长三角及华中多地机场航班运行于12月20日逐步恢复。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T07:49:51.812081+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-19",
+      "url": "https://kaopu.news/story/2026-12-19/china-snow-ice-cancels-flights-d580f3",
+      "reference": [
+        "中央通訊社",
+        "第一财经"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "houthis-drone-strikes-jeddah-khazeen-gas-155a01",
+      "title": "沙特联军称胡塞无人机袭击吉达哈津燃气公司",
+      "description": "沙特联军称，也门胡塞武装发射无人机，袭击沙特红海城市吉达的哈津燃气公司。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T07:39:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/houthis-drone-strikes-jeddah-khazeen-gas-155a01",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "koizumi-launches-special-inspection-soldier-death-da8c64",
+      "title": "共同社调查显示66.4%认为自卫队文官统制动摇",
+      "description": "共同社12月20日公布的日本全国电话调查显示，66.4%的受访者认为陆上自卫队三等陆尉死亡案反映出自卫队文官统制原则正在动摇；这一比例包括选择“相对而言动摇”的受访者。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T07:21:28+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/koizumi-launches-special-inspection-soldier-death-da8c64",
+      "reference": [
+        "共同网",
+        "日本放送协会",
+        "联合早报",
+        "澎湃新闻"
+      ],
+      "section": "asia",
+      "sourceCount": 14,
       "sources": []
     },
     {
@@ -44,6 +180,43 @@
       ],
       "section": "world",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "fahmi-denies-gps-abandoning-anwar-a36eab",
+      "title": "安华证实推翻政府行动因支持不足失败",
+      "description": "马来西亚首相安华12月17日证实，近日有人试图以所谓“戳穿屋顶”的方式推翻团结政府，但因无法争取到多数议员支持而失败。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T07:19:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/fahmi-denies-gps-abandoning-anwar-a36eab",
+      "reference": [
+        "当今大马",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 20,
+      "sources": []
+    },
+    {
+      "id": "kyodo-poll-takaichi-cabinet-approval-50-point-3-645eb3",
+      "title": "共同社调查显示高市内阁支持率达50.3%",
+      "description": "共同社于2026年12月19日至20日开展全国电话舆论调查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T07:15:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/kyodo-poll-takaichi-cabinet-approval-50-point-3-645eb3",
+      "reference": [
+        "共同网"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -82,6 +255,26 @@
       ],
       "section": "us",
       "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "kuomintang-caucus-sets-2028-nomination-deadline-91e60a",
+      "title": "国民党立法院党团要求2027年3月中前敲定总统人选",
+      "description": "中国国民党立法院党团要求党中央在2027年3月中旬前完成2028年总统候选人提名，并主张由候选人决定不分区立委提名名单及排序，同时推动国民党与台湾民众党合作，推出有胜选机会的正、副总统候选人。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T06:46:40+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/kuomintang-caucus-sets-2028-nomination-deadline-91e60a",
+      "reference": [
+        "中央通訊社",
+        "联合早报",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 13,
       "sources": []
     },
     {
@@ -139,6 +332,24 @@
       ],
       "section": "us",
       "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "mamdani-prioritizes-195-nyc-roads-add2cd",
+      "title": "曼达尼公布纽约195段道路安全改造优先名单",
+      "description": "纽约市长曼达尼（Zohran Mamdani）12月18日公布一份包含195段道路的安全改造优先名单。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T06:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/mamdani-prioritizes-195-nyc-roads-add2cd",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -217,6 +428,25 @@
       ],
       "section": "life",
       "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "vance-booed-young-conservatives-americafest-992523",
+      "title": "范斯在青年保守派大会遭嘘声质疑",
+      "description": "美国副总统范斯12月19日在亚利桑那州凤凰城出席美国转折点（Turning Point USA）年度大会AmericaFest并发表演说。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T06:27:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/vance-booed-young-conservatives-americafest-992523",
+      "reference": [
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 3,
       "sources": []
     },
     {
@@ -333,6 +563,25 @@
       ],
       "section": "ai",
       "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "bloomberg-madison-huang-nvidia-influence-ca70a4",
+      "title": "彭博称黄敏珊影响力已超出营销职务",
+      "description": "英伟达首席执行官黄仁勋的女儿黄敏珊，名义上负责活动策划和营销，实际影响力却已超出职务范围。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-20T06:20:31+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/bloomberg-madison-huang-nvidia-influence-ca70a4",
+      "reference": [
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "ai",
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -713,26 +962,6 @@
       "sources": []
     },
     {
-      "id": "kuomintang-caucus-sets-2028-nomination-deadline-91e60a",
-      "title": "郑丽文回应党团提名要求称将依制度办理",
-      "description": "台湾国民党立法院党团要求党中央在2027年3月中旬前完成2028年总统候选人提名，并推动与台湾民众党合作推出正、副总统候选人。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T05:51:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/kuomintang-caucus-sets-2028-nomination-deadline-91e60a",
-      "reference": [
-        "中央通訊社",
-        "联合早报",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 12,
-      "sources": []
-    },
-    {
       "id": "cnn-trump-rebukes-blanche-probe-stalls-994faa",
       "title": "CNN称特朗普因起诉受挫斥责布兰奇",
       "description": "据CNN独家报道，美国总统特朗普上周在一次约30分钟的电话中严厉斥责司法部长托德·布兰奇等人。",
@@ -824,48 +1053,6 @@
       ],
       "section": "asia",
       "sourceCount": 10,
-      "sources": []
-    },
-    {
-      "id": "japan-security-strategy-china-russia-north-korea-cooperation-351327",
-      "title": "日本敲定安保三文件防卫预算增至66.3万亿日元",
-      "description": "日本政府12月18日敲定新版《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T05:17:23+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/japan-security-strategy-china-russia-north-korea-cooperation-351327",
-      "reference": [
-        "共同网",
-        "联合早报",
-        "德国之声",
-        "日本放送协会"
-      ],
-      "section": "asia",
-      "sourceCount": 66,
-      "sources": []
-    },
-    {
-      "id": "us-adds-megaspeed-indonesia-export-control-list-ef08cd",
-      "title": "美国商务部将47个实体列入出口管制清单",
-      "description": "美国商务部工业与安全局（BIS）12月18日宣布，将来自12个国家和地区的47个实体列入出口管制清单，称这些对象参与或可能参与把用于开发先进人工智能技术的芯片和服务器转交给未经授权的最终用户。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T05:17:12+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/us-adds-megaspeed-indonesia-export-control-list-ef08cd",
-      "reference": [
-        "世界日报",
-        "中央通訊社",
-        "当今大马",
-        "公视"
-      ],
-      "section": "world",
-      "sourceCount": 11,
       "sources": []
     },
     {
@@ -2107,24 +2294,6 @@
       "sources": []
     },
     {
-      "id": "unhcr-sudanese-refugees-enter-chad-7cb41b",
-      "title": "联合国难民署称今年逾九万苏丹难民逃往查德",
-      "description": "联合国难民署负责救援行动的助理高级专员贾西亚（Anton Leis Garcia）表示，今年已有超过9万名苏丹难民越境进入查德，其中大多是妇女和女孩。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T13:34:01+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/unhcr-sudanese-refugees-enter-chad-7cb41b",
-      "reference": [
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-extends-epdm-duties-us-korea-eu-8e3c32",
       "title": "中国将对美韩欧三元乙丙橡胶续征反倾销税五年",
       "description": "中国商务部12月19日公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶反倾销措施期终复审裁定。",
@@ -2414,24 +2583,6 @@
       "sources": []
     },
     {
-      "id": "new-york-subway-repeat-offenders-arrested-weapons-1e1480",
-      "title": "纽约地铁三名男子携武器被捕",
-      "description": "纽约地铁本周有三名有多次被捕纪录的男子因携带武器被捕。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/new-york-subway-repeat-offenders-arrested-weapons-1e1480",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "sunset-park-water-main-burst-sinkhole-4ced15",
       "title": "日落公园136年输水管爆裂造成路面塌陷",
       "description": "纽约布鲁克林日落公园一条建于1890年前、已有136年历史的输水主干管于12月18日凌晨约3时爆裂，导致第四大道与49街交口路面塌陷。",
@@ -2639,43 +2790,6 @@
       ],
       "section": "culture",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "malaysia-raises-cyber-threat-alert-level-205431",
-      "title": "马来西亚将网络安全威胁级别上调至警戒",
-      "description": "马来西亚政府决定将国家网络安全威胁等级从中度调至警戒，新等级定于12月24日生效。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T09:34:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/malaysia-raises-cyber-threat-alert-level-205431",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "fahmi-denies-gps-abandoning-anwar-a36eab",
-      "title": "安华称推翻马来西亚团结政府的行动未获多数支持而失败",
-      "description": "马来西亚首相安华于12月17日证实，近日有人试图以“穿屋顶”（tebuk atap）方式推翻团结政府，但因未获得多数议员支持而失败。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T09:33:03+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/fahmi-denies-gps-abandoning-anwar-a36eab",
-      "reference": [
-        "当今大马",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 19,
       "sources": []
     },
     {
@@ -2972,24 +3086,6 @@
       ],
       "section": "life",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "china-snow-ice-cancels-flights-d580f3",
-      "title": "雨雪冰冻天气致中国中东部机场航班大面积取消",
-      "description": "中国中东部雨雪冰冻天气影响航空和铁路运输，多地航班取消、列车停运或限速。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T06:15:12+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/china-snow-ice-cancels-flights-d580f3",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3401,44 +3497,6 @@
       "sources": []
     },
     {
-      "id": "us-house-passes-porcupine-act-decd21",
-      "title": "台湾空军第三批3架F-16V抵达台东基地",
-      "description": "台湾空军凤翔专案第三批首波3架新购F-16V（Block 70）战机于12月18日上午飞抵台东志航基地，机号分别为6736、6726和6724，均为单座机。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T02:09:47+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/us-house-passes-porcupine-act-decd21",
-      "reference": [
-        "中央通訊社",
-        "公视",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 8,
-      "sources": []
-    },
-    {
-      "id": "taiwan-control-yuan-inspection-halted-after-veto-58a57a",
-      "title": "台湾立法院否决监委提名致例行巡察停摆",
-      "description": "台湾监察院今年12月未能按惯例巡察台湾行政院。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T01:29:25+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/taiwan-control-yuan-inspection-halted-after-veto-58a57a",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "jensen-huang-admits-affair-security-lapse-0ff8d9",
       "title": "英伟达据报拟对区域云商实行只租不卖",
       "description": "英伟达据报正向区域型云服务商提出多年期合作方案，拟保留美国以外数据中心服务器的所有权，再按GPU算力租赁收入与服务商分成。",
@@ -3529,25 +3587,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "liang-chaoping-expelled-party-membership-7088d8",
-      "title": "中国民航局原纪检组组长梁潮平被开除党籍",
-      "description": "中国民用航空局原党组成员、纪检组组长梁潮平被开除党籍。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T15:24:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/liang-chaoping-expelled-party-membership-7088d8",
-      "reference": [
-        "澎湃新闻",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -3940,25 +3979,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "zhejiang-repurposes-idle-school-buildings-89be5b",
-      "title": "浙江将盘活闲置校舍拓展教育托育服务",
-      "description": "浙江省将统筹富余闲置校舍，在优先保障教育需求的基础上，探索用于研学、劳动、美育等活动，并把部分幼儿园设施延伸用于托育服务。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-18T08:39:44.053194+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/zhejiang-repurposes-idle-school-buildings-89be5b",
-      "reference": [
-        "澎湃新闻",
-        "第一财经"
-      ],
-      "section": "life",
-      "sourceCount": 2,
       "sources": []
     },
     {
