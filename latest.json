@@ -1,19 +1,103 @@
 {
   "details": {
     "date": "2026-12-21",
-    "timestamp": 1797842482,
+    "timestamp": 1797845729,
     "totalPages": 1,
     "total": 275
   },
   "stories": [
     {
-      "id": "fahmi-denies-gps-abandoning-anwar-a36eab",
-      "title": "国阵撤回对安华政府支持 13名正副部长将辞职",
-      "description": "马来西亚国民阵线（国阵）星期一宣布撤回对首相安华领导的团结政府的支持，国阵籍8名部长和5名副部长一致同意辞职。",
+      "id": "anthropic-blocks-claude-pretraining-requests-baabce",
+      "title": "Anthropic限制Opus预训练引发业界反弹",
+      "description": "Anthropic宣布，下一代Claude Opus将拒绝协助外部用户开展大型语言模型预训练研究，内部研究模型不受这一限制。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-21T07:40:00+00:00",
+      "updatedAt": "2026-12-21T08:17:53.694896+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/anthropic-blocks-claude-pretraining-requests-baabce",
+      "reference": [
+        "联合早报",
+        "财新",
+        "中央通訊社",
+        "第一财经"
+      ],
+      "section": "ai",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "us-senate-passes-chip-export-bill-7e375a",
+      "title": "美国参议院通过法案收紧对华芯片出口管制",
+      "description": "美国参议院当地时间12月20日一致同意通过《2026年出口管制现代化法案》，拟加强对先进人工智能芯片及半导体制造设备的出口限制。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T08:17:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
+      "reference": [
+        "联合早报",
+        "法广",
+        "世界日报",
+        "朝鲜日报"
+      ],
+      "section": "world",
+      "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "japan-security-strategy-china-russia-north-korea-cooperation-351327",
+      "title": "日本通过新版安保文件大幅增加防卫开支",
+      "description": "日本内阁12月18日通过新版《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》，决定大幅扩充防卫投入，并加强反击与持续作战能力。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T08:08:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-27",
+      "url": "https://kaopu.news/story/2026-11-27/japan-security-strategy-china-russia-north-korea-cooperation-351327",
+      "reference": [
+        "共同网",
+        "联合早报",
+        "德国之声",
+        "日本放送协会"
+      ],
+      "section": "asia",
+      "sourceCount": 75,
+      "sources": []
+    },
+    {
+      "id": "lee-jae-myung-trump-miami-summit-e8c9d9",
+      "title": "特朗普在韩美峰会上以贸易逆差威胁撤军",
+      "description": "韩国总统李在明与美国总统唐纳德·特朗普当地时间12月18日在佛罗里达州棕榈滩的海湖庄园举行第四次韩美首脑会谈。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T07:58:41+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/lee-jae-myung-trump-miami-summit-e8c9d9",
+      "reference": [
+        "韩国国际广播电台",
+        "联合早报",
+        "东亚日报",
+        "朝鲜日报"
+      ],
+      "section": "asia",
+      "sourceCount": 23,
+      "sources": []
+    },
+    {
+      "id": "fahmi-denies-gps-abandoning-anwar-a36eab",
+      "title": "国阵撤回对安华政府支持正副部长将辞职",
+      "description": "马来西亚国民阵线（国阵）及巫统于12月21日宣布撤回对首相安华领导的团结政府的支持，国阵籍正、副部长一致同意辞职。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T07:58:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-16",
       "url": "https://kaopu.news/story/2026-12-16/fahmi-denies-gps-abandoning-anwar-a36eab",
@@ -23,7 +107,161 @@
         "澎湃新闻"
       ],
       "section": "asia",
-      "sourceCount": 42,
+      "sourceCount": 43,
+      "sources": []
+    },
+    {
+      "id": "liaoning-carrier-group-sets-sea-deployment-record-bb8d38",
+      "title": "辽宁舰编队完成远海训练创长周期部署纪录",
+      "description": "中国海军辽宁舰编队完成历时两个多月的远海实战化训练，返回山东青岛母港，并创下长周期海上部署纪录。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T07:44:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/liaoning-carrier-group-sets-sea-deployment-record-bb8d38",
+      "reference": [
+        "澎湃新闻",
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "harbin-dying-pigs-fake-tags-slaughter-sale-3ed4ff",
+      "title": "黑龙江提级调查哈尔滨濒死病猪宰销案",
+      "description": "黑龙江省委、省政府12月20日将哈尔滨有关企业宰销濒死病猪问题提级调查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T07:43:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/harbin-dying-pigs-fake-tags-slaughter-sale-3ed4ff",
+      "reference": [
+        "财新",
+        "联合早报",
+        "第一财经",
+        "澳大利亚广播公司"
+      ],
+      "section": "china",
+      "sourceCount": 18,
+      "sources": []
+    },
+    {
+      "id": "china-politburo-sets-2027-economic-agenda-95cfc2",
+      "title": "中央财办提出2027年推动房地产新模式制度落地",
+      "description": "中央财办在第18届中国经济年会上提出，2027年要推动现房销售制等多个基础制度平稳落地，努力稳住房地产市场。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T07:37:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-07",
+      "url": "https://kaopu.news/story/2026-12-07/china-politburo-sets-2027-economic-agenda-95cfc2",
+      "reference": [
+        "第一财经",
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 149,
+      "sources": []
+    },
+    {
+      "id": "taiwan-bank-regulator-loss-sharing-rules-f85caf",
+      "title": "台湾立法院财委会要求银行局研议盗转损失分担原则",
+      "description": "台湾立法院财政委员会12月21日审议台湾金融监督管理委员会（简称金管会）及银行局预算时，通过立委提案，要求银行局为涉及消费者受骗安装恶意软件或遭远程操控的盗转、盗刷争议，研究明确的调查流程、责任认定标准和损失分担原则。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T07:28:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/taiwan-bank-regulator-loss-sharing-rules-f85caf",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "hanjiang-gaopi-project-passes-final-acceptance-f12039",
+      "title": "韩江高陂水利枢纽工程通过竣工验收",
+      "description": "广东省水利厅主持的韩江高陂水利枢纽工程竣工验收会议于12月19日举行。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T07:22:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/hanjiang-gaopi-project-passes-final-acceptance-f12039",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-us-rare-earth-magnet-exports-rise-3cc113",
+      "title": "中国11月对美稀土磁体出口增至678吨",
+      "description": "海关总署数据显示，2026年11月中国输美稀土磁体共678吨，较10月增长20.3%，达到2025年1月以来最高水平，同比增加16.6%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T07:18:06+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/china-us-rare-earth-magnet-exports-rise-3cc113",
+      "reference": [
+        "共同网"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "shen-youzhong-post-kenji-wu-speculation-0aedcd",
+      "title": "沈有忠发文称戏子膝盖软引来吴克群相关猜测",
+      "description": "台湾歌手吴克群与高雄市左营区祥和里里长刘德文12月18日在武汉天河机场双膝跪地，迎接湖北籍老兵廖艺华的骨灰。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T07:18:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/shen-youzhong-post-kenji-wu-speculation-0aedcd",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
+      "title": "韩国法官代表会议对曹喜大弹劾停职表示忧虑",
+      "description": "韩国全国法官代表会议12月21日发表联合声明，对国会弹劾追诉大法院院长曹喜大并暂停其职务表示忧虑和遗憾。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T07:04:39+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
+      "reference": [
+        "韩国国际广播电台",
+        "韩民族日报",
+        "澎湃新闻",
+        "东亚日报"
+      ],
+      "section": "asia",
+      "sourceCount": 37,
       "sources": []
     },
     {
@@ -67,24 +305,21 @@
       "sources": []
     },
     {
-      "id": "lee-jae-myung-trump-miami-summit-e8c9d9",
-      "title": "特朗普以贸易逆差威胁撤出驻韩美军",
-      "description": "韩国总统李在明与美国总统唐纳德·特朗普当地时间12月18日在佛罗里达州棕榈滩的海湖庄园举行第四次韩美首脑会谈。",
+      "id": "bbc-kim-jong-un-residences-satellite-renovation-af1ec4",
+      "title": "BBC卫星影像发现金正恩至少七处官邸同期翻新",
+      "description": "BBC分析2024年至2026年的卫星影像，并参考熟悉相关设施的内部人士提供的信息，发现约24处金正恩官邸建筑群中，至少七处在2026年5月至6月进行屋顶翻新等工程。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-21T06:50:34+00:00",
+      "updatedAt": "2026-12-21T06:58:57+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/lee-jae-myung-trump-miami-summit-e8c9d9",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/bbc-kim-jong-un-residences-satellite-renovation-af1ec4",
       "reference": [
-        "韩国国际广播电台",
-        "联合早报",
-        "东亚日报",
-        "朝鲜日报"
+        "英国广播公司"
       ],
-      "section": "asia",
-      "sourceCount": 22,
+      "section": "world",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -128,27 +363,6 @@
       "sources": []
     },
     {
-      "id": "us-senate-passes-chip-export-bill-7e375a",
-      "title": "美国参议院通过出口管制现代化法案",
-      "description": "美国参议院12月20日一致同意通过《2026年出口管制现代化法案》，拟收紧先进人工智能（AI）芯片及半导体制造设备对华出口，并扩大国会对相关出口许可的监督。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T06:44:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
-      "reference": [
-        "联合早报",
-        "法广",
-        "世界日报",
-        "朝鲜日报"
-      ],
-      "section": "world",
-      "sourceCount": 8,
-      "sources": []
-    },
-    {
       "id": "urumqi-confirms-three-mers-cases-ff134f",
       "title": "中国向世卫通报乌鲁木齐3例MERS病例一人死亡",
       "description": "中国国家疾病预防控制局于12月18日向世界卫生组织通报，乌鲁木齐3名患者已于12月17日确诊中东呼吸综合征（MERS），其中一人死亡。",
@@ -167,6 +381,42 @@
       ],
       "section": "china",
       "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "hochul-vetoes-two-health-insurance-bills-1c7d43",
+      "title": "纽约州长霍楚否决两项医保覆盖法案",
+      "description": "纽约州州长霍楚于2026年12月19日否决扩大糖尿病及糖尿病前期筛查保险给付、要求部分医疗保险涵盖针灸治疗的两项法案。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T06:31:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/hochul-vetoes-two-health-insurance-bills-1c7d43",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "nojima-data-breach-exposes-customer-records-d4169f",
+      "title": "野岛系统遭非法访问致最多1848万条客户信息泄露",
+      "description": "日本家电零售商野岛称，内部系统遭非法访问，最多约1848万条客户信息被泄露。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T06:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/nojima-data-breach-exposes-customer-records-d4169f",
+      "reference": [
+        "共同网"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -245,6 +495,24 @@
       ],
       "section": "business",
       "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "federal-railroad-penn-station-rebuild-review-646477",
+      "title": "联邦铁路管理局公布宾州车站改建环评草案",
+      "description": "美国联邦铁路管理局12月18日公布曼哈顿宾州车站改建工程环评草案。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T06:26:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/federal-railroad-penn-station-rebuild-review-646477",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -544,8 +812,8 @@
     },
     {
       "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "皇后区官员举行梁杰财追思会呼吁改善治安",
-      "description": "皇后区官员和社区人士12月20日在邱园皇后区区政厅前举行追思集会，悼念在纽约地铁遭袭身亡的梁杰财。",
+      "title": "梁杰财遇袭身亡后多地举行悼念声援集会",
+      "description": "梁杰财在纽约地铁遇袭身亡后，纽约及美国多地举行悼念和声援活动，参与者要求追究刑事责任、改善公共安全，并呼吁避免把案件归咎于整个族裔群体。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -560,7 +828,7 @@
         "德国之声"
       ],
       "section": "us",
-      "sourceCount": 337,
+      "sourceCount": 340,
       "sources": []
     },
     {
@@ -886,27 +1154,6 @@
       "sources": []
     },
     {
-      "id": "japan-security-strategy-china-russia-north-korea-cooperation-351327",
-      "title": "日本通过新版安保文件并提高五年防卫费",
-      "description": "日本政府12月18日通过新版“安保三文件”，把2027至2031财年的防卫费总额定为约66.3万亿日元，比上一轮五年计划的约43万亿日元增加约54%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T05:13:44+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/japan-security-strategy-china-russia-north-korea-cooperation-351327",
-      "reference": [
-        "共同网",
-        "联合早报",
-        "德国之声",
-        "日本放送协会"
-      ],
-      "section": "asia",
-      "sourceCount": 74,
-      "sources": []
-    },
-    {
       "id": "tainan-court-gives-lin-life-after-death-sentence-7dbf0d",
       "title": "台南高分检就林信吾杀警案提起三审上诉",
       "description": "台南高分检已就林信吾杀警案二审改判无期徒刑提起三审上诉。",
@@ -1128,26 +1375,6 @@
       "sources": []
     },
     {
-      "id": "anthropic-blocks-claude-pretraining-requests-baabce",
-      "title": "Anthropic限制Claude处理大模型预训练请求",
-      "description": "Anthropic共同创办人山姆·麦坎德利什12月18日宣布，公司将从下一款Opus模型起拦截用户提出的大语言模型（LLM）预训练研究请求，限制Claude协助外部研究。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T04:40:18+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/anthropic-blocks-claude-pretraining-requests-baabce",
-      "reference": [
-        "联合早报",
-        "财新",
-        "中央通訊社"
-      ],
-      "section": "ai",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "tedros-visits-ebola-hit-mabalako-5b2ae7",
       "title": "谭德塞指出武装袭击阻碍刚果金伊波拉防控",
       "description": "世卫组织总干事谭德塞12月20日赴刚果（金）北基伍省马巴拉科视察伊波拉疫情，指出武装袭击已中断医疗服务、妨碍防控。",
@@ -1182,27 +1409,6 @@
       ],
       "section": "asia",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
-      "title": "韩国宪法裁判所推进曹喜大弹劾案审理准备",
-      "description": "韩国宪法裁判所定于12月21日下午3时举行法官评议会，继续推进大法院院长曹喜大弹劾案的审理准备。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T04:26:34+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
-      "reference": [
-        "韩国国际广播电台",
-        "韩民族日报",
-        "澎湃新闻",
-        "东亚日报"
-      ],
-      "section": "asia",
-      "sourceCount": 36,
       "sources": []
     },
     {
@@ -2146,27 +2352,6 @@
       "sources": []
     },
     {
-      "id": "china-politburo-sets-2027-economic-agenda-95cfc2",
-      "title": "韩文秀提出2027年实施更加积极有效的财政政策",
-      "description": "第18届中国经济年会12月20日在北京举行。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T00:39:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-07",
-      "url": "https://kaopu.news/story/2026-12-07/china-politburo-sets-2027-economic-agenda-95cfc2",
-      "reference": [
-        "第一财经",
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 148,
-      "sources": []
-    },
-    {
       "id": "brooklyn-subway-assault-victim-dies-41875a",
       "title": "梁杰财在布鲁克林遭两名少年殴打后不治身亡",
       "description": "42岁的梁杰财在布鲁克林地铁站遭两名少年殴打，接受九天生命维持治疗后于12月4日去世。",
@@ -2498,24 +2683,6 @@
       "sources": []
     },
     {
-      "id": "barrot-urges-israel-halt-settlement-expansion-cecce4",
-      "title": "巴罗会晤拉皮德敦促以色列停止扩建定居点",
-      "description": "12月20日，法国外交部长巴罗在耶路撒冷会见以色列新任外长拉皮德，要求以方停止扩大被占领的约旦河西岸定居点。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T15:24:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/barrot-urges-israel-halt-settlement-expansion-cecce4",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "rolex-hack-exposes-customer-data-9b8d99",
       "title": "劳力士系统遭入侵部分客户资料外泄",
       "description": "劳力士证实，其内部系统在12月初遭第三方黑客非法入侵，部分客户资料被导出。",
@@ -2762,24 +2929,6 @@
       "sources": []
     },
     {
-      "id": "uk-taiwan-advance-security-cooperation-1dd199",
-      "title": "英国与台湾公开推动多领域安全合作",
-      "description": "英国在台办事处11月中旬举办英王查尔斯三世生日庆祝活动，台湾国安会秘书长吴钊燮出席，并与办事处代表包琼郁一同登台。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T12:38:06+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/uk-taiwan-advance-security-cooperation-1dd199",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "boj-discusses-rate-hike-to-1-5-0b8a56",
       "title": "日本央行加息至1.5%创31年新高",
       "description": "日本央行12月18日决定将政策利率上调25个基点至1.5%，创1995年以来新高。",
@@ -2798,24 +2947,6 @@
       ],
       "section": "asia",
       "sourceCount": 17,
-      "sources": []
-    },
-    {
-      "id": "singapore-national-serviceman-ukraine-war-sentenced-8eaa3c",
-      "title": "新加坡逃兵赴乌参战被判三年六个月监禁",
-      "description": "新加坡全职国民服役人员廖伟兴（Liaw Wei Heng Donovan）因擅自离队赴乌克兰加入乌军，被新加坡初级军事法庭裁定犯逃兵罪及教唆他人向与新加坡保持和平关系的国家开战罪，2026年12月17日被判处三年六个月监禁。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T12:25:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/singapore-national-serviceman-ukraine-war-sentenced-8eaa3c",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2954,42 +3085,6 @@
       "sources": []
     },
     {
-      "id": "mta-port-authority-approve-budget-fare-hikes-522257",
-      "title": "MTA与港务局通过预算拟上调交通收费",
-      "description": "大都会捷运局（MTA）与港务局本周通过预算，并计划在2027年提高桥梁、隧道和公共交通收费。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/mta-port-authority-approve-budget-fare-hikes-522257",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "new-york-health-department-probes-pregnancy-drug-study-7a476e",
-      "title": "纽约州卫生厅调查医生被指未经同意给孕妇开药",
-      "description": "纽约州卫生厅正在调查圣约翰圣公会医院一名产科医生被指未经患者知情同意，向孕妇开药用于研究的事件。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/new-york-health-department-probes-pregnancy-drug-study-7a476e",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "icbc-abc-invest-china-internet-fund-10c9e6",
       "title": "工行、农行拟向中网投基金出资150亿元",
       "description": "工商银行和农业银行拟分别以自有资金向中国互联网投资基金（有限合伙）出资100亿元和50亿元。",
@@ -3102,27 +3197,6 @@
       "sources": []
     },
     {
-      "id": "harbin-dying-pigs-fake-tags-slaughter-sale-3ed4ff",
-      "title": "黑龙江提级调查哈尔滨病猪案 60人被采取强制措施",
-      "description": "黑龙江省委、省政府已对哈尔滨有关企业宰销濒死病猪问题提级调查。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T08:55:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/harbin-dying-pigs-fake-tags-slaughter-sale-3ed4ff",
-      "reference": [
-        "财新",
-        "联合早报",
-        "第一财经",
-        "澳大利亚广播公司"
-      ],
-      "section": "china",
-      "sourceCount": 17,
-      "sources": []
-    },
-    {
       "id": "gen-z-prioritizes-livelihood-over-climate-a9418d",
       "title": "全球Z世代将生计就业置于气候议题之前",
       "description": "全球Z世代的关注重点正从气候变化扩展到生活成本、就业和政治议题，年轻人通过抗议和选举表达不满。",
@@ -3177,45 +3251,6 @@
       ],
       "section": "us",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "china-snow-ice-cancels-flights-d580f3",
-      "title": "长三角及华中多地机场航班运行逐步恢复",
-      "description": "经历一轮雨雪冰冻天气后，长三角及华中多地机场航班运行于12月20日逐步恢复。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T07:49:51.812081+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/china-snow-ice-cancels-flights-d580f3",
-      "reference": [
-        "中央通訊社",
-        "第一财经"
-      ],
-      "section": "china",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "china-exam-security-ai-cheating-controls-843d3a",
-      "title": "研考期间百余网店售卖宣称可躲安检的手机袋",
-      "description": "2027年全国硕士研究生招生考试初试于2026年12月19日至20日举行，报名人数为347万人。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T07:03:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/china-exam-security-ai-cheating-controls-843d3a",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "第一财经"
-      ],
-      "section": "china",
-      "sourceCount": 6,
       "sources": []
     },
     {
@@ -3604,24 +3639,6 @@
       "sources": []
     },
     {
-      "id": "bater-appointed-national-natural-resources-inspector-general-d7f397",
-      "title": "巴特尔现已兼任国家自然资源总督察职务",
-      "description": "自然资源部官网“部领导”栏目近日更新的信息显示，巴特尔在担任自然资源部党组书记的同时，现任国家自然资源总督察。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T03:44:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/bater-appointed-national-natural-resources-inspector-general-d7f397",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "mlb-bans-pride-night-themed-uniforms-552d3c",
       "title": "美国职棒大联盟禁止球员骄傲之夜穿主题球衣帽",
       "description": "美国职棒大联盟（MLB）主席罗布·曼佛瑞德在发给各队的备忘录中宣布，球员不得在骄傲之夜穿着特制主题球衣或佩戴相关帽子。",
@@ -3728,24 +3745,6 @@
         "财富"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "chinese-automakers-europe-sales-surge-8efa57",
-      "title": "中国车企在欧洲市场实现销量快速增长",
-      "description": "2026年，中国车企在欧洲市场销量快速增长，并通过调整产品和推进本地生产扩大业务。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T16:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/chinese-automakers-europe-sales-surge-8efa57",
-      "reference": [
-        "金融时报"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
