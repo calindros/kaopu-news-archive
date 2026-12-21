@@ -1,11 +1,224 @@
 {
   "details": {
     "date": "2026-12-21",
-    "timestamp": 1797852077,
+    "timestamp": 1797860324,
     "totalPages": 1,
-    "total": 275
+    "total": 278
   },
   "stories": [
+    {
+      "id": "taiwan-caregiver-workers-march-labor-rights-4f9a7b",
+      "title": "台湾照顾劳动产业工会集会要求家事劳动者纳入劳动基准法",
+      "description": "2026年12月20日，台湾照顾劳动产业工会（SBIPT）在台北车站外集会，要求改善外籍家庭看护人员的劳动保障。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T12:15:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/taiwan-caregiver-workers-march-labor-rights-4f9a7b",
+      "reference": [
+        "公视",
+        "端传媒"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "nvidia-neoclouds-audit-downstream-compute-users-4f42e8",
+      "title": "华尔街日报称英伟达多家客户涉芯片转运及向中国供算力",
+      "description": "《华尔街日报》援引法庭文件和知情人士称，除新加坡超速国际外，多家英伟达客户涉嫌转运芯片，或向中国企业提供远程算力。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T12:05:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-19",
+      "url": "https://kaopu.news/story/2026-12-19/nvidia-neoclouds-audit-downstream-compute-users-4f42e8",
+      "reference": [
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "ai",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "zto-suspends-branch-international-business-e2a9f1",
+      "title": "青岛邮政部门立案调查涉虚构直邮快递企业",
+      "description": "青岛市邮政管理局已依法对涉事快递企业立案调查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T11:57:48.203477+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/zto-suspends-branch-international-business-e2a9f1",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "第一财经"
+      ],
+      "section": "life",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "us-senate-passes-chip-export-bill-7e375a",
+      "title": "美国参议院通过出口管制法案限制先进芯片对华销售",
+      "description": "美国参议院12月20日一致同意通过《2026年出口管制现代化法案》，拟加强对先进人工智能芯片和半导体制造设备的出口管理。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T11:55:10+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
+      "reference": [
+        "联合早报",
+        "法广",
+        "世界日报",
+        "朝鲜日报"
+      ],
+      "section": "world",
+      "sourceCount": 12,
+      "sources": []
+    },
+    {
+      "id": "lawrence-wong-singapore-probes-megaspeed-bd563e",
+      "title": "新加坡委任调查官彻查超速国际及三家关联公司",
+      "description": "新加坡总理公署部长兼财政部及国家发展部第二部长英兰妮于12月21日任命特许会计师陈运琼为调查官，依据《1967年公司法》第231条，调查云服务商超速国际（Megaspeed）及Monster Investment、Aurica、Luxuriate Your Life私人有限公司的事务。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T11:53:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/lawrence-wong-singapore-probes-megaspeed-bd563e",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "serbia-former-pm-vucevic-nine-arrested-dbd743",
+      "title": "塞尔维亚前总理武切维奇因涉嫌贪腐被捕",
+      "description": "塞尔维亚警方12月21日逮捕前总理武切维奇及另外8人。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T11:53:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/serbia-former-pm-vucevic-nine-arrested-dbd743",
+      "reference": [
+        "澎湃新闻",
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "kansai-business-delegation-plans-beijing-visit-db5c5f",
+      "title": "日本关西经济界代表团会见中国副总理何立峰",
+      "description": "日本关西经济界约80人的访华团12月21日在北京人民大会堂会见中国国务院副总理何立峰，讨论经贸交流及相关诉求。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T11:50:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/kansai-business-delegation-plans-beijing-visit-db5c5f",
+      "reference": [
+        "共同网",
+        "联合早报",
+        "日本放送协会"
+      ],
+      "section": "asia",
+      "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "fahmi-denies-gps-abandoning-anwar-a36eab",
+      "title": "马来西亚国阵宣布撤回对安华政府支持",
+      "description": "马来西亚国阵与巫统12月21日宣布撤回对首相安华领导的团结政府的支持。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T11:46:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/fahmi-denies-gps-abandoning-anwar-a36eab",
+      "reference": [
+        "当今大马",
+        "联合早报",
+        "澎湃新闻",
+        "法广"
+      ],
+      "section": "asia",
+      "sourceCount": 47,
+      "sources": []
+    },
+    {
+      "id": "ukraine-luhansk-minibus-strike-three-killed-eight-injured-56ca60",
+      "title": "俄方称克里米亚大桥近郊列车恢复运行",
+      "description": "俄罗斯官员称，乌克兰12月20日再次袭击连接俄罗斯与克里米亚半岛的克里米亚大桥；阿克瑟诺夫称，桥上交通一度暂停。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T11:31:54+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/ukraine-luhansk-minibus-strike-three-killed-eight-injured-56ca60",
+      "reference": [
+        "法广",
+        "联合早报",
+        "公视"
+      ],
+      "section": "world",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "interior-ministry-says-detained-officials-cannot-take-oath-836bd1",
+      "title": "内政部称禁见当选人暂不能在看守所宣誓就职",
+      "description": "内政部近日表示，遭羁押禁见的地方公职当选人，在法院解除禁见前无法在看守所宣誓就职。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T11:05:31+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/interior-ministry-says-detained-officials-cannot-take-oath-836bd1",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "china-medicare-new-drug-launch-pricing-c1d767",
+      "title": "国家医保局建立新药首发价格形成机制",
+      "description": "国家医保局于12月21日印发通知，建立新上市药品首发价格形成机制，配套企业自评、首发受理和价格稳定安排。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T11:05:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/china-medicare-new-drug-launch-pricing-c1d767",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "anand-shah-sentenced-illegal-gambling-943e28",
       "title": "新泽西市议员经营非法赌博集团被判10年",
@@ -46,6 +259,78 @@
       "sources": []
     },
     {
+      "id": "fema-allocates-1-billion-olympics-security-funds-675507",
+      "title": "美国联邦拨出10亿美元奥运安保经费低于地方预期",
+      "description": "美国联邦紧急事务管理署为2028年洛杉矶夏季奥运会等赛事拨出10亿美元公共安全经费，供主办地州和地方部门加强安保；这笔款项低于地方预期。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/fema-allocates-1-billion-olympics-security-funds-675507",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "guggenheim-museum-cuts-36-jobs-4b0042",
+      "title": "纽约古根汉博物馆宣布裁减36名员工",
+      "description": "纽约古根汉博物馆宣布裁减36名员工。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/guggenheim-museum-cuts-36-jobs-4b0042",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "culture",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "hochul-signs-social-media-warrant-evidence-law-e6fde4",
+      "title": "胡楚签署新法要求大型社媒72小时内交证",
+      "description": "州长胡楚于12月20日签署新法，规定月活跃用户至少100万人的网络平台，在收到警方搜查令后须于72小时内回应并提交执法部门索取的证据。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/hochul-signs-social-media-warrant-evidence-law-e6fde4",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "hochul-vetoes-progressive-bills-9aab44",
+      "title": "纽约州长胡楚否决多项进步派法案",
+      "description": "纽约州州长凯西·胡楚否决多项进步派法案，其中包括一项拟在州法律中以性别中立称谓取代“母亲”和“父亲”的亲权法案。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/hochul-vetoes-progressive-bills-9aab44",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "iran-gold-imports-sustain-wartime-economy-d1f3c6",
       "title": "纽约时报称伊朗借黄金贸易绕开制裁封锁",
       "description": "《纽约时报》对伊朗海关记录的分析显示，2025年1月至2026年8月，伊朗通过海、陆、空渠道进口约65公吨黄金，价值超过58亿美元。",
@@ -61,6 +346,24 @@
       ],
       "section": "world",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "mcdonnell-finds-two-police-shooting-violations-bc0f6d",
+      "title": "洛杉矶时报分析称麦克唐纳仅认定两起警员违规",
+      "description": "《洛杉矶时报》分析洛杉矶警察局记录后指出，局长吉姆·麦克唐纳接掌警局两年多来，审查了至少74起警员向民众开枪事件，最终仅在两起中认定警员违反警局规定。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/mcdonnell-finds-two-police-shooting-violations-bc0f6d",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -97,6 +400,24 @@
         "星岛日报美国版"
       ],
       "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "queens-man-arrested-after-kidnapping-crash-633c3e",
+      "title": "据报皇后区男子掳走4名男童撞车后被警方逮捕",
+      "description": "据《纽约邮报》报道，37岁的迪琼·戈尔涉嫌在纽约皇后区洛克威海滩掳走4名男童，驾车逃跑时撞上多辆汽车，之后被当地居民制伏并由警方逮捕。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T11:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/queens-man-arrested-after-kidnapping-crash-633c3e",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "us",
       "sourceCount": 1,
       "sources": []
     },
@@ -238,6 +559,24 @@
       "sources": []
     },
     {
+      "id": "saudi-jizan-port-attack-kills-one-f16c22",
+      "title": "沙特吉赞港码头遭袭造成一人死亡",
+      "description": "沙特阿拉伯吉赞港昨天遭到袭击，造成一人死亡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T10:31:54+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/saudi-jizan-port-attack-kills-one-f16c22",
+      "reference": [
+        "法广"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "yilianhong-expelled-party-and-office-b68476",
       "title": "易炼红因严重违纪违法被开除党籍和公职",
       "description": "中共中央批准后，中央纪委国家监委于2026年12月21日晚通报，决定开除易炼红党籍和公职、终止其党的二十大代表资格，并将其涉嫌犯罪问题及相关财物移送检察机关依法审查起诉。",
@@ -334,47 +673,6 @@
       ],
       "section": "tech",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "kansai-business-delegation-plans-beijing-visit-db5c5f",
-      "title": "日本关西经济界代表团会见何立峰寻求经贸正常化",
-      "description": "日本关西经济界约80人的访华团12月21日在北京人民大会堂会见中国国务院副总理何立峰，寻求通过对话推动中日经贸关系正常化。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T09:50:51+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/kansai-business-delegation-plans-beijing-visit-db5c5f",
-      "reference": [
-        "共同网",
-        "联合早报",
-        "日本放送协会"
-      ],
-      "section": "asia",
-      "sourceCount": 7,
-      "sources": []
-    },
-    {
-      "id": "us-senate-passes-chip-export-bill-7e375a",
-      "title": "美国参议院通过对华芯片出口管制法案",
-      "description": "美国参议院当地时间12月20日以一致同意方式通过《2026年出口管制现代化法案》，拟加强对先进人工智能芯片及半导体制造设备输华的限制。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T09:44:19+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
-      "reference": [
-        "联合早报",
-        "法广",
-        "世界日报",
-        "朝鲜日报"
-      ],
-      "section": "world",
-      "sourceCount": 11,
       "sources": []
     },
     {
@@ -569,27 +867,6 @@
       "sources": []
     },
     {
-      "id": "fahmi-denies-gps-abandoning-anwar-a36eab",
-      "title": "马来西亚国阵撤回对安华团结政府支持",
-      "description": "马来西亚国阵与巫统宣布撤回对首相安华领导的团结政府的支持。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T09:19:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/fahmi-denies-gps-abandoning-anwar-a36eab",
-      "reference": [
-        "当今大马",
-        "联合早报",
-        "澎湃新闻",
-        "法广"
-      ],
-      "section": "asia",
-      "sourceCount": 46,
-      "sources": []
-    },
-    {
       "id": "dune-part-three-china-preview-screenings-canceled-780c66",
       "title": "《沙丘：第三部》取消中国大陆首映及观影活动",
       "description": "《沙丘：第三部》片方12月19日通过官方微博宣布，原定于12月21日至22日在中国大陆举行的首映礼及相关观影活动全部取消。",
@@ -608,24 +885,6 @@
       ],
       "section": "culture",
       "sourceCount": 14,
-      "sources": []
-    },
-    {
-      "id": "serbia-former-pm-vucevic-nine-arrested-dbd743",
-      "title": "塞尔维亚前总理武切维奇等九人因涉嫌犯罪被捕",
-      "description": "诺维萨德高级公共检察官办公室宣布，塞尔维亚前总理、前进党副主席武切维奇和另外8人被捕，调查涉及滥用职权、以权谋私、洗钱及逃税嫌疑。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T09:18:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/serbia-former-pm-vucevic-nine-arrested-dbd743",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2195,25 +2454,6 @@
       "sources": []
     },
     {
-      "id": "zto-suspends-branch-international-business-e2a9f1",
-      "title": "青岛邮政管理局对涉嫌虚构寄递信息的快递企业立案调查",
-      "description": "青岛市邮政管理局对一家涉嫌虚构寄递流程信息的快递企业依法立案调查。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T05:27:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/zto-suspends-branch-international-business-e2a9f1",
-      "reference": [
-        "澎湃新闻",
-        "联合早报"
-      ],
-      "section": "life",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "european-parliament-outlines-four-eu-futures-7b0dc3",
       "title": "欧洲议会报告勾勒欧盟2040年四种未来情景",
       "description": "欧洲议会发布31页报告《2040欧洲议会剧本》，由欧洲议会副议长维克托·内格雷斯库主导撰写，提出欧盟未来发展的四种情景：“走钢丝”（Juggling）、“应对”（Reacting）、“均衡”（Balancing）和“共享”（Sharing）。",
@@ -2229,27 +2469,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "hokkaido-offshore-earthquake-magnitude-7-2-a3947a",
-      "title": "日本发布北海道及三陆近海后发地震注意信息",
-      "description": "日本气象厅在北海道东面近海发生M7.4地震后，发布“北海道及三陆近海后发地震注意信息”，提醒相关地区加强防灾准备。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T04:58:57+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/hokkaido-offshore-earthquake-magnitude-7-2-a3947a",
-      "reference": [
-        "澎湃新闻",
-        "共同网",
-        "联合早报",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 11,
       "sources": []
     },
     {
@@ -2269,25 +2488,6 @@
       ],
       "section": "world",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "nvidia-neoclouds-audit-downstream-compute-users-4f42e8",
-      "title": "英伟达要求新兴云商核查算力下游客户",
-      "description": "英伟达正在扩大面向新兴云服务商的出口管制合规要求，要求服务商核查能够使用其直接客户下游算力的企业，并在英伟达索取时提供核查记录；若发现或怀疑存在违反美国出口管制规定的情况，还须向英伟达报告。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T04:55:04+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/nvidia-neoclouds-audit-downstream-compute-users-4f42e8",
-      "reference": [
-        "联合早报",
-        "世界日报"
-      ],
-      "section": "ai",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2719,45 +2919,6 @@
       "sources": []
     },
     {
-      "id": "immigrant-groups-sue-ice-over-passenger-data-ec3ba8",
-      "title": "移民团体起诉ICE指其滥用旅客数据",
-      "description": "多个移民权益组织和工会于12月18日在波士顿联邦法院提起诉讼，要求停止ICE在机场依据航空旅客信息逮捕非美国公民。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T02:02:44+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/immigrant-groups-sue-ice-over-passenger-data-ec3ba8",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "vance-booed-young-conservatives-americafest-992523",
-      "title": "范斯在保守派青年大会演讲遭嘘声打断",
-      "description": "美国副总统JD·范斯12月19日在亚利桑那州凤凰城出席保守派青年组织美国转捩点年度大会AmericaFest并发表演讲，现场多次响起嘘声和打断声。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T02:02:06+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/vance-booed-young-conservatives-americafest-992523",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "公视",
-        "法广"
-      ],
-      "section": "us",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
       "id": "unknown-drone-strikes-iraqi-tanker-no-casualties-68ce85",
       "title": "来源不明无人机袭击伊拉克领海油轮致无人伤亡",
       "description": "一架来源不明的无人机周日下午袭击伊拉克领海内的油轮SHT2，未造成人员伤亡。",
@@ -2912,24 +3073,6 @@
       "sources": []
     },
     {
-      "id": "kyiv-bombing-kills-four-including-deputy-commander-47e18a",
-      "title": "基辅汽车炸弹袭击致乌军副司令等4人死亡",
-      "description": "基辅发生汽车炸弹袭击，造成4人死亡，其中包括乌克兰北方作战司令部副司令希尔琴科。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T01:01:08+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/kyiv-bombing-kills-four-including-deputy-commander-47e18a",
-      "reference": [
-        "公视"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "trump-xi-erdogan-g20-photo-61a3b0",
       "title": "特朗普与习近平第四次会晤后涉台说法现分歧",
       "description": "美国总统特朗普与中国国家主席习近平12月15日在佛罗里达州迈阿密附近的多拉尔庄园共进私人晚宴。",
@@ -2948,42 +3091,6 @@
       ],
       "section": "world",
       "sourceCount": 60,
-      "sources": []
-    },
-    {
-      "id": "guterres-un-chief-succession-stalls-726889",
-      "title": "公视称联合国秘书长接班遴选陷入僵局",
-      "description": "据公视报道，古特雷斯将在年底卸任之际，联合国秘书长接班遴选仍陷僵局。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T01:01:07+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/guterres-un-chief-succession-stalls-726889",
-      "reference": [
-        "公视"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "lisnard-rally-boosts-french-election-profile-cfeffb",
-      "title": "李斯纳德大型集会提升法国总统选战声势",
-      "description": "法国右翼总统参选人李斯纳德在里昂近郊举行首场大型竞选集会，约1.5万人到场。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T01:01:07+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/lisnard-rally-boosts-french-election-profile-cfeffb",
-      "reference": [
-        "公视"
-      ],
-      "section": "world",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3020,24 +3127,6 @@
       ],
       "section": "china",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "brooklyn-subway-assault-victim-dies-41875a",
-      "title": "梁杰财在布鲁克林遭两名少年殴打后不治身亡",
-      "description": "42岁的梁杰财在布鲁克林地铁站遭两名少年殴打，接受九天生命维持治疗后于12月4日去世。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T00:36:48+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/brooklyn-subway-assault-victim-dies-41875a",
-      "reference": [
-        "纽约时报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3977,24 +4066,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "homeowners-turn-houses-into-elderly-care-99bf63",
-      "title": "南加州屋主将独栋住宅改作老人照护中心",
-      "description": "南加州越来越多屋主将独栋住宅改作小型老人照护住宅，为长者提供家庭式居住环境和全天候日常照护。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T06:20:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/homeowners-turn-houses-into-elderly-care-99bf63",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "life",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -5023,24 +5094,6 @@
       "reference": [
         "联合早报",
         "东亚日报"
-      ],
-      "section": "culture",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "gu-jianfen-daughter-rights-action-c73e29",
-      "title": "谷建芬起诉两家公司侵害作品传播权获受理",
-      "description": "作曲家谷建芬以侵害作品信息网络传播权为由，起诉北京抖音科技有限公司和深圳市开博尔科技有限公司。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-10T23:54:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/gu-jianfen-daughter-rights-action-c73e29",
-      "reference": [
-        "澎湃新闻"
       ],
       "section": "culture",
       "sourceCount": 3,
