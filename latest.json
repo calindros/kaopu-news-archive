@@ -1,11 +1,105 @@
 {
   "details": {
     "date": "2026-12-21",
-    "timestamp": 1797887770,
+    "timestamp": 1797896282,
     "totalPages": 1,
     "total": 279
   },
   "stories": [
+    {
+      "id": "bay-area-parents-consider-veterinary-careers-0cd00e",
+      "title": "湾区家长重新评估兽医作为孩子职业选择",
+      "description": "人工智能加快改变就业市场之际，湾区一些家长开始重新考虑兽医是否适合作为孩子未来的职业选择。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T22:29:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/bay-area-parents-consider-veterinary-careers-0cd00e",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "middle-east-attacks-oil-prices-rise-aff2c2",
+      "title": "中东航运遇袭之际国际油价小幅上涨",
+      "description": "国际油价12月21日小幅收高，投资者正评估伊朗及其盟友近期袭击中东航运和基础设施对原油供应的威胁；圣诞假期临近，市场交投清淡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T21:44:52+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/middle-east-attacks-oil-prices-rise-aff2c2",
+      "reference": [
+        "澎湃新闻",
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "spacex-starship-flight-16-dual-stage-recovery-9d646a",
+      "title": "SpaceX星舰第16次试飞尝试双段回收",
+      "description": "SpaceX星舰于美国中部时间12月21日下午从得克萨斯州升空，执行第16次试飞。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T21:41:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/spacex-starship-flight-16-dual-stage-recovery-9d646a",
+      "reference": [
+        "法广",
+        "中央通訊社",
+        "世界日报",
+        "联合早报"
+      ],
+      "section": "tech",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "igaming-ontario-shelves-risk-study-793eaa",
+      "title": "安省网上博彩管理机构搁置赌博风险研究报告",
+      "description": "安省网上博彩管理机构iGaming Ontario决定不公开一项评估私人网上博彩市场开放首两年影响的研究。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T21:33:34+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/igaming-ontario-shelves-risk-study-793eaa",
+      "reference": [
+        "星岛日报加拿大版"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "un-security-council-recommends-pollard-acting-secretary-44fdfc",
+      "title": "安理会建议任命波拉德为联合国代理秘书长",
+      "description": "联合国安理会通过决议，建议联合国大会任命凯瑟琳·波拉德为代理秘书长，任期拟定为2027年1月1日至2月28日。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T21:08:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/un-security-council-recommends-pollard-acting-secretary-44fdfc",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "taiwan-central-bank-warns-china-orders-risk-a428a5",
       "title": "台湾央行上调经济增长预测至13.5%",
@@ -23,6 +117,24 @@
       ],
       "section": "business",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "anthropic-revises-claude-charter-curb-agent-abuse-315122",
+      "title": "Anthropic修订Claude章程防范代理滥用",
+      "description": "Anthropic于2026年12月21日修订Claude章程，为Claude与其他人工智能系统协作增设防护要求，旨在减少未经授权的操作和有害行为。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T20:49:47+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/anthropic-revises-claude-charter-curb-agent-abuse-315122",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -1599,43 +1711,6 @@
       "sources": []
     },
     {
-      "id": "lawrence-wong-singapore-probes-megaspeed-bd563e",
-      "title": "新加坡委任调查官彻查超速国际及三家关联公司",
-      "description": "新加坡总理公署部长兼财政部及国家发展部第二部长英兰妮于12月21日任命特许会计师陈运琼为调查官，依据《1967年公司法》第231条，调查云服务商超速国际（Megaspeed）及Monster Investment、Aurica、Luxuriate Your Life私人有限公司的事务。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T11:53:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/lawrence-wong-singapore-probes-megaspeed-bd563e",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "serbia-former-pm-vucevic-nine-arrested-dbd743",
-      "title": "塞尔维亚前总理武切维奇因涉嫌贪腐被捕",
-      "description": "塞尔维亚警方12月21日逮捕前总理武切维奇及另外8人。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T11:53:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/serbia-former-pm-vucevic-nine-arrested-dbd743",
-      "reference": [
-        "澎湃新闻",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "kinsus-approves-abf-substrate-capacity-expansion-6c7f66",
       "title": "景硕核准146.5亿元资本支出扩充ABF载板产能",
       "description": "景硕董事会21日晚通过新增新台币146.5亿元资本支出预算。",
@@ -3022,24 +3097,6 @@
       "sources": []
     },
     {
-      "id": "bay-area-parents-consider-veterinary-careers-0cd00e",
-      "title": "湾区家长把兽医纳入人工智能时代择业考量",
-      "description": "湾区一名家长在为孩子选择大学专业时，把兽医列入考虑范围。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T06:18:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/bay-area-parents-consider-veterinary-careers-0cd00e",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "mtc-manager-sui-tan-charged-wife-firm-a0d7ab",
       "title": "MTC前经理谭遂涉公款流入妻子公司遭起诉",
       "description": "旧金山检方9日对湾区大都会运输委员会（MTC）前项目经理谭遂、其妻钟维和及承包商总裁叶玛葛提起刑事诉讼，三人共面临34项重罪指控。",
@@ -3147,27 +3204,6 @@
       ],
       "section": "china",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "spacex-starship-flight-16-dual-stage-recovery-9d646a",
-      "title": "SpaceX因推进剂泄漏推迟星舰第16次试飞",
-      "description": "SpaceX表示，星舰第16次试飞在推进剂加注阶段遭遇地面推进剂系统严重泄漏，飞行控制员随后叫停发射作业，试飞因此延期。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T06:01:55+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/spacex-starship-flight-16-dual-stage-recovery-9d646a",
-      "reference": [
-        "法广",
-        "中央通訊社",
-        "世界日报",
-        "联合早报"
-      ],
-      "section": "tech",
-      "sourceCount": 5,
       "sources": []
     },
     {
@@ -3729,25 +3765,6 @@
       "sources": []
     },
     {
-      "id": "stanford-student-gpt-rebuild-epstein-files-48f9a1",
-      "title": "斯坦福学生用GPT还原爱泼斯坦案碎纸文件",
-      "description": "12月16日，斯坦福大学学生西莫尼安使用OpenAI的GPT-6.3 Astra，在数小时内把美国司法部公开的约109页爱泼斯坦案碎纸图像还原为182份完整页面。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T10:03:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/stanford-student-gpt-rebuild-epstein-files-48f9a1",
-      "reference": [
-        "世界日报",
-        "联合早报"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "china-top-universities-graduate-freshmen-outnumber-0b2c93",
       "title": "中国多数顶尖高校研究生新生已超过本科新生",
       "description": "中国多所顶尖高校2026级研究生新生人数高于本科新生，39所“985”高校中绝大多数出现这一情况。",
@@ -4050,24 +4067,6 @@
       "url": "https://kaopu.news/story/2026-12-19/british-columbia-resident-files-telecom-class-action-669265",
       "reference": [
         "星岛日报加拿大版"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "bay-area-ai-workers-buy-family-compounds-c68d69",
-      "title": "《财富》称湾区AI新富购置家族庄园",
-      "description": "《财富》采访的旧金山湾区房产经纪人称，人工智能行业新近积累财富的员工正购买或自建带门禁、占地宽阔的家族住宅。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T16:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/bay-area-ai-workers-buy-family-compounds-c68d69",
-      "reference": [
-        "财富"
       ],
       "section": "life",
       "sourceCount": 1,
