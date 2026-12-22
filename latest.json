@@ -1,19 +1,19 @@
 {
   "details": {
     "date": "2026-12-22",
-    "timestamp": 1797974615,
+    "timestamp": 1797982514,
     "totalPages": 1,
-    "total": 284
+    "total": 282
   },
   "stories": [
     {
       "id": "us-senate-passes-chip-export-bill-7e375a",
-      "title": "美国国会通过法案拟收紧对华芯片出口",
-      "description": "美国国会参众两院通过《2026年出口管制现代化法案》，拟进一步限制中国获取先进人工智能芯片、算力及半导体制造设备。",
+      "title": "美国国会通过新法收紧对华芯片管制",
+      "description": "美国国会通过《2026年出口管制现代化法案》，进一步收紧对华先进芯片及半导体制造设备管制。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-22T21:14:40+00:00",
+      "updatedAt": "2026-12-22T23:12:42+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-20",
       "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
@@ -24,7 +24,120 @@
         "朝鲜日报"
       ],
       "section": "world",
-      "sourceCount": 53,
+      "sourceCount": 54,
+      "sources": []
+    },
+    {
+      "id": "oz-ends-new-york-adult-daycare-55f064",
+      "title": "美国明年3月终止纽约州成人社交日托白卡资助",
+      "description": "美国联邦医疗保险和医疗补助服务中心（CMS）于2026年12月21日宣布，将从2027年3月19日起停止为纽约州成人社交日托项目提供联邦医疗补助（Medicaid，俗称白卡）资助。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-22T21:50:38+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/oz-ends-new-york-adult-daycare-55f064",
+      "reference": [
+        "星岛日报美国版",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "senate-panel-summons-hegseth-iran-war-testimony-c6dd29",
+      "title": "美参议院军事委员会传唤赫塞斯就伊朗战争作证",
+      "description": "美国参议院军事委员会已传唤国防部长皮特·赫塞斯出席定于明年1月12日举行的听证会，就伊朗战争作证。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-22T21:45:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/senate-panel-summons-hegseth-iran-war-testimony-c6dd29",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "canada-survey-finds-discrimination-among-residents-6760ac",
+      "title": "加拿大统计局报告显示近两成居民遭遇歧视",
+      "description": "加拿大统计局周二（12月22日）发布《加拿大人安全调查》报告。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-22T21:43:10.563000+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/canada-survey-finds-discrimination-among-residents-6760ac",
+      "reference": [
+        "星岛日报加拿大版",
+        "加拿大国际广播电台"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "spacex-starship-flight-16-dual-stage-recovery-9d646a",
+      "title": "SpaceX星舰首次在一次试飞中回收两级火箭",
+      "description": "SpaceX完成星舰第16次试飞，首次在同一次任务中将星舰飞船和超级重型助推器都带回得克萨斯州发射基地，并由发射塔机械臂捕获回收。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-22T21:35:47+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/spacex-starship-flight-16-dual-stage-recovery-9d646a",
+      "reference": [
+        "法广",
+        "中央通訊社",
+        "世界日报",
+        "联合早报"
+      ],
+      "section": "tech",
+      "sourceCount": 12,
+      "sources": []
+    },
+    {
+      "id": "chicago-driver-discusses-autonomous-trucking-e962bc",
+      "title": "芝加哥华人司机谈无人卡车改变货运业",
+      "description": "芝加哥华人司机John回顾了约15年来从开出租车、驾驶网约车到开长途卡车的职业经历，也谈到无人驾驶和人工智能进入货运行业。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-22T21:19:25+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/chicago-driver-discusses-autonomous-trucking-e962bc",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "maradona-death-case-medics-convicted-8114f6",
+      "title": "马拉多纳死亡案六名医护人员被判有罪",
+      "description": "阿根廷布宜诺斯艾利斯省圣伊西德罗法院12月22日裁定，六名涉马拉多纳死亡案的医疗人员有罪，判处3年至10年监禁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-22T21:17:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/maradona-death-case-medics-convicted-8114f6",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -48,6 +161,25 @@
       "sources": []
     },
     {
+      "id": "sp-downgrades-nvidia-credit-rating-aa-b44d21",
+      "title": "标普将辉达长期信用评级下调至AA-",
+      "description": "标普全球评级将辉达长期信用评级从AA下调至AA-，展望设为负面。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-22T20:32:03+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/sp-downgrades-nvidia-credit-rating-aa-b44d21",
+      "reference": [
+        "中央通訊社",
+        "法广"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
       "id": "brazil-apologizes-nine-chinese-military-victims-4ea95e",
       "title": "巴西就1964年军政府迫害九名中国公民正式道歉",
       "description": "巴西高等军事法院和司法与公共安全部于12月22日就军政府时期对9名中国公民的迫害正式道歉。",
@@ -63,27 +195,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "spacex-starship-flight-16-dual-stage-recovery-9d646a",
-      "title": "SpaceX星舰首次完成两级机械臂捕获回收",
-      "description": "SpaceX“星舰”于美国中部时间12月21日下午从得克萨斯州发射升空，执行第16次试飞。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T20:05:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/spacex-starship-flight-16-dual-stage-recovery-9d646a",
-      "reference": [
-        "法广",
-        "中央通訊社",
-        "世界日报",
-        "联合早报"
-      ],
-      "section": "tech",
-      "sourceCount": 11,
       "sources": []
     },
     {
@@ -161,24 +272,6 @@
       "sources": []
     },
     {
-      "id": "canada-survey-finds-discrimination-among-residents-6760ac",
-      "title": "加拿大统计局称近五分之一加拿大人曾遭歧视",
-      "description": "加拿大统计局周二发布2025年加拿大人安全调查的歧视数据。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T18:22:27+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/canada-survey-finds-discrimination-among-residents-6760ac",
-      "reference": [
-        "星岛日报加拿大版"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "bay-area-wind-rain-temperature-drop-ed343f",
       "title": "国家气象局升级湾区沿岸洪水警告",
       "description": "美国国家气象局已将旧金山湾、圣巴勃罗湾和蒙特雷湾沿岸的洪水监测提升为洪水警告。",
@@ -195,25 +288,6 @@
       ],
       "section": "us",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "oz-ends-new-york-adult-daycare-55f064",
-      "title": "美国联邦将终止纽约成人社交日托项目白卡资助",
-      "description": "美国联邦医疗保险和医疗补助服务中心（CMS）12月21日宣布，将于2027年3月19日终止纽约州成人社交日托项目的联邦医疗补助（Medicaid，俗称白卡）资助。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T17:41:18+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/oz-ends-new-york-adult-daycare-55f064",
-      "reference": [
-        "星岛日报美国版",
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -2027,25 +2101,6 @@
       "sources": []
     },
     {
-      "id": "hormuz-two-ships-struck-catch-fire-4f1266",
-      "title": "阿联酋外海液化天然气船遭不明物击中起火",
-      "description": "阿联酋东岸柯法干东南海域一艘液化天然气运输船12月22日遭不明抛射物击中并起火，火势随后扑灭，船员均安全。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:02:07+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/hormuz-two-ships-struck-catch-fire-4f1266",
-      "reference": [
-        "法广",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
       "title": "梁杰财遇袭身亡后全美多地举行悼念集会",
       "description": "42岁的华裔厨师梁杰财于2026年11月25日下班乘地铁回家途中，在纽约布鲁克林遭袭；他受重伤后于12月4日去世。",
@@ -2940,24 +2995,6 @@
       "sources": []
     },
     {
-      "id": "bai-chongen-2008-china-growth-turning-point-eb60c5",
-      "title": "2008年危机及刺激常被视作中国经济增长转折点",
-      "description": "财新在访谈中询问白重恩，2008年为何成为中国经济增长分水岭；财新称，这一时期常被视作增长模式转折点。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T07:10:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/bai-chongen-2008-china-growth-turning-point-eb60c5",
-      "reference": [
-        "财新"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "us-chip-curbs-singapore-bank-loan-exposure-93dd1d",
       "title": "美收紧芯片管制后分析师称新加坡银行贷款敞口有限",
       "description": "美国收紧对新加坡、马来西亚和泰国的先进人工智能芯片出口管制后，市场担忧东南亚数据中心项目的融资风险传至银行。",
@@ -3099,24 +3136,6 @@
       "url": "https://kaopu.news/story/2026-12-20/mta-port-authority-approve-budget-fare-hikes-522257",
       "reference": [
         "星岛日报美国版",
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "ice-detains-girl-mother-teacher-sees-trauma-cc5db6",
-      "title": "世界日报称7岁华裔女孩与母亲被ICE拘押至少79天",
-      "description": "世界日报援引MS NOW节目报道，加州7岁华裔女孩莫莉（Molly）与母亲张媛媛（Yuanyuan Zhang）于2026年10月2日在洛杉矶参加例行移民报到时被美国移民及海关执法局（ICE）拘押，随后被送往德州迪利家庭拘留中心；截至报道时，母女已在那里被关押至少79天。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T06:29:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/ice-detains-girl-mother-teacher-sees-trauma-cc5db6",
-      "reference": [
         "世界日报"
       ],
       "section": "us",
@@ -3628,27 +3647,6 @@
       "sources": []
     },
     {
-      "id": "moolenaar-urges-us-expand-china-ai-chip-curbs-e0b6cf",
-      "title": "美国低价AI模型压缩中国企业价格优势",
-      "description": "中国AI企业正面临开发和运营成本上升、盈利能力走弱以及高端算力受限等压力，美国模型在性能接近的情况下也以更低价格竞争。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T01:04:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/moolenaar-urges-us-expand-china-ai-chip-curbs-e0b6cf",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "中央通訊社",
-        "德国之声"
-      ],
-      "section": "us",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
       "id": "commentary-calls-end-female-aging-double-standard-b2fb22",
       "title": "评论呼吁让女性摆脱衰老双重标准",
       "description": "东亚日报刊发评论，呼吁减少对女性外貌和年龄的评判，抵制向年轻人兜售衰老焦虑的营销，让女性能够从容老去。",
@@ -3700,26 +3698,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "stanford-student-gpt-rebuild-epstein-files-48f9a1",
-      "title": "斯坦福学生用AI还原爱泼斯坦案碎纸文件",
-      "description": "斯坦福大学20岁学生西莫尼安使用OpenAI的GPT-6.3 Astra，在数小时内将美国司法部公开的约109页爱泼斯坦案碎纸图像重组成182组完整文件。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T22:58:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/stanford-student-gpt-rebuild-epstein-files-48f9a1",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "端传媒"
-      ],
-      "section": "ai",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -4165,27 +4143,6 @@
       ],
       "section": "sports",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "maextro-v800-brake-bracket-design-flaw-7d1836",
-      "title": "江淮因踏板支架设计问题召回25321辆尊界汽车",
-      "description": "中国工业和信息化部、中央网信办、国家市场监督管理总局联合调查组公布尊界V800制动踏板支架断裂事件调查结果，认定江淮汽车在修改制动踏板总成方案时，未充分评估结构调整对支架承载能力的影响，支架结构强度设计存在问题。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T05:43:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/maextro-v800-brake-bracket-design-flaw-7d1836",
-      "reference": [
-        "澎湃新闻",
-        "第一财经",
-        "财新",
-        "联合早报"
-      ],
-      "section": "life",
-      "sourceCount": 19,
       "sources": []
     },
     {
