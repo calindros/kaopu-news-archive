@@ -1,11 +1,185 @@
 {
   "details": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "timestamp": 1797896282,
     "totalPages": 1,
-    "total": 279
+    "total": 280
   },
   "stories": [
+    {
+      "id": "us-senate-passes-chip-export-bill-7e375a",
+      "title": "美国国会通过法案收紧对华先进芯片出口管制",
+      "description": "美国众议院12月21日以331票赞成、零票反对通过一项收紧先进人工智能芯片及芯片制造设备对华出口管制的法案。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T23:16:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
+      "reference": [
+        "联合早报",
+        "法广",
+        "世界日报",
+        "朝鲜日报"
+      ],
+      "section": "world",
+      "sourceCount": 14,
+      "sources": []
+    },
+    {
+      "id": "ukrainska-pravda-zaluzhnyi-resigns-uk-ambassador-a318bb",
+      "title": "扎卢日内申请辞去驻英大使职务待泽连斯基决定",
+      "description": "乌克兰驻英国大使瓦列里·扎卢日内已递交辞呈，等待泽连斯基决定是否批准。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T23:15:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-19",
+      "url": "https://kaopu.news/story/2026-12-19/ukrainska-pravda-zaluzhnyi-resigns-uk-ambassador-a318bb",
+      "reference": [
+        "联合早报",
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "tech-stocks-drive-us-market-rebound-close-higher-15c32d",
+      "title": "美股三大股指四连涨纳指重返25000点",
+      "description": "周一美股三大股指连续第四个交易日收涨，纳斯达克综合指数重新站上25000点。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T23:09:48.017015+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-17",
+      "url": "https://kaopu.news/story/2026-12-17/tech-stocks-drive-us-market-rebound-close-higher-15c32d",
+      "reference": [
+        "中央通訊社",
+        "澎湃新闻",
+        "第一财经",
+        "法广"
+      ],
+      "section": "business",
+      "sourceCount": 22,
+      "sources": []
+    },
+    {
+      "id": "henan-raises-medical-insurance-contribution-years-cfb5cb",
+      "title": "河南将逐月提高省直职工医保最低缴费年限",
+      "description": "河南省医保局12月15日公布省直职工医保新规，2027年至2031年底逐月提高退休待遇最低缴费年限。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T23:02:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/henan-raises-medical-insurance-contribution-years-cfb5cb",
+      "reference": [
+        "财新"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "title": "梁杰财遇袭身亡后100多个城市举行悼念集会",
+      "description": "12月12日，美国华人及亚裔社区在全美多个城市举行悼念梁杰财的集会和示威，讨论城市治安、在美亚裔处境及族裔关系。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T23:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "reference": [
+        "世界日报",
+        "澎湃新闻",
+        "星岛日报美国版",
+        "德国之声"
+      ],
+      "section": "us",
+      "sourceCount": 342,
+      "sources": []
+    },
+    {
+      "id": "stanford-student-gpt-rebuild-epstein-files-48f9a1",
+      "title": "斯坦福学生用AI还原爱泼斯坦案碎纸文件",
+      "description": "斯坦福大学20岁学生西莫尼安使用OpenAI的GPT-6.3 Astra，在数小时内将美国司法部公开的约109页爱泼斯坦案碎纸图像重组成182组完整文件。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T22:58:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/stanford-student-gpt-rebuild-epstein-files-48f9a1",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "端传媒"
+      ],
+      "section": "ai",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "laundromat-owners-reveal-real-costs-6df6dd",
+      "title": "自助洗衣店业者揭开社媒“躺赚”背后的经营成本",
+      "description": "多名自助洗衣店经营者向《华尔街日报》讲述经营经历，指出社交媒体上的“被动收入”宣传淡化了治安、设备维修、人员支出和尽职调查等实际工作。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T22:44:49+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/laundromat-owners-reveal-real-costs-6df6dd",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "spacex-musk-gift-us-children-two-shares-6cc953",
+      "title": "SpaceX与马斯克向美国儿童账户赠送两股股票",
+      "description": "SpaceX于12月21日公布首轮赠股安排：截至12月17日已完成申领的920万个美国儿童投资账户，每个收到一股SpaceX A类普通股；埃隆·马斯克另以个人名义捐出一股，相关儿童合计获得两股。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T22:35:23+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/spacex-musk-gift-us-children-two-shares-6cc953",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "mark-carney-named-canada-news-person-year-b8a757",
+      "title": "卡尼连续第二年当选加拿大年度新闻人物",
+      "description": "加拿大总理马克·卡尼连续第二年获加拿大通讯社评选为年度新闻人物。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T22:33:43.865000+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/mark-carney-named-canada-news-person-year-b8a757",
+      "reference": [
+        "加拿大国际广播电台"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "bay-area-parents-consider-veterinary-careers-0cd00e",
       "title": "湾区家长重新评估兽医作为孩子职业选择",
@@ -22,6 +196,24 @@
       ],
       "section": "life",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "us-treasury-irs-limit-noncitizen-tax-credits-15c56a",
+      "title": "美国财政部与国税局收紧非公民四项退税资格",
+      "description": "美国财政部和国税局公布最终规则，收紧部分非公民领取四项联邦可退还税额抵免的资格。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T22:16:16+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/us-treasury-irs-limit-noncitizen-tax-credits-15c56a",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -303,27 +495,6 @@
       "sources": []
     },
     {
-      "id": "us-senate-passes-chip-export-bill-7e375a",
-      "title": "美国参议院通过芯片出口管制法案",
-      "description": "美国参议院12月20日以一致同意方式通过《2026年出口管制现代化法案》，整合多项芯片管制提案，拟进一步限制先进人工智能芯片及半导体制造设备对华出口。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T17:36:09.119000+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
-      "reference": [
-        "联合早报",
-        "法广",
-        "世界日报",
-        "朝鲜日报"
-      ],
-      "section": "world",
-      "sourceCount": 13,
-      "sources": []
-    },
-    {
       "id": "vance-booed-young-conservatives-americafest-992523",
       "title": "范斯凤凰城演讲遭年轻保守派嘘声打断",
       "description": "美国副总统JD·范斯12月19日在亚利桑那州凤凰城参加美国转捩点（Turning Point USA）年度大会AmericaFest并发表演讲，期间数次被年轻保守派的嘘声和口号打断。",
@@ -453,6 +624,24 @@
       ],
       "section": "asia",
       "sourceCount": 52,
+      "sources": []
+    },
+    {
+      "id": "uk-bbc-universal-licence-fee-7268a1",
+      "title": "英国拟将BBC牌照费改为全家庭强制收费",
+      "description": "英国政府12月16日公布BBC皇家特许状审查白皮书《我们的国家广播机构：个性化、本土化、普惠化》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-21T16:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/uk-bbc-universal-licence-fee-7268a1",
+      "reference": [
+        "金融时报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -1297,45 +1486,6 @@
       "sources": []
     },
     {
-      "id": "erdogan-indonesia-s400-transfer-f35-return-362daa",
-      "title": "埃尔多安称土耳其与印尼接触转让S-400争取重返F-35项目",
-      "description": "土耳其总统埃尔多安16日表示，土方已同印度尼西亚方面接触，讨论转让俄制S-400防空系统，并继续与俄罗斯磋商，意在借此争取重返美国主导的F-35战斗机项目。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T13:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/erdogan-indonesia-s400-transfer-f35-return-362daa",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "serbia-baric-arms-factory-blast-600-treated-6c4e0e",
-      "title": "纽时称美情报评估指俄情报机构涉策划塞尔维亚爆炸",
-      "description": "《纽约时报》援引美国官员和一名了解调查情况的盟国情报官员称，美国情报机构评估认为，俄罗斯军事情报总局（格鲁乌）应对塞尔维亚巴里奇“第一火花”炸药厂爆炸负责。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T13:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-12",
-      "url": "https://kaopu.news/story/2026-12-12/serbia-baric-arms-factory-blast-600-treated-6c4e0e",
-      "reference": [
-        "法广",
-        "联合早报",
-        "澎湃新闻",
-        "中央通訊社"
-      ],
-      "section": "world",
-      "sourceCount": 41,
-      "sources": []
-    },
-    {
       "id": "cathay-united-bank-blocks-cyberattack-fcf2ec",
       "title": "国泰世华阻挡网银攻击并暂停部分服务",
       "description": "国泰世华银行发现网络银行和智能助理“阿发”服务遭外部异常登录及验证请求后，启动安全应变机制，阻挡攻击来源，并暂时关闭部分身份验证功能，暂停网银网页版和“阿发”个性化服务。",
@@ -1506,24 +1656,6 @@
       ],
       "section": "business",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "poland-arrests-four-gru-sabotage-suspects-15e4d2",
-      "title": "波兰逮捕四名涉嫌受俄军事情报局指使纵火的嫌犯",
-      "description": "波兰安全部门11月19日在波兰逮捕4名波兰籍嫌疑人，年龄在30至42岁之间。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T12:31:55+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/poland-arrests-four-gru-sabotage-suspects-15e4d2",
-      "reference": [
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -1780,27 +1912,6 @@
       ],
       "section": "us",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "皇后区官员集会悼念梁杰财并呼吁避免族裔对立",
-      "description": "皇后区区长多诺万·理查兹、纽约州参议员刘醇逸及多族裔社区组织12月20日在皇后区区政厅前举行集会，悼念遇害华裔厨师梁杰财，并呼吁追求司法公正、改善公共安全，同时避免把悲愤转化为族裔间的指责。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "reference": [
-        "世界日报",
-        "澎湃新闻",
-        "星岛日报美国版",
-        "德国之声"
-      ],
-      "section": "us",
-      "sourceCount": 341,
       "sources": []
     },
     {
@@ -2758,24 +2869,6 @@
       "sources": []
     },
     {
-      "id": "xu-weiming-granted-bail-insider-trading-216d32",
-      "title": "广大特材董事长徐卫明因涉嫌内幕交易被取保候审",
-      "description": "广大特材董事长兼总经理徐卫明因涉嫌内幕交易，被常州市公安局决定取保候审，期限自2026年12月18日开始计算。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T07:38:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/xu-weiming-granted-bail-insider-trading-216d32",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-politburo-sets-2027-economic-agenda-95cfc2",
       "title": "中央财办提出2027年推动房地产新模式制度落地",
       "description": "中央财办在第18届中国经济年会上提出，2027年要推动现房销售制等多个基础制度平稳落地，努力稳住房地产市场。",
@@ -3112,25 +3205,6 @@
       ],
       "section": "us",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "senate-passes-college-sports-bill-trump-68899e",
-      "title": "美国国会通过法案限制大学校队外籍选手比例",
-      "description": "美国国会完成《保护大学体育法案》立法程序，联邦参议院于12月20日以71票赞成、27票反对通过法案，后续将送交总统唐纳德·特朗普签署。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T06:15:35+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/senate-passes-college-sports-bill-trump-68899e",
-      "reference": [
-        "世界日报",
-        "中央通訊社"
-      ],
-      "section": "us",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -3691,26 +3765,6 @@
       "sources": []
     },
     {
-      "id": "china-regulator-proposes-tianpu-fines-390m-86126e",
-      "title": "证监会拟对中昊芯英等罚没3.9亿元",
-      "description": "中国证监会和宁波证监局公布对中昊芯英收购天普股份控制权相关违法行为的调查结果，指向财务造假、重大事项披露不完整及涉嫌内幕交易。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T11:57:53.675184+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/china-regulator-proposes-tianpu-fines-390m-86126e",
-      "reference": [
-        "澎湃新闻",
-        "第一财经",
-        "财新"
-      ],
-      "section": "business",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "visionox-hefei-oled-line-lights-up-cd2ccb",
       "title": "维信诺合肥8.6代OLED产线一期点亮",
       "description": "维信诺合肥第8.6代OLED面板生产线一期于12月20日点亮。",
@@ -3981,24 +4035,6 @@
       "sources": []
     },
     {
-      "id": "chinese-youth-revive-shamate-club-culture-3b21a8",
-      "title": "中国年轻人重拾杀马特造型参加俱乐部活动",
-      "description": "中国年轻人近来戴上鲜亮、造型醒目的假发，在城市俱乐部伴着世纪初的歌曲唱跳，重新采用“杀马特”造型。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T04:02:13+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/chinese-youth-revive-shamate-club-culture-3b21a8",
-      "reference": [
-        "英国广播公司"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "mlb-bans-pride-night-themed-uniforms-552d3c",
       "title": "美国职棒大联盟禁止球员骄傲之夜穿主题球衣帽",
       "description": "美国职棒大联盟（MLB）主席罗布·曼佛瑞德在发给各队的备忘录中宣布，球员不得在骄傲之夜穿着特制主题球衣或佩戴相关帽子。",
@@ -4051,24 +4087,6 @@
         "星岛日报加拿大版"
       ],
       "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "british-columbia-resident-files-telecom-class-action-669265",
-      "title": "卑诗居民提起拟议集体诉讼指控三大电信商违规收费",
-      "description": "卑诗省白石市居民塔米·德里恩本周在温哥华卑诗省最高法院提起拟议集体诉讼，指控研科、贝尔和罗杰斯在相关禁令生效后，仍以不同名目收取手机服务相关费用。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T21:42:34+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/british-columbia-resident-files-telecom-class-action-669265",
-      "reference": [
-        "星岛日报加拿大版"
-      ],
-      "section": "life",
       "sourceCount": 1,
       "sources": []
     },
