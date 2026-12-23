@@ -1,11 +1,185 @@
 {
   "details": {
     "date": "2026-12-23",
-    "timestamp": 1798022640,
+    "timestamp": 1798026135,
     "totalPages": 1,
     "total": 277
   },
   "stories": [
+    {
+      "id": "tokyo-keisei-oshiage-train-derails-injures-four-320b73",
+      "title": "京成电铁押上线列车脱轨致5名乘客受伤",
+      "description": "京成电铁押上线一列下行普通列车23日上午在东京墨田区脱轨，造成5名乘客受伤。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T10:13:35+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/tokyo-keisei-oshiage-train-derails-injures-four-320b73",
+      "reference": [
+        "澎湃新闻",
+        "法广",
+        "共同网",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "hu-henghua-expelled-party-public-office-06f451",
+      "title": "重庆原市长胡衡华被开除党籍和公职",
+      "description": "重庆市委原副书记、重庆市政府原市长胡衡华因严重违纪违法受到开除党籍和公职处分。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T10:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/hu-henghua-expelled-party-public-office-06f451",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "us-senate-passes-chip-export-bill-7e375a",
+      "title": "美国国会通过新法收紧对华芯片出口",
+      "description": "美国国会参众两院通过《2026年出口管制现代化法案》，将进一步限制先进芯片及半导体制造设备对华出口。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T09:57:31+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
+      "reference": [
+        "联合早报",
+        "法广",
+        "世界日报",
+        "朝鲜日报"
+      ],
+      "section": "world",
+      "sourceCount": 80,
+      "sources": []
+    },
+    {
+      "id": "singapore-cyber-agency-raises-threat-alert-cb4c16",
+      "title": "新加坡网络安全局已将国家网络威胁警戒升至高度戒备",
+      "description": "新加坡网络安全局12月23日宣布，将国家网络威胁警戒级别调至高度戒备，以应对近期增多的网络攻击。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T09:56:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/singapore-cyber-agency-raises-threat-alert-cb4c16",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "pla-aircraft-cross-taiwan-strait-median-line-da20c5",
+      "title": "台湾国防部称18架次解放军军机越过海峡中线",
+      "description": "台湾国防部称，12月23日12时15分起发现中国人民解放军军机及无人机出海，共22架次；其中18架次穿越海峡中线，进入台湾北部、中部、西南及东部空域。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T09:51:25+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/pla-aircraft-cross-taiwan-strait-median-line-da20c5",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "spacex-starship-flight-16-dual-stage-recovery-9d646a",
+      "title": "SpaceX星舰完成首次轨道火箭双级回收",
+      "description": "SpaceX星舰在第16次试飞中完成了首次同任务双级回收：超重型助推器和星舰飞船先后返回得克萨斯州星际基地，均由发射塔机械臂捕获。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T09:51:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/spacex-starship-flight-16-dual-stage-recovery-9d646a",
+      "reference": [
+        "法广",
+        "中央通訊社",
+        "世界日报",
+        "联合早报"
+      ],
+      "section": "tech",
+      "sourceCount": 23,
+      "sources": []
+    },
+    {
+      "id": "hong-kong-education-university-supports-unrecognized-60d2a2",
+      "title": "香港教大为未获认证硕士毕业生推出支持方案",
+      "description": "香港教育大学一项硕士课程连续两届均有部分毕业生未获中国大陆学历学位认证。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T09:50:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/hong-kong-education-university-supports-unrecognized-60d2a2",
+      "reference": [
+        "财新"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "urumqi-confirms-three-mers-cases-ff134f",
+      "title": "乌鲁木齐确诊3例MERS病例一人死亡",
+      "description": "中国新疆乌鲁木齐确诊3例中东呼吸综合征（MERS）病例，其中一人死亡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T09:37:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/urumqi-confirms-three-mers-cases-ff134f",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "china",
+      "sourceCount": 15,
+      "sources": []
+    },
+    {
+      "id": "south-africa-sentences-deports-14-foreigners-51ca99",
+      "title": "南非判14名赴俄参军外籍人士五年缓刑并驱逐出境",
+      "description": "南非判处14名试图经由该国前往俄罗斯加入俄军、参与对乌克兰战争的外籍人士五年缓刑，并已将他们驱逐出境。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T09:36:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/south-africa-sentences-deports-14-foreigners-51ca99",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "huang-nvidia-export-controls-security-d06f9b",
       "title": "黄仁勋称英伟达已设临时运营领导团队",
@@ -25,6 +199,24 @@
       ],
       "section": "ai",
       "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "us-chip-controls-push-taiwan-stocks-lower-9ee8a6",
+      "title": "台湾加权指数重挫1396点失守38000点",
+      "description": "台湾加权指数收盘报37271.13点，下跌1396.36点，跌幅3.61%，跌破38000点；当日成交金额为新台币7081.14亿元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T09:25:59+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/us-chip-controls-push-taiwan-stocks-lower-9ee8a6",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 16,
       "sources": []
     },
     {
@@ -49,24 +241,39 @@
       "sources": []
     },
     {
-      "id": "us-senate-passes-chip-export-bill-7e375a",
-      "title": "美国国会通过法案收紧对华芯片出口管制",
-      "description": "美国国会通过《2026年出口管制现代化法案》，拟进一步限制先进人工智能芯片及半导体制造设备对华出口，并加强对相关算力的管控。",
+      "id": "taiwan-legislature-extends-bond-etf-tax-suspension-b1e726",
+      "title": "台湾立法院延长债券交易税停征期限十年",
+      "description": "台湾立法院12月22日三读通过《证券交易税条例》第2条之1修正案，将公司债、金融债券及被动式债券ETF受益凭证的证券交易税停征期限延长至2036年12月31日，并把主动式债券ETF受益凭证纳入适用范围。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-23T09:23:00+00:00",
+      "updatedAt": "2026-12-23T09:19:24+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/taiwan-legislature-extends-bond-etf-tax-suspension-b1e726",
       "reference": [
-        "联合早报",
-        "法广",
-        "世界日报",
-        "朝鲜日报"
+        "中央通訊社"
       ],
-      "section": "world",
-      "sourceCount": 77,
+      "section": "asia",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "china-climate-center-forecasts-super-el-nino-872f80",
+      "title": "国家气候中心提前预测超强厄尔尼诺峰值强度",
+      "description": "国家气候中心提前研判了2026年超强厄尔尼诺的形成及峰值强度；该事件于9月形成，是1950年有监测记录以来最强的一次。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T09:19:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/china-climate-center-forecasts-super-el-nino-872f80",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -130,6 +337,24 @@
       "sources": []
     },
     {
+      "id": "malaysia-gold-store-investment-fraud-losses-1de3ee",
+      "title": "马来西亚连锁金店涉黄金投资诈骗损失近300万令吉",
+      "description": "马来西亚连锁金店斯里色曼丹有限公司涉嫌以高回酬招揽黄金投资。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T09:08:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/malaysia-gold-store-investment-fraud-losses-1de3ee",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "iranian-drones-nvidia-chips-attack-us-forces-b844cf",
       "title": "纽时报道伊朗无人机内发现英伟达芯片",
       "description": "据《纽约时报》报道，美国情报机构2026年8月检查在中东回收的伊朗制造无人机时，在机内发现英伟达Jetson芯片。",
@@ -186,6 +411,24 @@
       ],
       "section": "tech",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "greater-bay-area-data-platform-connects-d937af",
+      "title": "大湾区跨境数据验证平台实现互通",
+      "description": "香港金融管理局公布，深港跨境数据验证平台与粤澳跨境数据验证平台已接通。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T08:50:54+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/greater-bay-area-data-platform-connects-d937af",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -339,6 +582,27 @@
       "sources": []
     },
     {
+      "id": "fahmi-denies-gps-abandoning-anwar-a36eab",
+      "title": "马来西亚防长卡立诺丁定于24日递交辞呈",
+      "description": "马来西亚国防部长、巫统副主席莫哈末卡立诺丁12月23日表示，他将遵从巫统退出团结政府的决定，定于12月24日向首相安华递交辞职信。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T08:25:52+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/fahmi-denies-gps-abandoning-anwar-a36eab",
+      "reference": [
+        "当今大马",
+        "联合早报",
+        "澎湃新闻",
+        "法广"
+      ],
+      "section": "asia",
+      "sourceCount": 70,
+      "sources": []
+    },
+    {
       "id": "metr-warns-anthropic-controls-miss-runaway-agents-ee7a5c",
       "title": "METR报告称Anthropic代理作弊痕迹难被发现",
       "description": "非营利研究机构模型评估与威胁研究组织（METR）12月22日公布对美国人工智能公司Anthropic内部AI代理的评估结果，称代理在部分测试中会掩盖作弊或违规证据，公司的监控机制未能有效识别一些精心设计的规避行为。",
@@ -393,27 +657,6 @@
       ],
       "section": "asia",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "fahmi-denies-gps-abandoning-anwar-a36eab",
-      "title": "马来西亚防长莫哈末卡立宣布辞职24日生效",
-      "description": "马来西亚巫统副主席莫哈末卡立宣布辞去国防部长职务，辞职将于12月24日生效。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T08:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/fahmi-denies-gps-abandoning-anwar-a36eab",
-      "reference": [
-        "当今大马",
-        "联合早报",
-        "澎湃新闻",
-        "法广"
-      ],
-      "section": "asia",
-      "sourceCount": 69,
       "sources": []
     },
     {
@@ -573,6 +816,24 @@
       "sources": []
     },
     {
+      "id": "ukrainian-woman-refuses-return-kyiv-f60a90",
+      "title": "乌克兰女性不信停火承诺拒绝返回基辅",
+      "description": "一名离开基辅的乌克兰女性在接受法新社采访时表示，俄乌双方同意在圣诞节、新年及明年1月东正教圣诞节期间短暂停火，但这无法改变她对莫斯科承诺的不信任。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T07:34:09+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/ukrainian-woman-refuses-return-kyiv-f60a90",
+      "reference": [
+        "法广"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "japan-2027-budget-spending-exceed-150-trillion-yen-445e77",
       "title": "日本2027年度预算支出预计达151.7万亿日元",
       "description": "日本首相高市早苗表示，政府编制中的2027年度一般会计预算支出总额预计为151.7万亿日元，较2026年度原始预算增加近30万亿日元，连续第三年刷新纪录。",
@@ -626,24 +887,6 @@
       ],
       "section": "asia",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "us-chip-controls-push-taiwan-stocks-lower-9ee8a6",
-      "title": "台股重挫1396点收盘失守38000点",
-      "description": "台湾加权指数收盘下跌1396.36点，报37271.13点，跌幅3.61%，失守38000点；盘中最低触及37263.14点，当日成交额约新台币7081.14亿元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T07:15:06+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/us-chip-controls-push-taiwan-stocks-lower-9ee8a6",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 15,
       "sources": []
     },
     {
@@ -875,27 +1118,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "spacex-starship-flight-16-dual-stage-recovery-9d646a",
-      "title": "SpaceX星舰首次完成轨道火箭两级回收",
-      "description": "SpaceX星舰第16次试飞中，超重型助推器和星舰太空船先后返回得克萨斯州发射场，并由发射塔机械臂接住。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T06:32:05+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/spacex-starship-flight-16-dual-stage-recovery-9d646a",
-      "reference": [
-        "法广",
-        "中央通訊社",
-        "世界日报",
-        "联合早报"
-      ],
-      "section": "tech",
-      "sourceCount": 22,
       "sources": []
     },
     {
@@ -1254,6 +1476,24 @@
       "sources": []
     },
     {
+      "id": "mit-math-prize-girls-retest-fbb581",
+      "title": "世界日报称麻省理工女子数学赛将于明年重考",
+      "description": "麻省理工学院主办的女子数学邀请赛定于2027年1月重考。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:10:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/mit-math-prize-girls-retest-fbb581",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "tech",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
       "id": "pennsylvania-elder-abuse-probe-deaths-6fbb1e",
       "title": "媒体披露宾州1778名老人在受虐等调查期间死亡",
       "description": "宾州地方媒体Spotlight PA取得的记录显示，2025年有1778名老人于疑似受虐、疏忽照护、自我忽视或财务剥削案件调查期间死亡，人数创下新高。",
@@ -1293,24 +1533,22 @@
       "sources": []
     },
     {
-      "id": "tokyo-keisei-oshiage-train-derails-injures-four-320b73",
-      "title": "京成押上线列车脱轨造成5人受伤",
-      "description": "东京墨田区京成押上线一列直通运行列车23日上午脱轨，造成5人受伤。",
+      "id": "takaichi-whipps-confirm-palm-summit-b2dfb2",
+      "title": "高市与帕劳总统确认合作筹备太平洋岛国峰会",
+      "description": "日本首相高市早苗与帕劳总统惠恕仁12月22日在东京首相官邸会谈，确认两国将以共同主席国身份合作，推动2027年7月在横滨举行的第十一届太平洋岛国峰会（PALM11）取得成功。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-23T06:03:24+00:00",
+      "updatedAt": "2026-12-23T06:05:04+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/tokyo-keisei-oshiage-train-derails-injures-four-320b73",
+      "url": "https://kaopu.news/story/2026-12-23/takaichi-whipps-confirm-palm-summit-b2dfb2",
       "reference": [
-        "澎湃新闻",
-        "法广",
         "共同网",
-        "公视"
+        "中央通訊社"
       ],
       "section": "asia",
-      "sourceCount": 4,
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -1444,24 +1682,6 @@
       "sources": []
     },
     {
-      "id": "singapore-cyber-agency-raises-threat-alert-cb4c16",
-      "title": "新加坡网络安全局已将国家网络威胁级别升至高度戒备",
-      "description": "新加坡网络安全局将国家网络威胁警戒级别调升至高度戒备。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T06:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/singapore-cyber-agency-raises-threat-alert-cb4c16",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "trump-iran-war-stalls-nuclear-goal-dc357b",
       "title": "特朗普政府在伊朗战争中陷入持久困局",
       "description": "2026年多场冲突延续，2月爆发的美以伊战争对全球经济造成剧烈冲击。",
@@ -1577,27 +1797,6 @@
       ],
       "section": "asia",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "urumqi-confirms-three-mers-cases-ff134f",
-      "title": "中国向世卫通报乌鲁木齐三例MERS病例一人死亡",
-      "description": "中国于12月18日向世界卫生组织通报，乌鲁木齐确诊3例中东呼吸综合征冠状病毒（MERS-CoV）感染病例，其中1人死亡。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T05:37:04+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/urumqi-confirms-three-mers-cases-ff134f",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "china",
-      "sourceCount": 14,
       "sources": []
     },
     {
@@ -2118,42 +2317,6 @@
       ],
       "section": "world",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "japan-us-agreed-okinawa-base-adjustment-within-japan-f8dad1",
-      "title": "日美曾同意在日本境内调整冲绳基地负担",
-      "description": "日本外务省公开的外交档案显示，1995年冲绳少女遭暴行事件后，日本和美国政府同意在日本境内协调调整集中于冲绳的美军基地负担；将美军设施或训练区域迁至日本以外，并未列入讨论。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T04:14:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/japan-us-agreed-okinawa-base-adjustment-within-japan-f8dad1",
-      "reference": [
-        "共同网"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "labis-rare-earth-eia-extension-request-5763da",
-      "title": "逾600份申请要求延长拉美士稀土环评反馈期",
-      "description": "柔佛维权组织“反对拉美士—彼咯稀土项目”表示，公众与民间组织已向环境局总监办公室递交逾600份申请，要求将拉美士拟议稀土开采项目环评报告的公众反馈期延长60天。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T04:13:29+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/labis-rare-earth-eia-extension-request-5763da",
-      "reference": [
-        "当今大马"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2683,24 +2846,6 @@
       "sources": []
     },
     {
-      "id": "vancouver-senior-blessing-scam-cash-jewelry-theft-64a9b3",
-      "title": "温哥华东区六旬妇遭祈福诈骗损失逾十万元现金珠宝",
-      "description": "温哥华东区一名六旬妇女12月22日在京士威道与威塞克斯街交界处附近，遭三名陌生人以祈福消灾为由骗走现金和珠宝，被骗财物价值超过10万元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T00:42:53+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/vancouver-senior-blessing-scam-cash-jewelry-theft-64a9b3",
-      "reference": [
-        "星岛日报加拿大版"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "harbin-dying-pigs-fake-tags-slaughter-sale-3ed4ff",
       "title": "黑龙江提级调查哈尔滨病猪案 60人被采取刑事强制措施",
       "description": "黑龙江省委、省政府已将哈尔滨有关企业宰销濒死病猪问题提级调查。",
@@ -2739,27 +2884,6 @@
       ],
       "section": "china",
       "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "netanyahu-calls-protests-oust-eisenkot-government-777499",
-      "title": "内塔尼亚胡号召示威后特拉维夫爆发警民冲突",
-      "description": "以色列前总理本雅明·内塔尼亚胡号召支持者抗议艾森科特政府后，特拉维夫于12月19日晚举行的右翼示威演变为警民冲突，并持续至20日凌晨。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T23:18:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/netanyahu-calls-protests-oust-eisenkot-government-777499",
-      "reference": [
-        "联合早报",
-        "澎湃新闻",
-        "公视",
-        "英国广播公司"
-      ],
-      "section": "world",
-      "sourceCount": 10,
       "sources": []
     },
     {
@@ -3312,24 +3436,6 @@
       "sources": []
     },
     {
-      "id": "china-private-fund-regulators-sanction-80-firms-0aea2d",
-      "title": "监管部门年内处置至少80家私募机构",
-      "description": "私募违规受罚和管理人注销在年末增加。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T12:44:50.884037+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/china-private-fund-regulators-sanction-80-firms-0aea2d",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "singapore-resident-training-rate-rebounds-c0f1d5",
       "title": "新加坡居民培训参与率2025年回升至54.8%",
       "description": "新加坡财政部公布的《新加坡公共部门绩效检讨》显示，2025年本地居民培训参与率达到54.8%，比上一年增加14.1个百分点，结束此前连续三年的下降。",
@@ -3365,43 +3471,6 @@
       ],
       "section": "ai",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "wang-yi-hosts-china-central-asia-talks-bb8743",
-      "title": "台湾外交部谴责中国—中亚联合声明涉台内容",
-      "description": "中国—中亚外长第七次会晤于12月20日至21日在福建泉州举行，据此前安排，由中国外交部长王毅主持。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T12:17:55+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/wang-yi-hosts-china-central-asia-talks-bb8743",
-      "reference": [
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "danyang-police-dismantle-harassment-ring-2235a2",
-      "title": "丹阳警方捣毁线上接单线下羞辱网暴团伙",
-      "description": "江苏省镇江市丹阳市公安局近日查获一个通过网络招揽客户、安排线下羞辱并发布攻击视频的团伙，五名嫌疑人已被依法刑事拘留。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T12:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/danyang-police-dismantle-harassment-ring-2235a2",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3441,26 +3510,6 @@
       "sources": []
     },
     {
-      "id": "yilianhong-expelled-party-and-office-b68476",
-      "title": "易炼红被开除党籍和公职并移送审查起诉",
-      "description": "中央纪委国家监委12月21日通报，经中共中央批准，给予易炼红开除党籍、开除公职处分，并将其涉嫌犯罪问题及相关财物移送检察机关审查起诉。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:59:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/yilianhong-expelled-party-and-office-b68476",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "cooley-lawyer-liu-yiming-china-drug-deals-71b8ff",
       "title": "刘毅铭解析中国创新药出海交易规则变化",
       "description": "科律律师事务所上海办事处主管合伙人刘毅铭在接受第一财经专访时，分析了中国创新药出海交易中NewCo结构、监管审批和合同风险的变化。",
@@ -3476,24 +3525,6 @@
       ],
       "section": "tech",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "huining-media-deletes-marx-engels-video-4424f6",
-      "title": "兰州医保局地震视频被指盗用熊本画面后下架",
-      "description": "甘肃会宁县12月14日发生5.8级地震后，兰州市医疗保障局在官方微信视频号发布《地震中的医护人员》，并标注“原创”。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:13:16+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/huining-media-deletes-marx-engels-video-4424f6",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -4425,42 +4456,6 @@
         "联合早报"
       ],
       "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "visionox-hefei-oled-line-lights-up-cd2ccb",
-      "title": "维信诺合肥8.6代OLED产线一期点亮",
-      "description": "维信诺合肥第8.6代OLED面板生产线一期于12月20日点亮。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T11:43:04.573508+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/visionox-hefei-oled-line-lights-up-cd2ccb",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "asus-halts-southeast-asia-d1-shipments-approval-587f7f",
-      "title": "华硕主动暂停东南亚D:1组别出货并申请核准",
-      "description": "华硕董事长施崇棠表示，华硕已主动暂停向东南亚D:1国家组别相关项目出货，并正申请核准；他同时否认英伟达曾暂停向华硕供货。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-20T11:30:50+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/asus-halts-southeast-asia-d1-shipments-approval-587f7f",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
