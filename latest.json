@@ -1,19 +1,58 @@
 {
   "details": {
     "date": "2026-12-23",
-    "timestamp": 1798061093,
+    "timestamp": 1798067894,
     "totalPages": 1,
-    "total": 271
+    "total": 272
   },
   "stories": [
     {
-      "id": "woolworths-cyberattack-customer-data-stolen-a45685",
-      "title": "澳大利亚多部门暂停线上服务防范网络攻击",
-      "description": "澳大利亚近期网络攻击事件接连发生，多个政府部门和监管机构暂停部分线上服务，以降低系统遭入侵的风险。",
+      "id": "mamdani-launches-nyc-renter-homeownership-plan-9eb11a",
+      "title": "纽约市长曼达尼推出租客低价购房计划",
+      "description": "纽约市市长曼达尼12月23日宣布推出“Our Home”计划，拟在未来两年提供300套可负担住房，帮助符合条件的租户将所在出租公寓楼转为合作公寓，并以低于市场水平的价格购买住房。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-23T21:10:00+00:00",
+      "updatedAt": "2026-12-23T21:45:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/mamdani-launches-nyc-renter-homeownership-plan-9eb11a",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "us-senate-passes-chip-export-bill-7e375a",
+      "title": "美国国会一致通过对华芯片管制法案待特朗普签署",
+      "description": "美国国会参众两院一致通过《2026年出口管制现代化法案》，进一步收紧对华先进芯片、半导体制造设备及相关服务的出口管制。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T21:45:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
+      "reference": [
+        "联合早报",
+        "法广",
+        "世界日报",
+        "朝鲜日报"
+      ],
+      "section": "world",
+      "sourceCount": 89,
+      "sources": []
+    },
+    {
+      "id": "woolworths-cyberattack-customer-data-stolen-a45685",
+      "title": "澳大利亚多部门暂停线上服务防范假期网攻",
+      "description": "澳大利亚多个政府部门和监管机构宣布暂停部分线上服务，以减少假日期间系统遭网络攻击的风险。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T21:40:16+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-04",
       "url": "https://kaopu.news/story/2026-12-04/woolworths-cyberattack-customer-data-stolen-a45685",
@@ -24,7 +63,64 @@
         "联合早报"
       ],
       "section": "world",
-      "sourceCount": 40,
+      "sourceCount": 41,
+      "sources": []
+    },
+    {
+      "id": "middle-east-attacks-oil-prices-rise-aff2c2",
+      "title": "特朗普暗示短期不恢复打击伊朗 油价显著下跌",
+      "description": "特朗普暗示短期内没有恢复打击伊朗的计划后，国际油价显著下跌。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T21:24:25+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/middle-east-attacks-oil-prices-rise-aff2c2",
+      "reference": [
+        "澎湃新闻",
+        "中央通訊社",
+        "星岛日报加拿大版",
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "russia-defense-ministry-announces-temporary-frontline-912cce",
+      "title": "俄国防部宣布俄军特别军事行动全线临时停火",
+      "description": "俄罗斯国防部当地时间2026年12月24日凌晨通报称，俄军自莫斯科时间当日零时起，在特别军事行动全线暂停军事行动，安排至26日零时结束。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T21:17:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/russia-defense-ministry-announces-temporary-frontline-912cce",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "us-gdp-growth-holds-four-point-three-percent-7003c7",
+      "title": "美国三季度GDP终值维持4.3%增速",
+      "description": "美国商务部经济分析局23日公布，美国第三季度实际GDP年化增长率终值为4.3%，与第二次估算相同，也符合市场预期。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T21:11:22+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/us-gdp-growth-holds-four-point-three-percent-7003c7",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -85,45 +181,21 @@
       "sources": []
     },
     {
-      "id": "middle-east-attacks-oil-prices-rise-aff2c2",
-      "title": "国际油价23日收盘大幅下跌逾3%",
-      "description": "国际油价23日收盘明显下跌，纽约和伦敦两地原油期货跌幅均超过3%。",
+      "id": "tesla-cybercab-delivered-private-buyer-222aad",
+      "title": "特斯拉首辆Cybercab交付私人买家",
+      "description": "特斯拉首席执行官埃隆·马斯克12月23日在社交平台X宣布，公司已向外部私人客户交付首辆无人驾驶出租车Cybercab。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-23T20:49:00+00:00",
+      "updatedAt": "2026-12-23T20:35:20+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/middle-east-attacks-oil-prices-rise-aff2c2",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/tesla-cybercab-delivered-private-buyer-222aad",
       "reference": [
-        "澎湃新闻",
-        "中央通訊社",
-        "星岛日报加拿大版",
-        "第一财经"
+        "中央通訊社"
       ],
-      "section": "business",
-      "sourceCount": 7,
-      "sources": []
-    },
-    {
-      "id": "us-senate-passes-chip-export-bill-7e375a",
-      "title": "美国国会通过对华芯片出口管制法案",
-      "description": "美国国会两院通过《2026年出口管制现代化法案》，拟进一步限制中国获取先进人工智能芯片，并加强对半导体设备及相关服务的管控。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T20:24:44+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
-      "reference": [
-        "联合早报",
-        "法广",
-        "世界日报",
-        "朝鲜日报"
-      ],
-      "section": "world",
-      "sourceCount": 88,
+      "section": "tech",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -202,6 +274,24 @@
       ],
       "section": "us",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "uruguay-visa-free-chinese-citizens-2027-0f9ffe",
+      "title": "乌拉圭宣布2027年起对符合条件中国公民免签",
+      "description": "乌拉圭政府于当地时间2026年12月22日发布行政决定，宣布自2027年1月1日起，对持有带电子芯片普通护照、以旅游或商务为目的短期赴乌的中国公民免签。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T18:58:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/uruguay-visa-free-chinese-citizens-2027-0f9ffe",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2954,25 +3044,6 @@
       "sources": []
     },
     {
-      "id": "wmo-strongest-el-nino-january-peak-494ff9",
-      "title": "世界气象组织称史上最强厄尔尼诺2027年1月前后达峰",
-      "description": "世界气象组织12月22日发布《全球季节性气候最新通报》，预测本轮厄尔尼诺将在2027年1月前后达到峰值，并称这是自1950年现代观测记录建立以来最强的一次。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T06:23:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/wmo-strongest-el-nino-january-peak-494ff9",
-      "reference": [
-        "联合早报",
-        "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "bellemin-laponnaz-presents-zhao-thesis-nobel-lecture-59df18",
       "title": "拉蓬纳展示赵树海博士论文肯定其早期贡献",
       "description": "2026年12月8日，法国教授拉蓬纳在斯德哥尔摩代表卡根发表诺贝尔化学奖演讲时，展示了赵树海39年前博士论文的一整页内容，并肯定他对相关研究的早期贡献。",
@@ -3405,24 +3476,6 @@
       ],
       "section": "business",
       "sourceCount": 7,
-      "sources": []
-    },
-    {
-      "id": "guangdong-regulator-warns-zhongjing-electronics-8722b1",
-      "title": "广东证监局向中京电子及四名责任人出具警示函",
-      "description": "中京电子12月22日公告称，广东证监局因公司预计负债确认及子公司股权质押担保披露问题，对公司和杨林、文真、杨鹏飞、陈汝平采取出具警示函的行政监管措施。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T02:28:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/guangdong-regulator-warns-zhongjing-electronics-8722b1",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -4039,24 +4092,6 @@
       "sources": []
     },
     {
-      "id": "new-york-city-students-temporary-housing-report-994ba1",
-      "title": "纽约市逾13.8万公校生曾住临时住所",
-      "description": "非营利组织“儿童倡议者”近日发布报告称，纽约市2025至2026学年有逾13.8万名公立学校学生曾住在临时住所，约占全市公校学生总数的八分之一。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T06:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/new-york-city-students-temporary-housing-report-994ba1",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "xu-zao-discusses-ai-film-creation-fd3e13",
       "title": "徐澡谈人工智能对电影创作的影响",
       "description": "导演徐澡于12月16日在《世界日报》专访中谈论《寒夜灯柱》及人工智能对电影创作的影响。",
@@ -4255,24 +4290,6 @@
         "公视"
       ],
       "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "rehabilitation-robots-sales-grow-price-subsidies-6f6718",
-      "title": "价格下探与补贴推动康复机器人销售增长",
-      "description": "康复机器人和消费级外骨骼的销售、出货量上升，企业称今年增长明显。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T09:52:45.354921+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/rehabilitation-robots-sales-grow-price-subsidies-6f6718",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "tech",
       "sourceCount": 1,
       "sources": []
     },
