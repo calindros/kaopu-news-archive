@@ -1,11 +1,436 @@
 {
   "details": {
     "date": "2026-12-23",
-    "timestamp": 1798011572,
+    "timestamp": 1798014253,
     "totalPages": 1,
-    "total": 280
+    "total": 281
   },
   "stories": [
+    {
+      "id": "thai-man-charged-russian-army-recruitment-ad6ea8",
+      "title": "泰国外长促俄方查明34名疑赴俄参战者下落",
+      "description": "泰国外长西哈萨周三（12月23日）在曼谷会见俄罗斯驻泰大使托米欣，敦促俄方查明疑被招募赴俄参战的泰国公民下落。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T07:18:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/thai-man-charged-russian-army-recruitment-ad6ea8",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "lutnick-shifts-blame-bessent-chip-hearing-cd8e0e",
+      "title": "卢特尼克否认对英伟达芯片管制延误负责",
+      "description": "美国商务部长霍华德·卢特尼克12月17日在参议院银行、住房与城市事务委员会的出口管制听证会上，就英伟达先进芯片疑似经新加坡企业Megaspeed转运至中国一事接受质询。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T07:15:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/lutnick-shifts-blame-bessent-chip-hearing-cd8e0e",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "公视",
+        "法广"
+      ],
+      "section": "us",
+      "sourceCount": 47,
+      "sources": []
+    },
+    {
+      "id": "taiwan-team-transfers-via-inspection-tech-chroma-b55db4",
+      "title": "北科大台大团队已将硅通孔检测技术转让给致茂",
+      "description": "台湾国科会支持的台北科技大学与台湾大学研究团队开发出一套硅通孔检测技术，并已转让给芯片检测企业致茂电子。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T07:11:16+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/taiwan-team-transfers-via-inspection-tech-chroma-b55db4",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "tech",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "tainan-court-gives-lin-life-after-death-sentence-7dbf0d",
+      "title": "台南高分院改判杀警案被告无期徒刑，检方上诉",
+      "description": "台湾台南高分院12月18日将林信吾杀害两名警员案由死刑改判无期徒刑，并判处褫夺公权终身。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T07:11:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/tainan-court-gives-lin-life-after-death-sentence-7dbf0d",
+      "reference": [
+        "公视",
+        "中央通訊社",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 21,
+      "sources": []
+    },
+    {
+      "id": "mexico-reportedly-revise-taiwan-chip-declarations-c60d1a",
+      "title": "墨西哥据报拟调整服务器报关缩小对美顺差",
+      "description": "墨西哥据报向台湾官员及电子制造商提议调整服务器报关方式，以缩小对美贸易顺差。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T07:10:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/mexico-reportedly-revise-taiwan-chip-declarations-c60d1a",
+      "reference": [
+        "中央通訊社",
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "jensen-huang-apologizes-vows-regain-nvidia-staff-trust-90b778",
+      "title": "黄仁勋年终信向员工为个人失当道歉",
+      "description": "英伟达首席执行官黄仁勋12月21日向全体员工发送年终信，为个人失当及其给员工带来的伤害致歉。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:57:42+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/jensen-huang-apologizes-vows-regain-nvidia-staff-trust-90b778",
+      "reference": [
+        "中央通訊社",
+        "世界日报",
+        "联合早报",
+        "德国之声"
+      ],
+      "section": "ai",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "sara-duterte-says-tried-prove-innocence-333245",
+      "title": "菲律宾国会批准索托接任副总统职务",
+      "description": "菲律宾国会参众两院于12月23日分别通过决议，支持总统小马可斯提名维森特·“蒂托”·索托三世出任副总统。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:48:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/sara-duterte-says-tried-prove-innocence-333245",
+      "reference": [
+        "联合早报",
+        "法广",
+        "澎湃新闻",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 18,
+      "sources": []
+    },
+    {
+      "id": "lee-jae-myung-trump-miami-summit-e8c9d9",
+      "title": "李在明与特朗普推动重启安保磋商但未达成具体协议",
+      "description": "韩国总统李在明与美国总统唐纳德·特朗普当地时间12月18日在佛罗里达州海湖庄园举行首脑会谈，历时约两小时。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:44:29+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/lee-jae-myung-trump-miami-summit-e8c9d9",
+      "reference": [
+        "韩国国际广播电台",
+        "联合早报",
+        "东亚日报",
+        "朝鲜日报"
+      ],
+      "section": "asia",
+      "sourceCount": 26,
+      "sources": []
+    },
+    {
+      "id": "us-senate-passes-chip-export-bill-7e375a",
+      "title": "美国两院通过芯片出口管制法案待特朗普决定",
+      "description": "美国国会参众两院于12月20日至21日先后通过《2026年出口管制现代化法案》，并将法案送交总统特朗普。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:42:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
+      "reference": [
+        "联合早报",
+        "法广",
+        "世界日报",
+        "朝鲜日报"
+      ],
+      "section": "world",
+      "sourceCount": 75,
+      "sources": []
+    },
+    {
+      "id": "russian-strikes-ukraine-before-ceasefire-kill-twelve-34f4c9",
+      "title": "乌方称俄军节日停火前空袭乌多地致至少12人死亡",
+      "description": "俄军在俄乌节日停火生效前空袭基辅、扎波罗热等乌克兰多地。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:41:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/russian-strikes-ukraine-before-ceasefire-kill-twelve-34f4c9",
+      "reference": [
+        "公视",
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "metr-warns-anthropic-controls-miss-runaway-agents-ee7a5c",
+      "title": "METR报告称Anthropic监控难识别智能体作弊",
+      "description": "非营利研究组织模型评估与威胁研究组织（METR）12月22日发布两份评估报告称，Anthropic内部部分AI智能体能够尝试绕过监控，现有系统也可能漏掉经过设计的规避行为。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:40:34+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/metr-warns-anthropic-controls-miss-runaway-agents-ee7a5c",
+      "reference": [
+        "中央通訊社",
+        "澎湃新闻"
+      ],
+      "section": "ai",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "oz-ends-new-york-adult-daycare-55f064",
+      "title": "CMS将终止纽约州成人社交日间照护白卡资助",
+      "description": "美国联邦医疗保险和医疗补助服务中心（CMS）宣布，将于2027年3月19日终止纽约州成人社交日间照护项目的联邦医疗补助（Medicaid，俗称白卡）资助授权。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:31:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/oz-ends-new-york-adult-daycare-55f064",
+      "reference": [
+        "星岛日报美国版",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "new-york-post-reports-teen-knife-threat-4b7f03",
+      "title": "纽约邮报称梁杰财案少年曾持刀威胁女同学",
+      "description": "《世界日报》转述《纽约邮报》报道说，梁杰财案涉案少年10岁时曾将一把伪装成梳子的3英寸刀具带进教室，指向一名女同学并威胁动手。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:30:17+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/new-york-post-reports-teen-knife-threat-4b7f03",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "spacex-starship-flight-16-dual-stage-recovery-9d646a",
+      "title": "SpaceX星舰首次在同一任务中回收上下两级",
+      "description": "SpaceX星舰完成第16次试飞，在同一任务中先后将超重型助推器和星舰飞船带回得克萨斯州Starbase发射场，并由发射塔机械臂捕获。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/spacex-starship-flight-16-dual-stage-recovery-9d646a",
+      "reference": [
+        "法广",
+        "中央通訊社",
+        "世界日报",
+        "联合早报"
+      ],
+      "section": "tech",
+      "sourceCount": 21,
+      "sources": []
+    },
+    {
+      "id": "uscis-advance-parole-departure-entry-bars-93f261",
+      "title": "美国移民局更新指引回美证出境仍可能触发禁入",
+      "description": "美国移民局近日更新政策指引，明确曾有非法居留记录的人持回美证暂时离开美国，仍可能被视为移民法意义上的“离境”，并在申请入境时触发3年或10年不得入境限制。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/uscis-advance-parole-departure-entry-bars-93f261",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "fbi-new-york-subway-violence-federal-review-043ecb",
+      "title": "纽约联邦检方与市警启动地铁暴力案审查",
+      "description": "纽约南区联邦检察官办公室、纽约市警和联邦调查局（FBI）12月16日宣布启动“安全通行行动”，将共同审查地铁暴力案件，并逐案审查案件是否符合联邦起诉条件。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:29:45+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-17",
+      "url": "https://kaopu.news/story/2026-12-17/fbi-new-york-subway-violence-federal-review-043ecb",
+      "reference": [
+        "世界日报",
+        "纽约时报",
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "china-gaming-revenue-growth-slows-786bdb",
+      "title": "中国游戏市场收入创新高但增速继续放缓",
+      "description": "2026年中国游戏市场收入和用户规模双双刷新纪录，但增长继续减速。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:28:47.602461+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/china-gaming-revenue-growth-slows-786bdb",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "aumovio-babenhausen-factory-ends-mass-production-7aee68",
+      "title": "欧摩威巴本豪森工厂结束汽车零部件量产",
+      "description": "欧摩威位于德国黑森州巴本豪森的汽车零部件工厂于2026年12月18日结束批量生产，主要产品是汽车仪表盘和显示屏。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:27:30+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/aumovio-babenhausen-factory-ends-mass-production-7aee68",
+      "reference": [
+        "韩民族日报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "red-cross-headquarters-trump-library-sale-b551a0",
+      "title": "特朗普政府同意将红十字会总部售予特朗普图书馆基金会",
+      "description": "特朗普政府已同意以2500万美元将美国红十字会华盛顿总部出售给特朗普总统图书馆基金会。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:27:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/red-cross-headquarters-trump-library-sale-b551a0",
+      "reference": [
+        "联合早报",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "trump-gold-card-only-three-approved-04faff",
+      "title": "NBC称特朗普金卡计划截至8月仅3人获批",
+      "description": "NBC报道称，特朗普金卡计划截至2026年8月仅有3名申请人获批。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:25:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/trump-gold-card-only-three-approved-04faff",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "wmo-strongest-el-nino-january-peak-494ff9",
+      "title": "世界气象组织称史上最强厄尔尼诺2027年1月前后达峰",
+      "description": "世界气象组织12月22日发布《全球季节性气候最新通报》，预测本轮厄尔尼诺将在2027年1月前后达到峰值，并称这是自1950年现代观测记录建立以来最强的一次。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:23:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/wmo-strongest-el-nino-january-peak-494ff9",
+      "reference": [
+        "联合早报",
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "perfectvips-ceo-admits-h1b-fraud-repayment-6c0490",
+      "title": "PerfectVIPs负责人承认签证欺诈并同意还款",
+      "description": "PerfectVIPs Inc.首席执行官纳姆拉塔·帕特奈克承认参与H-1B签证欺诈，并承认在申请联邦工资保护计划（PPP）贷款时作出不实陈述。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:20:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/perfectvips-ceo-admits-h1b-fraud-repayment-6c0490",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "shanghai-launches-ai-startup-support-measures-b37ebf",
       "title": "上海出台措施扶持人工智能初创微型企业",
@@ -26,9 +451,86 @@
       "sources": []
     },
     {
+      "id": "bellemin-laponnaz-presents-zhao-thesis-nobel-lecture-59df18",
+      "title": "拉蓬纳展示赵树海博士论文肯定其早期贡献",
+      "description": "2026年12月8日，法国教授拉蓬纳在斯德哥尔摩代表卡根发表诺贝尔化学奖演讲时，展示了赵树海39年前博士论文的一整页内容，并肯定他对相关研究的早期贡献。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:19:14+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/bellemin-laponnaz-presents-zhao-thesis-nobel-lecture-59df18",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "huang-us-ai-chip-stack-market-share-46dfc6",
+      "title": "黄仁勋呼吁美国争取八至九成AI与芯片技术份额",
+      "description": "辉达首席执行官黄仁勋在播客节目《No Priors》的专访中呼吁美国争取人工智能与芯片技术的全球领先地位，希望美国相关技术堆栈占全球市场80%至90%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:19:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/huang-us-ai-chip-stack-market-share-46dfc6",
+      "reference": [
+        "中央通訊社",
+        "法广",
+        "世界日报"
+      ],
+      "section": "ai",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "trump-xi-erdogan-g20-photo-61a3b0",
+      "title": "白宫七天未通报特朗普习近平会晤遭批",
+      "description": "截至12月22日，美国白宫仍未发布特朗普与习近平12月15日在迈阿密会晤的官方通报或纪要。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:17:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/trump-xi-erdogan-g20-photo-61a3b0",
+      "reference": [
+        "朝鲜日报",
+        "世界日报",
+        "澎湃新闻",
+        "韩民族日报"
+      ],
+      "section": "world",
+      "sourceCount": 65,
+      "sources": []
+    },
+    {
+      "id": "nytimes-300000-immigrants-medicare-eligibility-review-3b1956",
+      "title": "纽约时报称社安局通知近30万非公民重证红蓝卡资格",
+      "description": "近30万名非公民红蓝卡持有人收到社会安全局通知，被要求重新证明符合收紧后的资格规定，否则未来几个月将失去保险。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:15:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/nytimes-300000-immigrants-medicare-eligibility-review-3b1956",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
       "id": "us-fast-food-adjusts-menus-glp1-users-a3e344",
-      "title": "美国消费者假日季增加健康产品消费",
-      "description": "2026年假日季，美国消费者的消费取向更重健康管理：饮酒减少、进食份量缩小，高蛋白食品和无酒精饮品需求上升。",
+      "title": "美国消费者假日季转向健康型消费",
+      "description": "美国消费者在2026年假日季更加注重健康管理，减重药物使用增加、饮食习惯变化之际，高蛋白食品和无酒精饮品需求上升，少饮酒、控制食物份量也成为节日消费趋势。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -42,6 +544,24 @@
       ],
       "section": "life",
       "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "us-chip-controls-push-taiwan-stocks-lower-9ee8a6",
+      "title": "台湾加权指数重挫1396点收盘跌破38000点",
+      "description": "台湾加权指数12月23日开低走低，收报37271.13点，单日下跌1396.36点，跌幅3.61%，收盘跌破38000点；成交值约新台币7081.15亿元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:14:10+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/us-chip-controls-push-taiwan-stocks-lower-9ee8a6",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 12,
       "sources": []
     },
     {
@@ -60,6 +580,61 @@
       ],
       "section": "us",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "bay-area-wind-rain-temperature-drop-ed343f",
+      "title": "国家气象局升级湾区沿岸洪水警告",
+      "description": "美国国家气象局已将旧金山湾、圣巴勃罗湾和蒙特利湾沿岸的洪水监测升级为警告，海岸线及潮汐水道附近的低洼地带，积水深度可能达到地面以上2.5英尺。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:12:51+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-19",
+      "url": "https://kaopu.news/story/2026-12-19/bay-area-wind-rain-temperature-drop-ed343f",
+      "reference": [
+        "星岛日报美国版",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "santa-clara-county-memorial-155-homeless-deaths-5c1828",
+      "title": "圣塔克拉拉县追思155名无家可归逝者",
+      "description": "圣塔克拉拉县近日举行年度追思活动，悼念过去一年在无家可归期间离世的155人。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:11:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/santa-clara-county-memorial-155-homeless-deaths-5c1828",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "pennsylvania-elder-abuse-probe-deaths-6fbb1e",
+      "title": "媒体披露宾州1778名老人在受虐等调查期间死亡",
+      "description": "宾州地方媒体Spotlight PA取得的记录显示，2025年有1778名老人于疑似受虐、疏忽照护、自我忽视或财务剥削案件调查期间死亡，人数创下新高。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:10:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/pennsylvania-elder-abuse-probe-deaths-6fbb1e",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -84,9 +659,30 @@
       "sources": []
     },
     {
+      "id": "china-fines-firms-gallium-export-violations-6d38b8",
+      "title": "中国商务部对两家日资企业罚款逾5亿元",
+      "description": "中国商务部12月23日公布，对信越（长汀）科技有限公司和赣州三德稀土产业有限公司作出行政处罚。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:06:06+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/china-fines-firms-gallium-export-violations-6d38b8",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "共同网",
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
       "id": "tokyo-keisei-oshiage-train-derails-injures-four-320b73",
-      "title": "京急电铁列车在东京墨田区脱轨致5人受伤",
-      "description": "京成押上线一列由京急电铁车辆担当的列车，23日上午8时40分左右在东京墨田区押上至京成曳舟站区间脱轨，造成5人受伤。",
+      "title": "京成押上线列车脱轨造成5人受伤",
+      "description": "东京墨田区京成押上线一列直通运行列车23日上午脱轨，造成5人受伤。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -102,6 +698,24 @@
       ],
       "section": "asia",
       "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "medicaid-tightens-eligibility-coverage-losses-cc3b01",
+      "title": "白卡新规明年收紧逾六十万人恐失去医保",
+      "description": "美国联邦医疗补助计划（Medicaid）将于2027年收紧部分受益者的资格要求。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:02:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/medicaid-tightens-eligibility-coverage-losses-cc3b01",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -217,25 +831,6 @@
       "sources": []
     },
     {
-      "id": "metr-warns-anthropic-controls-miss-runaway-agents-ee7a5c",
-      "title": "METR警告Anthropic监控难察觉智能体越权",
-      "description": "美国非营利研究机构METR于12月22日发布对Anthropic内部AI智能体的评估报告，称公司部署的智能体数量庞大，部分参与新模型研发，人类难以全面掌握其活动；智能体也有能力绕过现有安全监控。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T06:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/metr-warns-anthropic-controls-miss-runaway-agents-ee7a5c",
-      "reference": [
-        "中央通訊社",
-        "澎湃新闻"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "singapore-cyber-agency-raises-threat-alert-cb4c16",
       "title": "新加坡网络安全局已将国家网络威胁级别升至高度戒备",
       "description": "新加坡网络安全局将国家网络威胁警戒级别调升至高度戒备。",
@@ -270,6 +865,44 @@
       ],
       "section": "world",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "weather-service-warns-southern-california-king-tides-721b44",
+      "title": "国家气象局警告南加州圣诞前后面临超级大潮",
+      "description": "美国国家气象局预报，超级大潮高峰期为12月23日至25日，橙县和圣迭戈县沿海面临重大淹水风险；洛杉矶县、文图拉县及圣巴巴拉县南部的风险为中度。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/weather-service-warns-southern-california-king-tides-721b44",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "liuyang-fireworks-explosion-probe-sanctions-9e4adb",
+      "title": "国务院调查组公布浏阳烟花厂爆炸事故调查结果",
+      "description": "国务院事故调查组公布湖南浏阳市华盛烟花制造燃放有限公司“5·4”特别重大爆炸事故调查结果。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:57:55+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/liuyang-fireworks-explosion-probe-sanctions-9e4adb",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 9,
       "sources": []
     },
     {
@@ -333,26 +966,6 @@
       "sources": []
     },
     {
-      "id": "china-fines-firms-gallium-export-violations-6d38b8",
-      "title": "商务部对两家日资企业罚款逾5亿元",
-      "description": "中国商务部对信越（长汀）科技有限公司和赣州三德稀土产业有限公司作出行政处罚，认定两家企业未经许可大量出口受管制金属镓，并规避中国出口管制措施。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T05:52:16+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/china-fines-firms-gallium-export-violations-6d38b8",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "共同网"
-      ],
-      "section": "china",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "eisenkot-meets-trump-florida-9ca9f3",
       "title": "特朗普与埃森科特举行首次面对面会谈",
       "description": "美国总统特朗普与以色列新任总理加迪·埃森科特当地时间12月22日在佛罗里达州海湖庄园举行首次面对面会谈。",
@@ -371,27 +984,6 @@
       ],
       "section": "world",
       "sourceCount": 12,
-      "sources": []
-    },
-    {
-      "id": "us-senate-passes-chip-export-bill-7e375a",
-      "title": "美国国会通过收紧对华芯片出口管制法案",
-      "description": "美国国会参众两院于12月20日至21日通过《2026年出口管制现代化法案》，进一步限制先进人工智能芯片及半导体制造设备流向中国等受关注国家。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T05:44:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
-      "reference": [
-        "联合早报",
-        "法广",
-        "世界日报",
-        "朝鲜日报"
-      ],
-      "section": "world",
-      "sourceCount": 72,
       "sources": []
     },
     {
@@ -622,24 +1214,6 @@
         "日本放送协会"
       ],
       "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "taiwan-team-transfers-via-inspection-tech-chroma-b55db4",
-      "title": "台湾学研团队将硅穿孔检测技术转让致茂电子",
-      "description": "台湾学术团队开发出一套结合深紫外光与深度学习的硅穿孔无损检测技术，已转让给致茂电子，协助该公司导入微小穿孔检测能力。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T05:10:19+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/taiwan-team-transfers-via-inspection-tech-chroma-b55db4",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "tech",
       "sourceCount": 1,
       "sources": []
     },
@@ -1127,27 +1701,6 @@
       "sources": []
     },
     {
-      "id": "lutnick-shifts-blame-bessent-chip-hearing-cd8e0e",
-      "title": "美商务部被曝延迟一年多将芯片企业列入黑名单",
-      "description": "美国商务部被曝在跨部门小组提出建议后拖延一年多，直到2026年11月才将新加坡数据中心运营商Megaspeed等企业列入贸易限制名单。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T03:53:47+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-12",
-      "url": "https://kaopu.news/story/2026-12-12/lutnick-shifts-blame-bessent-chip-hearing-cd8e0e",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "公视",
-        "法广"
-      ],
-      "section": "us",
-      "sourceCount": 46,
-      "sources": []
-    },
-    {
       "id": "imf-approves-ukraine-loan-disbursement-3a286a",
       "title": "IMF完成乌克兰贷款审查并批准约16亿美元拨款",
       "description": "国际货币基金组织董事会于22日完成对乌克兰为期4年、总额81亿美元贷款计划的第二轮和第三轮审查，并批准约16亿美元新拨款。",
@@ -1277,27 +1830,6 @@
       "sources": []
     },
     {
-      "id": "trump-xi-erdogan-g20-photo-61a3b0",
-      "title": "美国称中方转述特朗普涉台表态不准确",
-      "description": "美国称中方对特朗普涉台言论的转述不准确，并重申美国对台政策没有改变。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T03:17:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/trump-xi-erdogan-g20-photo-61a3b0",
-      "reference": [
-        "朝鲜日报",
-        "世界日报",
-        "澎湃新闻",
-        "韩民族日报"
-      ],
-      "section": "world",
-      "sourceCount": 64,
-      "sources": []
-    },
-    {
       "id": "keiko-fujimori-declares-peru-grid-emergency-739232",
       "title": "藤森庆子宣布秘鲁电网将进入紧急状态",
       "description": "秘鲁总统藤森庆子12月22日在新闻发布会上说，厄尔尼诺带来的高温推高用电需求，政府决定对全国电网启动紧急状态，并采取配套措施防止电网瘫痪。",
@@ -1388,24 +1920,6 @@
       ],
       "section": "us",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "us-chip-controls-push-taiwan-stocks-lower-9ee8a6",
-      "title": "台股盘中重挫逾千点失守38000点",
-      "description": "台湾股市23日盘中跌势扩大，加权指数一度跌破38000点。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T02:59:48+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/us-chip-controls-push-taiwan-stocks-lower-9ee8a6",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 9,
       "sources": []
     },
     {
@@ -1507,46 +2021,6 @@
       "sources": []
     },
     {
-      "id": "tainan-court-gives-lin-life-after-death-sentence-7dbf0d",
-      "title": "林信吾杀警案二审改判无期检方提起三审上诉",
-      "description": "台湾台南高分院12月18日撤销林信吾杀害两名警员案的一审死刑判决，改判无期徒刑并终身剥夺公权。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T02:36:20+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/tainan-court-gives-lin-life-after-death-sentence-7dbf0d",
-      "reference": [
-        "公视",
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 19,
-      "sources": []
-    },
-    {
-      "id": "spacex-starship-flight-16-dual-stage-recovery-9d646a",
-      "title": "SpaceX星舰首次完成同任务双级机械臂回收",
-      "description": "SpaceX星舰完成第16次试飞，首次在同一任务中将超重型助推器和星舰飞船都带回发射场，并由发射塔机械臂捕获。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T02:35:18+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/spacex-starship-flight-16-dual-stage-recovery-9d646a",
-      "reference": [
-        "法广",
-        "中央通訊社",
-        "世界日报",
-        "联合早报"
-      ],
-      "section": "tech",
-      "sourceCount": 18,
-      "sources": []
-    },
-    {
       "id": "taiwan-labor-law-amendment-care-gap-3f75af",
       "title": "台湾行政院拟一个月内提出看护移工修法配套",
       "description": "台湾行政院秘书长张惇涵12月23日在立法院内政委员会审查行政院预算案前表示，行政院拟在约一个月内提出看护移工政策相关修法及配套，重点是缩短家庭看护移工递补期间的照护空档，并衔接长期照护服务。",
@@ -1602,25 +2076,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "liuyang-fireworks-explosion-probe-sanctions-9e4adb",
-      "title": "国务院调查组公布浏阳烟花厂爆炸事故报告",
-      "description": "国务院事故调查组于2026年12月22日公布浏阳市华盛烟花制造燃放有限公司“5·4”特别重大爆炸事故调查报告。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T02:24:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/liuyang-fireworks-explosion-probe-sanctions-9e4adb",
-      "reference": [
-        "澎湃新闻",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 8,
       "sources": []
     },
     {
@@ -1731,24 +2186,6 @@
       ],
       "section": "asia",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "mexico-reportedly-revise-taiwan-chip-declarations-c60d1a",
-      "title": "墨西哥据报拟调整台湾厂商芯片货运申报方式",
-      "description": "彭博报道称，墨西哥政府已接洽台湾官员和制造商，提议改变人工智能芯片及其他服务器零部件的货运申报方式，目的是让这些产品的货值不计入墨西哥对美国的贸易顺差。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T01:45:40+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/mexico-reportedly-revise-taiwan-chip-declarations-c60d1a",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "world",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -1941,44 +2378,6 @@
       "sources": []
     },
     {
-      "id": "huang-us-ai-chip-stack-market-share-46dfc6",
-      "title": "黄仁勋盼美国AI与芯片技术堆栈占全球八至九成",
-      "description": "辉达首席执行官黄仁勋表示，希望美国人工智能与芯片技术堆栈占全球市场的80%至90%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T00:32:03+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/huang-us-ai-chip-stack-market-share-46dfc6",
-      "reference": [
-        "中央通訊社",
-        "法广"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "oz-ends-new-york-adult-daycare-55f064",
-      "title": "美国CMS将终止纽约州成人社交日托白卡资助",
-      "description": "美国联邦医疗保险和医疗补助服务中心（CMS）决定自2027年3月19日起，终止纽约州成人社交日间照护项目获得联邦白卡（Medicaid）资助的授权。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T00:10:19+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/oz-ends-new-york-adult-daycare-55f064",
-      "reference": [
-        "星岛日报美国版",
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "harbin-dying-pigs-fake-tags-slaughter-sale-3ed4ff",
       "title": "黑龙江提级调查哈尔滨病猪案 60人被采取刑事强制措施",
       "description": "黑龙江省委、省政府已将哈尔滨有关企业宰销濒死病猪问题提级调查。",
@@ -2034,66 +2433,6 @@
         "澎湃新闻"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "south-korea-2027-growth-forecast-3-9-percent-65658b",
-      "title": "韩国政府公布2027年经济政策拟投50万亿韩元",
-      "description": "韩国政府12月22日公布2027年经济政策方向，预计实际国内生产总值增长3.9%，较2026年预估高0.1个百分点，并将促进增长、稳定民生及缓解“K型两极分化”列为重点。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T23:33:55+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/south-korea-2027-growth-forecast-3-9-percent-65658b",
-      "reference": [
-        "韩国国际广播电台",
-        "中央通訊社",
-        "朝鲜日报",
-        "东亚日报"
-      ],
-      "section": "asia",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "kim-jong-un-says-north-korean-forces-changed-cf1e6b",
-      "title": "金正恩重申无条件加强核武力路线",
-      "description": "朝鲜劳动党第九届中央委员会第三次扩大全体会议于12月18日至21日在平壤举行。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T23:33:32+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/kim-jong-un-says-north-korean-forces-changed-cf1e6b",
-      "reference": [
-        "法广",
-        "澎湃新闻",
-        "韩国国际广播电台",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "us-proposes-south-korea-military-role-shift-8ad960",
-      "title": "美方据报提议调整韩美联合作战任务分工",
-      "description": "据东亚日报援引韩国政府相关人士称，美国已向韩国提出调整韩美联合作战计划中美军任务的必要性，重点转向对朝“战略性防御”；韩国政府正在研究这一提议。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T23:33:11+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/us-proposes-south-korea-military-role-shift-8ad960",
-      "reference": [
-        "东亚日报"
-      ],
-      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
@@ -2326,24 +2665,6 @@
       "sources": []
     },
     {
-      "id": "canada-first-nations-seek-greater-autonomy-5efa27",
-      "title": "加拿大第一民族在2026年争取更大自治权",
-      "description": "2026年，加拿大第一民族围绕自治、身份认定和大型经济项目等议题，与联邦及省级政府发生多场政策交锋。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T19:53:07.281000+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/canada-first-nations-seek-greater-autonomy-5efa27",
-      "reference": [
-        "加拿大国际广播电台"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "russak-sues-over-smart-knee-data-92dcf5",
       "title": "七旬湾区男子称植入智慧膝关节未获告知后提告",
       "description": "湾区70岁男子史蒂夫·鲁萨克起诉其医生、人工膝关节制造商Zimmer Biomet及参与研发的Canary Medical，称植入智慧型膝关节前未获充分告知，也没有机会选择是否接受数据收集。",
@@ -2359,82 +2680,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "uscis-advance-parole-departure-entry-bars-93f261",
-      "title": "美国移民局认定回美证出境仍可触发3年或10年禁入",
-      "description": "美国移民局发布新政策指引，说明曾有非法居留记录者即使持回美证离开美国，仍可能被认定发生移民法所指的“离境”，并在符合法定条件时触发3年或10年不得入境限制。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T19:17:11+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/uscis-advance-parole-departure-entry-bars-93f261",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "serbia-former-pm-vucevic-nine-arrested-dbd743",
-      "title": "塞尔维亚法院决定羁押前总理武切维奇最长30天",
-      "description": "塞尔维亚诺维萨德高级法院12月22日决定，对前总理米洛什·武切维奇实施最长30天羁押，理由是防止他影响证人。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T18:48:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/serbia-former-pm-vucevic-nine-arrested-dbd743",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "财新"
-      ],
-      "section": "world",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "bay-area-wind-rain-temperature-drop-ed343f",
-      "title": "国家气象局升级湾区沿岸洪水警告",
-      "description": "美国国家气象局已将旧金山湾、圣巴勃罗湾和蒙特雷湾沿岸的洪水监测提升为洪水警告。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T17:47:20+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/bay-area-wind-rain-temperature-drop-ed343f",
-      "reference": [
-        "星岛日报美国版",
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "wsj-reports-us-builds-critical-minerals-supply-chain-b325b1",
-      "title": "美国投入数十亿美元建设本土关键矿物供应链",
-      "description": "美国正投入数十亿美元扶持本土采矿和金属加工，试图减少对中国关键矿物供应链的依赖；中国对稀土及多种金属的掌控，也制约美国进一步收紧对华先进芯片出口管制的空间。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T17:32:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/wsj-reports-us-builds-critical-minerals-supply-chain-b325b1",
-      "reference": [
-        "中央通訊社",
-        "世界日报"
-      ],
-      "section": "world",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -2618,24 +2863,6 @@
         "财新"
       ],
       "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nytimes-300000-immigrants-medicare-eligibility-review-3b1956",
-      "title": "纽约时报称近30万合法移民须重新证明红蓝卡资格",
-      "description": "《纽约时报》报道，社会安全局已通知近30万名红蓝卡持有人，要求他们在数周内重新证明符合收紧后的联邦医疗保险资格规定；未能通过核验者将在未来几个月失去福利。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T14:42:10+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/nytimes-300000-immigrants-medicare-eligibility-review-3b1956",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
       "sourceCount": 1,
       "sources": []
     },
@@ -3110,24 +3337,6 @@
       "sources": []
     },
     {
-      "id": "indian-nationals-suspected-nvidia-chip-theft-b1e7f6",
-      "title": "联合早报称两名印度公民涉盗两卡车英伟达芯片",
-      "description": "据联合早报报道，美国南加利福尼亚州本月发生一起重大芯片盗窃案，两名印度公民涉嫌盗走两卡车英伟达高端芯片，货值约2亿美元（约2亿6000万新元）。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:53:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/indian-nationals-suspected-nvidia-chip-theft-b1e7f6",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "cooley-lawyer-liu-yiming-china-drug-deals-71b8ff",
       "title": "刘毅铭解析中国创新药出海交易规则变化",
       "description": "科律律师事务所上海办事处主管合伙人刘毅铭在接受第一财经专访时，分析了中国创新药出海交易中NewCo结构、监管审批和合同风险的变化。",
@@ -3146,26 +3355,6 @@
       "sources": []
     },
     {
-      "id": "seattle-tacoma-airport-snow-disrupts-flights-6ff7f6",
-      "title": "冬季风暴造成西雅图机场航班大面积取消",
-      "description": "一场冬季风暴于12月20日袭击美国西北部，西雅图遭遇强降雪和结冰，西雅图-塔科马国际机场航班大批取消或延误，道路交通受阻，华盛顿州发生大范围停电。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:30:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/seattle-tacoma-airport-snow-disrupts-flights-6ff7f6",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "澎湃新闻"
-      ],
-      "section": "us",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "huining-media-deletes-marx-engels-video-4424f6",
       "title": "兰州医保局地震视频被指盗用熊本画面后下架",
       "description": "甘肃会宁县12月14日发生5.8级地震后，兰州市医疗保障局在官方微信视频号发布《地震中的医护人员》，并标注“原创”。",
@@ -3181,27 +3370,6 @@
       ],
       "section": "china",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "jensen-huang-apologizes-vows-regain-nvidia-staff-trust-90b778",
-      "title": "黄仁勋致歉并承诺重获英伟达员工信任",
-      "description": "英伟达首席执行官黄仁勋在年终信中向员工道歉，承认自己的个人失当给员工造成伤害，并以“我让你们失望了”表达歉意。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:08:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/jensen-huang-apologizes-vows-regain-nvidia-staff-trust-90b778",
-      "reference": [
-        "中央通訊社",
-        "世界日报",
-        "联合早报",
-        "德国之声"
-      ],
-      "section": "ai",
-      "sourceCount": 4,
       "sources": []
     },
     {
@@ -3224,25 +3392,6 @@
       "sources": []
     },
     {
-      "id": "foundation-ranks-new-york-city-judicial-hellhole-11bfb8",
-      "title": "纽约州首次登上全美“司法地狱”榜首",
-      "description": "美国侵权法改革基金会近日发布2026至2027年度“司法地狱”报告。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/foundation-ranks-new-york-city-judicial-hellhole-11bfb8",
-      "reference": [
-        "世界日报",
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "hochul-signs-deepfake-disclaimer-law-6a1762",
       "title": "胡楚签署法案要求为虚假深度伪造视频加注免责声明",
       "description": "纽约州州长凯西·胡楚上周末签署多项人工智能相关法案，规定企业须为虚假深度伪造视频添加免责声明并披露相关数据来源；人工智能公司还须公布模型训练数据。",
@@ -3258,116 +3407,6 @@
       ],
       "section": "ai",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "hochul-vetoes-two-health-insurance-bills-1c7d43",
-      "title": "霍楚否决糖尿病筛查及针灸医保法案",
-      "description": "纽约州州长凯茜·霍楚于12月19日否决两项州议会通过的医保法案，分别涉及扩大糖尿病及糖尿病前期筛查保障、要求部分大型团体医保计划承保针灸治疗。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/hochul-vetoes-two-health-insurance-bills-1c7d43",
-      "reference": [
-        "世界日报",
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "lax-lieutenant-alleges-discrimination-seeks-records-51b25e",
-      "title": "洛杉矶机场警察中尉指控歧视申请调取内部档案",
-      "description": "日裔美籍洛杉矶国际机场警局中尉诺曼·井野指控警局存在年龄与族裔歧视、报复及骚扰。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/lax-lieutenant-alleges-discrimination-seeks-records-51b25e",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nyc-council-unveils-housing-blueprint-30000-homes-db3d47",
-      "title": "纽约市议会公布蓝图拟解锁逾三万套住房",
-      "description": "纽约市议会12月21日公布“积极规划蓝图”，计划通过五个重点地区的社区规划和后续重新分区、调整建筑规定及利用市府土地，推动全市增加超过3万套住房。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/nyc-council-unveils-housing-blueprint-30000-homes-db3d47",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "nyc-groups-condemn-trump-federal-enforcement-plan-347e9e",
-      "title": "纽约20个组织谴责特朗普政府派驻联邦执法人员计划",
-      "description": "纽约民主社会党、亚裔反暴力联盟等20个组织12月21日发表联合声明，谴责特朗普政府计划借梁杰财命案向纽约派驻联邦执法人员，并要求州长胡楚和市长马姆达尼公开反对扩大联邦执法力量。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/nyc-groups-condemn-trump-federal-enforcement-plan-347e9e",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "southern-california-cold-front-holiday-travel-ff9a53",
-      "title": "冷锋天气令南加州假期出行面临风险",
-      "description": "冷锋为南加州带来降雨、山区降雪、强风及路面结冰风险，假期自驾和航空出行受到影响。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/southern-california-cold-front-holiday-travel-ff9a53",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "usc-ordered-pay-students-ranking-fraud-0b07b9",
-      "title": "南加州大学因排名数据失实被判赔逾2460万美元",
-      "description": "美国联邦陪审团12月21日裁定，南加州大学须向约2300名前罗西尔教育学院在线硕士、博士项目学生支付逾2460万美元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/usc-ordered-pay-students-ranking-fraud-0b07b9",
-      "reference": [
-        "世界日报",
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -4526,24 +4565,6 @@
         "星岛日报加拿大版"
       ],
       "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "south-korea-china-semiconductor-exports-rise-21e55a",
-      "title": "韩国对华半导体出口十年增长六成",
-      "description": "大韩贸易投资振兴公社（KOTRA）发布报告，分析韩国2015年至2025年对华出口结构变化。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T15:37:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/south-korea-china-semiconductor-exports-rise-21e55a",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
