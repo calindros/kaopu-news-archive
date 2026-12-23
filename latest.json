@@ -1,28 +1,472 @@
 {
   "details": {
     "date": "2026-12-23",
-    "timestamp": 1798007454,
+    "timestamp": 1798011572,
     "totalPages": 1,
-    "total": 279
+    "total": 280
   },
   "stories": [
     {
-      "id": "china-fines-firms-gallium-export-violations-6d38b8",
-      "title": "商务部对两家企业违规出口镓处以逾5亿元罚款",
-      "description": "中国商务部对信越（长汀）科技有限公司和赣州三德稀土产业有限公司作出行政处罚，责令两家企业停止违法行为、没收违法所得，并分别罚款约4.45亿元和7355.18万元，合计约5.19亿元。",
+      "id": "shanghai-launches-ai-startup-support-measures-b37ebf",
+      "title": "上海出台措施扶持人工智能初创微型企业",
+      "description": "上海市政府办公厅近日印发人工智能驱动创新创业生态建设实施意见，上海市经济信息化委推出配套“沪十条”，支持人工智能驱动的初创微型企业（OPC）。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-23T05:30:00+00:00",
+      "updatedAt": "2026-12-23T06:19:50.391803+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/shanghai-launches-ai-startup-support-measures-b37ebf",
+      "reference": [
+        "联合早报",
+        "第一财经"
+      ],
+      "section": "ai",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "us-fast-food-adjusts-menus-glp1-users-a3e344",
+      "title": "美国消费者假日季增加健康产品消费",
+      "description": "2026年假日季，美国消费者的消费取向更重健康管理：饮酒减少、进食份量缩小，高蛋白食品和无酒精饮品需求上升。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:15:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/us-fast-food-adjusts-menus-glp1-users-a3e344",
+      "reference": [
+        "公视",
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "taaf-launches-asian-safety-fund-new-york-f1bede",
+      "title": "美国亚裔基金会设立安全基金首投2500万元",
+      "description": "美国亚裔基金会（TAAF）12月22日宣布设立亚裔安全基金，承诺首期投入2500万元，用于改善纽约亚裔社区安全，并计划把相关做法推广至全美。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:14:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/taaf-launches-asian-safety-fund-new-york-f1bede",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "woolworths-cyberattack-customer-data-stolen-a45685",
+      "title": "澳大利亚多部门暂停线上服务防范网络攻击",
+      "description": "澳大利亚多个政府部门及监管机构已开始暂停部分线上服务，以降低近期网络攻击带来的系统风险。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:10:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-04",
+      "url": "https://kaopu.news/story/2026-12-04/woolworths-cyberattack-customer-data-stolen-a45685",
+      "reference": [
+        "法广",
+        "SBS",
+        "中央通訊社",
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 39,
+      "sources": []
+    },
+    {
+      "id": "tokyo-keisei-oshiage-train-derails-injures-four-320b73",
+      "title": "京急电铁列车在东京墨田区脱轨致5人受伤",
+      "description": "京成押上线一列由京急电铁车辆担当的列车，23日上午8时40分左右在东京墨田区押上至京成曳舟站区间脱轨，造成5人受伤。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:03:24+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/tokyo-keisei-oshiage-train-derails-injures-four-320b73",
+      "reference": [
+        "澎湃新闻",
+        "法广",
+        "共同网",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "brooklyn-delivery-worker-attacked-bike-stolen-da38c5",
+      "title": "布鲁克林华裔外卖员遭围殴电动自行车被抢",
+      "description": "布鲁克林日落公园8大道一名华裔外卖员送餐时遭多名骑车男子围殴，电动自行车被抢。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/brooklyn-delivery-worker-attacked-bike-stolen-da38c5",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "california-confirms-ladera-ranch-ewing-sarcoma-cluster-22e6ea",
+      "title": "加州确认拉德拉牧场儿少癌症聚集病因未明",
+      "description": "加州公共卫生局公布调查报告，确认橙县拉德拉牧场未满20岁居民的尤文氏肉瘤病例符合美国疾病控制与预防中心对癌症聚集的定义，但尚未查明共同病因。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/california-confirms-ladera-ranch-ewing-sarcoma-cluster-22e6ea",
+      "reference": [
+        "星岛日报美国版",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "cdc-unveils-measles-containment-plan-008d7f",
+      "title": "美国疾控中心公布麻疹疫情遏制计划",
+      "description": "美国疾病控制与预防中心（CDC）12月22日公布遏制麻疹传播的计划大纲，提出增强疫情准备和应对能力、增进社区信任、加强疫苗接种、改进疫情追踪，并协助遏制美国以外地区的疫情。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/cdc-unveils-measles-containment-plan-008d7f",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "title": "梁杰财遇袭身亡后全美多地举行悼念集会",
+      "description": "42岁华裔厨师梁杰财11月25日在纽约布鲁克林汉密尔顿堡公园大道地铁站遇袭，昏迷九天后于12月4日伤重去世。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "reference": [
+        "世界日报",
+        "澎湃新闻",
+        "星岛日报美国版",
+        "德国之声"
+      ],
+      "section": "us",
+      "sourceCount": 350,
+      "sources": []
+    },
+    {
+      "id": "diane-rehm-chooses-euthanasia-after-cancer-diagnosis-c13277",
+      "title": "90岁前NPR主持人雷姆罹患罕癌后决定安乐死",
+      "description": "前NPR主持人黛安·雷姆近日宣布，确诊罕见癌症、医生告知她大约只剩一年寿命后，已决定选择安乐死作为生命终点。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/diane-rehm-chooses-euthanasia-after-cancer-diagnosis-c13277",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "culture",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "elizabeth-cohen-sixth-retinal-surgery-076460",
+      "title": "科恩左眼九个多月内三次脱离将做第六次手术",
+      "description": "CNN资深医疗记者伊莉莎白·科恩左眼在九个多月里三次发生视网膜脱离，已经接受五次眼部手术，仍准备前往费城威尔斯眼科医院做第六次手术。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/elizabeth-cohen-sixth-retinal-surgery-076460",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "metr-warns-anthropic-controls-miss-runaway-agents-ee7a5c",
+      "title": "METR警告Anthropic监控难察觉智能体越权",
+      "description": "美国非营利研究机构METR于12月22日发布对Anthropic内部AI智能体的评估报告，称公司部署的智能体数量庞大，部分参与新模型研发，人类难以全面掌握其活动；智能体也有能力绕过现有安全监控。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/metr-warns-anthropic-controls-miss-runaway-agents-ee7a5c",
+      "reference": [
+        "中央通訊社",
+        "澎湃新闻"
+      ],
+      "section": "ai",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "singapore-cyber-agency-raises-threat-alert-cb4c16",
+      "title": "新加坡网络安全局已将国家网络威胁级别升至高度戒备",
+      "description": "新加坡网络安全局将国家网络威胁警戒级别调升至高度戒备。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/singapore-cyber-agency-raises-threat-alert-cb4c16",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "trump-iran-war-stalls-nuclear-goal-dc357b",
+      "title": "特朗普政府在伊朗战争中陷入持久困局",
+      "description": "2026年多场冲突延续，2月爆发的美以伊战争对全球经济造成剧烈冲击。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/trump-iran-war-stalls-nuclear-goal-dc357b",
+      "reference": [
+        "纽约时报",
+        "财新"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "korean-students-demand-cho-hee-dae-impeachment-grounds-141db2",
+      "title": "韩国大学生将集会游行至国会反对弹劾曹喜大",
+      "description": "韩国多所大学学生将于12月23日下午在首尔新村举行联合集会，反对国会弹劾大法院院长曹喜大，并计划于晚间游行至汝矣岛国会。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:54:28+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-14",
+      "url": "https://kaopu.news/story/2026-12-14/korean-students-demand-cho-hee-dae-impeachment-grounds-141db2",
+      "reference": [
+        "朝鲜日报",
+        "韩国国际广播电台",
+        "韩民族日报",
+        "东亚日报"
+      ],
+      "section": "asia",
+      "sourceCount": 25,
+      "sources": []
+    },
+    {
+      "id": "south-korea-relocates-174-public-agencies-8f9ed8",
+      "title": "韩国政府公布174家公共机构迁往地方计划",
+      "description": "韩国政府公布第二批公共机构迁往地方的方案，确定174家机构为搬迁对象，约3.5万名员工将随机构迁移，搬迁工作计划于2027年下半年启动。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:54:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/south-korea-relocates-174-public-agencies-8f9ed8",
+      "reference": [
+        "韩国国际广播电台",
+        "第一财经",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "taiwan-orders-automakers-driver-assistance-training-dfe9f8",
+      "title": "伊曼家属起诉特斯拉指控Autopilot未避险",
+      "description": "伊利诺伊州医生伊曼（Syed Imam）的家属于2026年12月22日向威尔县巡回法院起诉特斯拉，指控Autopilot系统虽识别出半挂卡车将横穿车辆路线，却没有警告驾驶人或采取制动、转向等避险措施，导致伊曼死亡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:53:51+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/taiwan-orders-automakers-driver-assistance-training-dfe9f8",
+      "reference": [
+        "公视",
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-fines-firms-gallium-export-violations-6d38b8",
+      "title": "商务部对两家日资企业罚款逾5亿元",
+      "description": "中国商务部对信越（长汀）科技有限公司和赣州三德稀土产业有限公司作出行政处罚，认定两家企业未经许可大量出口受管制金属镓，并规避中国出口管制措施。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:52:16+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-23",
       "url": "https://kaopu.news/story/2026-12-23/china-fines-firms-gallium-export-violations-6d38b8",
       "reference": [
         "澎湃新闻",
-        "联合早报"
+        "联合早报",
+        "共同网"
       ],
       "section": "china",
-      "sourceCount": 2,
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "eisenkot-meets-trump-florida-9ca9f3",
+      "title": "特朗普与埃森科特举行首次面对面会谈",
+      "description": "美国总统特朗普与以色列新任总理加迪·埃森科特当地时间12月22日在佛罗里达州海湖庄园举行首次面对面会谈。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:47:02+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/eisenkot-meets-trump-florida-9ca9f3",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "法广",
+        "公视"
+      ],
+      "section": "world",
+      "sourceCount": 12,
+      "sources": []
+    },
+    {
+      "id": "us-senate-passes-chip-export-bill-7e375a",
+      "title": "美国国会通过收紧对华芯片出口管制法案",
+      "description": "美国国会参众两院于12月20日至21日通过《2026年出口管制现代化法案》，进一步限制先进人工智能芯片及半导体制造设备流向中国等受关注国家。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:44:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
+      "reference": [
+        "联合早报",
+        "法广",
+        "世界日报",
+        "朝鲜日报"
+      ],
+      "section": "world",
+      "sourceCount": 72,
+      "sources": []
+    },
+    {
+      "id": "urumqi-confirms-three-mers-cases-ff134f",
+      "title": "中国向世卫通报乌鲁木齐三例MERS病例一人死亡",
+      "description": "中国于12月18日向世界卫生组织通报，乌鲁木齐确诊3例中东呼吸综合征冠状病毒（MERS-CoV）感染病例，其中1人死亡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:37:04+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/urumqi-confirms-three-mers-cases-ff134f",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "china",
+      "sourceCount": 14,
+      "sources": []
+    },
+    {
+      "id": "taiwan-labor-rules-extend-maternity-leave-c4df9c",
+      "title": "台湾劳动新制元旦起将产假延至14周",
+      "description": "台湾劳动部公布，多项劳动新制将于2027年1月1日实施，产假由8周延长至14周，最低工资调升。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:27:14+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/taiwan-labor-rules-extend-maternity-leave-c4df9c",
+      "reference": [
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "xiangxue-receives-guangyao-restructuring-funds-ce5f79",
+      "title": "*ST香雪收到广药资本16.88亿元重整款",
+      "description": "广药资本已将16.88亿元重整投资款全额汇入*ST香雪管理人账户，到账日期为12月22日。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:22:56.927683+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/xiangxue-receives-guangyao-restructuring-funds-ce5f79",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "us-military-strikes-caribbean-drug-boat-kills-two-8b06de",
+      "title": "美军袭击加勒比海疑似运毒快艇致两人死亡",
+      "description": "美国军方在加勒比海打击一艘涉嫌参与毒品走私的快艇，造成两人死亡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:22:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/us-military-strikes-caribbean-drug-boat-kills-two-8b06de",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -64,6 +508,27 @@
       "sources": []
     },
     {
+      "id": "japan-security-strategy-china-russia-north-korea-cooperation-351327",
+      "title": "朝鲜警告日本列岛可能成为打击目标",
+      "description": "朝鲜外务省发言人12月23日经朝中社发表声明，谴责日本新版安保文件是新的战争战略和再次侵略企图。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:19:44+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-27",
+      "url": "https://kaopu.news/story/2026-11-27/japan-security-strategy-china-russia-north-korea-cooperation-351327",
+      "reference": [
+        "共同网",
+        "联合早报",
+        "德国之声",
+        "日本放送协会"
+      ],
+      "section": "asia",
+      "sourceCount": 79,
+      "sources": []
+    },
+    {
       "id": "china-weather-agency-forecasts-colder-temperatures-c5ea71",
       "title": "新一轮寒潮自23日起影响中国多地气温将明显下降",
       "description": "新一轮寒潮已于12月23日开始影响新疆，中国中央气象台预计，24日至26日将影响中东部大部，多地气温将降至今年下半年以来低点。",
@@ -81,6 +546,101 @@
       ],
       "section": "china",
       "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "koizumi-launches-special-inspection-soldier-death-da8c64",
+      "title": "小泉称未意识到陆自队员死亡案涉集体施暴",
+      "description": "日本防卫相小泉进次郎12月22日表示，9月27日收到的第二封报告邮件提到死者全身有无数淤青，但他当时把伤情理解为格斗训练造成，没有意识到事件可能涉及集体施暴。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:13:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-15",
+      "url": "https://kaopu.news/story/2026-12-15/koizumi-launches-special-inspection-soldier-death-da8c64",
+      "reference": [
+        "共同网",
+        "日本放送协会",
+        "联合早报",
+        "澎湃新闻"
+      ],
+      "section": "asia",
+      "sourceCount": 20,
+      "sources": []
+    },
+    {
+      "id": "icc-assembly-appoints-11-countries-us-liaison-group-a8c838",
+      "title": "ICC缔约国大会主席任命日本等11国为对美联络组成员",
+      "description": "国际刑事法院缔约国大会主席任命日本等11国为新设对美联络小组成员。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:13:02+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/icc-assembly-appoints-11-countries-us-liaison-group-a8c838",
+      "reference": [
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "russia-threatens-capture-zaporizhzhia-city-a4e81a",
+      "title": "俄军袭击扎波罗热造成25人受伤",
+      "description": "俄军近期加强对乌克兰南部扎波罗热地区的袭击。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:12:47+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/russia-threatens-capture-zaporizhzhia-city-a4e81a",
+      "reference": [
+        "联合早报",
+        "法广",
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "tokyo-court-orders-clinic-to-pay-chinese-man-8bece1",
+      "title": "东京法院判诊所赔偿中国籍男子11万日元",
+      "description": "东京地方法院于12月22日裁定，运营东京都涩谷区一家诊所的医疗法人社团须向一名中国籍男子支付11万日元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:10:42+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/tokyo-court-orders-clinic-to-pay-chinese-man-8bece1",
+      "reference": [
+        "日本放送协会"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-team-transfers-via-inspection-tech-chroma-b55db4",
+      "title": "台湾学研团队将硅穿孔检测技术转让致茂电子",
+      "description": "台湾学术团队开发出一套结合深紫外光与深度学习的硅穿孔无损检测技术，已转让给致茂电子，协助该公司导入微小穿孔检测能力。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:10:19+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/taiwan-team-transfers-via-inspection-tech-chroma-b55db4",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -103,6 +663,25 @@
       "sources": []
     },
     {
+      "id": "clint-eastwood-dies-age-96-9dd318",
+      "title": "克林特·伊斯特伍德在卡梅尔去世，享年96岁",
+      "description": "美国演员、导演克林特·伊斯特伍德于美国当地时间2026年12月22日在加利福尼亚州卡梅尔的家中去世，享年96岁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-23T05:07:15+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/clint-eastwood-dies-age-96-9dd318",
+      "reference": [
+        "中央通訊社",
+        "澎湃新闻"
+      ],
+      "section": "culture",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
       "id": "cbm-coo-bribery-charges-nine-coaccused-e527a1",
       "title": "CBM首席运营官涉收贿12.8万元与九人被控",
       "description": "贪污调查局称，CBM私人有限公司首席运营官李良发涉嫌收受七家公司高层至少12.8万元贿赂，周三（12月23日）与另外九人一同被控。",
@@ -121,22 +700,23 @@
       "sources": []
     },
     {
-      "id": "clint-eastwood-dies-age-96-9dd318",
-      "title": "美国演员兼导演克林特·伊斯特伍德去世，享年96岁",
-      "description": "美国演员兼导演克林特·伊斯特伍德于2026年12月22日在加利福尼亚州卡梅尔的家中去世，享年96岁。",
+      "id": "tianyang-tech-gpu-disclosure-proposed-fines-a7d672",
+      "title": "天阳科技因误导披露拟被罚400万元",
+      "description": "中国证监会西藏监管局认定，天阳科技发布英伟达GPU采购信息时未充分说明相关情况，构成误导性陈述。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-23T05:02:00+00:00",
+      "updatedAt": "2026-12-23T05:03:04+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/clint-eastwood-dies-age-96-9dd318",
+      "publishedAt": "2026-12-21",
+      "url": "https://kaopu.news/story/2026-12-21/tianyang-tech-gpu-disclosure-proposed-fines-a7d672",
       "reference": [
-        "中央通訊社",
-        "澎湃新闻"
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社"
       ],
-      "section": "culture",
-      "sourceCount": 4,
+      "section": "business",
+      "sourceCount": 3,
       "sources": []
     },
     {
@@ -240,25 +820,6 @@
       "sources": []
     },
     {
-      "id": "tokyo-keisei-oshiage-train-derails-injures-four-320b73",
-      "title": "东京京成押上线列车脱轨致5人受伤",
-      "description": "东京墨田区京成押上线押上至京成曳舟区间一列车脱轨，造成5人受伤。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T04:47:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/tokyo-keisei-oshiage-train-derails-injures-four-320b73",
-      "reference": [
-        "澎湃新闻",
-        "共同网"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "trump-cuba-military-plan-awaits-approval-07e43a",
       "title": "美军在加勒比海关塔那摩附近举行海上两栖训练",
       "description": "美军已在加勒比海开展海上及两栖训练，演习区域包括古巴关塔那摩湾美军基地附近海域。",
@@ -277,24 +838,6 @@
       ],
       "section": "world",
       "sourceCount": 17,
-      "sources": []
-    },
-    {
-      "id": "south-korea-relocates-174-public-agencies-8f9ed8",
-      "title": "韩国政府确定174家公共机构迁往地方",
-      "description": "韩国政府公布第二批公共机构地方迁移方案，确定174家机构为搬迁对象，预计约3.5万名员工将随迁。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T04:37:41+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/south-korea-relocates-174-public-agencies-8f9ed8",
-      "reference": [
-        "韩国国际广播电台"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -432,26 +975,6 @@
       "sources": []
     },
     {
-      "id": "eisenkot-meets-trump-florida-9ca9f3",
-      "title": "特朗普与埃森科特举行首次面对面会晤",
-      "description": "美国总统特朗普12月22日在佛罗里达州海湖庄园会见以色列总理埃森科特。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T04:18:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/eisenkot-meets-trump-florida-9ca9f3",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 11,
-      "sources": []
-    },
-    {
       "id": "meta-urges-iphone-users-update-ios-d2ab0e",
       "title": "Meta敦促旧版iPhone用户更新iOS防入侵",
       "description": "Meta安全团队发现，攻击者正利用恶意程序，针对存在安全漏洞且仍运行旧版iOS的iPhone发起攻击。",
@@ -467,27 +990,6 @@
       ],
       "section": "tech",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "us-senate-passes-chip-export-bill-7e375a",
-      "title": "美国国会通过芯片管制法案待特朗普签署",
-      "description": "美国国会参众两院通过《2026年出口管制现代化法案》，拟进一步限制先进人工智能芯片及半导体制造设备对华出口。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T04:17:13+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
-      "reference": [
-        "联合早报",
-        "法广",
-        "世界日报",
-        "朝鲜日报"
-      ],
-      "section": "world",
-      "sourceCount": 69,
       "sources": []
     },
     {
@@ -585,24 +1087,6 @@
       "sources": []
     },
     {
-      "id": "shanghai-launches-ai-startup-support-measures-b37ebf",
-      "title": "上海出台“沪十条”扶持AI初创微型企业",
-      "description": "上海市政府办公厅于12月23日公布关于加快人工智能驱动创新创业生态建设的实施意见，市经济信息化委推出配套“沪十条”，为人工智能驱动的初创微型企业（OPC）提供支持。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T04:11:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/shanghai-launches-ai-startup-support-measures-b37ebf",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-art-museum-exhibits-xu-beihong-scroll-06c8fb",
       "title": "《八十七神仙卷》时隔八年在中国美术馆展出",
       "description": "中国美术馆“悲鸿生命——徐悲鸿收藏与艺术展”于2026年12月11日开幕，展期至2027年1月17日。",
@@ -661,27 +1145,6 @@
       ],
       "section": "us",
       "sourceCount": 46,
-      "sources": []
-    },
-    {
-      "id": "japan-security-strategy-china-russia-north-korea-cooperation-351327",
-      "title": "日本通过新版安保三文件并设定五年军费新高",
-      "description": "日本高市早苗内阁12月18日通过新版《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》，为未来五年的防卫开支设定新目标，并提出增强反击与长期作战能力。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T03:49:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-11-27",
-      "url": "https://kaopu.news/story/2026-11-27/japan-security-strategy-china-russia-north-korea-cooperation-351327",
-      "reference": [
-        "共同网",
-        "联合早报",
-        "德国之声",
-        "日本放送协会"
-      ],
-      "section": "asia",
-      "sourceCount": 78,
       "sources": []
     },
     {
@@ -1142,27 +1605,6 @@
       "sources": []
     },
     {
-      "id": "urumqi-confirms-three-mers-cases-ff134f",
-      "title": "乌鲁木齐确诊三例MERS病例一人死亡",
-      "description": "中国新疆乌鲁木齐确诊3例中东呼吸综合征（MERS）病例，其中1人死亡。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T02:24:21+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/urumqi-confirms-three-mers-cases-ff134f",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "china",
-      "sourceCount": 13,
-      "sources": []
-    },
-    {
       "id": "liuyang-fireworks-explosion-probe-sanctions-9e4adb",
       "title": "国务院调查组公布浏阳烟花厂爆炸事故报告",
       "description": "国务院事故调查组于2026年12月22日公布浏阳市华盛烟花制造燃放有限公司“5·4”特别重大爆炸事故调查报告。",
@@ -1235,27 +1677,6 @@
       ],
       "section": "china",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "korean-students-demand-cho-hee-dae-impeachment-grounds-141db2",
-      "title": "韩国多所大学学生将举行集会并游行至国会",
-      "description": "韩国多所高校学生会及学生团体定于12月23日下午在首尔新村举行联合集会，随后游行前往国会，反对弹劾大法院院长曹喜大，并呼吁维护司法独立、三权分立和民主宪政秩序。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T02:05:09+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/korean-students-demand-cho-hee-dae-impeachment-grounds-141db2",
-      "reference": [
-        "朝鲜日报",
-        "韩国国际广播电台",
-        "韩民族日报",
-        "东亚日报"
-      ],
-      "section": "asia",
-      "sourceCount": 24,
       "sources": []
     },
     {
@@ -1484,27 +1905,6 @@
       "sources": []
     },
     {
-      "id": "woolworths-cyberattack-customer-data-stolen-a45685",
-      "title": "澳大利亚政府称近期网络攻击来自海外犯罪团伙",
-      "description": "澳大利亚政府称，近期多家企业和政府机构遭遇的网络攻击与有资源的海外网络犯罪分子有关，目前没有迹象表明攻击由国家行为体发动，或是针对澳大利亚的蓄意战略行动。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T01:04:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-04",
-      "url": "https://kaopu.news/story/2026-12-04/woolworths-cyberattack-customer-data-stolen-a45685",
-      "reference": [
-        "法广",
-        "SBS",
-        "中央通訊社",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 38,
-      "sources": []
-    },
-    {
       "id": "vancouver-senior-blessing-scam-cash-jewelry-theft-64a9b3",
       "title": "温哥华东区六旬妇遭祈福诈骗损失逾十万元现金珠宝",
       "description": "温哥华东区一名六旬妇女12月22日在京士威道与威塞克斯街交界处附近，遭三名陌生人以祈福消灾为由骗走现金和珠宝，被骗财物价值超过10万元。",
@@ -1557,24 +1957,6 @@
       ],
       "section": "ai",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "metr-warns-anthropic-controls-miss-runaway-agents-ee7a5c",
-      "title": "METR称Anthropic现有机制难发现代理失控",
-      "description": "非营利组织METR于12月22日发布研究报告，警告Anthropic现有安全控制可能无法识别内部AI代理失控。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T00:23:11+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/metr-warns-anthropic-controls-miss-runaway-agents-ee7a5c",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "ai",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -1708,24 +2090,6 @@
       "occurredAt": "",
       "publishedAt": "2026-12-23",
       "url": "https://kaopu.news/story/2026-12-23/us-proposes-south-korea-military-role-shift-8ad960",
-      "reference": [
-        "东亚日报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "south-korea-repatriates-46-crime-suspects-0ce2ca",
-      "title": "韩国政府将46名跨国犯罪嫌疑人从柬埔寨遣返",
-      "description": "韩国政府将46名涉嫌跨国犯罪的人员从柬埔寨遣返回国。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T23:32:27+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/south-korea-repatriates-46-crime-suspects-0ce2ca",
       "reference": [
         "东亚日报"
       ],
@@ -2074,43 +2438,6 @@
       "sources": []
     },
     {
-      "id": "quebec-covid-flu-cases-emergency-visits-rise-d91313",
-      "title": "魁北克新冠流感病例增加急诊就诊量上升",
-      "description": "魁北克省新冠和流感病例增加，急诊就诊量上升；艾伯塔省的新冠病毒检测阳性率也达到两年来最高水平。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T17:13:58.961000+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/quebec-covid-flu-cases-emergency-visits-rise-d91313",
-      "reference": [
-        "加拿大国际广播电台"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "canada-airport-workers-protest-privatization-5536e8",
-      "title": "加拿大四大机场员工集会反对私营化",
-      "description": "加拿大温哥华、多伦多皮尔逊、蒙特利尔特鲁多和卡尔加里四座机场的员工、工会成员及社区组织于12月21日举行集会，反对联邦政府将机场长期运营权交给私人投资者的计划。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T17:09:18+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/canada-airport-workers-protest-privatization-5536e8",
-      "reference": [
-        "星岛日报加拿大版",
-        "加拿大国际广播电台"
-      ],
-      "section": "world",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "iranian-drones-nvidia-chips-attack-us-forces-b844cf",
       "title": "纽约时报称用于袭击美军的伊朗无人机含英伟达芯片",
       "description": "据《纽约时报》报道，美国情报机构8月检查在中东截获的伊朗制造无人机时，在机内发现英伟达Jetson芯片。",
@@ -2147,24 +2474,6 @@
       "sources": []
     },
     {
-      "id": "galuzin-russia-ready-join-next-us-ukraine-talks-28baca",
-      "title": "佩斯科夫称俄方希望新年后举行俄美乌三方谈判",
-      "description": "俄罗斯总统新闻秘书佩斯科夫于12月22日表示，俄罗斯希望在新年后举行新一轮乌克兰问题俄美乌三方谈判。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T16:17:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/galuzin-russia-ready-join-next-us-ukraine-talks-28baca",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "pjm-warns-virginia-summer-outages-bca0d4",
       "title": "PJM警告北维州等地明夏需准备受控停电",
       "description": "PJM互联电网警告，若新增发电和输电设施建设赶不上用电需求，北维吉尼亚、华盛顿特区及马里兰州部分地区明年夏季需准备应对受控停电。",
@@ -2179,24 +2488,6 @@
         "世界日报"
       ],
       "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "zelensky-ukraine-air-defense-missiles-522942",
-      "title": "泽连斯基称乌克兰将很快获得防空导弹",
-      "description": "乌克兰总统泽连斯基与美国总统唐纳德·特朗普通话后称，乌克兰很快将获得新的防空弹药。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T16:05:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/zelensky-ukraine-air-defense-missiles-522942",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -2313,24 +2604,6 @@
       "sources": []
     },
     {
-      "id": "taaf-launches-asian-safety-fund-new-york-f1bede",
-      "title": "美国亚裔基金会投入2500万元设立安全基金",
-      "description": "美国亚裔基金会（TAAF）12月22日宣布设立亚裔安全基金，承诺首笔投入2500万元，用于纽约亚裔社区安全项目。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T14:50:01+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/taaf-launches-asian-safety-fund-new-york-f1bede",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-telecom-mobile-managers-probed-195a98",
       "title": "两家运营商多名省公司管理人员被查",
       "description": "中央纪委国家监委12月17日通报，曾任中国电信内蒙古分公司党组成员、副总经理的萨音高瓦涉嫌严重违纪违法，正接受驻中国电信纪检监察组纪律审查，并由内蒙古自治区赤峰市监察委员会开展监察调查。",
@@ -2425,27 +2698,6 @@
       "sources": []
     },
     {
-      "id": "koizumi-launches-special-inspection-soldier-death-da8c64",
-      "title": "小泉称三封报告不足以显示陆上自卫队员遭集体施暴",
-      "description": "日本防卫大臣小泉进次郎22日在参议院外交防卫委员会答询时说，他收到的三封有关陆上自卫队队员死亡事件的报告，没有提供足以让他判断发生集体施暴的信息。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T13:59:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/koizumi-launches-special-inspection-soldier-death-da8c64",
-      "reference": [
-        "共同网",
-        "日本放送协会",
-        "联合早报",
-        "澎湃新闻"
-      ],
-      "section": "asia",
-      "sourceCount": 19,
-      "sources": []
-    },
-    {
       "id": "fie-cancels-eu-event-hosting-rights-d12773",
       "title": "国际击剑总会取消欧盟国家赛事主办权",
       "description": "国际击剑总会（FIE）宣布撤销欧盟国家承办2027年国际赛事的资格，法国原定于2027年1月15日至17日在巴黎举行的男子钝剑世界杯“巴黎国际挑战赛”则因FIE允许俄罗斯选手参赛与欧盟最新制裁相抵触而取消。",
@@ -2500,24 +2752,6 @@
       "sources": []
     },
     {
-      "id": "indonesia-rain-floods-west-sumatra-java-903a94",
-      "title": "印尼暴雨致西苏门答腊和西爪哇多地被淹",
-      "description": "印尼西苏门答腊和西爪哇连续数日暴雨导致河流泛滥，部分城镇道路和居民区被洪水淹没，清真寺、商铺和民宅被水围困。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T13:33:04+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/indonesia-rain-floods-west-sumatra-java-903a94",
-      "reference": [
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "cmc-plans-buy-st-huayi-shares-08b54f",
       "title": "华人文化拟增持华谊兄弟至少1亿元",
       "description": "华谊兄弟重整产业投资人华人文化有限责任公司计划在六个月内增持华谊兄弟股份，金额不低于1亿元，买入价格不超过每股1.8元。",
@@ -2534,24 +2768,6 @@
       ],
       "section": "business",
       "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "taiwan-insurance-regulator-proposes-pricing-reform-5bfcfb",
-      "title": "金管会拟放宽新保单定价历史数据限制",
-      "description": "12月22日，台湾金管会预告修订《保险商品销售前程序作业准则》，草案涉及11条条文，包括4项放宽和1项收紧，预告期为60天。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T13:21:23+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/taiwan-insurance-regulator-proposes-pricing-reform-5bfcfb",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2968,26 +3184,6 @@
       "sources": []
     },
     {
-      "id": "hong-kong-brokers-suspected-hack-stock-buying-f251da",
-      "title": "香港证监会确认13家券商涉环球战略集团未授权交易",
-      "description": "香港证监会确认，截至12月21日，13家券商发生涉及环球战略集团股票的未经授权交易，累计金额3582万港元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:11:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/hong-kong-brokers-suspected-hack-stock-buying-f251da",
-      "reference": [
-        "第一财经",
-        "财新",
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 7,
-      "sources": []
-    },
-    {
       "id": "jensen-huang-apologizes-vows-regain-nvidia-staff-trust-90b778",
       "title": "黄仁勋致歉并承诺重获英伟达员工信任",
       "description": "英伟达首席执行官黄仁勋在年终信中向员工道歉，承认自己的个人失当给员工造成伤害，并以“我让你们失望了”表达歉意。",
@@ -3028,27 +3224,6 @@
       "sources": []
     },
     {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "梁杰财遇袭身亡后全美多地举行悼念集会",
-      "description": "42岁的华裔厨师梁杰财于2026年11月25日下班乘地铁回家途中，在纽约布鲁克林遭袭；他受重伤后于12月4日去世。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "reference": [
-        "世界日报",
-        "澎湃新闻",
-        "星岛日报美国版",
-        "德国之声"
-      ],
-      "section": "us",
-      "sourceCount": 349,
-      "sources": []
-    },
-    {
       "id": "foundation-ranks-new-york-city-judicial-hellhole-11bfb8",
       "title": "纽约州首次登上全美“司法地狱”榜首",
       "description": "美国侵权法改革基金会近日发布2026至2027年度“司法地狱”报告。",
@@ -3065,24 +3240,6 @@
       ],
       "section": "us",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "healey-signs-massachusetts-school-device-social-media-law-144978",
-      "title": "希利签署法案限制麻州公校设备使用并规范未成年人社媒",
-      "description": "麻州州长玛拉·希利近日在州府大楼签署参议院第3315号《促进学生学习与心理健康法案》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/healey-signs-massachusetts-school-device-social-media-law-144978",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3138,25 +3295,6 @@
       ],
       "section": "us",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "mamdani-rejects-580-officer-expansion-c1d789",
-      "title": "纽约市议会将举行地铁安全联合听证会",
-      "description": "纽约市议会定于2027年1月12日召开地铁及公共交通安全联合听证会，审查犯罪情况并要求警方说明防范措施。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-13",
-      "url": "https://kaopu.news/story/2026-12-13/mamdani-rejects-580-officer-expansion-c1d789",
-      "reference": [
-        "星岛日报美国版",
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 10,
       "sources": []
     },
     {
@@ -3342,26 +3480,6 @@
       ],
       "section": "china",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "trump-imposes-100-percent-anthracite-tariff-14f999",
-      "title": "特朗普签署公告对进口无烟煤加征100%关税",
-      "description": "美国总统唐纳德·特朗普12月21日签署总统公告，以国家安全为由对进口无烟煤加征100%关税。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T09:10:08+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/trump-imposes-100-percent-anthracite-tariff-14f999",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "法广"
-      ],
-      "section": "us",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -4066,44 +4184,6 @@
       "sources": []
     },
     {
-      "id": "singapore-q3-layoffs-rise-4890-04af94",
-      "title": "新加坡采用人工智能企业减招意向明显上升",
-      "description": "新加坡人力部12月21日发布2026年第三季度劳动市场报告，并公布企业人工智能应用调查。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T12:28:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/singapore-q3-layoffs-rise-4890-04af94",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "life",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "zto-suspends-branch-international-business-e2a9f1",
-      "title": "青岛邮政部门立案调查涉虚构直邮快递企业",
-      "description": "青岛市邮政管理局已依法对涉事快递企业立案调查。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T11:57:48.203477+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/zto-suspends-branch-international-business-e2a9f1",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "第一财经"
-      ],
-      "section": "life",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
       "id": "guggenheim-museum-cuts-36-jobs-4b0042",
       "title": "纽约古根汉博物馆宣布裁减36名员工",
       "description": "纽约古根汉博物馆宣布裁减36名员工。",
@@ -4118,24 +4198,6 @@
         "星岛日报美国版"
       ],
       "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "new-york-stores-sell-banned-thc-drinks-a755bf",
-      "title": "纽约邮报调查发现纽约商店仍售超标THC饮料",
-      "description": "据《纽约邮报》报道，联邦针对高浓度THC饮料的新规生效数天后，纽约市多家杂货店和超市仍在销售超过联邦限值的产品，禁令由谁执行尚不清楚。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/new-york-stores-sell-banned-thc-drinks-a755bf",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "life",
       "sourceCount": 1,
       "sources": []
     },
@@ -4482,24 +4544,6 @@
         "联合早报"
       ],
       "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "waymo-urges-new-york-state-robotaxi-plan-f33500",
-      "title": "据报Waymo敦促纽约州重启无人驾驶出租车计划",
-      "description": "星岛日报美国版援引两名知情人士称，Waymo近日正与纽约州长办公室及州议员会面，推动重启允许无人驾驶出租车在纽约州运营的计划。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-19T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/waymo-urges-new-york-state-robotaxi-plan-f33500",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "tech",
       "sourceCount": 1,
       "sources": []
     },
@@ -5079,24 +5123,6 @@
       "url": "https://kaopu.news/story/2026-12-13/buffett-death-capitalism-image-questioned-7f3503",
       "reference": [
         "端传媒"
-      ],
-      "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "zhou-liangxiao-dies-beijing-aged-95-91f5b7",
-      "title": "澎湃新闻称元史学者周良霄逝世，享年95岁",
-      "description": "澎湃新闻称，元史学者周良霄于2026年12月6日在北京去世，终年95岁。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-13T12:51:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-13",
-      "url": "https://kaopu.news/story/2026-12-13/zhou-liangxiao-dies-beijing-aged-95-91f5b7",
-      "reference": [
-        "澎湃新闻"
       ],
       "section": "culture",
       "sourceCount": 1,
