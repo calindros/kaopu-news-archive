@@ -3,9 +3,163 @@
     "date": "2026-12-24",
     "timestamp": 1798126486,
     "totalPages": 1,
-    "total": 270
+    "total": 272
   },
   "stories": [
+    {
+      "id": "dutch-court-orders-meta-smart-glasses-ban-4cd9d5",
+      "title": "荷兰法院裁定Meta立即停售智能眼镜",
+      "description": "荷兰阿姆斯特丹地方法院12月24日作出临时裁决，要求Meta立即停止在荷兰销售智能眼镜，并停止处理荷兰居民的录音录像资料，以及将这些资料用于人工智能模型训练。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T15:19:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/dutch-court-orders-meta-smart-glasses-ban-4cd9d5",
+      "reference": [
+        "德国之声",
+        "联合早报"
+      ],
+      "section": "tech",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "state-department-somali-refugees-deportation-bbd264",
+      "title": "波士顿法官暂缓特朗普政府遣返索马里难民",
+      "description": "波士顿联邦地区法院法官明俊发布行政暂缓令，暂时阻止特朗普政府执行针对索马里难民的遣返政策。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T15:13:19+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-19",
+      "url": "https://kaopu.news/story/2026-12-19/state-department-somali-refugees-deportation-bbd264",
+      "reference": [
+        "法广",
+        "世界日报",
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "baker-team-ai-review-finds-three-issues-8b60ec",
+      "title": "贝克团队用AI审查200余篇论文发现三篇存疑",
+      "description": "2026年12月17日，2024年诺贝尔化学奖得主大卫·贝克表示，其团队借助AI智能体检查了200多篇已发表论文，另发现三篇论文存在潜在数据问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T15:08:48.577362+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-19",
+      "url": "https://kaopu.news/story/2026-12-19/baker-team-ai-review-finds-three-issues-8b60ec",
+      "reference": [
+        "财新",
+        "第一财经"
+      ],
+      "section": "ai",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "sse-optimizes-reits-issuance-trading-rules-f7d4f1",
+      "title": "上交所新规优化REITs发行交易机制",
+      "description": "上海证券交易所12月24日发布REITs发行交易机制优化通知，调整内容涉及资产评估、发行定价、询价配售、上市后交易及配套政策。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T15:01:47.061045+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/sse-optimizes-reits-issuance-trading-rules-f7d4f1",
+      "reference": [
+        "澎湃新闻",
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "kede-aibulu-demand-zhonghao-xinying-buyback-32f321",
+      "title": "两家上市公司要求中昊芯英回购股份",
+      "description": "科德教育和艾布鲁要求参股公司中昊芯英召开股东会，审议定向减资并回购股份，同时申请查阅会计账簿、会计凭证等财务资料。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T14:58:47.061447+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/kede-aibulu-demand-zhonghao-xinying-buyback-32f321",
+      "reference": [
+        "澎湃新闻",
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "us-china-extend-trade-truce-july-2027-e84805",
+      "title": "中美同意将吉隆坡经贸安排延长六个月",
+      "description": "中美经贸团队同意将《中美吉隆坡经贸磋商联合安排》中的相关安排延长六个月，原定于2027年1月10日到期的安排将延至7月10日。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T14:55:20+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/us-china-extend-trade-truce-july-2027-e84805",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报",
+        "朝鲜日报"
+      ],
+      "section": "china",
+      "sourceCount": 24,
+      "sources": []
+    },
+    {
+      "id": "zhejiang-sets-1-trillion-yuan-energy-target-a3945c",
+      "title": "浙江提出“十五五”能源投资1万亿元目标",
+      "description": "浙江省近日公布《浙江省新型能源体系建设“十五五”规划》，提出2026年至2030年能源项目投资1万亿元，年均约2000亿元，高于“十四五”时期约6745亿元的投资规模。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T14:47:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/zhejiang-sets-1-trillion-yuan-energy-target-a3945c",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "anwar-khaled-deputy-pm-offer-rejected-e68af9",
+      "title": "佐哈里遵从元首谕令留任贸工部长",
+      "description": "马来西亚国家元首苏丹依布拉欣会见首相安华，并收到表达辞职意愿的正、副部长名单后，谕令所有正副部长继续任职，以维护政府稳定和行政运作。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T14:29:43+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/anwar-khaled-deputy-pm-offer-rejected-e68af9",
+      "reference": [
+        "联合早报",
+        "当今大马"
+      ],
+      "section": "asia",
+      "sourceCount": 11,
+      "sources": []
+    },
     {
       "id": "bangladesh-china-sign-j10ce-fighter-deal-07baec",
       "title": "孟加拉空军签约采购20架中国歼-10CE战机",
@@ -24,6 +178,42 @@
       ],
       "section": "world",
       "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "iata-forecasts-airline-profits-fall-2027-acf5d4",
+      "title": "国际航协预计全球航司2027年净利下降约36%",
+      "description": "国际航空运输协会（IATA）近日发布全球航空业财务展望，预计全球航空公司2027年净利润合计为139亿美元，较2026年的预测值216亿美元减少约36%；净利润率将从1.8%降至1.1%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T14:12:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/iata-forecasts-airline-profits-fall-2027-acf5d4",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "macron-calls-pezeshkian-condemns-iran-hostility-ba2bf5",
+      "title": "马克龙与佩泽希齐扬通话谴责伊朗对法敌对行为",
+      "description": "法国总统马克龙星期四（12月24日）说，他当天与伊朗总统佩泽希齐扬通电话。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T14:10:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/macron-calls-pezeshkian-condemns-iran-hostility-ba2bf5",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -220,6 +410,42 @@
       "sources": []
     },
     {
+      "id": "adam-smith-urges-review-land-based-nuclear-force-95d497",
+      "title": "史密斯主张考虑放弃美国陆基核力量",
+      "description": "美国众议员亚当·史密斯上周主张考虑放弃核三位一体中的陆基部分，并让五角大楼说明，若继续资助新型“哨兵”洲际弹道导弹项目，需要削减哪些开支。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T13:30:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/adam-smith-urges-review-land-based-nuclear-force-95d497",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "icbc-abc-complete-260-billion-yuan-issuance-395098",
+      "title": "工行农行完成定增募资2600亿元补充资本",
+      "description": "12月24日，工商银行和农业银行宣布完成向特定对象发行A股，分别募集1000亿元和1600亿元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T13:29:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/icbc-abc-complete-260-billion-yuan-issuance-395098",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "mycos-report-materials-semiconductor-wages-rise-89f6be",
       "title": "麦可思报告显示本科毕业生十年收入增长47%",
       "description": "麦可思发布的2016届至2025届大学毕业生毕业半年后培养质量跟踪评价显示，受调查本科毕业生平均月收入由2016届的4376元升至2025届的6435元，十年增幅约47.1%。",
@@ -236,6 +462,24 @@
       ],
       "section": "business",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "china-ai-toys-parental-safety-concerns-8d63df",
+      "title": "中国AI玩具热销令家长担忧儿童对话风险",
+      "description": "融入人工智能的玩具在中国成为圣诞季热门礼物，但部分产品与儿童互动时可能谈及成人话题，甚至提到家中刀具可能存放的位置，让家长担心。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T13:10:38+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/china-ai-toys-parental-safety-concerns-8d63df",
+      "reference": [
+        "公视"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -694,46 +938,6 @@
       ],
       "section": "asia",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "anwar-khaled-deputy-pm-offer-rejected-e68af9",
-      "title": "洛曼称佐哈里留任后自动丧失党籍",
-      "description": "马来西亚国家元首苏丹依布拉欣谕令正副部长留任后，巫统仍坚持退出团结政府；巫统副主席、投资、贸易及工业部长佐哈里选择遵从谕令，表示将任职至本届政府任期结束。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T11:45:04+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/anwar-khaled-deputy-pm-offer-rejected-e68af9",
-      "reference": [
-        "联合早报",
-        "当今大马"
-      ],
-      "section": "asia",
-      "sourceCount": 10,
-      "sources": []
-    },
-    {
-      "id": "us-china-extend-trade-truce-july-2027-e84805",
-      "title": "中美同意延长吉隆坡经贸安排六个月",
-      "description": "中美经贸团队同意将《中美吉隆坡经贸磋商联合安排》相关安排延长六个月，期限从2027年1月10日推迟至同年7月10日。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T11:42:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/us-china-extend-trade-truce-july-2027-e84805",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "纽约时报",
-        "朝鲜日报"
-      ],
-      "section": "china",
-      "sourceCount": 23,
       "sources": []
     },
     {
@@ -1864,27 +2068,6 @@
       "sources": []
     },
     {
-      "id": "boj-discusses-rate-hike-to-1-5-0b8a56",
-      "title": "日本央行加息至1.5%创31年新高",
-      "description": "日本银行12月18日以7票赞成、2票反对通过加息决定，将政策利率从1.25%提高至1.5%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T08:56:28+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-17",
-      "url": "https://kaopu.news/story/2026-12-17/boj-discusses-rate-hike-to-1-5-0b8a56",
-      "reference": [
-        "共同网",
-        "澎湃新闻",
-        "中央通訊社",
-        "法广"
-      ],
-      "section": "asia",
-      "sourceCount": 20,
-      "sources": []
-    },
-    {
       "id": "shanghai-taxi-rules-unify-ride-hailing-b4a929",
       "title": "上海出租车新规施行后网约车运力逐步回升",
       "description": "上海修订后的《上海市出租汽车条例》于2026年12月20日施行，将网约车与巡游出租车纳入同一法规框架，并对出租汽车实行总量动态调控。",
@@ -2073,26 +2256,6 @@
         "澎湃新闻"
       ],
       "section": "business",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "state-department-somali-refugees-deportation-bbd264",
-      "title": "美国法官暂缓特朗普政府遣返索马利亚难民政策",
-      "description": "美国联邦地区法院法官明俊近日发布行政暂缓令，暂时阻止特朗普政府执行针对未获永久居留权索马利亚难民的离境和遣返政策。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T08:02:11+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-19",
-      "url": "https://kaopu.news/story/2026-12-19/state-department-somali-refugees-deportation-bbd264",
-      "reference": [
-        "法广",
-        "世界日报",
-        "联合早报"
-      ],
-      "section": "us",
       "sourceCount": 6,
       "sources": []
     },
@@ -2421,25 +2584,6 @@
       "sources": []
     },
     {
-      "id": "china-fire-agency-reports-hazard-cleanup-df337c",
-      "title": "国家消防救援局通报处理8.6万处火灾隐患",
-      "description": "国家消防救援局通报，整治五类严重火灾隐患以来，累计受理投诉8.4万起、核查7.6万起，发现并处理隐患8.6万处；下发整改通知书3.4万份，实施行政处罚5000起。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T06:46:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/china-fire-agency-reports-hazard-cleanup-df337c",
-      "reference": [
-        "澎湃新闻",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "musk-pauses-spacex-nvidia-chip-orders-a28bf7",
       "title": "纽时称马斯克与黄仁勋因芯片价格起摩擦",
       "description": "《纽约时报》报道称，马斯克正推动SpaceX减少对英伟达芯片的依赖。",
@@ -2456,27 +2600,6 @@
       ],
       "section": "tech",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "un-security-council-recommends-pollard-acting-secretary-44fdfc",
-      "title": "联大通过决议任命波拉德为代理秘书长",
-      "description": "联合国大会12月23日以鼓掌方式通过决议，任命副秘书长凯瑟琳·波拉德为代理秘书长。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T06:32:05+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/un-security-council-recommends-pollard-acting-secretary-44fdfc",
-      "reference": [
-        "澎湃新闻",
-        "朝鲜日报",
-        "公视",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 10,
       "sources": []
     },
     {
@@ -3554,27 +3677,6 @@
       "sources": []
     },
     {
-      "id": "red-cross-headquarters-trump-library-sale-b551a0",
-      "title": "美国总务管理局签约将红十字会总部售予特朗普基金会",
-      "description": "美国总务管理局已与唐纳德·J·特朗普总统图书馆基金会签署协议，拟以2500万美元出售美国红十字会华盛顿总部所在房产。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T13:29:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/red-cross-headquarters-trump-library-sale-b551a0",
-      "reference": [
-        "联合早报",
-        "世界日报",
-        "法广",
-        "澎湃新闻"
-      ],
-      "section": "us",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "china-malaysia-durian-imports-surge-330-percent-dbbfe2",
       "title": "中国前三季度马来西亚鲜榴梿进口量同比增330%",
       "description": "中国2026年前九个月进口的马来西亚鲜榴梿数量同比增长330%。",
@@ -3913,27 +4015,6 @@
       "sources": []
     },
     {
-      "id": "jensen-huang-apologizes-vows-regain-nvidia-staff-trust-90b778",
-      "title": "黄仁勋年终信向员工为个人失当道歉",
-      "description": "英伟达首席执行官黄仁勋12月21日向全体员工发送年终信，为个人失当及其给员工带来的伤害致歉。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T06:57:42+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/jensen-huang-apologizes-vows-regain-nvidia-staff-trust-90b778",
-      "reference": [
-        "中央通訊社",
-        "世界日报",
-        "联合早报",
-        "德国之声"
-      ],
-      "section": "ai",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "bellemin-laponnaz-presents-zhao-thesis-nobel-lecture-59df18",
       "title": "拉蓬纳展示赵树海博士论文肯定其早期贡献",
       "description": "2026年12月8日，法国教授拉蓬纳在斯德哥尔摩代表卡根发表诺贝尔化学奖演讲时，展示了赵树海39年前博士论文的一整页内容，并肯定他对相关研究的早期贡献。",
@@ -3985,27 +4066,6 @@
       ],
       "section": "culture",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "taiwan-ai-government-network-over-100-million-intrusions-e1bbf9",
-      "title": "开源AI工具ARTEX被黑客用于扩大网络攻击",
-      "description": "开源网络安全工具ARTEX被犯罪团伙改作攻击手段，攻击者借助它扫描网站漏洞并扩大行动规模。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T04:28:26+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/taiwan-ai-government-network-over-100-million-intrusions-e1bbf9",
-      "reference": [
-        "公视",
-        "联合早报",
-        "法广",
-        "澳大利亚广播公司"
-      ],
-      "section": "asia",
-      "sourceCount": 4,
       "sources": []
     },
     {
@@ -4080,25 +4140,6 @@
       ],
       "section": "tech",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "anthropic-publishes-cryptography-notes-bitcoin-rises-0390cc",
-      "title": "Anthropic发布研究笔记比特币一度涨8%",
-      "description": "Anthropic于12月22日在GitHub发布密码学研究材料，认为量子计算目前尚未对保护比特币网络的加密技术构成立即威胁。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T03:07:01+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/anthropic-publishes-cryptography-notes-bitcoin-rises-0390cc",
-      "reference": [
-        "第一财经",
-        "中央通訊社"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -4208,24 +4249,6 @@
         "中央通訊社"
       ],
       "section": "sports",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "cooley-lawyer-liu-yiming-china-drug-deals-71b8ff",
-      "title": "刘毅铭解析中国创新药出海交易规则变化",
-      "description": "科律律师事务所上海办事处主管合伙人刘毅铭在接受第一财经专访时，分析了中国创新药出海交易中NewCo结构、监管审批和合同风险的变化。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T11:50:51.175450+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/cooley-lawyer-liu-yiming-china-drug-deals-71b8ff",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "tech",
       "sourceCount": 1,
       "sources": []
     },
