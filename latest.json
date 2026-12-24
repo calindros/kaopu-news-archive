@@ -1,11 +1,126 @@
 {
   "details": {
     "date": "2026-12-24",
-    "timestamp": 1798147722,
+    "timestamp": 1798155511,
     "totalPages": 1,
-    "total": 275
+    "total": 274
   },
   "stories": [
+    {
+      "id": "us-senate-passes-chip-export-bill-7e375a",
+      "title": "特朗普表示将签署对华芯片管制法案",
+      "description": "美国国会参众两院一致通过《2026年出口管制现代化法案》，收紧对中国先进人工智能芯片及相关制造设备的出口管制。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T22:12:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
+      "reference": [
+        "联合早报",
+        "法广",
+        "世界日报",
+        "朝鲜日报"
+      ],
+      "section": "world",
+      "sourceCount": 109,
+      "sources": []
+    },
+    {
+      "id": "palo-alto-mayor-urges-treasury-probe-russian-project-e8c50c",
+      "title": "巴洛阿图市长促美财政部调查俄商开发案",
+      "description": "巴洛阿图市长薇琪·维恩克于12月18日致函美国财政部长斯科特·贝森特，要求审查门洛帕克80 Willow Road开发项目的产权结构、资金来源和财务支持。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T22:04:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/palo-alto-mayor-urges-treasury-probe-russian-project-e8c50c",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "russia-defense-ministry-announces-temporary-frontline-912cce",
+      "title": "泽连斯基提议将俄乌停火延长至2027年1月8日",
+      "description": "俄乌首轮圣诞临时停火生效后，双方称停火总体得到遵守；乌克兰总统泽连斯基于12月24日提议，将停火延长至2027年1月8日，以覆盖东正教圣诞节。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T22:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/russia-defense-ministry-announces-temporary-frontline-912cce",
+      "reference": [
+        "澎湃新闻",
+        "法广",
+        "联合早报",
+        "SBS"
+      ],
+      "section": "world",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "nike-ends-kevin-durant-partnership-d2e208",
+      "title": "詹姆斯售出FBL持股后继续与耐克终身合作",
+      "description": "耐克于12月24日确认，勒布朗·詹姆斯已出售他在未来篮球联盟（FBL）的持股，双方的终身代言合作将继续。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T21:56:50+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/nike-ends-kevin-durant-partnership-d2e208",
+      "reference": [
+        "中央通訊社",
+        "澎湃新闻"
+      ],
+      "section": "sports",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "ikea-vendor-system-breach-canadian-customer-data-f76777",
+      "title": "加拿大宜家供应商系统遭入侵部分客户信息被擅自读取",
+      "description": "为宜家网站提供顾客评分和产品评论服务的第三方供应商系统遭入侵，部分加拿大宜家客户信息曾被未经授权访问。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T21:53:54+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/ikea-vendor-system-breach-canadian-customer-data-f76777",
+      "reference": [
+        "星岛日报加拿大版"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "canada-china-restore-strategic-partnership-b4390f",
+      "title": "加中恢复搁置八年的战略伙伴关系",
+      "description": "加拿大与中国在2026年恢复搁置八年的战略伙伴关系，双方随后推进贸易合作，但在安全和人权问题上仍有分歧。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T21:20:32.360000+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/canada-china-restore-strategic-partnership-b4390f",
+      "reference": [
+        "加拿大国际广播电台"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "trump-cuba-military-plan-awaits-approval-07e43a",
       "title": "特朗普称数周内决定是否对古巴采取军事行动",
@@ -45,27 +160,6 @@
       ],
       "section": "china",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "us-senate-passes-chip-export-bill-7e375a",
-      "title": "美国国会通过对华芯片出口管制新法案",
-      "description": "美国国会通过《2026年出口管制现代化法案》，进一步限制中国获取先进人工智能芯片、半导体制造设备及相关算力。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T19:40:26+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
-      "reference": [
-        "联合早报",
-        "法广",
-        "世界日报",
-        "朝鲜日报"
-      ],
-      "section": "world",
-      "sourceCount": 108,
       "sources": []
     },
     {
@@ -1510,26 +1604,6 @@
       "sources": []
     },
     {
-      "id": "russia-defense-ministry-announces-temporary-frontline-912cce",
-      "title": "俄乌圣诞停火生效后俄方称乌方违规346次",
-      "description": "俄罗斯与乌克兰为期48小时的圣诞临时停火已于莫斯科时间12月24日零时01分生效，计划于12月26日零时01分结束。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T11:08:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/russia-defense-ministry-announces-temporary-frontline-912cce",
-      "reference": [
-        "澎湃新闻",
-        "法广",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
       "id": "yichang-parents-insurance-premiums-unpaid-0c127f",
       "title": "宜昌男子称父母投保889万余元后无力续费",
       "description": "湖北宜昌陈先生称，其74岁的父亲和71岁的母亲累计购买889万余元中国人寿保险产品，如今因无力缴费，相关保单已进入失效过渡期。",
@@ -2710,25 +2784,6 @@
       "sources": []
     },
     {
-      "id": "bolivia-floods-kill-six-trap-miners-a9d94f",
-      "title": "玻利维亚洪灾致金矿受困矿工至少25人获救",
-      "description": "玻利维亚拉巴斯省北部洪灾淹没索拉塔附近一座金矿，救援人员已救出至少25名受困矿工。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T07:34:14+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/bolivia-floods-kill-six-trap-miners-a9d94f",
-      "reference": [
-        "联合早报",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "russian-strikes-ukraine-before-ceasefire-kill-twelve-34f4c9",
       "title": "俄军停火前空袭乌多地致至少19人死亡",
       "description": "俄罗斯军队在俄乌首轮48小时圣诞停火生效前，对乌克兰多地发动大规模导弹和无人机袭击，造成至少19人死亡、数十人受伤。",
@@ -3063,24 +3118,6 @@
       ],
       "section": "ai",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "palo-alto-mayor-urges-treasury-probe-russian-project-e8c50c",
-      "title": "巴洛阿图市长要求美财政部调查俄商开发案",
-      "description": "据世界日报援引Paloaltoonline报道，巴洛阿图市长薇琪·维恩克于2026年12月18日致函美国财政部长斯科特·贝森特，要求审查门洛帕克80 Willow Road开发案的产权结构、资金来源和财务支持。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T06:14:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/palo-alto-mayor-urges-treasury-probe-russian-project-e8c50c",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3802,24 +3839,6 @@
       "sources": []
     },
     {
-      "id": "china-malaysia-durian-imports-surge-330-percent-dbbfe2",
-      "title": "中国前三季度马来西亚鲜榴梿进口量同比增330%",
-      "description": "中国2026年前九个月进口的马来西亚鲜榴梿数量同比增长330%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T13:14:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/china-malaysia-durian-imports-surge-330-percent-dbbfe2",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "shanghai-launches-ai-startup-support-measures-b37ebf",
       "title": "上海出台政策扶持人工智能初创微型企业",
       "description": "上海市政府办公厅12月23日印发《关于加快人工智能驱动创新创业生态建设的实施意见》，市经济信息化委同时推出配套措施“沪十条”。",
@@ -4122,25 +4141,6 @@
       "sources": []
     },
     {
-      "id": "nike-ends-kevin-durant-partnership-d2e208",
-      "title": "据报耐克因联赛投资讨论终止詹姆斯终身代言合同",
-      "description": "据澎湃新闻援引“中新经纬”微信公众号转述彭博社消息，知情人士称，耐克过去两周一直在讨论：若勒布朗·詹姆斯继续投资未来篮球联赛，将终止与他的终身代言合同。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T04:22:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/nike-ends-kevin-durant-partnership-d2e208",
-      "reference": [
-        "中央通訊社",
-        "澎湃新闻"
-      ],
-      "section": "sports",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "meta-urges-iphone-users-update-ios-d2ab0e",
       "title": "Meta敦促旧版iPhone用户更新iOS防入侵",
       "description": "Meta安全团队发现，攻击者正利用恶意程序，针对存在安全漏洞且仍运行旧版iOS的iPhone发起攻击。",
@@ -4264,24 +4264,6 @@
       "url": "https://kaopu.news/story/2026-12-22/white-whale-unveils-w5000-cargo-drone-dbd021",
       "reference": [
         "澳大利亚广播公司"
-      ],
-      "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "zeiss-capacity-limits-asml-euv-output-f8d5e9",
-      "title": "蔡司产能制约阿斯麦先进光刻设备供应",
-      "description": "蔡司产能已成为阿斯麦提高先进光刻设备产量的关键限制；两家欧洲企业还需满足人工智能相关需求、保护核心技术，并应对美国推动盟友收紧对华设备出口限制带来的压力。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T16:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/zeiss-capacity-limits-asml-euv-output-f8d5e9",
-      "reference": [
-        "财富"
       ],
       "section": "tech",
       "sourceCount": 1,
