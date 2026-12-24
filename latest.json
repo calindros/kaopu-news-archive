@@ -7,6 +7,103 @@
   },
   "stories": [
     {
+      "id": "us-senate-passes-chip-export-bill-7e375a",
+      "title": "美国国会通过对华芯片出口管制新法案",
+      "description": "美国国会通过《2026年出口管制现代化法案》，进一步限制中国获取先进人工智能芯片、半导体制造设备及相关算力。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T19:40:26+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
+      "reference": [
+        "联合早报",
+        "法广",
+        "世界日报",
+        "朝鲜日报"
+      ],
+      "section": "world",
+      "sourceCount": 108,
+      "sources": []
+    },
+    {
+      "id": "japan-plans-coast-guard-budget-5000-billion-yen-2c2861",
+      "title": "日本政府计划将海上保安厅预算提高至5000亿日元",
+      "description": "日本政府12月24日敲定加强海上保安能力的新方针。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T18:34:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/japan-plans-coast-guard-budget-5000-billion-yen-2c2861",
+      "reference": [
+        "共同网",
+        "澎湃新闻"
+      ],
+      "section": "asia",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "us-christmas-storm-forecast-holiday-travel-846358",
+      "title": "冬季风暴席卷美国扰乱圣诞出行",
+      "description": "一场冬季风暴在圣诞假期出行高峰期间影响美国多地，中西部降雪、东北部强降雨和大风，纽约都会区机场、道路及铁路交通受到干扰。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T18:28:26+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/us-christmas-storm-forecast-holiday-travel-846358",
+      "reference": [
+        "世界日报",
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 13,
+      "sources": []
+    },
+    {
+      "id": "brooklyn-subway-assault-victim-ruled-homicide-225a85",
+      "title": "法医认定布鲁克林地铁遇袭男子死于他杀",
+      "description": "纽约市首席法医办公室认定，53岁男子苏齐特（Arnulso Felipe Suchite）11月24日晚在布鲁克林格兰特大道地铁站遭人击中头部后死亡，案件性质为他杀。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T18:07:15+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/brooklyn-subway-assault-victim-ruled-homicide-225a85",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "dutch-court-orders-meta-smart-glasses-ban-4cd9d5",
+      "title": "阿姆斯特丹法院下令Meta停售智能眼镜",
+      "description": "12月24日，阿姆斯特丹法院裁定Meta立即停止在荷兰销售智能眼镜，并禁止其处理涉及荷兰居民的录音、录像资料，或将这些资料用于训练人工智能模型。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T17:43:31+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/dutch-court-orders-meta-smart-glasses-ban-4cd9d5",
+      "reference": [
+        "德国之声",
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "tech",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
       "id": "british-columbia-winter-storm-snow-road-disruptions-1ab2ee",
       "title": "冬季风暴侵袭不列颠哥伦比亚省致内陆暴雪交通受阻",
       "description": "冬季风暴继续影响加拿大不列颠哥伦比亚省，内陆强降雪波及多条主要公路，卑诗省西南部沿海则需留意沿岸淹水风险。",
@@ -152,25 +249,6 @@
         "德国之声"
       ],
       "section": "china",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "dutch-court-orders-meta-smart-glasses-ban-4cd9d5",
-      "title": "荷兰法院裁定Meta立即停售智能眼镜",
-      "description": "荷兰阿姆斯特丹地方法院12月24日作出临时裁决，要求Meta立即停止在荷兰销售智能眼镜，并停止处理荷兰居民的录音录像资料，以及将这些资料用于人工智能模型训练。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T15:19:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/dutch-court-orders-meta-smart-glasses-ban-4cd9d5",
-      "reference": [
-        "德国之声",
-        "联合早报"
-      ],
-      "section": "tech",
       "sourceCount": 2,
       "sources": []
     },
@@ -324,27 +402,6 @@
       ],
       "section": "ai",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "us-senate-passes-chip-export-bill-7e375a",
-      "title": "美国国会通过法案收紧对华芯片出口管制",
-      "description": "美国国会通过《2026年出口管制现代化法案》，拟进一步限制对华先进人工智能芯片、半导体制造设备及相关服务出口。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T14:48:18+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
-      "reference": [
-        "联合早报",
-        "法广",
-        "世界日报",
-        "朝鲜日报"
-      ],
-      "section": "world",
-      "sourceCount": 107,
       "sources": []
     },
     {
@@ -841,24 +898,6 @@
       ],
       "section": "china",
       "sourceCount": 8,
-      "sources": []
-    },
-    {
-      "id": "japan-plans-coast-guard-budget-5000-billion-yen-2c2861",
-      "title": "日本政府计划将海上保安厅预算提高至约5000亿日元",
-      "description": "日本政府12月24日在首相官邸召开相关阁僚会议，敲定加强海上保安能力的新方针。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T13:03:21+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/japan-plans-coast-guard-budget-5000-billion-yen-2c2861",
-      "reference": [
-        "共同网"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -2612,25 +2651,6 @@
       "sources": []
     },
     {
-      "id": "us-christmas-storm-forecast-holiday-travel-846358",
-      "title": "冬季风暴侵袭美国扰乱圣诞假期出行",
-      "description": "一场冬季风暴于12月23日影响美国多地，中西部降雪、东部强降雨和强风扰乱圣诞假期出行，带来道路事故、航班延误以及洪水和停电风险。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T07:50:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/us-christmas-storm-forecast-holiday-travel-846358",
-      "reference": [
-        "世界日报",
-        "联合早报"
-      ],
-      "section": "us",
-      "sourceCount": 12,
-      "sources": []
-    },
-    {
       "id": "trump-cuba-military-plan-awaits-approval-07e43a",
       "title": "美媒曝美国筹划对古巴采取军事行动",
       "description": "美国正讨论对古巴采取军事行动的方案。",
@@ -3740,24 +3760,6 @@
       ],
       "section": "us",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "san-francisco-police-release-bodycam-footage-52397a",
-      "title": "旧金山警方公布双重谋杀案执法录像",
-      "description": "旧金山警方12月21日在线举行社区公开会议，公布Upper Haight社区双重谋杀及人质事件的警员执法记录仪画面、报警录音和现场照片，并说明警员开枪击伤被告拉法耶的经过。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T14:00:55+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/san-francisco-police-release-bodycam-footage-52397a",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
       "sources": []
     },
     {
