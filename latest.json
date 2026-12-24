@@ -3,13 +3,173 @@
     "date": "2026-12-24",
     "timestamp": 1798082959,
     "totalPages": 1,
-    "total": 272
+    "total": 273
   },
   "stories": [
     {
+      "id": "huang-nvidia-export-controls-security-d06f9b",
+      "title": "黄仁勋与董事会组建英伟达临时运营团队",
+      "description": "英伟达首席执行官黄仁勋在12月22日发布的《No Priors》播客专访中说，他已与公司董事会组建临时运营领导团队，以应对自己突然无法履职的情况，并向管理层和董事会提交了书面接班计划。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T02:50:42+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/huang-nvidia-export-controls-security-d06f9b",
+      "reference": [
+        "中央通訊社",
+        "第一财经",
+        "联合早报",
+        "澎湃新闻"
+      ],
+      "section": "ai",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "trump-clarifies-tsmc-chips-made-taiwan-56bf7e",
+      "title": "特朗普改口称台积电芯片均来自台湾",
+      "description": "美国总统特朗普12月23日在佛罗里达州海湖庄园谈及美国芯片政策时，称台积电董事长兼总裁魏哲家掌握全球近100%的市场，并表示相关芯片产自台湾。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T02:40:58+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/trump-clarifies-tsmc-chips-made-taiwan-56bf7e",
+      "reference": [
+        "中央通訊社",
+        "世界日报"
+      ],
+      "section": "ai",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "openai-launches-voyager-gpt-ada-934b20",
+      "title": "OpenAI向部分机构开放前沿模型GPT-Ada",
+      "description": "OpenAI于12月21日启动Voyager计划，向经过筛选的部分企业和研究机构提供尚未向公众开放的先进模型，首款为GPT-Ada。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T02:39:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/openai-launches-voyager-gpt-ada-934b20",
+      "reference": [
+        "第一财经",
+        "中央通訊社",
+        "联合早报",
+        "澎湃新闻"
+      ],
+      "section": "ai",
+      "sourceCount": 9,
+      "sources": []
+    },
+    {
+      "id": "rts-railway-singapore-fare-nine-dollars-9f7aa6",
+      "title": "新柔地铁公布新加坡和新山单程票价",
+      "description": "新柔地铁运营公司RTS Operations（RTSO）于2026年12月22日公布标准单程票价：从新加坡出发为9新元，从新山出发为9令吉。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T02:32:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/rts-railway-singapore-fare-nine-dollars-9f7aa6",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "life",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "us-senate-passes-chip-export-bill-7e375a",
+      "title": "美国国会通过收紧对华芯片出口法案",
+      "description": "美国国会通过《2026年出口管制现代化法案》，拟收紧对华先进芯片及半导体制造设备出口限制。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T02:32:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
+      "reference": [
+        "联合早报",
+        "法广",
+        "世界日报",
+        "朝鲜日报"
+      ],
+      "section": "world",
+      "sourceCount": 94,
+      "sources": []
+    },
+    {
+      "id": "trump-cuba-military-plan-awaits-approval-07e43a",
+      "title": "美军在关塔那摩湾附近展开海上两栖训练",
+      "description": "美国南方司令部在12月21日至22日确认，美军正在加勒比海开展海上及两栖训练，演训区域包括古巴东南部关塔那摩湾美军基地附近海域。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T02:31:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-12",
+      "url": "https://kaopu.news/story/2026-12-12/trump-cuba-military-plan-awaits-approval-07e43a",
+      "reference": [
+        "法广",
+        "联合早报",
+        "朝鲜日报",
+        "英国广播公司"
+      ],
+      "section": "world",
+      "sourceCount": 19,
+      "sources": []
+    },
+    {
+      "id": "lee-jae-myung-trump-miami-summit-e8c9d9",
+      "title": "李在明与特朗普会谈推动韩美安保磋商重启",
+      "description": "当地时间12月18日，韩国总统李在明与美国总统唐纳德·特朗普在佛罗里达州海湖庄园举行第四次韩美首脑会谈，历时约两小时。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T02:27:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/lee-jae-myung-trump-miami-summit-e8c9d9",
+      "reference": [
+        "韩国国际广播电台",
+        "联合早报",
+        "东亚日报",
+        "朝鲜日报"
+      ],
+      "section": "asia",
+      "sourceCount": 27,
+      "sources": []
+    },
+    {
+      "id": "nature-flags-fudan-battery-paper-reliability-a76b69",
+      "title": "《自然》为复旦锂电论文加注数据可靠性存疑",
+      "description": "12月22日，《自然》在复旦大学一篇锂电论文页面加入编辑说明，称论文数据的可靠性目前受到质疑，待调查结束后再决定是否采取进一步编辑措施。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T02:21:47.642121+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/nature-flags-fudan-battery-paper-reliability-a76b69",
+      "reference": [
+        "第一财经"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "anwar-khaled-deputy-pm-offer-rejected-e68af9",
-      "title": "马来西亚元首谕令所有正副部长留任",
-      "description": "马来西亚国家元首苏丹依布拉欣12月24日下令，所有正、副部长继续留在联邦内阁。",
+      "title": "马来西亚元首谕令正副部长继续留任",
+      "description": "马来西亚国家元首苏丹依布拉欣12月24日谕令联邦政府所有正副部长继续留任。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -23,6 +183,42 @@
       ],
       "section": "asia",
       "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "taiwan-defense-ministry-plans-reserve-callup-benefits-8b66b0",
+      "title": "顾立雄称教召交通费实报实销目标2027年元旦实施",
+      "description": "台湾国防部长顾立雄表示，台湾国防部正研究后备军人教召交通费实报实销，并以2027年1月1日实施为目标。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T02:18:42+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/taiwan-defense-ministry-plans-reserve-callup-benefits-8b66b0",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "singapore-warns-coastal-flood-risk-7dc999",
+      "title": "新加坡公用事业局提醒圣诞期间沿海水患风险上升",
+      "description": "新加坡公用事业局星期四（12月24日）在脸书提醒公众，圣诞期间和2027年1月的异常高潮位可能增加沿海低洼地区的水患风险，并特别提示留意东海岸公园一带。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T02:18:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/singapore-warns-coastal-flood-risk-7dc999",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -45,9 +241,45 @@
       "sources": []
     },
     {
+      "id": "pla-aircraft-cross-taiwan-strait-median-line-da20c5",
+      "title": "中国人民解放军连续两天在台湾周边实施战备警巡",
+      "description": "中国人民解放军于12月22日至23日连续两天在台湾周边实施联合战备警巡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T02:15:37+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/pla-aircraft-cross-taiwan-strait-median-line-da20c5",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "who-says-covid-vaccines-prevent-severe-illness-31ba5d",
+      "title": "世卫称现有冠病疫苗仍能防重症和死亡",
+      "description": "世界卫生组织12月23日表示，已获批或获许可的冠病疫苗仍能有效降低重症和死亡风险，包括由当前流行变异株导致的风险。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T02:14:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/who-says-covid-vaccines-prevent-severe-illness-31ba5d",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "nvidia-neoclouds-audit-downstream-compute-users-4f42e8",
-      "title": "CBS调查揭露英伟达受控芯片流入中国",
-      "description": "CBS通过人工智能分析中国与台湾证券交易所约900万页企业申报文件后发现，中国企业过去三年签署了23笔涉及美国出口管制英伟达芯片的交易，金额超过5.12亿美元；其中至少价值1.775亿美元的硬件已交付中国客户。",
+      "title": "英伟达被曝借东南亚客户拓展中国算力业务",
+      "description": "英伟达被曝在东南亚本地人工智能需求不足后，向为中国客户提供远程算力的服务商销售更多芯片，相关业务涉及客户背景审查和出口管制合规问题。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -62,7 +294,7 @@
         "德国之声"
       ],
       "section": "ai",
-      "sourceCount": 10,
+      "sourceCount": 11,
       "sources": []
     },
     {
@@ -105,6 +337,26 @@
       ],
       "section": "tech",
       "sourceCount": 26,
+      "sources": []
+    },
+    {
+      "id": "toyota-nissan-engine-cooperation-talks-65c043",
+      "title": "日产据报与丰田洽谈混合动力引擎合作",
+      "description": "日本经济新闻等媒体称，日产与丰田已就混合动力汽车引擎合作展开谈判；共同社的报道则称，两家公司将就发动机领域合作进行协商。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T02:02:06+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/toyota-nissan-engine-cooperation-talks-65c043",
+      "reference": [
+        "共同网",
+        "中央通訊社",
+        "法广"
+      ],
+      "section": "business",
+      "sourceCount": 4,
       "sources": []
     },
     {
@@ -166,27 +418,6 @@
       "sources": []
     },
     {
-      "id": "us-senate-passes-chip-export-bill-7e375a",
-      "title": "路透称中国考虑扩大稀土管制回应美国芯片法案",
-      "description": "美国国会于12月21日通过《2026年出口管制现代化法案》，拟收紧对华先进芯片及半导体制造设备出口限制。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T01:54:27+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
-      "reference": [
-        "联合早报",
-        "法广",
-        "世界日报",
-        "朝鲜日报"
-      ],
-      "section": "world",
-      "sourceCount": 93,
-      "sources": []
-    },
-    {
       "id": "harbor-family-office-ponzi-redemption-crisis-bd34d5",
       "title": "财新称港湾家族办公室涉庞氏诈骗陷兑付危机",
       "description": "财新报道称，香港“港湾家族办公室”被投资者维权材料指涉嫌庞氏诈骗，相关“港湾尊享”陷入兑付危机。",
@@ -220,6 +451,26 @@
       ],
       "section": "us",
       "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "tainan-court-gives-lin-life-after-death-sentence-7dbf0d",
+      "title": "林信吾杀警案二审改判无期徒刑检方提起上诉",
+      "description": "台南杀警案二审于12月18日撤销林信吾的一审死刑判决，改判无期徒刑并终身剥夺公权；台湾高等检察署台南检察分署于12月21日提起第三审上诉，称判决在事实认定和法律适用上存在违背法令之处。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T01:45:20+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/tainan-court-gives-lin-life-after-death-sentence-7dbf0d",
+      "reference": [
+        "公视",
+        "中央通訊社",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 28,
       "sources": []
     },
     {
@@ -280,6 +531,24 @@
       ],
       "section": "china",
       "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "curiosity-breaks-mars-mission-duration-record-5c8736",
+      "title": "好奇号打破火星地表任务运行时长纪录",
+      "description": "美国国家航空暨太空总署（NASA）的火星车“好奇号”于12月23日创下火星地表探测任务运行时间新纪录。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T01:23:13+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/curiosity-breaks-mars-mission-duration-record-5c8736",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -357,8 +626,8 @@
     },
     {
       "id": "us-china-extend-trade-truce-july-2027-e84805",
-      "title": "美中同意将贸易休战延长六个月至2027年7月",
-      "description": "美国财政部长斯科特·贝森特与贸易代表贾米森·格里尔12月23日在社交平台X发布联合声明，宣布美中同意将贸易休战再延长六个月，期限至2027年7月10日。",
+      "title": "美方称美中同意将贸易休战延至2027年7月10日",
+      "description": "美国财政部长斯科特·贝森特和贸易代表贾米森·格里尔12月23日在社交平台X发布联合声明称，美中同意将原定于2027年1月10日到期的贸易休战延长六个月，至2027年7月10日。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -370,10 +639,10 @@
         "世界日报",
         "联合早报",
         "纽约时报",
-        "韩民族日报"
+        "朝鲜日报"
       ],
       "section": "china",
-      "sourceCount": 6,
+      "sourceCount": 7,
       "sources": []
     },
     {
@@ -417,24 +686,6 @@
       "sources": []
     },
     {
-      "id": "trump-clarifies-tsmc-chips-made-taiwan-56bf7e",
-      "title": "特朗普称魏哲家掌握近乎全部市场份额，并称相关芯片产自台湾",
-      "description": "美国总统特朗普12月23日在佛罗里达州棕榈滩海湖庄园谈及芯片政策时称，台积电董事长兼总裁魏哲家掌握全球近乎全部的市场份额，相关芯片均产自台湾。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T01:09:04+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/trump-clarifies-tsmc-chips-made-taiwan-56bf7e",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "sk-hynix-pledges-10-billion-ai-semiconductor-fund-54ed2d",
       "title": "SK海力士宣布向人工智能及半导体基金出资百亿美元",
       "description": "SK海力士宣布，计划在2027年全年以现金向人工智能及半导体基金出资100亿美元，约合13.4万亿韩元。",
@@ -474,6 +725,24 @@
       "sources": []
     },
     {
+      "id": "korea-court-orders-chey-pay-944-billion-won-38d7cd",
+      "title": "韩国大法院终审判崔泰源支付9440亿韩元",
+      "description": "韩国大法院第二部24日作出终审判决，维持首尔高等法院重审结果，确定SK集团会长崔泰源须向卢素英支付9440亿韩元财产分割款。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T01:04:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/korea-court-orders-chey-pay-944-billion-won-38d7cd",
+      "reference": [
+        "朝鲜日报"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "us-proposes-south-korea-military-role-shift-8ad960",
       "title": "姜信哲称韩美认为移交后应更新作战计划",
       "description": "韩国国防部长姜信哲12月23日表示，韩美双方认为，战时作战指挥权移交后应更新联合作战计划。",
@@ -491,6 +760,24 @@
       ],
       "section": "asia",
       "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "us-energy-department-proposes-grid-equipment-limits-dfe1d4",
+      "title": "美国能源部拟限制高风险外国电网设备采购安装",
+      "description": "美国能源部12月23日提出一项新规，拟建立审查程序，对被认定存在国家安全风险的外国制造电网设备交易进行评估，并可阻止相关采购和安装。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T00:58:56+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/us-energy-department-proposes-grid-equipment-limits-dfe1d4",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "us",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -569,26 +856,6 @@
       ],
       "section": "asia",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "tainan-court-gives-lin-life-after-death-sentence-7dbf0d",
-      "title": "林信吾杀警案检方提起第三审上诉",
-      "description": "林信吾杀警案二审将一审判处的两项死刑改为无期徒刑后，台南高等检察署台南检察分署于12月21日提起第三审上诉。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T00:46:04+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/tainan-court-gives-lin-life-after-death-sentence-7dbf0d",
-      "reference": [
-        "公视",
-        "中央通訊社",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 27,
       "sources": []
     },
     {
@@ -1111,27 +1378,6 @@
       "sources": []
     },
     {
-      "id": "trump-cuba-military-plan-awaits-approval-07e43a",
-      "title": "美军在古巴附近海域展开海上及两栖训练",
-      "description": "美国南方司令部证实，美军正在加勒比海开展一系列海上及两栖训练，演训范围包括古巴关塔那摩湾美军基地附近海域。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T19:25:42+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-12",
-      "url": "https://kaopu.news/story/2026-12-12/trump-cuba-military-plan-awaits-approval-07e43a",
-      "reference": [
-        "法广",
-        "联合早报",
-        "朝鲜日报",
-        "英国广播公司"
-      ],
-      "section": "world",
-      "sourceCount": 18,
-      "sources": []
-    },
-    {
       "id": "california-flu-warning-holiday-protection-19aca1",
       "title": "美国流感病例达千万卫生官员提醒节日防护",
       "description": "圣诞及跨年聚会期间，美国卫生官员提醒民众防范流感、新冠和呼吸道合胞病毒（RSV）。",
@@ -1591,24 +1837,6 @@
       ],
       "section": "us",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "rts-railway-singapore-fare-nine-dollars-9f7aa6",
-      "title": "新柔地铁公布单程票价新加坡9新元新山9令吉",
-      "description": "新马合资运营商RTS Operations（RTSO）12月22日公布新柔地铁标准单程票价：从新加坡乘车为9新元，从新山出发为9令吉。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T14:32:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/rts-railway-singapore-fare-nine-dollars-9f7aa6",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "life",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -2271,24 +2499,6 @@
       "sources": []
     },
     {
-      "id": "toyota-nissan-engine-cooperation-talks-65c043",
-      "title": "共同社称丰田日产将就发动机合作谈判",
-      "description": "共同社报道称，丰田汽车与日产汽车将就发动机合作展开磋商，日产也在考虑接受丰田注资。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T12:20:54+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/toyota-nissan-engine-cooperation-talks-65c043",
-      "reference": [
-        "共同网"
-      ],
-      "section": "business",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "us-agencies-share-intelligence-ai-firms-d69a74",
       "title": "美国情报机构据报向AI企业共享中国项目情报",
       "description": "美国中央情报局（CIA）据报正向OpenAI、Anthropic等美国人工智能企业提供涉及中国政府人工智能项目的机密经济情报，帮助这些企业在对华竞争中争取优势。",
@@ -2770,24 +2980,6 @@
       "sources": []
     },
     {
-      "id": "lai-hosts-taiwan-military-honors-ceremony-7c6672",
-      "title": "赖清德主持台湾军方高阶将领授勋授阶典礼",
-      "description": "12月23日，台湾总统赖清德主持台湾军方高阶干部授勋授阶典礼，向钟树明、郑荣丰、吕坤修和黄志伟4名上将颁授勋章，并为李天龙、李庆然授阶。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T10:54:29+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/lai-hosts-taiwan-military-honors-ceremony-7c6672",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "singapore-bankruptcy-orders-hit-decade-high-d717b5",
       "title": "新加坡破产令首11个月增逾一成创十年新高",
       "description": "新加坡高等法院2026年1月至11月受理3882份破产申请，较上年同期减少18.3%；同期签发1698份破产令，增加12.7%，不仅超过2025年全年1623份，也达到十年来最高水平。",
@@ -2822,25 +3014,6 @@
       ],
       "section": "china",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "japan-2027-budget-spending-exceed-150-trillion-yen-445e77",
-      "title": "高市称日本2027财年预算支出预计达151.7万亿日元",
-      "description": "日本首相高市早苗称，政府编制中的2027财年一般会计支出预计为151.7万亿日元，较2026财年初始预算的122.3万亿日元增加近30万亿日元，将连续第三年刷新纪录。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T10:41:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/japan-2027-budget-spending-exceed-150-trillion-yen-445e77",
-      "reference": [
-        "共同网",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -2918,24 +3091,6 @@
       "sources": []
     },
     {
-      "id": "pla-aircraft-cross-taiwan-strait-median-line-da20c5",
-      "title": "台湾国防部称18架次解放军军机越过海峡中线",
-      "description": "台湾国防部称，12月23日12时15分起发现中国人民解放军军机及无人机出海，共22架次；其中18架次穿越海峡中线，进入台湾北部、中部、西南及东部空域。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T09:51:25+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/pla-aircraft-cross-taiwan-strait-median-line-da20c5",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "hong-kong-education-university-supports-unrecognized-60d2a2",
       "title": "香港教大为未获认证硕士毕业生推出支持方案",
       "description": "香港教育大学一项硕士课程连续两届均有部分毕业生未获中国大陆学历学位认证。",
@@ -2990,27 +3145,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "huang-nvidia-export-controls-security-d06f9b",
-      "title": "黄仁勋称英伟达已设临时运营领导团队",
-      "description": "英伟达首席执行官黄仁勋在复任后的首次专访中披露，他与董事会已建立临时运营领导团队，并向管理层和董事会分享书面接班计划。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T09:31:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/huang-nvidia-export-controls-security-d06f9b",
-      "reference": [
-        "中央通訊社",
-        "第一财经",
-        "联合早报",
-        "澎湃新闻"
-      ],
-      "section": "ai",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -3313,25 +3447,6 @@
       ],
       "section": "ai",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "oz-ends-new-york-adult-daycare-55f064",
-      "title": "CMS将终止纽约州成人社交日间照护白卡资助",
-      "description": "美国联邦医疗保险和医疗补助服务中心（CMS）宣布，将于2027年3月19日终止纽约州成人社交日间照护项目的联邦医疗补助（Medicaid，俗称白卡）资助授权。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T06:31:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/oz-ends-new-york-adult-daycare-55f064",
-      "reference": [
-        "星岛日报美国版",
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 10,
       "sources": []
     },
     {
@@ -3690,27 +3805,6 @@
       "sources": []
     },
     {
-      "id": "openai-launches-voyager-gpt-ada-934b20",
-      "title": "OpenAI向筛选伙伴开放前沿模型GPT-Ada",
-      "description": "OpenAI于12月21日宣布推出Voyager定向合作计划，向经筛选的企业和研究机构开放尚未公开的模型GPT-Ada。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-23T01:04:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/openai-launches-voyager-gpt-ada-934b20",
-      "reference": [
-        "第一财经",
-        "中央通訊社",
-        "联合早报",
-        "澎湃新闻"
-      ],
-      "section": "ai",
-      "sourceCount": 8,
-      "sources": []
-    },
-    {
       "id": "china-adds-car-t-services-insurance-coverage-22c022",
       "title": "国家医保局新增四项CAR-T服务项目纳入医保支付",
       "description": "国家医保局12月22日印发通知，为CAR-T治疗新增四项医疗服务价格项目，并要求各省将其纳入医保支付范围。",
@@ -4042,42 +4136,6 @@
       "sources": []
     },
     {
-      "id": "qbe-singapore-cyber-claims-triple-69df0f",
-      "title": "昆士兰保险称新加坡网络理赔通报量超此前三倍",
-      "description": "昆士兰保险称，9月以来，公司在新加坡收到的网络理赔通报月均数量，已超过今年此前各月月均水平的三倍。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T08:39:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/qbe-singapore-cyber-claims-triple-69df0f",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "wang-warns-financial-institutions-against-credit-report-b8fcee",
-      "title": "征信中心副主任王振忠提醒机构勿过度依赖征信系统",
-      "description": "人民银行征信中心近日在官方微信公众号发布副主任王振忠署名文章，称征信报告只能辅助判断信贷风险，不能替代自主授信。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T08:17:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/wang-warns-financial-institutions-against-credit-report-b8fcee",
-      "reference": [
-        "财新"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-launches-two-low-orbit-satellites-4cfdcb",
       "title": "快舟一号甲成功发射微厘空间两颗卫星",
       "description": "中国于12月22日凌晨2时37分在甘肃酒泉卫星发射中心发射两颗“微厘空间”低轨卫星，快舟一号甲将07组01星和02星送入预定轨道。",
@@ -4207,24 +4265,6 @@
       "sources": []
     },
     {
-      "id": "fusion-roundtable-focuses-engineering-commercialization-444f67",
-      "title": "核聚变年会圆桌聚焦工程化与商业化",
-      "description": "12月17日举行的2026第一财经资本年会圆桌上，上海高级金融学院教授蒋展和与核聚变领域专家、企业代表和投资人讨论了装置工程进展、商业化方式及资本投向。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-22T03:18:58.632834+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/fusion-roundtable-focuses-engineering-commercialization-444f67",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "commentary-calls-end-female-aging-double-standard-b2fb22",
       "title": "评论呼吁让女性摆脱衰老双重标准",
       "description": "东亚日报刊发评论，呼吁减少对女性外貌和年龄的评判，抵制向年轻人兜售衰老焦虑的营销，让女性能够从容老去。",
@@ -4257,24 +4297,6 @@
         "东亚日报"
       ],
       "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "washington-post-us-data-centers-capacity-four-states-035c28",
-      "title": "华盛顿邮报称美国39州建数据中心新增容量集中四州",
-      "description": "《世界日报》援引《华盛顿邮报》报道称，美国目前有39个州正在建设数据中心，新增容量约一半位于得克萨斯州、弗吉尼亚州、俄亥俄州和路易斯安那州。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T14:53:31+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/washington-post-us-data-centers-capacity-four-states-035c28",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "tech",
       "sourceCount": 1,
       "sources": []
     },
