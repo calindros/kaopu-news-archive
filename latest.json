@@ -1,11 +1,301 @@
 {
   "details": {
     "date": "2026-12-25",
-    "timestamp": 1798193944,
+    "timestamp": 1798197999,
     "totalPages": 1,
-    "total": 260
+    "total": 258
   },
   "stories": [
+    {
+      "id": "samyang-jiaxing-factory-starts-production-8d145d",
+      "title": "三养食品首座海外工厂在嘉兴竣工",
+      "description": "韩国食品企业三养食品在浙江嘉兴建成首座海外工厂。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T10:19:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/samyang-jiaxing-factory-starts-production-8d145d",
+      "reference": [
+        "澎湃新闻",
+        "第一财经",
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "london-christmas-transit-shutdown-350451",
+      "title": "伦敦圣诞节地铁巴士铁路全面停运",
+      "description": "伦敦圣诞节当天地铁、巴士和铁路全部停运，多数商店关门歇业，城市进入节日休假节奏。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T10:03:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/london-christmas-transit-shutdown-350451",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "japan-minister-mynaportal-data-leak-7dbe03",
+      "title": "日本数字厅关联系统遭非法访问约30万人信息或泄露",
+      "description": "日本数字厅发现，面向个人编号卡用户的“Mynaportal”关联系统遭非法访问，约30万人的个人资料可能泄露。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T10:00:26+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/japan-minister-mynaportal-data-leak-7dbe03",
+      "reference": [
+        "共同网",
+        "联合早报",
+        "日本放送协会"
+      ],
+      "section": "asia",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "murata-china-embassy-suspended-sentence-3697a6",
+      "title": "东京法院判持刀闯中国使馆前自卫官缓刑",
+      "description": "日本东京地方法院12月24日判处前陆上自卫官村田晃大拘禁刑一年六个月、缓刑四年，缓刑期间接受保护观察。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T10:00:23+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/murata-china-embassy-suspended-sentence-3697a6",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "共同网",
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 16,
+      "sources": []
+    },
+    {
+      "id": "us-senate-passes-chip-export-bill-7e375a",
+      "title": "美国国会通过法案收紧对华芯片出口管制",
+      "description": "美国国会通过《2026年出口管制现代化法案》，进一步收紧对华先进人工智能芯片及半导体制造设备出口管制。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T10:00:20+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
+      "reference": [
+        "联合早报",
+        "法广",
+        "世界日报",
+        "朝鲜日报"
+      ],
+      "section": "world",
+      "sourceCount": 128,
+      "sources": []
+    },
+    {
+      "id": "pentagon-cyber-strategy-private-sector-cooperation-c44b78",
+      "title": "美国国防部发布新网络战略加强民企合作",
+      "description": "美国国防部12月24日发布新网络战略，计划借助民营企业加强美国本土防御并威慑中国。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T10:00:16+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/pentagon-cyber-strategy-private-sector-cooperation-c44b78",
+      "reference": [
+        "日本放送协会"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "russia-indefinitely-bars-japanese-british-executives-86d535",
+      "title": "俄罗斯将16名日英企业高管列入无限期禁入境名单",
+      "description": "俄罗斯外交部12月24日宣布，新增16名日本及英国企业相关人士为无限期禁止入境俄罗斯对象。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T10:00:13+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/russia-indefinitely-bars-japanese-british-executives-86d535",
+      "reference": [
+        "澎湃新闻",
+        "共同网",
+        "日本放送协会"
+      ],
+      "section": "world",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "county-black-odorous-water-cleanup-plan-8bc11f",
+      "title": "四部门印发计划要求2030年基本消除县城黑臭水体",
+      "description": "生态环境部、住房城乡建设部、水利部和农业农村部近日联合印发《县城黑臭水体治理攻坚行动计划》，国家发展改革委、财政部参与会签。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T09:57:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/county-black-odorous-water-cleanup-plan-8bc11f",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "dutch-court-orders-meta-smart-glasses-ban-4cd9d5",
+      "title": "荷兰法院下令Meta立即停售智能眼镜",
+      "description": "荷兰阿姆斯特丹地方法院12月24日裁定，Meta必须立即停止在荷兰销售智能眼镜，并禁止其为训练人工智能模型而处理或使用荷兰居民的影像和录音资料。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T09:56:28+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/dutch-court-orders-meta-smart-glasses-ban-4cd9d5",
+      "reference": [
+        "德国之声",
+        "联合早报",
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "tech",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "gold-prices-retreat-over-thirty-percent-9c4916",
+      "title": "华安基金称黄金深度调整后配置价值凸显",
+      "description": "华安基金总经理助理、首席指数投资官许之彦近日在华安基金2027年黄金年度报告发布暨资产配置论坛上分析黄金走势。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T09:48:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/gold-prices-retreat-over-thirty-percent-9c4916",
+      "reference": [
+        "第一财经",
+        "金融时报",
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "title": "梁杰财家属拟返中国告知母亲死讯",
+      "description": "梁杰财家属计划分批返回中国广东省恩平市，向他75岁的母亲当面告知其遇害消息。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T09:46:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "reference": [
+        "世界日报",
+        "澎湃新闻",
+        "星岛日报美国版",
+        "德国之声"
+      ],
+      "section": "us",
+      "sourceCount": 357,
+      "sources": []
+    },
+    {
+      "id": "china-areca-sales-curbs-industry-outlook-720ecd",
+      "title": "多地收紧槟榔销售令千亿产业前景蒙阴",
+      "description": "中国槟榔产业近月来遭遇监管收紧，多地限制销售，龙头企业一度暂停收购鲜果，相关影响已传至产业链上下游，行业前景蒙上阴影。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T09:39:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/china-areca-sales-curbs-industry-outlook-720ecd",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "india-eases-investment-disclosure-rules-8e40c7",
+      "title": "印度修订赴印投资指引放宽部分披露要求",
+      "description": "印度工商部12月18日调整赴印投资指引，部分无需政府事先批准的投资不必再申报最终所有人及管理控制权归属。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T09:38:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/india-eases-investment-disclosure-rules-8e40c7",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "nytimes-china-intelligence-seeks-taiwan-chip-technology-1d911a",
+      "title": "纽时称中国情报机构试图获取台湾芯片技术",
+      "description": "据中央社援引《纽约时报》的报道，中国情报机构和科技企业被指试图获取台湾半导体技术与商业机密，手段包括吸收台湾人员、借表面上与中国无关的公司招募工程师，以及转运先进AI芯片服务器。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T09:37:27+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/nytimes-china-intelligence-seeks-taiwan-chip-technology-1d911a",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "emt-unveils-jiangsu-micro-ev-factory-fda2fe",
+      "title": "EMT公开江苏微型电动汽车专用工厂",
+      "description": "新兴企业EMT近日公开了位于中国江苏省的专用工厂，计划在此生产销往日本的EMTA品牌微型电动汽车。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T09:27:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/emt-unveils-jiangsu-micro-ev-factory-fda2fe",
+      "reference": [
+        "共同网"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
     {
       "id": "trump-cuba-military-plan-awaits-approval-07e43a",
       "title": "特朗普称美方一两周内评估对古巴动武必要性",
@@ -25,6 +315,27 @@
       ],
       "section": "world",
       "sourceCount": 28,
+      "sources": []
+    },
+    {
+      "id": "us-china-extend-trade-truce-july-2027-e84805",
+      "title": "中美同意将贸易休战延长至2027年7月10日",
+      "description": "美国财政部长斯科特·贝森特和美国贸易代表贾米森·格里尔12月23日发表联合声明，宣布中美同意将贸易休战相关安排再延长六个月，期限从2027年1月10日延至7月10日。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T09:02:09+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/us-china-extend-trade-truce-july-2027-e84805",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报",
+        "朝鲜日报"
+      ],
+      "section": "china",
+      "sourceCount": 29,
       "sources": []
     },
     {
@@ -122,6 +433,24 @@
       "sources": []
     },
     {
+      "id": "apollo-8-china-nuclear-test-flash-e7d6e3",
+      "title": "研究员用AI识别阿波罗照片中的中国核试闪光",
+      "description": "Anthropic研究员拉吉库马本周在X平台披露，他用公司Opus 5.6模型检索全球影像资料库，寻找太空拍摄的核试画面，最后筛出阿波罗8号返航当天拍摄的连续三张地球照片。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T08:29:23+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/apollo-8-china-nuclear-test-flash-e7d6e3",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "jiangsu-regulator-fines-tiansheng-chairman-c9cafd",
       "title": "江苏证监局罚款天晟新材及时任董事长",
       "description": "天晟新材12月24日公告称，公司收到江苏证监局《行政处罚决定书》。",
@@ -176,24 +505,21 @@
       "sources": []
     },
     {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "梁杰财家属拟设基金会评估法律责任",
-      "description": "42岁华裔厨师梁杰财于11月25日晚在纽约布鲁克林一处地铁站遭3名青少年袭击，头部重伤，昏迷多日后于12月4日去世。",
+      "id": "lai-urges-taiwan-legislature-budget-review-837fdb",
+      "title": "台湾总统赖清德促立法院依法完成总预算审查",
+      "description": "台湾总统赖清德12月25日上午在台东参拜时介绍长期照护及儿童少年成长津贴政策，并敦促台湾立法院依法完成中央政府总预算案审查，以便地方建设推进。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-25T08:05:02+00:00",
+      "updatedAt": "2026-12-25T08:16:13+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/lai-urges-taiwan-legislature-budget-review-837fdb",
       "reference": [
-        "世界日报",
-        "澎湃新闻",
-        "星岛日报美国版",
-        "德国之声"
+        "中央通訊社"
       ],
-      "section": "us",
-      "sourceCount": 356,
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -215,25 +541,6 @@
       ],
       "section": "china",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "japan-minister-mynaportal-data-leak-7dbe03",
-      "title": "日本政府门户遭非法访问约30万人信息或泄露",
-      "description": "日本数字厅称，政府“My Number”门户Mynaportal遭非法访问，约30万人份个人信息可能泄露。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T07:56:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-25",
-      "url": "https://kaopu.news/story/2026-12-25/japan-minister-mynaportal-data-leak-7dbe03",
-      "reference": [
-        "共同网",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -483,27 +790,6 @@
       "sources": []
     },
     {
-      "id": "dutch-court-orders-meta-smart-glasses-ban-4cd9d5",
-      "title": "荷兰法院下令Meta智能眼镜停售",
-      "description": "阿姆斯特丹地方法院12月24日裁定，Meta必须立即停止在荷兰销售智能眼镜，并不得处理荷兰居民的录音、录像资料，也不得将这些资料用于训练人工智能模型。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T07:10:15+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/dutch-court-orders-meta-smart-glasses-ban-4cd9d5",
-      "reference": [
-        "德国之声",
-        "联合早报",
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "tech",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "labis-rare-earth-eia-extension-request-5763da",
       "title": "马来西亚环境局拒绝延长稀土环评反馈期",
       "description": "马来西亚环境局于12月24日拒绝延长柔佛州拉美士—彼咯拟议稀土开采项目环评报告的公众反馈期。",
@@ -579,6 +865,25 @@
       "sources": []
     },
     {
+      "id": "cuba-condemns-trinidad-tobago-diplomatic-downgrade-70b94b",
+      "title": "古巴外交部谴责特立尼达和多巴哥降低对古外交关系级别",
+      "description": "特立尼达和多巴哥政府决定下调与古巴的外交关系级别，古巴外交部对此表示强烈反对。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T07:02:04+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/cuba-condemns-trinidad-tobago-diplomatic-downgrade-70b94b",
+      "reference": [
+        "澎湃新闻",
+        "法广"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
       "id": "kaohsiung-tunnel-gas-leak-kills-two-workers-dbb025",
       "title": "高雄涵洞施工疑似泄漏有害气体致两人死亡",
       "description": "高雄市燕巢区成大街涵洞施工现场12月24日下午发生工安事故，5名外籍施工人员送医，其中2人经抢救后死亡，1人仍住院观察，另2人已出院。",
@@ -594,27 +899,6 @@
       ],
       "section": "asia",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "us-senate-passes-chip-export-bill-7e375a",
-      "title": "美国国会通过法案收紧对华芯片出口管制",
-      "description": "美国国会通过《2026年出口管制现代化法案》，进一步限制对华先进人工智能芯片及相关制造设备出口。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T07:00:32+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
-      "reference": [
-        "联合早报",
-        "法广",
-        "世界日报",
-        "朝鲜日报"
-      ],
-      "section": "world",
-      "sourceCount": 127,
       "sources": []
     },
     {
@@ -1476,27 +1760,6 @@
       "sources": []
     },
     {
-      "id": "murata-china-embassy-suspended-sentence-3697a6",
-      "title": "东京法院判持刀闯中国使馆前军官缓刑",
-      "description": "东京地方法院12月24日裁定，前日本陆上自卫队军官村田晃大因擅入中国驻日本大使馆、携刀并威胁工作人员，非法侵入建筑物、违反《枪刀法》及恐吓等罪名成立，判处有期徒刑1年6个月，缓刑4年，缓刑期间接受保护观察。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T05:06:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/murata-china-embassy-suspended-sentence-3697a6",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "共同网",
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 15,
-      "sources": []
-    },
-    {
       "id": "japan-plans-coast-guard-budget-5000-billion-yen-2c2861",
       "title": "日本政府拟将海保年度预算提高至5000亿日元",
       "description": "日本政府12月24日在首相官邸召开相关阁僚会议，敲定新版海上保安能力强化方针。",
@@ -1607,27 +1870,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "us-china-extend-trade-truce-july-2027-e84805",
-      "title": "中美同意将贸易休战安排延长至2027年7月10日",
-      "description": "中美经贸团队同意将《中美吉隆坡经贸磋商联合安排》相关安排延长六个月，期限从2027年1月10日延至同年7月10日。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T04:32:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/us-china-extend-trade-truce-july-2027-e84805",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "纽约时报",
-        "朝鲜日报"
-      ],
-      "section": "china",
-      "sourceCount": 27,
       "sources": []
     },
     {
@@ -1956,24 +2198,6 @@
       "sources": []
     },
     {
-      "id": "jindo-cargo-ships-collision-heavy-oil-spill-199c7d",
-      "title": "珍岛海域两艘货船相撞致重油泄漏",
-      "description": "韩国全罗南道珍岛郡东巨次岛以南3.7公里海域，25日凌晨4时20分左右，两艘货船相撞，C型重油泄漏入海。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T02:52:14+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-25",
-      "url": "https://kaopu.news/story/2026-12-25/jindo-cargo-ships-collision-heavy-oil-spill-199c7d",
-      "reference": [
-        "韩国国际广播电台"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "pan-gongsheng-wu-qing-discuss-capital-market-stability-892e68",
       "title": "潘功胜与吴清会谈商讨完善资本市场稳市机制",
       "description": "中国人民银行行长潘功胜与中国证监会主席吴清于2026年12月24日举行会谈，讨论资本市场稳市机制、两项支持工具的使用以及相关部门协同工作。",
@@ -1992,25 +2216,6 @@
       ],
       "section": "business",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "russia-indefinitely-bars-japanese-british-executives-86d535",
-      "title": "俄罗斯无限期禁止16名日英企业高管入境",
-      "description": "俄罗斯外交部12月24日宣布，新增16名日本及英国企业人士为无限期禁入俄罗斯对象，称此举是对日本因俄乌冲突制裁俄罗斯的反制。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T02:34:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-25",
-      "url": "https://kaopu.news/story/2026-12-25/russia-indefinitely-bars-japanese-british-executives-86d535",
-      "reference": [
-        "澎湃新闻",
-        "共同网"
-      ],
-      "section": "world",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -2067,27 +2272,6 @@
       ],
       "section": "tech",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "tokyo-keisei-oshiage-train-derails-injures-four-320b73",
-      "title": "京成押上线列车脱轨致5名乘客受伤",
-      "description": "京成电铁押上线一列由京急电铁运营、从京急久里滨开往青砥的列车，12月23日上午在东京墨田区脱轨，造成5名乘客受伤。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T02:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/tokyo-keisei-oshiage-train-derails-injures-four-320b73",
-      "reference": [
-        "澎湃新闻",
-        "法广",
-        "共同网",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -2182,24 +2366,6 @@
       ],
       "section": "china",
       "sourceCount": 20,
-      "sources": []
-    },
-    {
-      "id": "annuar-musa-predicts-malaysia-parliament-dissolution-ec665b",
-      "title": "安努亚预测马来西亚国会2027年8月至9月解散",
-      "description": "据《当今大马》援引《阳光日报》报道，马来西亚伊党中委安努亚慕沙预测，国会最迟将在2027年8月或9月解散，为第16届全国大选作准备。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T01:20:36+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-25",
-      "url": "https://kaopu.news/story/2026-12-25/annuar-musa-predicts-malaysia-parliament-dissolution-ec665b",
-      "reference": [
-        "当今大马"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2737,6 +2903,27 @@
       "sources": []
     },
     {
+      "id": "sp-downgrades-nvidia-credit-rating-aa-b44d21",
+      "title": "标普下调英伟达长期信用评级至AA-",
+      "description": "标普全球评级宣布把英伟达的长期发行人评级调低一级，由AA变为AA-，并给出负面展望；短期发行人信用评级和商业票据评级仍为A-1+。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-24T16:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/sp-downgrades-nvidia-credit-rating-aa-b44d21",
+      "reference": [
+        "中央通訊社",
+        "法广",
+        "第一财经",
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
       "id": "han-zheng-meets-saudi-defense-minister-07e3fc",
       "title": "中沙高层会见沙特防长推动两军合作",
       "description": "沙特国防大臣哈立德访华期间，中国国家副主席韩正和国防部长董军分别与其会面，韩正表示中方愿增进战略互信、深化务实合作；哈立德表示沙方愿加强两军战略沟通、深化友好交流与务实合作。",
@@ -2807,62 +2994,6 @@
       "url": "https://kaopu.news/story/2026-12-24/damascus-taxi-blast-kills-two-758f87",
       "reference": [
         "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "sse-optimizes-reits-issuance-trading-rules-f7d4f1",
-      "title": "上交所新规优化REITs发行交易机制",
-      "description": "上海证券交易所12月24日发布REITs发行交易机制优化通知，调整内容涉及资产评估、发行定价、询价配售、上市后交易及配套政策。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T15:01:47.061045+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/sse-optimizes-reits-issuance-trading-rules-f7d4f1",
-      "reference": [
-        "澎湃新闻",
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "kede-aibulu-demand-zhonghao-xinying-buyback-32f321",
-      "title": "两家上市公司要求中昊芯英回购股份",
-      "description": "科德教育和艾布鲁要求参股公司中昊芯英召开股东会，审议定向减资并回购股份，同时申请查阅会计账簿、会计凭证等财务资料。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T14:58:47.061447+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/kede-aibulu-demand-zhonghao-xinying-buyback-32f321",
-      "reference": [
-        "澎湃新闻",
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "mongolia-11-provinces-face-dzud-f9d1f2",
-      "title": "蒙古国11个省遭遇冬季极端天气“白灾”",
-      "description": "蒙古国多个省份正遭遇冬季极端天气“白灾”，多地严寒程度接近白灾。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T14:55:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/mongolia-11-provinces-face-dzud-f9d1f2",
-      "reference": [
-        "联合早报"
       ],
       "section": "world",
       "sourceCount": 1,
@@ -2940,44 +3071,6 @@
         "中央通訊社"
       ],
       "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "bangladesh-china-sign-j10ce-fighter-deal-07baec",
-      "title": "孟加拉空军签约采购20架中国歼-10CE战机",
-      "description": "孟加拉空军与中国航空技术进出口公司（CATIC）12月24日在达卡的孟加拉空军总部签署协议，采购20架歼-10CE多用途战斗机。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T14:13:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/bangladesh-china-sign-j10ce-fighter-deal-07baec",
-      "reference": [
-        "澎湃新闻",
-        "德国之声",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "iata-forecasts-airline-profits-fall-2027-acf5d4",
-      "title": "国际航协预计全球航司2027年净利下降约36%",
-      "description": "国际航空运输协会（IATA）近日发布全球航空业财务展望，预计全球航空公司2027年净利润合计为139亿美元，较2026年的预测值216亿美元减少约36%；净利润率将从1.8%降至1.1%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T14:12:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/iata-forecasts-airline-profits-fall-2027-acf5d4",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
@@ -3060,25 +3153,6 @@
       "sources": []
     },
     {
-      "id": "china-economic-work-conference-el-nino-response-681704",
-      "title": "多部门部署超强厄尔尼诺防灾准备",
-      "description": "中央经济工作会议将应对超强厄尔尼诺纳入统筹发展和安全的工作部署后，农业农村部、水利部、国家能源局及多地政府部门相继开展风险排查和防灾准备，重点涉及农业、水利、能源及基础设施。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T13:47:52.635373+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/china-economic-work-conference-el-nino-response-681704",
-      "reference": [
-        "澎湃新闻",
-        "第一财经"
-      ],
-      "section": "china",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "spacex-admits-throttling-ukraine-starlink-8b575b",
       "title": "SpaceX承认曾限速乌克兰星链服务",
       "description": "美国太空探索技术公司SpaceX于12月23日首次详细说明，曾从2026年10月起限制乌克兰相关卫星通信服务的网速。",
@@ -3133,27 +3207,6 @@
       ],
       "section": "ai",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-plan-private-firms-major-projects-d67d0b",
-      "title": "八部门推出民企参与国家重大项目实施方案",
-      "description": "中国国家发展改革委等八部门推出民营企业参与国家重大项目的实施安排，提出相关项目应符合规定、平等对待各类经营主体，并由企业自主决定是否参与。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T13:08:09.039753+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/china-plan-private-firms-major-projects-d67d0b",
-      "reference": [
-        "财新",
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 8,
       "sources": []
     },
     {
@@ -3252,24 +3305,6 @@
       "sources": []
     },
     {
-      "id": "us-chip-controls-push-taiwan-stocks-lower-9ee8a6",
-      "title": "台湾股市重挫1396点收盘失守38000点",
-      "description": "台湾加权指数12月23日下跌1396.36点，收于37271.13点，跌幅3.61%，收盘跌破38000点。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T10:43:48+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/us-chip-controls-push-taiwan-stocks-lower-9ee8a6",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 17,
-      "sources": []
-    },
-    {
       "id": "china-trade-in-sales-exceed-2-2-trillion-ddd4bf",
       "title": "商务部2027年将优化以旧换新实施机制",
       "description": "中国商务部在例行新闻发布会上公布，消费品以旧换新政策截至12月24日已促成相关商品销售额超过2.4万亿元，惠及超过3亿人次。",
@@ -3287,27 +3322,6 @@
       ],
       "section": "business",
       "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "openai-launches-voyager-gpt-ada-934b20",
-      "title": "OpenAI向筛选伙伴开放GPT-Ada模型",
-      "description": "OpenAI于12月21日推出Voyager定向合作计划，向经筛选的企业和研究机构开放先进模型GPT-Ada试用。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T10:10:49.861401+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/openai-launches-voyager-gpt-ada-934b20",
-      "reference": [
-        "第一财经",
-        "中央通訊社",
-        "联合早报",
-        "澎湃新闻"
-      ],
-      "section": "ai",
-      "sourceCount": 10,
       "sources": []
     },
     {
@@ -3480,27 +3494,6 @@
       "sources": []
     },
     {
-      "id": "sp-downgrades-nvidia-credit-rating-aa-b44d21",
-      "title": "标普下调英伟达长期信用评级至AA-",
-      "description": "标普全球评级12月22日将英伟达长期发行人信用评级从“AA”下调一级至“AA-”，展望定为负面；短期发行人评级和商业票据评级维持“A-1+”。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T08:03:18+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/sp-downgrades-nvidia-credit-rating-aa-b44d21",
-      "reference": [
-        "中央通訊社",
-        "法广",
-        "第一财经",
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
       "id": "national-healthcare-group-data-breach-ffbfac",
       "title": "国立健保集团系统遭入侵约110万人个人信息泄露",
       "description": "新加坡国立健保集团客户关系管理系统遭未经授权入侵，约110万人的个人信息泄露。",
@@ -3513,24 +3506,6 @@
       "url": "https://kaopu.news/story/2026-12-24/national-healthcare-group-data-breach-ffbfac",
       "reference": [
         "联合早报"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "south-korea-launches-telemedicine-533550",
-      "title": "韩国正式开通远程医疗并设初诊处方上限",
-      "description": "韩国自12月24日起正式提供远程医疗，患者可通过电话或视频接受诊疗并获得处方。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T07:58:16+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/south-korea-launches-telemedicine-533550",
-      "reference": [
-        "韩国国际广播电台"
       ],
       "section": "life",
       "sourceCount": 1,
@@ -3660,24 +3635,6 @@
       ],
       "section": "us",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "latimes-california-prison-staff-smuggle-phones-8b94f4",
-      "title": "洛杉矶时报调查揭加州监狱员工收贿走私手机",
-      "description": "洛杉矶时报调查发现，加州监狱员工替囚犯走私手机的案件长期存在：自2005年以来，至少42名员工因此遭起诉，部分涉案者收受贿赂。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T06:12:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/latimes-california-prison-staff-smuggle-phones-8b94f4",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
       "sources": []
     },
     {
