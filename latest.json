@@ -1,11 +1,280 @@
 {
   "details": {
     "date": "2026-12-26",
-    "timestamp": 1798266241,
+    "timestamp": 1798270193,
     "totalPages": 1,
-    "total": 267
+    "total": 268
   },
   "stories": [
+    {
+      "id": "bay-area-wind-rain-temperature-drop-ed343f",
+      "title": "旧金山市长转发风雨警示提醒民众远离海岸",
+      "description": "旧金山市长罗伟（Daniel Lurie）12月25日通过社交媒体转发市府紧急事务管理局的安全警示，提醒市民注意周末强风、降雨及沿海洪水和巨浪风险，并避开大树与海滩。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T06:12:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-19",
+      "url": "https://kaopu.news/story/2026-12-19/bay-area-wind-rain-temperature-drop-ed343f",
+      "reference": [
+        "星岛日报美国版",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "new-york-cyberattacks-expose-data-600d7d",
+      "title": "纽约主计长要求加固市府财务系统防线",
+      "description": "12月23日，纽约市主计长李文警告，市内公共机构及合作厂商过去数周至少发生4起网络安全事件。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T06:07:22+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/new-york-cyberattacks-expose-data-600d7d",
+      "reference": [
+        "世界日报",
+        "星岛日报美国版"
+      ],
+      "section": "world",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "xu-yongming-joins-taiwan-peoples-party-38270b",
+      "title": "前时代力量主席徐永明完成线上申请加入台湾民众党",
+      "description": "前时代力量党主席徐永明已完成线上申请加入台湾民众党，并称推动司法改革是加入后的首要目标。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T06:02:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-26",
+      "url": "https://kaopu.news/story/2026-12-26/xu-yongming-joins-taiwan-peoples-party-38270b",
+      "reference": [
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "guangdong-regulator-warns-unlicensed-stock-advisers-f4f213",
+      "title": "广东证监局向两名无资质荐股自媒体运营者出具警示函",
+      "description": "广东证监局近日对微信公众号“贩财局”运营者范某兴、抖音账号“财经刘掌柜”运营者刘某艺采取出具警示函的行政监管措施。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T06:02:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-26",
+      "url": "https://kaopu.news/story/2026-12-26/guangdong-regulator-warns-unlicensed-stock-advisers-f4f213",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "title": "美国亚裔体育协会办防卫课回应社区安全忧虑",
+      "description": "美国亚裔体育运动协会和精英健身近日共同举办社区安全与自我防卫公益课程，课程讲解应对骚扰、尾随及暴力威胁的方法，并示范防身及脱险技巧。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T06:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-01",
+      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
+      "reference": [
+        "世界日报",
+        "澎湃新闻",
+        "星岛日报美国版",
+        "德国之声"
+      ],
+      "section": "us",
+      "sourceCount": 358,
+      "sources": []
+    },
+    {
+      "id": "zidanku-silk-manuscript-returns-beijing-3f71d2",
+      "title": "赛克勒基金会无偿赠还《四时令》子弹库帛书至此全归中国",
+      "description": "美国赛克勒基金会无偿赠予中国国家文物局的子弹库战国帛书第一卷《四时令》已完成返还。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T05:59:15+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-26",
+      "url": "https://kaopu.news/story/2026-12-26/zidanku-silk-manuscript-returns-beijing-3f71d2",
+      "reference": [
+        "澎湃新闻",
+        "中央通訊社"
+      ],
+      "section": "culture",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "us-senate-passes-chip-export-bill-7e375a",
+      "title": "美国国会通过收紧芯片出口管制法案",
+      "description": "美国国会通过《2026年出口管制现代化法案》，进一步限制中国获取先进人工智能芯片及半导体制造设备。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T05:51:10+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
+      "reference": [
+        "联合早报",
+        "法广",
+        "世界日报",
+        "朝鲜日报"
+      ],
+      "section": "world",
+      "sourceCount": 134,
+      "sources": []
+    },
+    {
+      "id": "malaysia-immigration-outage-114-checkpoints-ca0b3c",
+      "title": "马来西亚移民系统故障致全国114个关卡排长队",
+      "description": "马来西亚移民系统12月26日上午发生重大技术故障，全国114个海陆空关卡的通关受影响，工作人员改用人工方式核验旅客，现场出现排队。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T05:34:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-26",
+      "url": "https://kaopu.news/story/2026-12-26/malaysia-immigration-outage-114-checkpoints-ca0b3c",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "wmo-strongest-el-nino-january-peak-494ff9",
+      "title": "1950年以来最强厄尔尼诺预计2027年1月达峰",
+      "description": "世界气象组织称，本轮厄尔尼诺是1950年以来观测记录中最强的一次，预计在2027年1月前后达到峰值。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T05:34:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-22",
+      "url": "https://kaopu.news/story/2026-12-22/wmo-strongest-el-nino-january-peak-494ff9",
+      "reference": [
+        "联合早报",
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "kinshasa-floods-kill-115-leave-12-missing-e634c5",
+      "title": "强降雨致刚果（金）首都至少115人死亡",
+      "description": "强降雨引发的洪灾和山体滑坡已造成刚果（金）首都金沙萨至少115人死亡、12人失踪。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T05:33:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/kinshasa-floods-kill-115-leave-12-missing-e634c5",
+      "reference": [
+        "法广",
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "anwar-khaled-deputy-pm-offer-rejected-e68af9",
+      "title": "佐哈里遵谕留任与巫统退出政府立场相左",
+      "description": "马来西亚巫统坚持退出团结政府之际，副主席佐哈里选择遵从国家元首苏丹依布拉欣的谕令，继续担任投资、贸易及工业部长至本届政府任期结束。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T05:27:19+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/anwar-khaled-deputy-pm-offer-rejected-e68af9",
+      "reference": [
+        "联合早报",
+        "当今大马"
+      ],
+      "section": "asia",
+      "sourceCount": 13,
+      "sources": []
+    },
+    {
+      "id": "2026-seven-science-discoveries-27ce6d",
+      "title": "科学团队公布2026年多领域新发现",
+      "description": "2026年公布的科学成果涉及物种分类、考古、太空探索、粒子物理和地球科学。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T05:21:50+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/2026-seven-science-discoveries-27ce6d",
+      "reference": [
+        "英国广播公司"
+      ],
+      "section": "tech",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "nhk-honda-proposes-capital-ties-nissan-c3af52",
+      "title": "日产据报向本田丰田寻求出资支持",
+      "description": "日产为制定将于2027年2月公布的经营计划，已向本田和丰田提出出资请求。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T05:19:35+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/nhk-honda-proposes-capital-ties-nissan-c3af52",
+      "reference": [
+        "日本放送协会",
+        "共同网"
+      ],
+      "section": "business",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "kansai-business-delegation-plans-beijing-visit-db5c5f",
+      "title": "长谷川一明称中方对日政策严厉",
+      "description": "日本关西经济界约80人的代表团近日访问北京，并于12月21日下午在人民大会堂会见中国国务院副总理何立峰，围绕经贸合作和人员往来交换意见。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T05:13:04+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-18",
+      "url": "https://kaopu.news/story/2026-12-18/kansai-business-delegation-plans-beijing-visit-db5c5f",
+      "reference": [
+        "共同网",
+        "联合早报",
+        "日本放送协会",
+        "澎湃新闻"
+      ],
+      "section": "asia",
+      "sourceCount": 22,
+      "sources": []
+    },
     {
       "id": "koizumi-launches-special-inspection-soldier-death-da8c64",
       "title": "小泉要求改革自卫队员死亡事件汇报机制",
@@ -25,24 +294,6 @@
       ],
       "section": "asia",
       "sourceCount": 23,
-      "sources": []
-    },
-    {
-      "id": "nhk-honda-proposes-capital-ties-nissan-c3af52",
-      "title": "NHK称本田拟与日产深化资本合作",
-      "description": "日本放送协会（NHK）援引相关人士称，本田已提议与日产深化合作，内容包括资本合作。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-26T05:09:50+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/nhk-honda-proposes-capital-ties-nissan-c3af52",
-      "reference": [
-        "日本放送协会"
-      ],
-      "section": "business",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -105,6 +356,46 @@
       "sources": []
     },
     {
+      "id": "honduras-minister-says-taiwan-ties-review-complete-d3145b",
+      "title": "宏都拉斯完成对台复交评估并交总统审议",
+      "description": "宏都拉斯外交部已完成关于恢复与台湾外交关系可能性的评估，并将分析交由总统纳斯里·阿斯夫拉审议。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T05:09:32+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/honduras-minister-says-taiwan-ties-review-complete-d3145b",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "gold-prices-retreat-over-thirty-percent-9c4916",
+      "title": "华尔街分析师预计金价2027年底反弹至4500美元",
+      "description": "华尔街分析师预计，金价在2026年大幅回落后将在2027年反弹。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T05:08:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/gold-prices-retreat-over-thirty-percent-9c4916",
+      "reference": [
+        "第一财经",
+        "金融时报",
+        "澎湃新闻",
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
       "id": "canadian-doctors-publish-long-covid-guidance-d324eb",
       "title": "加拿大医生发布长新冠循证预防诊疗指引",
       "description": "加拿大医生发布一套涉及新冠感染预防及长新冠诊断、处置的循证指引。",
@@ -159,6 +450,24 @@
       ],
       "section": "business",
       "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-cold-wave-weekend-temperatures-483ffa",
+      "title": "台湾太平山清晨出现冰霰气温降至零下1℃",
+      "description": "入冬首波寒流影响台湾，宜兰太平山国家森林游乐区清晨出现冰霰。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-26T04:37:54+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/taiwan-cold-wave-weekend-temperatures-483ffa",
+      "reference": [
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 4,
       "sources": []
     },
     {
@@ -310,24 +619,6 @@
       ],
       "section": "sports",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "zidanku-silk-manuscript-returns-beijing-3f71d2",
-      "title": "子弹库帛书第一卷《四时令》回归中国",
-      "description": "流失美国80年的子弹库战国帛书第一卷《四时令》已回到中国，三卷至此全部归齐。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-26T03:40:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-26",
-      "url": "https://kaopu.news/story/2026-12-26/zidanku-silk-manuscript-returns-beijing-3f71d2",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "culture",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -532,27 +823,6 @@
       ],
       "section": "world",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "us-senate-passes-chip-export-bill-7e375a",
-      "title": "美国国会通过法案收紧对华芯片出口管制",
-      "description": "美国国会通过《2026年出口管制现代化法案》，进一步限制中国获取最先进人工智能芯片及相关半导体制造设备。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-26T02:03:33+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
-      "reference": [
-        "联合早报",
-        "法广",
-        "世界日报",
-        "朝鲜日报"
-      ],
-      "section": "world",
-      "sourceCount": 133,
       "sources": []
     },
     {
@@ -780,26 +1050,6 @@
       "sources": []
     },
     {
-      "id": "gold-prices-retreat-over-thirty-percent-9c4916",
-      "title": "国际金价年跌超16%多家机构预测明年走势",
-      "description": "国际金价2026年以来累计下跌超过16%；若跌势延续，全年跌幅可能成为2013年以来最大。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T23:26:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/gold-prices-retreat-over-thirty-percent-9c4916",
-      "reference": [
-        "第一财经",
-        "金融时报",
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 5,
-      "sources": []
-    },
-    {
       "id": "japan-security-strategy-china-russia-north-korea-cooperation-351327",
       "title": "日本新版安保文件将五年防卫预算定为66.3万亿日元",
       "description": "日本高市早苗内阁12月18日在内阁会议上通过新版《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》。",
@@ -913,24 +1163,6 @@
         "澎湃新闻"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "kinshasa-floods-kill-115-leave-12-missing-e634c5",
-      "title": "金夏沙暴雨致至少115人死亡、12人失踪",
-      "description": "刚果民主共和国首都金夏沙遭暴雨袭击，山崩和洪灾已造成至少115人死亡、12人失踪。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T21:02:02+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-25",
-      "url": "https://kaopu.news/story/2026-12-25/kinshasa-floods-kill-115-leave-12-missing-e634c5",
-      "reference": [
-        "法广"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -1314,24 +1546,6 @@
       "sources": []
     },
     {
-      "id": "honduras-minister-says-taiwan-ties-review-complete-d3145b",
-      "title": "洪都拉斯外长称已完成对台复交评估",
-      "description": "据《La Prensa》报道，洪都拉斯外交部长阿奎洛称，外交部已完成恢复与台湾外交关系可能性的评估，并将分析提交总统阿斯夫拉。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T12:27:43+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-25",
-      "url": "https://kaopu.news/story/2026-12-25/honduras-minister-says-taiwan-ties-review-complete-d3145b",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "huining-media-deletes-marx-engels-video-4424f6",
       "title": "兰州警方依法处罚三名涉地震造谣网民",
       "description": "兰州市公安局12月25日公布三起涉会宁5.8级地震网络谣言案例，并称已对刘某某、胡某某、赵某某依法作出行政处罚。",
@@ -1348,24 +1562,6 @@
       ],
       "section": "china",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "taiwan-cold-wave-weekend-temperatures-483ffa",
-      "title": "气象署预报台湾周末多地低温将低于10℃",
-      "description": "强冷空气自12月25日起影响台湾，中央气象署预报，冷空气强度将在12月26日全天至27日清晨达到高峰，低温天气预计延续至12月28日清晨。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T12:19:30+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-25",
-      "url": "https://kaopu.news/story/2026-12-25/taiwan-cold-wave-weekend-temperatures-483ffa",
-      "reference": [
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -1688,25 +1884,6 @@
       "sources": []
     },
     {
-      "id": "new-york-cyberattacks-expose-data-600d7d",
-      "title": "纽约市主计长称四起网络攻击致数千人信息外泄",
-      "description": "纽约市主计长李文表示，近数周至少发生4起涉及市府机构及相关服务商的网络入侵事件，数千人的个人、健康或财务信息遭到泄露。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-25",
-      "url": "https://kaopu.news/story/2026-12-25/new-york-cyberattacks-expose-data-600d7d",
-      "reference": [
-        "世界日报",
-        "星岛日报美国版"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "trump-signs-five-year-farm-bill-db4adc",
       "title": "特朗普签署近1.4万亿美元农业法案",
       "description": "美国总统特朗普12月23日在佛罗里达州海湖庄园签署《2026年农场、食品与国家安全法案》。",
@@ -1979,27 +2156,6 @@
       "sources": []
     },
     {
-      "id": "chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "title": "梁杰财家属拟返中国告知母亲死讯",
-      "description": "梁杰财家属计划分批返回中国广东省恩平市，向他75岁的母亲当面告知其遇害消息。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T09:46:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-01",
-      "url": "https://kaopu.news/story/2026-12-01/chinese-man-brooklyn-subway-assault-coma-32d09e",
-      "reference": [
-        "世界日报",
-        "澎湃新闻",
-        "星岛日报美国版",
-        "德国之声"
-      ],
-      "section": "us",
-      "sourceCount": 357,
-      "sources": []
-    },
-    {
       "id": "china-areca-sales-curbs-industry-outlook-720ecd",
       "title": "多地收紧槟榔销售令千亿产业前景蒙阴",
       "description": "中国槟榔产业近月来遭遇监管收紧，多地限制销售，龙头企业一度暂停收购鲜果，相关影响已传至产业链上下游，行业前景蒙上阴影。",
@@ -2202,24 +2358,6 @@
       "sources": []
     },
     {
-      "id": "lai-urges-taiwan-legislature-budget-review-837fdb",
-      "title": "台湾总统赖清德促立法院依法完成总预算审查",
-      "description": "台湾总统赖清德12月25日上午在台东参拜时介绍长期照护及儿童少年成长津贴政策，并敦促台湾立法院依法完成中央政府总预算案审查，以便地方建设推进。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T08:16:13+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-25",
-      "url": "https://kaopu.news/story/2026-12-25/lai-urges-taiwan-legislature-budget-review-837fdb",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "guo-jiakun-warns-us-chip-bill-harms-ties-a9b05b",
       "title": "郭嘉昆警告美方推进芯片法案将遭反制",
       "description": "中国外交部发言人郭嘉昆12月25日回应美国总统特朗普将签署对华先进芯片出口管制法案，敦促美方不要推动法案生效，并警告若美方推进，中方将坚决反制。",
@@ -2241,45 +2379,6 @@
       "sources": []
     },
     {
-      "id": "japan-us-troop-cost-sharing-increase-cd0eb1",
-      "title": "日本承担未来五年驻日美军经费1.66万亿日元",
-      "description": "日本政府与美国政府已就2027至2031年度驻日美军驻留经费分担达成一致，日本承担1.66万亿日元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T07:54:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/japan-us-troop-cost-sharing-increase-cd0eb1",
-      "reference": [
-        "共同网",
-        "朝鲜日报",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "anwar-khaled-deputy-pm-offer-rejected-e68af9",
-      "title": "佐哈里驳斥留任即自动丧失党籍说法",
-      "description": "巫统副主席佐哈里反驳党内最高理事洛曼称他留任部长将自动丧失党籍的说法，并表示巫统正副部长辞职一事不必被放大。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T07:49:06+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/anwar-khaled-deputy-pm-offer-rejected-e68af9",
-      "reference": [
-        "联合早报",
-        "当今大马"
-      ],
-      "section": "asia",
-      "sourceCount": 12,
-      "sources": []
-    },
-    {
       "id": "niao-chengyun-investigated-qinghai-legislature-dbea92",
       "title": "青海省人大常委会原副主任鸟成云被查",
       "description": "中央纪委国家监委12月24日通报，青海省人大常委会原党组成员、副主任鸟成云涉嫌严重违纪违法，正接受该委纪律审查和监察调查。",
@@ -2296,24 +2395,6 @@
       ],
       "section": "china",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "taiwan-poll-lai-leads-five-rivals-4d2a63",
-      "title": "美丽岛民调显示赖清德在五组对决中均领先",
-      "description": "《美丽岛电子报》12月24日公布的民调显示，在2028年总统选举的五组假设对决中，台湾总统赖清德对国民党五名人选的支持度均领先。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T07:36:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-25",
-      "url": "https://kaopu.news/story/2026-12-25/taiwan-poll-lai-leads-five-rivals-4d2a63",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2410,24 +2491,6 @@
       ],
       "section": "business",
       "sourceCount": 7,
-      "sources": []
-    },
-    {
-      "id": "szse-releases-four-chinext-reform-rules-571d80",
-      "title": "深交所发布深化创业板改革首批四项配套规则",
-      "description": "深圳证券交易所4月24日发布深化创业板改革首批四项配套业务规则，以落实中国证监会《关于深化创业板改革 更好服务新质生产力发展的意见》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T07:12:51.786576+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-25",
-      "url": "https://kaopu.news/story/2026-12-25/szse-releases-four-chinext-reform-rules-571d80",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3736,27 +3799,6 @@
       "sources": []
     },
     {
-      "id": "seattle-tacoma-airport-snow-disrupts-flights-6ff7f6",
-      "title": "冬季风暴席卷美国逾九千架次航班取消或延误",
-      "description": "美国冬季风暴自12月20日起袭击西雅图及多个州，造成航班受阻、停电和道路通行困难。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T12:43:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/seattle-tacoma-airport-snow-disrupts-flights-6ff7f6",
-      "reference": [
-        "世界日报",
-        "联合早报",
-        "澎湃新闻",
-        "星岛日报加拿大版"
-      ],
-      "section": "us",
-      "sourceCount": 8,
-      "sources": []
-    },
-    {
       "id": "holiday-scammers-steal-money-data-690b25",
       "title": "阿Ken谈AI幻觉呼吁听众查证信息",
       "description": "艺人阿Ken近日在第一银行Podcast节目《一银陪你聊“新”事》中分享使用人工智能的体验，并在另一集节目里与台湾刑事警察局人员讨论诈骗案例，谈及AI回答可能顺着提问者逻辑展开，提醒使用者保持思辨并查证信息。",
@@ -4107,24 +4149,6 @@
       ],
       "section": "tech",
       "sourceCount": 26,
-      "sources": []
-    },
-    {
-      "id": "2026-seven-science-discoveries-27ce6d",
-      "title": "2026年七项科学发现揭示多个领域新进展",
-      "description": "2026年的七项科学发现涵盖考古、太空探索、物种、粒子物理、南极地形、史前艺术和海洋生物，研究范围从远古遗迹延伸至微观尺度。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T00:20:14+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/2026-seven-science-discoveries-27ce6d",
-      "reference": [
-        "英国广播公司"
-      ],
-      "section": "tech",
-      "sourceCount": 1,
       "sources": []
     },
     {
