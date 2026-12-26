@@ -1,11 +1,134 @@
 {
   "details": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "timestamp": 1798241831,
     "totalPages": 1,
     "total": 262
   },
   "stories": [
+    {
+      "id": "us-senate-passes-chip-export-bill-7e375a",
+      "title": "特朗普承诺签署对华芯片出口管制法案",
+      "description": "美国总统特朗普12月24日表示，将签署美国国会通过的《2026年出口管制现代化法案》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T23:19:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
+      "reference": [
+        "联合早报",
+        "法广",
+        "世界日报",
+        "朝鲜日报"
+      ],
+      "section": "world",
+      "sourceCount": 131,
+      "sources": []
+    },
+    {
+      "id": "japan-security-strategy-china-russia-north-korea-cooperation-351327",
+      "title": "日本新版安保文件将五年防卫预算定为66.3万亿日元",
+      "description": "日本高市早苗内阁12月18日在内阁会议上通过新版《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T23:17:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-11-27",
+      "url": "https://kaopu.news/story/2026-11-27/japan-security-strategy-china-russia-north-korea-cooperation-351327",
+      "reference": [
+        "共同网",
+        "联合早报",
+        "德国之声",
+        "日本放送协会"
+      ],
+      "section": "asia",
+      "sourceCount": 81,
+      "sources": []
+    },
+    {
+      "id": "putin-orders-russia-conscription-2027-587a40",
+      "title": "普京签令安排2027年征召28.6万人服役",
+      "description": "俄罗斯总统普京于12月25日签署总统令，安排2027年征召28.6万名公民服役。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T23:16:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/putin-orders-russia-conscription-2027-587a40",
+      "reference": [
+        "澎湃新闻",
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
+      "title": "韩国大学生游行抗议国会弹劾曹喜大",
+      "description": "韩国多所大学学生会12月23日在首尔新村举行集会，随后组织学生和市民游行至国会议事堂，抗议国会弹劾大法院院长曹喜大，并要求宪法法院依法、公正审理。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T23:09:13+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-09",
+      "url": "https://kaopu.news/story/2026-12-09/un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
+      "reference": [
+        "韩国国际广播电台",
+        "韩民族日报",
+        "澎湃新闻",
+        "东亚日报"
+      ],
+      "section": "asia",
+      "sourceCount": 87,
+      "sources": []
+    },
+    {
+      "id": "us-christmas-storm-forecast-holiday-travel-846358",
+      "title": "美国多地强风暴扰乱圣诞假期交通",
+      "description": "12月23日至25日，强风暴席卷美国多地，东北部遭遇暴雨和强风，中西部部分地区出现暴雪，洪水、停电及道路受阻打乱圣诞假期出行，航空和公共交通也受到影响。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T23:08:52+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-16",
+      "url": "https://kaopu.news/story/2026-12-16/us-christmas-storm-forecast-holiday-travel-846358",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "东亚日报"
+      ],
+      "section": "us",
+      "sourceCount": 18,
+      "sources": []
+    },
+    {
+      "id": "russia-defense-ministry-announces-temporary-frontline-912cce",
+      "title": "俄乌首轮48小时圣诞停火协议正式结束",
+      "description": "俄罗斯与乌克兰首轮48小时圣诞临时停火于北京时间2026年12月26日5时01分结束。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-25T23:02:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/russia-defense-ministry-announces-temporary-frontline-912cce",
+      "reference": [
+        "澎湃新闻",
+        "法广",
+        "联合早报",
+        "SBS"
+      ],
+      "section": "world",
+      "sourceCount": 13,
+      "sources": []
+    },
     {
       "id": "finnish-air-force-downs-suspected-drone-havukkamaki-9c15d2",
       "title": "芬兰战机击落闯入领空的俄制Kh-101导弹",
@@ -46,22 +169,21 @@
       "sources": []
     },
     {
-      "id": "us-christmas-storm-forecast-holiday-travel-846358",
-      "title": "冬季风暴席卷美国多地扰乱圣诞假期出行",
-      "description": "美国多地在12月23日至25日受到冬季风暴影响，强降雨、洪水、阵风和降雪扰乱圣诞假期出行，机场、道路及铁路服务受阻，东北部出现大范围停电。",
+      "id": "kinshasa-floods-kill-115-leave-12-missing-e634c5",
+      "title": "金夏沙暴雨致至少115人死亡、12人失踪",
+      "description": "刚果民主共和国首都金夏沙遭暴雨袭击，山崩和洪灾已造成至少115人死亡、12人失踪。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-25T20:19:43+00:00",
+      "updatedAt": "2026-12-25T21:02:02+00:00",
       "occurredAt": "",
-      "publishedAt": "2026-12-16",
-      "url": "https://kaopu.news/story/2026-12-16/us-christmas-storm-forecast-holiday-travel-846358",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/kinshasa-floods-kill-115-leave-12-missing-e634c5",
       "reference": [
-        "世界日报",
-        "联合早报"
+        "法广"
       ],
-      "section": "us",
-      "sourceCount": 17,
+      "section": "world",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -138,24 +260,6 @@
       ],
       "section": "ai",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "putin-orders-russia-conscription-2027-587a40",
-      "title": "普京签令要求2027年征召28.6万名俄公民",
-      "description": "俄罗斯总统普京于12月25日签署总统令，要求在2027年全年征召28.6万名俄公民服役。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T17:50:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-25",
-      "url": "https://kaopu.news/story/2026-12-25/putin-orders-russia-conscription-2027-587a40",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -668,27 +772,6 @@
       "sources": []
     },
     {
-      "id": "russia-defense-ministry-announces-temporary-frontline-912cce",
-      "title": "俄乌首轮圣诞停火生效后互指违规",
-      "description": "俄罗斯与乌克兰首轮48小时圣诞停火于12月23日深夜生效，覆盖整条交火线。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T12:10:15+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/russia-defense-ministry-announces-temporary-frontline-912cce",
-      "reference": [
-        "澎湃新闻",
-        "法广",
-        "联合早报",
-        "SBS"
-      ],
-      "section": "world",
-      "sourceCount": 12,
-      "sources": []
-    },
-    {
       "id": "zhejiang-market-stability-no-return-guarantee-cf9080",
       "title": "浙江宣传称稳市机制不为投资者收益兜底",
       "description": "中共浙江省委宣传部微信公众号“浙江宣传”于2026年12月25日发布署名“之江轩”的文章，阐释完善资本市场稳市机制的目的和边界。",
@@ -760,27 +843,6 @@
       ],
       "section": "ai",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "us-senate-passes-chip-export-bill-7e375a",
-      "title": "特朗普承诺签署芯片出口管制法案",
-      "description": "美国国会通过《2026年出口管制现代化法案》后，特朗普12月24日表示将签署，尽管他认为法案可能带来不少问题，并称不会行使否决权。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T11:53:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/us-senate-passes-chip-export-bill-7e375a",
-      "reference": [
-        "联合早报",
-        "法广",
-        "世界日报",
-        "朝鲜日报"
-      ],
-      "section": "world",
-      "sourceCount": 130,
       "sources": []
     },
     {
@@ -1065,27 +1127,6 @@
       ],
       "section": "us",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
-      "title": "韩国大学生游行至国会抗议曹喜大弹劾案",
-      "description": "韩国32所大学学生会联合发起的示威于12月23日在首尔举行，学生和市民从新村步行至国会议事堂前，抗议国会弹劾大法院院长曹喜大，并呼吁维护司法独立。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-09",
-      "url": "https://kaopu.news/story/2026-12-09/un-rapporteur-warns-cho-impeachment-threatens-judicial-72d18b",
-      "reference": [
-        "韩国国际广播电台",
-        "韩民族日报",
-        "澎湃新闻",
-        "东亚日报"
-      ],
-      "section": "asia",
-      "sourceCount": 86,
       "sources": []
     },
     {
@@ -2016,24 +2057,6 @@
       "sources": []
     },
     {
-      "id": "yilan-cement-case-three-detention-requests-a32ffd",
-      "title": "宜兰前县长林姿妙卸任首日遭法院羁押禁见",
-      "description": "台湾宜兰县前县长林姿妙在卸任首日被法院裁定羁押禁见。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T06:55:57+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/yilan-cement-case-three-detention-requests-a32ffd",
-      "reference": [
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "hadi-awang-backs-umno-defying-royal-decree-347d87",
       "title": "哈迪公开声援拒绝遵从国家元首谕令的巫统",
       "description": "伊党主席哈迪阿旺在登嘉楼鲁西拉举行记者会，公开支持因拒绝遵从国家元首谕令而受到批评的巫统，并反驳巫统“叛君”的指责。",
@@ -2161,26 +2184,6 @@
       ],
       "section": "us",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "lawrence-wong-singapore-probes-megaspeed-bd563e",
-      "title": "新加坡定于12月28日对超速国际提出两项指控",
-      "description": "新加坡定于2026年12月28日对总部位于新加坡的云计算公司超速国际（Megaspeed）提出两项刑事指控。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-25T06:29:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-18",
-      "url": "https://kaopu.news/story/2026-12-18/lawrence-wong-singapore-probes-megaspeed-bd563e",
-      "reference": [
-        "联合早报",
-        "中央通訊社",
-        "世界日报"
-      ],
-      "section": "world",
-      "sourceCount": 10,
       "sources": []
     },
     {
