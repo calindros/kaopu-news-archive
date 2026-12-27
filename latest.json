@@ -7,6 +7,83 @@
   },
   "stories": [
     {
+      "id": "rogers-unauthorized-system-access-customer-data-51c696",
+      "title": "罗杰斯内部系统遭未授权访问三省客户信息或泄露",
+      "description": "加拿大电信运营商罗杰斯通讯公司称，12月20日发现一套内部系统被第三方未经授权访问。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-27T15:56:19+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-26",
+      "url": "https://kaopu.news/story/2026-12-26/rogers-unauthorized-system-access-customer-data-51c696",
+      "reference": [
+        "星岛日报加拿大版",
+        "中央通訊社"
+      ],
+      "section": "world",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "china-probes-local-corruption-cases-fac80c",
+      "title": "中央纪委直督县级办案并处置1.8万件典型线索",
+      "description": "中国中央纪委国家监委披露，自2024年启动群众身边不正之风和腐败问题集中整治以来，截至2026年11月，全国查处相关问题257万起，处分178.1万人，6.3万人被移送检察机关。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-27T15:09:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-20",
+      "url": "https://kaopu.news/story/2026-12-20/china-probes-local-corruption-cases-fac80c",
+      "reference": [
+        "澎湃新闻",
+        "联合早报"
+      ],
+      "section": "china",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "china-industrial-profits-grow-14-point-8-percent-84e4d2",
+      "title": "中国11月规上工业利润增速回落至4.9%",
+      "description": "中国国家统计局12月27日公布，2026年前11个月，全国规模以上工业企业实现利润总额7.45485万亿元，同比增长14.8%，增幅低于前10个月的16%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-27T14:53:08+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-27",
+      "url": "https://kaopu.news/story/2026-12-27/china-industrial-profits-grow-14-point-8-percent-84e4d2",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "第一财经",
+        "德国之声"
+      ],
+      "section": "business",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "cctv-probe-liquor-wastewater-dumping-73f0b0",
+      "title": "央视调查发现多地酒厂违规排放废水",
+      "description": "央视《财经调查》记者在重庆、四川、湖南走访发现，多家白酒生产企业将酿造废水排入沟渠、农田或城镇下水道，部分企业未取得排污许可证；个别企业被要求整改后，记者仍发现排放问题。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-27T14:50:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-27",
+      "url": "https://kaopu.news/story/2026-12-27/cctv-probe-liquor-wastewater-dumping-73f0b0",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "astronauts-spacewalk-iss-cooling-pump-repair-1a9c86",
       "title": "美加宇航员出舱继续维修空间站故障冷却泵",
       "description": "美国国家航空航天局宇航员阿尼尔·梅农和加拿大航天局宇航员约书亚·库特里克于美东时间12月27日上午7时30分前不久离开国际空间站，开始第二次维修太空行走，继续处理故障冷却泵。",
@@ -157,27 +234,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-industrial-profits-grow-14-point-8-percent-84e4d2",
-      "title": "规上工业企业前11月利润增长14.8%",
-      "description": "中国国家统计局12月27日公布，2026年1—11月，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-27T12:56:41.869948+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-27",
-      "url": "https://kaopu.news/story/2026-12-27/china-industrial-profits-grow-14-point-8-percent-84e4d2",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "第一财经",
-        "德国之声"
-      ],
-      "section": "business",
-      "sourceCount": 5,
       "sources": []
     },
     {
@@ -1509,8 +1565,8 @@
     },
     {
       "id": "us-senate-passes-chip-export-bill-7e375a",
-      "title": "美国国会通过法案收紧对华先进芯片出口",
-      "description": "美国国会通过《2026年出口管制现代化法案》，进一步收紧对中国先进人工智能芯片及相关技术的出口限制。",
+      "title": "美国国会通过对华芯片出口管制法案",
+      "description": "美国国会通过《2026年出口管制现代化法案》，收紧对华先进芯片及半导体制造设备出口。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -1525,7 +1581,7 @@
         "朝鲜日报"
       ],
       "section": "world",
-      "sourceCount": 142,
+      "sourceCount": 143,
       "sources": []
     },
     {
@@ -2671,24 +2727,6 @@
       "sources": []
     },
     {
-      "id": "us-russia-new-start-treaty-expires-e14762",
-      "title": "美俄最后一项战略核军控条约到期失效",
-      "description": "美俄《新削减战略武器条约》于2026年2月5日到期，双方此后部署战略核力量不受条约上限约束。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-26T21:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-26",
-      "url": "https://kaopu.news/story/2026-12-26/us-russia-new-start-treaty-expires-e14762",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "henriquez-wins-american-architecture-prize-9b0a82",
       "title": "亨利克斯获美国建筑奖成为首位加拿大得主",
       "description": "温哥华建筑师格雷戈里·亨利克斯于12月11日获芝加哥雅典娜建筑与设计博物馆颁发美国建筑奖，成为首位获得该奖的加拿大人。",
@@ -3094,25 +3132,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-probes-local-corruption-cases-fac80c",
-      "title": "中国集中整治三年查处群众身边不正之风和腐败问题257万起",
-      "description": "中央纪委国家监委近日披露，自2024年开展群众身边不正之风和腐败问题集中整治以来，截至2026年11月，全国查处相关问题257万起，178.1万人受到处分，6.3万人被移送检察机关。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-26T09:34:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-20",
-      "url": "https://kaopu.news/story/2026-12-20/china-probes-local-corruption-cases-fac80c",
-      "reference": [
-        "澎湃新闻",
-        "联合早报"
-      ],
-      "section": "china",
-      "sourceCount": 6,
       "sources": []
     },
     {
@@ -3540,27 +3559,6 @@
       ],
       "section": "world",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "china-plan-private-firms-major-projects-d67d0b",
-      "title": "八部门出台方案拓宽民企参与国家重大项目渠道",
-      "description": "国家发展改革委等八部门联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》，并于12月22日公布相关消息。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-26T02:00:49.197999+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-22",
-      "url": "https://kaopu.news/story/2026-12-22/china-plan-private-firms-major-projects-d67d0b",
-      "reference": [
-        "财新",
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 9,
       "sources": []
     },
     {
