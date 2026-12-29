@@ -1,19 +1,19 @@
 {
   "details": {
     "date": "2026-12-29",
-    "timestamp": 1798557585,
+    "timestamp": 1798565970,
     "totalPages": 1,
-    "total": 268
+    "total": 267
   },
   "stories": [
     {
       "id": "trump-cuba-threat-liberation-claim-9d4d31",
-      "title": "美国空袭哈瓦那港军事设施造成多栋建筑受损",
-      "description": "美国军方于2026年12月28日空袭古巴首都哈瓦那港的军事设施及海军造船厂。",
+      "title": "古巴在哈瓦那遭空袭后宣布与美国断交",
+      "description": "美国于美东时间12月28日凌晨空袭古巴首都哈瓦那港的军事设施和海军造船厂。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-29T15:09:00+00:00",
+      "updatedAt": "2026-12-29T16:19:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-27",
       "url": "https://kaopu.news/story/2026-12-27/trump-cuba-threat-liberation-claim-9d4d31",
@@ -24,7 +24,49 @@
         "英国广播公司"
       ],
       "section": "us",
-      "sourceCount": 249,
+      "sourceCount": 251,
+      "sources": []
+    },
+    {
+      "id": "hasina-heads-to-bangladesh-border-7c5931",
+      "title": "哈西娜试图返孟受阻相关冲突致至少7死",
+      "description": "孟加拉前总理谢赫·哈西娜12月28日抵达印度西孟加拉邦佩特拉波尔口岸，试图经边境返回孟加拉国，但孟方拒绝让她入境。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T16:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-28",
+      "url": "https://kaopu.news/story/2026-12-28/hasina-heads-to-bangladesh-border-7c5931",
+      "reference": [
+        "联合早报",
+        "法广",
+        "财新",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "trump-xi-four-meetings-us-extends-trade-truce-f50ba7",
+      "title": "王毅反对美国对古巴动武 谴责违反国际法行为",
+      "description": "中国外交部长王毅12月29日在北京钓鱼台国宾馆举行的2026年国际形势与中国外交研讨会开幕式上发表演讲，反对美国对古巴使用武力，并谴责公然违反国际法的行为，并表示支持古巴维护国家主权和尊严。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T15:28:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-28",
+      "url": "https://kaopu.news/story/2026-12-28/trump-xi-four-meetings-us-extends-trade-truce-f50ba7",
+      "reference": [
+        "联合早报",
+        "中央通訊社",
+        "法广",
+        "共同网"
+      ],
+      "section": "china",
+      "sourceCount": 10,
       "sources": []
     },
     {
@@ -67,6 +109,48 @@
       "sources": []
     },
     {
+      "id": "pan-gongsheng-wu-qing-discuss-capital-market-stability-892e68",
+      "title": "国资委部署央企常态化稳市工作",
+      "description": "国务院国资委于12月29日提出健全中央企业常态化稳市机制，明确五项工作重点：加大股票回购和增持力度、用好配套支持政策、守住依法合规底线、加强协同联动，以及支持地方国资稳市。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T14:52:51+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-24",
+      "url": "https://kaopu.news/story/2026-12-24/pan-gongsheng-wu-qing-discuss-capital-market-stability-892e68",
+      "reference": [
+        "澎湃新闻",
+        "第一财经",
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 18,
+      "sources": []
+    },
+    {
+      "id": "china-adjusts-2027-trade-in-subsidy-scope-3dfbe2",
+      "title": "中国两部门公布2027年以旧换新补贴新规",
+      "description": "中国国家发展改革委、财政部12月29日公布2027年大规模设备更新和消费品以旧换新政策，调整消费品补贴范围并明确补助标准。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T14:52:49+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/china-adjusts-2027-trade-in-subsidy-scope-3dfbe2",
+      "reference": [
+        "财新",
+        "澎湃新闻",
+        "第一财经",
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
       "id": "shenzhen-exchange-launches-chinext-market-making-fb8326",
       "title": "深交所发布创业板做市交易细则和指南",
       "description": "深圳证券交易所12月29日正式发布并实施创业板股票做市交易业务细则及配套指南，推动创业板做市交易业务落地。",
@@ -83,26 +167,6 @@
       ],
       "section": "business",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "china-adjusts-2027-trade-in-subsidy-scope-3dfbe2",
-      "title": "发改委财政部将2027年汽车补贴限于新能源车",
-      "description": "中国国家发展改革委、财政部12月29日公布2027年大规模设备更新和消费品以旧换新政策。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T14:44:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/china-adjusts-2027-trade-in-subsidy-scope-3dfbe2",
-      "reference": [
-        "财新",
-        "澎湃新闻",
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 5,
       "sources": []
     },
     {
@@ -158,27 +222,6 @@
       ],
       "section": "asia",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "pan-gongsheng-wu-qing-discuss-capital-market-stability-892e68",
-      "title": "国资委部署央企常态化稳市机制",
-      "description": "国务院国资委12月29日公布央企常态化稳市工作安排，明确五项任务，并将引导央企加大股票回购和增持。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T14:08:46.328573+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/pan-gongsheng-wu-qing-discuss-capital-market-stability-892e68",
-      "reference": [
-        "澎湃新闻",
-        "第一财经",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 17,
       "sources": []
     },
     {
@@ -273,6 +316,25 @@
       ],
       "section": "ai",
       "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "mydata-authentication-bypass-household-records-8b89ea",
+      "title": "台湾MyData平台45万户籍资料疑遭读取",
+      "description": "台湾数位发展部12月29日公布，MyData平台发生资安事件，45万8986户户籍资料疑遭不当读取或下载，约占全台湾户籍资料的4.6%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T14:00:23+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/mydata-authentication-bypass-household-records-8b89ea",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 4,
       "sources": []
     },
     {
@@ -441,27 +503,6 @@
       "sources": []
     },
     {
-      "id": "hasina-heads-to-bangladesh-border-7c5931",
-      "title": "哈西娜返孟受阻后孟加拉多地冲突致至少七死",
-      "description": "孟加拉前总理谢赫·哈西娜12月28日抵达印度西孟加拉邦佩特拉波尔口岸，试图经陆路返回孟加拉，但口岸关闭，她被拒绝入境后返回印度。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T13:32:43+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-28",
-      "url": "https://kaopu.news/story/2026-12-28/hasina-heads-to-bangladesh-border-7c5931",
-      "reference": [
-        "联合早报",
-        "法广",
-        "财新",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 9,
-      "sources": []
-    },
-    {
       "id": "kashmir-weather-kills-seven-438c43",
       "title": "印控克什米尔冬季风暴致13人死亡含4名士兵",
       "description": "印控克什米尔及喜马拉雅山西部周边地区自12月25日起遭强烈冬季风暴袭击，强降雪和降雨触发雪崩、山体滑坡。",
@@ -576,6 +617,25 @@
       ],
       "section": "world",
       "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "academia-sinica-raises-2026-growth-forecast-51c195",
+      "title": "中研院上调2026年经济增长预测至13.62%",
+      "description": "台湾中央研究院经济所12月29日公布最新预测，将台湾2026年经济增长率从7月预测的10.16%上调3.46个百分点至13.62%，并预计2027年增长7.16%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T13:10:53+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/academia-sinica-raises-2026-growth-forecast-51c195",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "business",
+      "sourceCount": 4,
       "sources": []
     },
     {
@@ -768,6 +828,24 @@
       "sources": []
     },
     {
+      "id": "russia-strikes-zaporizhzhia-kill-three-injure-eight-9d3eff",
+      "title": "乌克兰警方称俄军用无人机和多管火箭袭击札波罗热致3死8伤",
+      "description": "乌克兰警方称，俄罗斯军队当天使用无人机和多管火箭发射器袭击南部城市札波罗热，造成3人死亡、8人受伤。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T12:32:32+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/russia-strikes-zaporizhzhia-kill-three-injure-eight-9d3eff",
+      "reference": [
+        "法广"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "monoclonal-antibody-procurement-hefei-bidding-42becd",
       "title": "全国首次单抗集采开标24家企业45个产品拟中选",
       "description": "单抗类生物药首次全国联盟集中带量采购12月29日在安徽合肥开标，8个注射剂品种全部采购成功，24家企业的45个产品拟中选。",
@@ -895,25 +973,6 @@
       "sources": []
     },
     {
-      "id": "mydata-authentication-bypass-household-records-8b89ea",
-      "title": "数发部确认MyData逾45万户资料疑遭读取",
-      "description": "台湾数位发展部（数发部）确认，MyData平台发生身份验证程序遭人工智能工具绕过的网络安全事件。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T12:10:15+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/mydata-authentication-bypass-household-records-8b89ea",
-      "reference": [
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "singapore-erp2-tolls-start-january-4-fcb77b",
       "title": "新加坡ERP 2系统将于1月4日开始收费",
       "description": "新加坡陆路交通管理局宣布，新一代公路电子收费系统ERP 2将于2027年1月4日开始收费。",
@@ -929,27 +988,6 @@
       ],
       "section": "life",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "trump-xi-four-meetings-us-extends-trade-truce-f50ba7",
-      "title": "王毅称中美关系取得历史性标志性进展",
-      "description": "中国外交部长王毅12月29日在北京召开的2026年国际形势与中国外交研讨会开幕式上发表主旨演讲，称中美关系今年取得具有历史意义和标志性的进展，同时批评美国对古巴采取军事行动，并谴责一切公然违反国际法的行径。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T12:04:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-28",
-      "url": "https://kaopu.news/story/2026-12-28/trump-xi-four-meetings-us-extends-trade-truce-f50ba7",
-      "reference": [
-        "联合早报",
-        "中央通訊社",
-        "法广",
-        "共同网"
-      ],
-      "section": "china",
-      "sourceCount": 8,
       "sources": []
     },
     {
@@ -986,6 +1024,26 @@
       ],
       "section": "tech",
       "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "ant-lingbo-raises-60-billion-yuan-f561c6",
+      "title": "蚂蚁灵波完成60亿元A轮融资",
+      "description": "蚂蚁集团旗下具身智能企业蚂蚁灵波科技12月29日宣布完成60亿元人民币A轮融资，超过20家产业和财务投资机构参与，蚂蚁集团继续参投。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T11:56:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/ant-lingbo-raises-60-billion-yuan-f561c6",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "财新"
+      ],
+      "section": "ai",
+      "sourceCount": 3,
       "sources": []
     },
     {
@@ -1100,6 +1158,26 @@
       ],
       "section": "asia",
       "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "south-oman-cheonghae-mission-expansion-e0bcc5",
+      "title": "韩国国会批准清海部队行动范围扩至阿曼南方海域",
+      "description": "韩国国会29日通过动议，延长海军清海部队海外部署期限，并将行动范围扩大至阿曼南方海域，进一步靠近霍尔木兹海峡。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T11:35:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/south-oman-cheonghae-mission-expansion-e0bcc5",
+      "reference": [
+        "韩国国际广播电台",
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 3,
       "sources": []
     },
     {
@@ -1833,25 +1911,6 @@
       "sources": []
     },
     {
-      "id": "china-tax-agencies-clarify-land-transfer-tax-basis-4b4c95",
-      "title": "财政部税务总局明确土地出让契税计税规则",
-      "description": "财政部与税务总局于12月28日公布《关于明确契税有关事项的公告》，进一步说明土地使用权出让环节的计税项目和申报要求。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T08:52:46.536738+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/china-tax-agencies-clarify-land-transfer-tax-basis-4b4c95",
-      "reference": [
-        "财新",
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "taiwan-growth-forecast-record-high-264005",
       "title": "央视旗下账号称民进党政府今年遭遇多重挫折",
       "description": "央视旗下微信公众号“日月谭天”12月29日发表年终文章，将民进党政府在两岸关系、军事和国际空间方面遇到的阻碍，概括为“台独”遭遇全方位挫败。",
@@ -1868,27 +1927,6 @@
       ],
       "section": "asia",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "koizumi-launches-special-inspection-soldier-death-da8c64",
-      "title": "小泉下令完善自卫队员死亡上报制度",
-      "description": "日本防卫省公布陆上自卫队一名三等陆尉死亡案特别防卫监察初步结果后，防卫大臣小泉进次郎下令调整队员死亡事件的报告机制。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T08:51:46+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-15",
-      "url": "https://kaopu.news/story/2026-12-15/koizumi-launches-special-inspection-soldier-death-da8c64",
-      "reference": [
-        "共同网",
-        "日本放送协会",
-        "联合早报",
-        "澎湃新闻"
-      ],
-      "section": "asia",
-      "sourceCount": 27,
       "sources": []
     },
     {
@@ -1943,24 +1981,6 @@
         "瑞士新闻简讯"
       ],
       "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "malaysia-ministry-form-six-students-allowance-c52c87",
-      "title": "马来西亚教育部将向逾10万中六生发放津贴",
-      "description": "马来西亚教育部将从2027年1月25日起，向全国10万8195名中六生发放生活津贴。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T08:12:05+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/malaysia-ministry-form-six-students-allowance-c52c87",
-      "reference": [
-        "当今大马"
-      ],
-      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
@@ -2344,6 +2364,25 @@
       ],
       "section": "us",
       "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "fs8b-heads-us-for-spacex-launch-cbb9b7",
+      "title": "福卫8B搭乘货机启程赴美准备发射",
+      "description": "台湾国家太空中心（TASA）的福卫八号第二颗卫星福卫8B于12月28日从中心启运，12月29日搭乘中华航空货运班机前往美国，准备进行发射前作业。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T06:09:37+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/fs8b-heads-us-for-spacex-launch-cbb9b7",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "tech",
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -3408,27 +3447,6 @@
       "sources": []
     },
     {
-      "id": "russia-defense-ministry-announces-temporary-frontline-912cce",
-      "title": "乌军首次以国产导弹打击俄罗斯导弹零件厂",
-      "description": "俄乌首轮48小时圣诞停火结束后，俄罗斯于12月26日晚至27日白天对乌克兰10个州发动大规模袭击。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-28T13:05:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/russia-defense-ministry-announces-temporary-frontline-912cce",
-      "reference": [
-        "联合早报",
-        "法广",
-        "日本放送协会",
-        "公视"
-      ],
-      "section": "world",
-      "sourceCount": 32,
-      "sources": []
-    },
-    {
       "id": "taiwan-five-tech-firms-cyber-incidents-2a24b2",
       "title": "台湾五家科技厂一周内接连发生网络安全事件",
       "description": "台湾一周内有5家上市科技企业发生网络安全事件，涉及国巨、研华、宜鼎、晶豪科和华邦电。",
@@ -3905,24 +3923,6 @@
       "sources": []
     },
     {
-      "id": "ai-fears-drive-cloud-cds-costs-higher-f0806d",
-      "title": "AI财务担忧推高云巨头违约保护成本",
-      "description": "市场对人工智能行业财务状况转弱的担忧，推高了相关信用违约互换（CDS）的避险成本；甲骨文、SpaceX等企业债券的CDS价格刷新纪录，交易也明显增多。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-28T01:14:17+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-28",
-      "url": "https://kaopu.news/story/2026-12-28/ai-fears-drive-cloud-cds-costs-higher-f0806d",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "liu-named-ap-female-athlete-year-88398e",
       "title": "刘美贤获评美联社年度最佳女运动员",
       "description": "美国花样滑冰选手刘美贤在2026年米兰冬奥会夺得女子单人滑和团体赛金牌，并获美联社年度最佳女运动员称号。",
@@ -4249,24 +4249,6 @@
       "url": "https://kaopu.news/story/2026-12-26/food-networks-drive-brucellosis-spread-5aa56c",
       "reference": [
         "第一财经"
-      ],
-      "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "hithium-rail-shipment-storage-battery-cabinets-efe063",
-      "title": "海辰储能首次整柜铁路运送储能锂电池",
-      "description": "载有海辰储能∞Power 6.25MWh四小时长时储能系统柜的专列于12月26日从重庆渝巴物流专用铁路场站发车，开往福建厦门，之后将转由海运运往海外。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-26T11:55:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-26",
-      "url": "https://kaopu.news/story/2026-12-26/hithium-rail-shipment-storage-battery-cabinets-efe063",
-      "reference": [
-        "澎湃新闻"
       ],
       "section": "tech",
       "sourceCount": 1,
