@@ -3,17 +3,17 @@
     "date": "2026-12-29",
     "timestamp": 1798557585,
     "totalPages": 1,
-    "total": 269
+    "total": 268
   },
   "stories": [
     {
       "id": "trump-cuba-threat-liberation-claim-9d4d31",
-      "title": "美军空袭哈瓦那港军事设施引发合法性争议",
-      "description": "美国于12月28日对古巴首都哈瓦那港的军事设施及海军造船厂发动空袭。",
+      "title": "美国空袭哈瓦那港军事设施造成多栋建筑受损",
+      "description": "美国军方于2026年12月28日空袭古巴首都哈瓦那港的军事设施及海军造船厂。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-29T14:33:28+00:00",
+      "updatedAt": "2026-12-29T15:09:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-27",
       "url": "https://kaopu.news/story/2026-12-27/trump-cuba-threat-liberation-claim-9d4d31",
@@ -24,17 +24,75 @@
         "英国广播公司"
       ],
       "section": "us",
-      "sourceCount": 246,
+      "sourceCount": 249,
+      "sources": []
+    },
+    {
+      "id": "china-aid-expands-cuba-solar-projects-5369c2",
+      "title": "中国支持古巴太阳能建设凸显美中拉美竞争",
+      "description": "德国之声分析称，中国通过债务安排、财政援助和太阳能项目支持古巴，这些举措是中国在拉美进行地缘政治投资的一部分，也与美国在该地区的政策形成对照。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T15:01:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/china-aid-expands-cuba-solar-projects-5369c2",
+      "reference": [
+        "德国之声"
+      ],
+      "section": "china",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "ai-hackers-payment-account-theft-6830f5",
+      "title": "黑客借助AI攻击银企直联致企业资金被盗",
+      "description": "黑客借助人工智能工具入侵多家机构的银企直联业务端口，已有企业账户资金被盗。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T14:59:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-26",
+      "url": "https://kaopu.news/story/2026-12-26/ai-hackers-payment-account-theft-6830f5",
+      "reference": [
+        "财新",
+        "联合早报",
+        "德国之声",
+        "中央通訊社"
+      ],
+      "section": "ai",
+      "sourceCount": 13,
+      "sources": []
+    },
+    {
+      "id": "shenzhen-exchange-launches-chinext-market-making-fb8326",
+      "title": "深交所发布创业板做市交易细则和指南",
+      "description": "深圳证券交易所12月29日正式发布并实施创业板股票做市交易业务细则及配套指南，推动创业板做市交易业务落地。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T14:46:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/shenzhen-exchange-launches-chinext-market-making-fb8326",
+      "reference": [
+        "澎湃新闻",
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 3,
       "sources": []
     },
     {
       "id": "china-adjusts-2027-trade-in-subsidy-scope-3dfbe2",
-      "title": "两部门调整2027年以旧换新补贴范围",
-      "description": "国家发展改革委、财政部于12月29日发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，明确新一年度“两新”政策的支持范围、补助标准和实施方式。",
+      "title": "发改委财政部将2027年汽车补贴限于新能源车",
+      "description": "中国国家发展改革委、财政部12月29日公布2027年大规模设备更新和消费品以旧换新政策。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2026-12-29T14:16:48.471926+00:00",
+      "updatedAt": "2026-12-29T14:44:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-29",
       "url": "https://kaopu.news/story/2026-12-29/china-adjusts-2027-trade-in-subsidy-scope-3dfbe2",
@@ -44,7 +102,62 @@
         "第一财经"
       ],
       "section": "business",
-      "sourceCount": 4,
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "tcl-plans-hefei-semiconductor-wafer-project-228639",
+      "title": "TCL中环拟投82亿元建合肥半导体硅片项目",
+      "description": "TCL中环公告披露，旗下中环领先计划在合肥推进集成电路大尺寸硅片及配套工程，并拟与合肥经济技术开发区管理委员会签订投资协议，项目总投资约82亿元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T14:34:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/tcl-plans-hefei-semiconductor-wafer-project-228639",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "tech",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "hong-kong-exports-miss-forecasts-742296",
+      "title": "香港11月贸易逆差扩大至364亿港元",
+      "description": "香港特区政府统计处12月28日公布，2026年11月商品出口货值为6721亿港元，同比增长43.3%；进口货值为7085亿港元，同比增长36.9%，两项增幅均低于市场预期的63.6%和53.1%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T14:26:36+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/hong-kong-exports-miss-forecasts-742296",
+      "reference": [
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "taiwan-unification-party-hosts-forum-legal-review-5bb5ec",
+      "title": "统促党办和平统一论坛政府将依法了解是否违法",
+      "description": "台湾统促党近日在台北市第二果菜市场宴会馆举办纪念中国共产党十一届三中全会48周年活动暨“和平统一、一国两制”论坛，并倡导和平统一。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T14:25:34+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/taiwan-unification-party-hosts-forum-legal-review-5bb5ec",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -84,6 +197,24 @@
       ],
       "section": "business",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "wyoming-declares-emergency-after-cyberattacks-a58764",
+      "title": "怀俄明州长因网络攻击宣布全州紧急状态",
+      "description": "美国怀俄明州州长马克·戈登宣布全州进入紧急状态。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T14:04:09+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/wyoming-declares-emergency-after-cyberattacks-a58764",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -164,6 +295,42 @@
       "sources": []
     },
     {
+      "id": "philippines-flood-control-scandal-slows-growth-84dc7a",
+      "title": "菲律宾防洪工程丑闻拖累经济增长",
+      "description": "菲律宾防洪工程贪腐丑闻暴露后，公共建设放缓，经济增长继续走低。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T13:53:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/philippines-flood-control-scandal-slows-growth-84dc7a",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "st-yitong-csrc-probes-disclosure-violations-c79543",
+      "title": "*ST益通涉嫌信披违规被证监会立案调查",
+      "description": "*ST益通（300430.SZ）公告称，公司近日收到中国证监会《立案告知书》，因涉嫌信息披露违法违规被立案调查。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T13:51:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/st-yitong-csrc-probes-disclosure-violations-c79543",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "financial-law-draft-submitted-third-review-597f85",
       "title": "全国人大常委会第二次全会听取多项报告",
       "description": "十四届全国人大常委会第二十六次会议第二次全体会议于12月29日上午在北京人民大会堂举行，赵乐际出席，铁凝主持，150名常委会组成人员到会。",
@@ -179,6 +346,24 @@
       ],
       "section": "china",
       "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "philadelphia-chip-index-volatility-record-2eda86",
+      "title": "费城半导体指数大幅波动交易日数创互联网泡沫以来新高",
+      "description": "美国费城半导体指数2026年单日涨跌幅达到5%或以上的交易日共有33天，为2002年以来最多，也超过2025年全年总数的三倍。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T13:46:20+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/philadelphia-chip-index-volatility-record-2eda86",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -198,6 +383,42 @@
       ],
       "section": "us",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "indonesia-nusantara-enters-second-phase-732b2c",
+      "title": "印尼新都努山达拉建设进入第二阶段",
+      "description": "印尼努山达拉管理局局长巴苏基12月28日表示，遵照总统普拉博沃的指示，新首都建设已进入第二阶段，施工重点转向立法与司法机关办公楼及相关配套设施。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T13:40:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/indonesia-nusantara-enters-second-phase-732b2c",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-regulator-eases-insurer-investment-review-cee4e4",
+      "title": "金管会拟准寿险全资子公司投资公建免逐案审查",
+      "description": "台湾金融监督管理委员会（金管会）拟新增保险相关事业类别，允许保险业设立由其全资持有的专责投资子公司，投资公共建设和社会福利事业。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T13:36:10+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/taiwan-regulator-eases-insurer-investment-review-cee4e4",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -510,27 +731,6 @@
       "sources": []
     },
     {
-      "id": "ai-hackers-payment-account-theft-6830f5",
-      "title": "黑客借AI入侵银企直连系统致个别企业资金被盗",
-      "description": "黑客利用AI工具入侵企业ERP、OA等办公和财务系统，篡改程序并伪造付款指令，经银企直连接口向银行发起转账，已有企业账户资金被盗。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T12:52:42.679965+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-26",
-      "url": "https://kaopu.news/story/2026-12-26/ai-hackers-payment-account-theft-6830f5",
-      "reference": [
-        "财新",
-        "联合早报",
-        "德国之声",
-        "中央通訊社"
-      ],
-      "section": "ai",
-      "sourceCount": 11,
-      "sources": []
-    },
-    {
       "id": "china-energy-agency-standardizes-grid-connection-b2ec70",
       "title": "国家能源局统一四类电力新业态并网规则",
       "description": "中国国家能源局发布《电力领域新业态并网技术经济规范（暂行）》，为源网荷储一体化、绿电直连、智能微电网以及新能源接入增量配电网制定统一的并网运行要求。",
@@ -691,24 +891,6 @@
         "联合早报"
       ],
       "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-aid-expands-cuba-solar-projects-5369c2",
-      "title": "中国援助推动古巴太阳能项目扩容",
-      "description": "中国通过债务减免、财政援助和太阳能项目支持古巴。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T12:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/china-aid-expands-cuba-solar-projects-5369c2",
-      "reference": [
-        "德国之声"
-      ],
-      "section": "china",
       "sourceCount": 1,
       "sources": []
     },
@@ -1307,25 +1489,6 @@
       "sources": []
     },
     {
-      "id": "shenzhen-exchange-launches-chinext-market-making-fb8326",
-      "title": "深交所正式启动创业板股票做市交易业务",
-      "description": "深圳证券交易所正式发布并实施创业板股票做市交易业务细则及配套指南，创业板做市交易业务启动。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T10:26:49.426081+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/shenzhen-exchange-launches-chinext-market-making-fb8326",
-      "reference": [
-        "澎湃新闻",
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "cuba-severs-diplomatic-ties-us-552ebd",
       "title": "古巴政府宣布断绝与美国外交关系",
       "description": "古巴外长罗德里格斯12月28日在哈瓦那宣布，政府将与美国断绝外交关系，要求美方外交人员离境，并暂停接收美国遣返古巴移民的航班。",
@@ -1475,6 +1638,26 @@
       ],
       "section": "asia",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "harry-potter-series-draws-record-audience-22e395",
+      "title": "《哈利·波特》剧版三天吸引4680万观众",
+      "description": "HBO剧版《哈利·波特与魔法石》于12月25日在HBO及HBO Max上线，首播三天全球观众达4680万，创下两平台首播纪录。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T10:03:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/harry-potter-series-draws-record-audience-22e395",
+      "reference": [
+        "第一财经",
+        "英国广播公司",
+        "澎湃新闻"
+      ],
+      "section": "culture",
+      "sourceCount": 4,
       "sources": []
     },
     {
@@ -1764,60 +1947,6 @@
       "sources": []
     },
     {
-      "id": "china-provinces-unveil-waterway-investment-plans-328923",
-      "title": "多省公布千亿级水运建设投资计划",
-      "description": "四川、山东、湖北、河南等地陆续公布“十五五”及相关水运建设安排，计划投资从数百亿元到两千亿元以上，项目涉及内河航道、船闸枢纽和港口建设。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T08:25:49.973900+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/china-provinces-unveil-waterway-investment-plans-328923",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "us-treasury-auctions-183-billion-notes-91f814",
-      "title": "美国财政部年末拍卖1830亿美元国债",
-      "description": "美国财政部年末安排合计1830亿美元国债发行：美东时间12月28日完成690亿美元两年期和700亿美元五年期拍卖，12月29日13时还将拍卖440亿美元七年期国债。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T08:22:49.974363+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/us-treasury-auctions-183-billion-notes-91f814",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "wanchen-group-proposed-fine-disclosure-violations-4c9928",
-      "title": "万辰集团及三名责任人涉信披违规拟被罚530万元",
-      "description": "万辰集团近日披露，福建证监局已就公司涉嫌未及时披露超额关联交易及两笔合计7000万元的额外收益，出具《行政处罚事先告知书》，拟对公司及三名相关责任人合计罚款530万元。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T08:19:46.131885+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/wanchen-group-proposed-fine-disclosure-violations-4c9928",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "malaysia-ministry-form-six-students-allowance-c52c87",
       "title": "马来西亚教育部将向逾10万中六生发放津贴",
       "description": "马来西亚教育部将从2027年1月25日起，向全国10万8195名中六生发放生活津贴。",
@@ -1854,24 +1983,6 @@
       "sources": []
     },
     {
-      "id": "indonesia-plans-middle-income-mortgage-scheme-11da29",
-      "title": "印尼拟明年推出中等收入首购房贷计划",
-      "description": "印尼经济统筹部长艾尔朗加向记者表示，政府拟最早于2027年1月启动面向中等收入家庭的住房贷款计划。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T07:28:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/indonesia-plans-middle-income-mortgage-scheme-11da29",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "trump-meet-shield-americas-leaders-75cf24",
       "title": "特朗普将于棕榈滩会见美洲之盾国家领导人",
       "description": "美国白宫宣布，特朗普定于12月29日美国东部时间18时30分在佛罗里达州棕榈滩与“美洲之盾”成员国领导人会面，之后将与他们共进晚餐。",
@@ -1886,42 +1997,6 @@
         "澎湃新闻"
       ],
       "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "taiwan-labor-ministry-proposes-50000-wage-threshold-0f9394",
-      "title": "台湾劳动部拟将职位薪资揭示门槛调至5万元",
-      "description": "台湾劳动部预告修订《就业服务法》第5条，拟以主计总处公布的最近年度薪资统计设定月薪揭示基准，取代现行经常性薪资低于4万元的固定门槛。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T07:15:54+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/taiwan-labor-ministry-proposes-50000-wage-threshold-0f9394",
-      "reference": [
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "taiwan-consumers-expect-cpi-at-least-two-percent-ba29c1",
-      "title": "中研院调查逾六成受访者预期一年后CPI年增至少2%",
-      "description": "台湾中研院经济所公布消费者预期调查结果，超过六成受访者认为一年后消费者物价指数（CPI）年增率将达到2%或以上。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T07:08:33+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/taiwan-consumers-expect-cpi-at-least-two-percent-ba29c1",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
@@ -2014,24 +2089,6 @@
         "世界日报"
       ],
       "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "militants-ambush-kamjong-seven-killed-two-injured-1876eb",
-      "title": "武装分子伏击曼尼普尔邦卡姜地区一行人致7死2伤",
-      "description": "28日，武装分子在印度曼尼普尔邦卡姜地区伏击一行人，造成7人死亡、2人受伤，遇袭者中包括一名学生领袖。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T06:34:35+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/militants-ambush-kamjong-seven-killed-two-injured-1876eb",
-      "reference": [
-        "法广"
-      ],
-      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
@@ -3103,24 +3160,6 @@
       "occurredAt": "",
       "publishedAt": "2026-12-28",
       "url": "https://kaopu.news/story/2026-12-28/democratic-doctors-expand-medicare-access-256fc2",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "us-colleges-campus-closures-mergers-927ca5",
-      "title": "美国多所高校公布校区关停重整安排",
-      "description": "美国多所高校因适龄大学生人口减少、教育成本上升及国际学生人数下降，公布关闭校区、停止办学或合并重整计划。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-28T16:47:52+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-28",
-      "url": "https://kaopu.news/story/2026-12-28/us-colleges-campus-closures-mergers-927ca5",
       "reference": [
         "世界日报"
       ],
@@ -4234,24 +4273,6 @@
       "sources": []
     },
     {
-      "id": "2026-seven-science-discoveries-27ce6d",
-      "title": "科学团队公布2026年多领域新发现",
-      "description": "2026年公布的科学成果涉及物种分类、考古、太空探索、粒子物理和地球科学。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-26T05:21:50+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/2026-seven-science-discoveries-27ce6d",
-      "reference": [
-        "英国广播公司"
-      ],
-      "section": "tech",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "gen-z-kpop-fans-drive-us-cd-revival-27ad6b",
       "title": "Z世代与K-pop粉丝推动美国CD销量回升",
       "description": "美国CD市场在流媒体占主导的背景下回升，Z世代消费者和K-pop粉丝购买实体专辑及收藏周边，成为销量增长的重要推力。",
@@ -4284,24 +4305,6 @@
         "中央通訊社"
       ],
       "section": "sports",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "pope-leo-xiv-urges-human-centered-technology-758eae",
-      "title": "教宗良十四世强调科技发展应以人为本",
-      "description": "教宗良十四世与英国国王查尔斯三世在耶诞节分别发表文告和年度演说，谈及科技发展的风险，强调技术进步不应忽视人的价值与同理心。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-26T02:56:21+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-26",
-      "url": "https://kaopu.news/story/2026-12-26/pope-leo-xiv-urges-human-centered-technology-758eae",
-      "reference": [
-        "公视"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -4707,24 +4710,6 @@
       "url": "https://kaopu.news/story/2026-12-22/christies-auction-nazi-looted-siena-paintings-4412de",
       "reference": [
         "东亚日报"
-      ],
-      "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "publishers-reject-free-ai-training-data-30404d",
-      "title": "三家出版社负责人共同发表声明谈AI冲击出版业",
-      "description": "远流出版、大块出版和时报出版负责人共同发表声明，称人工智能正在改变出版内容的生产方式、商业模式及知识产权安排；出版业和作者则担心，政府建立主权AI语料库之际出现的希望出版界无偿授权AI训练语料的声音，会严重影响出版业的收益机制。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-21T12:55:23+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-21",
-      "url": "https://kaopu.news/story/2026-12-21/publishers-reject-free-ai-training-data-30404d",
-      "reference": [
-        "公视"
       ],
       "section": "culture",
       "sourceCount": 1,
