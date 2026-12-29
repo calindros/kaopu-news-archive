@@ -1,11 +1,149 @@
 {
   "details": {
     "date": "2026-12-29",
-    "timestamp": 1798565970,
+    "timestamp": 1798580507,
     "totalPages": 1,
-    "total": 266
+    "total": 265
   },
   "stories": [
+    {
+      "id": "new-york-listeria-surge-probe-e5fa6a",
+      "title": "纽约市李斯特菌感染病例增逾七成",
+      "description": "纽约市卫生部门通报，2026年8月1日至12月29日，全市报告38例李斯特菌感染，较去年同期的22例增加逾七成；死亡人数从1人升至11人。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T21:21:52+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/new-york-listeria-surge-probe-e5fa6a",
+      "reference": [
+        "星岛日报美国版",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "hacker-steals-google-gemini-model-code-99a9ef",
+      "title": "黑客窃取谷歌两款Gemini模型代码副本",
+      "description": "谷歌表示，一名黑客利用涉及员工登录凭证的漏洞，侵入托管Gemini模型的云端测试环境，并于2026年12月24日至25日取得Gemini 4 Hydrogen和Gemini 4 Carbon两款模型的代码副本。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T21:08:46+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/hacker-steals-google-gemini-model-code-99a9ef",
+      "reference": [
+        "中央通訊社",
+        "世界日报"
+      ],
+      "section": "ai",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "trump-cuba-threat-liberation-claim-9d4d31",
+      "title": "英法在安理会表示不支持美国空袭古巴",
+      "description": "美国空袭古巴哈瓦那港军事设施后的次日，联合国安理会举行紧急会议。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T21:07:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-27",
+      "url": "https://kaopu.news/story/2026-12-27/trump-cuba-threat-liberation-claim-9d4d31",
+      "reference": [
+        "法广",
+        "联合早报",
+        "朝鲜日报",
+        "英国广播公司"
+      ],
+      "section": "us",
+      "sourceCount": 261,
+      "sources": []
+    },
+    {
+      "id": "spacex-seeks-approval-605-lunar-satellites-54d2b5",
+      "title": "SpaceX申请部署605枚卫星建设月球通信网络",
+      "description": "SpaceX于12月28日向美国联邦通信委员会提交申请，寻求部署605枚卫星，建设名为Lunarlink的月球及地月空间通信网络。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T20:55:20+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/spacex-seeks-approval-605-lunar-satellites-54d2b5",
+      "reference": [
+        "中央通訊社",
+        "世界日报"
+      ],
+      "section": "tech",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "astronauts-spacewalk-iss-cooling-pump-repair-1a9c86",
+      "title": "美加宇航员完成国际空间站冷却泵更换",
+      "description": "美国国家航空航天局（NASA）宇航员阿尼尔·梅农与加拿大太空总署宇航员约书亚·库特里克于12月29日完成国际空间站故障冷却泵的更换。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T20:32:31+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-25",
+      "url": "https://kaopu.news/story/2026-12-25/astronauts-spacewalk-iss-cooling-pump-repair-1a9c86",
+      "reference": [
+        "中央通訊社",
+        "英国广播公司",
+        "联合早报",
+        "法广"
+      ],
+      "section": "tech",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "anthropic-book-scanning-destruction-debate-a9c8dc",
+      "title": "诉讼文件披露Meta拆解扫描123万本书",
+      "description": "2026年11月提交旧金山联邦法院的一份诉讼文件显示，Meta的Project Vellum截至当年8月已扫描123万本书，作业流程包括拆掉书脊。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T19:49:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/anthropic-book-scanning-destruction-debate-a9c8dc",
+      "reference": [
+        "金融时报",
+        "世界日报",
+        "星岛日报美国版"
+      ],
+      "section": "ai",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "us-house-ai-regulation-hearing-564f34",
+      "title": "美众院委员会将举行人工智能监管听证会",
+      "description": "美国众议院能源和商务委员会定于2027年2月9日举行人工智能监管听证会，五家科技公司的首席执行官预计将作证。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T19:48:42+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/us-house-ai-regulation-hearing-564f34",
+      "reference": [
+        "中央通訊社",
+        "世界日报"
+      ],
+      "section": "ai",
+      "sourceCount": 2,
+      "sources": []
+    },
     {
       "id": "ai-companies-buy-books-scan-copyright-dispute-739cec",
       "title": "开发者以MITNC拒绝Anthropic使用代码",
@@ -42,27 +180,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "trump-cuba-threat-liberation-claim-9d4d31",
-      "title": "美军空袭哈瓦那港古巴宣布与美国断交",
-      "description": "美国军方于美东时间12月28日凌晨约2时空袭古巴首都哈瓦那港的军事设施及海军造船厂。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T18:16:40+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-27",
-      "url": "https://kaopu.news/story/2026-12-27/trump-cuba-threat-liberation-claim-9d4d31",
-      "reference": [
-        "法广",
-        "联合早报",
-        "朝鲜日报",
-        "英国广播公司"
-      ],
-      "section": "us",
-      "sourceCount": 257,
       "sources": []
     },
     {
@@ -466,26 +583,6 @@
       ],
       "section": "us",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "anthropic-book-scanning-destruction-debate-a9c8dc",
-      "title": "Meta被诉拆书训练AI已扫描123万本书",
-      "description": "Meta用于AI训练的“羊皮纸计划”截至2026年8月已扫描123万本书。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T14:00:50+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/anthropic-book-scanning-destruction-debate-a9c8dc",
-      "reference": [
-        "金融时报",
-        "世界日报",
-        "星岛日报美国版"
-      ],
-      "section": "ai",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -1561,24 +1658,6 @@
       "occurredAt": "",
       "publishedAt": "2026-12-29",
       "url": "https://kaopu.news/story/2026-12-29/new-york-flatiron-settlement-student-refunds-8323f9",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "new-york-listeria-surge-probe-e5fa6a",
-      "title": "纽约市卫生官员调查李斯特菌病例死亡激增原因",
-      "description": "纽约市卫生官员正调查李斯特菌感染病例和死亡人数大幅上升的原因。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/new-york-listeria-surge-probe-e5fa6a",
       "reference": [
         "星岛日报美国版"
       ],
@@ -3317,24 +3396,6 @@
       "sources": []
     },
     {
-      "id": "democratic-doctors-expand-medicare-access-256fc2",
-      "title": "民主党新科医师议员将推动扩大联邦医保覆盖",
-      "description": "一批民主党医师出身的新科国会议员计划在1月3日上任后，把扩大联邦医疗保险（Medicare）参保范围、反驳美国卫生部长小罗伯特·F·肯尼迪的反疫苗论述列为优先事项。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-28T17:03:53+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-28",
-      "url": "https://kaopu.news/story/2026-12-28/democratic-doctors-expand-medicare-access-256fc2",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "greater-toronto-residents-borrow-daily-expenses-df1c90",
       "title": "大多区逾半居民借贷应付日常开支",
       "description": "YNCU委托Angus Reid开展的调查发现，大多伦多地区超过半数受访者过去半年曾借助信贷或借款支付日常费用。",
@@ -3848,26 +3909,6 @@
       "sources": []
     },
     {
-      "id": "apollo-8-china-nuclear-test-flash-e7d6e3",
-      "title": "AI找到阿波罗8号疑拍中国氢弹试爆照片",
-      "description": "《纽约时报》报道，Anthropic研究员尼塔尔尚·拉吉库马尔使用该公司的Opus 5.6模型搜索太空拍摄的核试影像，找到阿波罗8号返航途中拍下的三张连续照片。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-28T06:11:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-25",
-      "url": "https://kaopu.news/story/2026-12-25/apollo-8-china-nuclear-test-flash-e7d6e3",
-      "reference": [
-        "中央通訊社",
-        "世界日报",
-        "朝鲜日报"
-      ],
-      "section": "ai",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "japan-plans-tech-transfer-reporting-rules-4e6ce2",
       "title": "日本经产省拟要求重要技术对外提供前报备",
       "description": "日本经济产业省正研究建立事前报备制度，拟要求民营企业等在向海外企业提供重要技术前向政府申报。",
@@ -3900,24 +3941,6 @@
         "澎湃新闻"
       ],
       "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-finds-windows-ai-development-trojan-937076",
-      "title": "中国发现针对AI开发环境的Windows木马",
-      "description": "中国国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室近日依托国家计算机病毒协同分析平台，在中国境内发现一款针对 Windows 人工智能开发环境的木马。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-28T04:53:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-28",
-      "url": "https://kaopu.news/story/2026-12-28/china-finds-windows-ai-development-trojan-937076",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "ai",
       "sourceCount": 1,
       "sources": []
     },
@@ -4084,27 +4107,6 @@
       "sources": []
     },
     {
-      "id": "astronauts-spacewalk-iss-cooling-pump-repair-1a9c86",
-      "title": "梅农与库特里克出舱继续维修空间站冷却泵",
-      "description": "美国国家航空航天局（NASA）宇航员阿尼尔·梅农与加拿大太空总署宇航员约书亚·库特里克于美东时间12月27日上午7时30分前不久离开国际空间站，执行第二次舱外维修任务，继续处理故障冷却泵。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-27T14:32:10+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-25",
-      "url": "https://kaopu.news/story/2026-12-25/astronauts-spacewalk-iss-cooling-pump-repair-1a9c86",
-      "reference": [
-        "中央通訊社",
-        "英国广播公司",
-        "联合早报",
-        "法广"
-      ],
-      "section": "tech",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
       "id": "chu-bong-foo-cangjie-inventor-dies-fc0bb6",
       "title": "仓颉输入法发明人朱邦复离世享年89岁",
       "description": "朱邦复工作室公告称，仓颉输入法发明人朱邦复于2026年12月25日凌晨3时55分离世，享年89岁。",
@@ -4232,24 +4234,6 @@
         "星岛日报加拿大版"
       ],
       "section": "culture",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "food-networks-drive-brucellosis-spread-5aa56c",
-      "title": "研究发现农食流通推动布病跨区域传播",
-      "description": "苏州大学癌症研究院周哲敏团队联合中国疾病预防控制中心传染病预防控制所等机构的一项研究显示，中国布鲁氏菌病的传播正从传统牧区相关模式，转向与全国农食流通网络相连的跨区域扩散。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-26T12:43:44.029604+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-26",
-      "url": "https://kaopu.news/story/2026-12-26/food-networks-drive-brucellosis-spread-5aa56c",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "tech",
       "sourceCount": 1,
       "sources": []
     },
