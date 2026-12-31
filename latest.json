@@ -1,11 +1,169 @@
 {
   "details": {
     "date": "2026-12-31",
-    "timestamp": 1798680118,
+    "timestamp": 1798687034,
     "totalPages": 1,
-    "total": 270
+    "total": 271
   },
   "stories": [
+    {
+      "id": "moore-threads-launches-s6000-computing-solution-764b2b",
+      "title": "摩尔线程发布新一代GPU及十万卡集群方案",
+      "description": "摩尔线程在MUSA开发者大会发布新一代GPU、配套智算产品和夸娥（KUAE）3.0十万卡级集群方案。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T02:09:15.431126+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/moore-threads-launches-s6000-computing-solution-764b2b",
+      "reference": [
+        "澎湃新闻",
+        "财新",
+        "第一财经",
+        "联合早报"
+      ],
+      "section": "tech",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "china-december-manufacturing-pmi-contraction-8041a8",
+      "title": "中国12月制造业PMI微升但仍处收缩区间",
+      "description": "中国国家统计局服务业调查中心与中国物流与采购联合会12月31日公布的数据显示，12月制造业采购经理指数（PMI）为49.5%，比上月上升0.1个百分点。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T02:06:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-31",
+      "url": "https://kaopu.news/story/2026-12-31/china-december-manufacturing-pmi-contraction-8041a8",
+      "reference": [
+        "澎湃新闻",
+        "第一财经",
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "trump-weighs-renewed-iran-strike-93346a",
+      "title": "美媒称特朗普考虑重启对伊朗大规模打击",
+      "description": "据《纽约时报》和Axios报道，美国政府高层12月30日在特朗普位于佛罗里达州的海湖庄园讨论对伊朗采取的选项。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T02:01:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-31",
+      "url": "https://kaopu.news/story/2026-12-31/trump-weighs-renewed-iran-strike-93346a",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "us-measles-cases-reach-9934-23-deaths-9c564d",
+      "title": "美国麻疹确诊病例升至9934例并造成23人死亡",
+      "description": "美国疾病控制与预防中心（CDC）截至2026年12月28日的数据显示，美国今年累计确诊麻疹病例9934例，死亡23人。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T02:00:47+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-31",
+      "url": "https://kaopu.news/story/2026-12-31/us-measles-cases-reach-9934-23-deaths-9c564d",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "graves-ai-accusations-journal-removes-work-13e604",
+      "title": "澳大利亚作家被指用AI创作；期刊将撤下一名未具名作家作品",
+      "description": "澳大利亚作家凯勒姆·格雷夫斯被指使用生成式人工智能创作。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T01:44:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-31",
+      "url": "https://kaopu.news/story/2026-12-31/graves-ai-accusations-journal-removes-work-13e604",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "tan-qindong-dies-aged-47-808082",
+      "title": "质疑鸿茅药酒遭跨省抓捕的谭秦东病逝",
+      "description": "医生谭秦东于12月28日去世，终年47岁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T01:38:32+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/tan-qindong-dies-aged-47-808082",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "英国广播公司",
+        "加拿大国际广播电台"
+      ],
+      "section": "life",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "anwar-khaled-deputy-pm-offer-rejected-e68af9",
+      "title": "巫统认定安华改组违元首谕令交特大定立场",
+      "description": "马来西亚巫统最高理事会认为，首相安华近期的内阁人事调整不符合国家元首苏丹依布拉欣要求维持政府现状的谕令，并决定由特别代表大会确定巫统的最终立场及后续政治方向。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T01:27:06+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/anwar-khaled-deputy-pm-offer-rejected-e68af9",
+      "reference": [
+        "联合早报",
+        "当今大马",
+        "法广",
+        "财新"
+      ],
+      "section": "asia",
+      "sourceCount": 46,
+      "sources": []
+    },
+    {
+      "id": "us-china-extend-trade-truce-july-2027-e84805",
+      "title": "中美经贸团队将吉隆坡安排延期至2027年7月",
+      "description": "中美经贸团队同意将《中美吉隆坡经贸磋商联合安排》相关安排延长六个月，原定2027年1月10日届满的期限改至2027年7月10日。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T01:26:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-23",
+      "url": "https://kaopu.news/story/2026-12-23/us-china-extend-trade-truce-july-2027-e84805",
+      "reference": [
+        "世界日报",
+        "联合早报",
+        "纽约时报",
+        "朝鲜日报"
+      ],
+      "section": "china",
+      "sourceCount": 32,
+      "sources": []
+    },
     {
       "id": "southern-california-storms-may-disrupt-pasadena-rose-parade-363fa5",
       "title": "巴沙迪那玫瑰花车游行因风暴首次延期",
@@ -41,6 +199,61 @@
       ],
       "section": "china",
       "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "yuan-central-parity-breaks-6-7-four-year-high-cef721",
+      "title": "人民币对美元中间价调升至6.6988",
+      "description": "12月31日，中国人民银行将人民币对美元中间价设为6.6988，较前一交易日上调10个基点；12月30日的报价为6.6998。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T01:19:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-30",
+      "url": "https://kaopu.news/story/2026-12-30/yuan-central-parity-breaks-6-7-four-year-high-cef721",
+      "reference": [
+        "澎湃新闻",
+        "联合早报"
+      ],
+      "section": "business",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "tuberculosis-free-community-faces-gaps-298d8f",
+      "title": "无结核社区建设仍受多项短板制约",
+      "description": "无结核社区建设已逐渐成为中国结核病防控主流思路。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T01:07:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-31",
+      "url": "https://kaopu.news/story/2026-12-31/tuberculosis-free-community-faces-gaps-298d8f",
+      "reference": [
+        "财新"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "california-court-rejects-social-media-law-challenge-93babb",
+      "title": "加州法院驳回社媒巨头阻止儿童安全法请求",
+      "description": "美国加州圣何塞联邦地区法院驳回谷歌、Meta和TikTok阻止一项儿童社交媒体安全法生效的请求。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T01:06:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-31",
+      "url": "https://kaopu.news/story/2026-12-31/california-court-rejects-social-media-law-challenge-93babb",
+      "reference": [
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -82,6 +295,26 @@
       ],
       "section": "ai",
       "sourceCount": 21,
+      "sources": []
+    },
+    {
+      "id": "cuba-detains-seven-dissidents-after-us-strike-0dac77",
+      "title": "美军空袭哈瓦那后古巴被曝拘捕三名异议人士",
+      "description": "美军于12月28日清晨轰炸哈瓦那军事设施后，古巴当局加强内部管控并拘捕异议人士。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T00:58:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-30",
+      "url": "https://kaopu.news/story/2026-12-30/cuba-detains-seven-dissidents-after-us-strike-0dac77",
+      "reference": [
+        "法广",
+        "公视",
+        "朝鲜日报"
+      ],
+      "section": "world",
+      "sourceCount": 3,
       "sources": []
     },
     {
@@ -140,6 +373,26 @@
       ],
       "section": "ai",
       "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "fico-putin-urges-ceasefires-prisoner-swaps-c8a537",
+      "title": "俄乌在跨年停火前各交换350名战俘",
+      "description": "俄罗斯与乌克兰在美国斡旋下于12月30日在白俄罗斯边境各交换350名战俘，这是本轮分批换俘的第三波。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T00:45:23+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/fico-putin-urges-ceasefires-prisoner-swaps-c8a537",
+      "reference": [
+        "联合早报",
+        "法广",
+        "公视"
+      ],
+      "section": "world",
+      "sourceCount": 6,
       "sources": []
     },
     {
@@ -414,8 +667,8 @@
     },
     {
       "id": "trump-cuba-threat-liberation-claim-9d4d31",
-      "title": "美国空袭哈瓦那军事设施遭国内外批评",
-      "description": "美国军方12月28日空袭古巴首都哈瓦那的军事设施和海军造船厂。",
+      "title": "美国空袭哈瓦那港军事设施引发国际谴责",
+      "description": "美国于2026年12月28日空袭古巴首都哈瓦那港附近的军事设施和海军造船厂。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -430,7 +683,7 @@
         "英国广播公司"
       ],
       "section": "us",
-      "sourceCount": 319,
+      "sourceCount": 320,
       "sources": []
     },
     {
@@ -469,25 +722,6 @@
       ],
       "section": "china",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "fico-putin-urges-ceasefires-prisoner-swaps-c8a537",
-      "title": "俄乌在美国斡旋下各交换350名战俘",
-      "description": "俄罗斯与乌克兰在美国斡旋下完成一轮战俘交换，双方各有350人获释。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T23:33:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/fico-putin-urges-ceasefires-prisoner-swaps-c8a537",
-      "reference": [
-        "联合早报",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 5,
       "sources": []
     },
     {
@@ -713,27 +947,6 @@
       "sources": []
     },
     {
-      "id": "tan-qindong-dies-aged-47-808082",
-      "title": "曾因质疑鸿茅药酒被捕医生谭秦东病逝",
-      "description": "曾因质疑鸿茅药酒而被跨省抓捕的医生谭秦东，12月28日因病去世，终年47岁。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T20:48:15.927000+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/tan-qindong-dies-aged-47-808082",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "英国广播公司",
-        "加拿大国际广播电台"
-      ],
-      "section": "life",
-      "sourceCount": 7,
-      "sources": []
-    },
-    {
       "id": "finn-slough-residents-raise-shops-flood-cda3f2",
       "title": "列治文芬恩斯劳居民抬升店铺半米防洪",
       "description": "列治文南部历史渔村芬恩斯劳的部分居民今年不得不抬高房屋和店铺避洪。",
@@ -805,27 +1018,6 @@
       ],
       "section": "us",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "anwar-khaled-deputy-pm-offer-rejected-e68af9",
-      "title": "巫统最高理事会决定由特大定政治方向",
-      "description": "马来西亚巫统最高理事会12月30日晚决定，将该党对安华内阁改组的最终立场及后续政治方向交由2027年1月9日举行的特别代表大会决定。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T17:01:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-23",
-      "url": "https://kaopu.news/story/2026-12-23/anwar-khaled-deputy-pm-offer-rejected-e68af9",
-      "reference": [
-        "联合早报",
-        "当今大马",
-        "法广",
-        "财新"
-      ],
-      "section": "asia",
-      "sourceCount": 45,
       "sources": []
     },
     {
@@ -2265,24 +2457,6 @@
       "sources": []
     },
     {
-      "id": "wwa-finds-19-extreme-events-climate-linked-c431a3",
-      "title": "世界气候归因组织发现19起极端事件与气候变化有关",
-      "description": "世界气候归因组织（WWA）12月29日发布年度分析称，其研究的2026年24起极端气候事件中，19起与气候变化有关。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T10:31:33+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/wwa-finds-19-extreme-events-climate-linked-c431a3",
-      "reference": [
-        "公视"
-      ],
-      "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "china-media-criticize-anthropic-ed5285",
       "title": "中国媒体一周内接连批评Anthropic",
       "description": "中国多家媒体近日接连发文批评美国人工智能公司Anthropic，评论中出现“科技为恶”“赛博独裁”和“人类公敌”等说法。",
@@ -2616,24 +2790,6 @@
       ],
       "section": "culture",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "china-energy-agency-pumped-storage-policy-0add8d",
-      "title": "国家能源局明确抽水蓄能长时发展目标",
-      "description": "国家能源局近日发布《关于进一步推动抽水蓄能高质量发展的指导意见》，明确抽水蓄能作为长时储能调节电源的发展定位，并提出分阶段目标。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T09:07:07.159704+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/china-energy-agency-pumped-storage-policy-0add8d",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "business",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -3005,26 +3161,6 @@
       "sources": []
     },
     {
-      "id": "china-seeks-comments-waste-carbon-mineralization-3df99f",
-      "title": "成功大学团队研发固碳再生混凝土用于抗震加固",
-      "description": "国立成功大学研究团队经过20年研发，将拆除混凝土转化为再生工程材料，并结合二氧化碳矿化处理改善材料品质、实现固碳。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T07:21:35+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/china-seeks-comments-waste-carbon-mineralization-3df99f",
-      "reference": [
-        "澎湃新闻",
-        "中央通訊社",
-        "公视"
-      ],
-      "section": "china",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "cai-fangliang-resigns-feihe-president-b9a764",
       "title": "蔡方良因身体原因辞去飞鹤总裁职务",
       "description": "中国飞鹤12月30日公告称，57岁的蔡方良因个人身体原因辞去总裁职务，继续担任执行董事，并出任集团战略顾问。",
@@ -3375,42 +3511,6 @@
       "sources": []
     },
     {
-      "id": "oakland-jury-convicts-duong-bribery-f1de06",
-      "title": "陪审团裁定杨子忠等四人多项重罪成立",
-      "description": "陪审团于12月22日裁定杨子忠、其子杨英雄、前市长盛桃及盛桃前伴侣琼斯犯有共谋、行贿等多项重罪。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T06:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/oakland-jury-convicts-duong-bribery-f1de06",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "supreme-court-blocks-trump-birthright-citizenship-order-69fb4c",
-      "title": "美国最高法院推翻特朗普取消出生公民权令",
-      "description": "美国最高法院6月29日在“特朗普诉芭芭拉案”中以6比3推翻特朗普取消出生公民权的行政令，认定总统不能通过行政命令排除第14修正案对在美国出生者公民权的保障。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T06:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/supreme-court-blocks-trump-birthright-citizenship-order-69fb4c",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "trump-backs-huang-nvidia-return-3350d6",
       "title": "特朗普公开支持黄仁勋重返英伟达",
       "description": "黄仁勋与新加坡人工智能公司Megaspeed前高层黄乐的婚外情被媒体曝出后，于11月12日辞去英伟达首席执行官、总裁和董事职务，由首席财务官柯蕾丝（Colette Kress）暂代首席执行官。",
@@ -3572,24 +3672,6 @@
         "澎湃新闻"
       ],
       "section": "tech",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-health-commission-launches-oral-health-plan-1db8f5",
-      "title": "国家卫健委发布“十五五”健康口腔行动方案",
-      "description": "国家卫生健康委发布《关于“十五五”时期开展健康口腔行动的通知》和《“十五五”时期健康口腔行动方案》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T03:08:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/china-health-commission-launches-oral-health-plan-1db8f5",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "life",
       "sourceCount": 1,
       "sources": []
     },
@@ -3965,47 +4047,6 @@
       ],
       "section": "tech",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "ant-lingbo-raises-60-billion-yuan-f561c6",
-      "title": "蚂蚁灵波完成60亿元A轮融资",
-      "description": "蚂蚁集团旗下具身智能企业蚂蚁灵波科技12月29日宣布完成60亿元人民币A轮融资，超过20家产业和财务投资机构参与，蚂蚁集团继续参投。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T11:56:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/ant-lingbo-raises-60-billion-yuan-f561c6",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "财新"
-      ],
-      "section": "ai",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "moore-threads-launches-s6000-computing-solution-764b2b",
-      "title": "摩尔线程推出夸娥3.0十万卡级集群方案",
-      "description": "摩尔线程12月29日在北京举行的MUSA开发者大会上发布旗舰级数据中心GPU MTT S6000，并推出配套服务器、超节点及夸娥（KUAE）3.0十万卡级智算集群方案。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-29T11:55:41.992684+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/moore-threads-launches-s6000-computing-solution-764b2b",
-      "reference": [
-        "澎湃新闻",
-        "财新",
-        "第一财经",
-        "联合早报"
-      ],
-      "section": "tech",
-      "sourceCount": 6,
       "sources": []
     },
     {
@@ -4786,24 +4827,6 @@
         "韩国国际广播电台"
       ],
       "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "cyndi-wang-studio-demands-ai-content-removal-359e28",
-      "title": "王心凌工作室要求删除AI不当合成内容",
-      "description": "王心凌工作室12月23日发布声明，要求利用人工智能生成王心凌不当亲密影像的制作者、发布者和传播者立即停止相关行为，并删除、下架内容。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-24T03:32:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-24",
-      "url": "https://kaopu.news/story/2026-12-24/cyndi-wang-studio-demands-ai-content-removal-359e28",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "culture",
       "sourceCount": 1,
       "sources": []
     },
