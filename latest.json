@@ -1,11 +1,213 @@
 {
   "details": {
     "date": "2026-12-31",
-    "timestamp": 1798674331,
+    "timestamp": 1798680118,
     "totalPages": 1,
-    "total": 271
+    "total": 270
   },
   "stories": [
+    {
+      "id": "guterres-end-decade-un-chief-1f92c7",
+      "title": "古特雷斯将结束十年联合国秘书长任期",
+      "description": "联合国秘书长安东尼奥·古特雷斯将于12月31日结束十年任期。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T00:09:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-31",
+      "url": "https://kaopu.news/story/2026-12-31/guterres-end-decade-un-chief-1f92c7",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "lee-jae-myung-pushes-agency-relocation-df6945",
+      "title": "李在明称将顶住反对推进174个机构地方搬迁",
+      "description": "韩国政府12月23日公布第二批地方搬迁计划，涉及174个机构，其中包括将韩国银行迁至世宗。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T00:07:50+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/lee-jae-myung-pushes-agency-relocation-df6945",
+      "reference": [
+        "东亚日报",
+        "韩国国际广播电台",
+        "朝鲜日报"
+      ],
+      "section": "asia",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "kim-links-us-ties-to-nuclear-status-8ec133",
+      "title": "金正恩重申拥核并为改善朝美关系设条件",
+      "description": "朝鲜最高领导人金正恩29日在平壤举行的最高人民会议上发表施政演说，重申朝鲜不会放弃核武，并提出改善朝美关系的前提：美国须尊重朝鲜的核武国家地位，撤销对朝敌视政策；若美国继续采取对抗立场，朝鲜将作出相应回应。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T00:07:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-30",
+      "url": "https://kaopu.news/story/2026-12-30/kim-links-us-ties-to-nuclear-status-8ec133",
+      "reference": [
+        "联合早报",
+        "韩国国际广播电台",
+        "法广",
+        "财新"
+      ],
+      "section": "asia",
+      "sourceCount": 11,
+      "sources": []
+    },
+    {
+      "id": "hacker-steals-google-gemini-model-code-99a9ef",
+      "title": "谷歌两款Gemini模型代码被黑客窃取",
+      "description": "谷歌披露，身份不明的黑客于12月24日至25日侵入用于测试Gemini模型的独立云端环境，并复制了Gemini 4 Hydrogen和Gemini 4 Carbon两款模型的代码。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T00:07:09+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/hacker-steals-google-gemini-model-code-99a9ef",
+      "reference": [
+        "中央通訊社",
+        "世界日报",
+        "SBS",
+        "财新"
+      ],
+      "section": "ai",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "trump-cuba-threat-liberation-claim-9d4d31",
+      "title": "美国空袭哈瓦那军事设施遭国内外批评",
+      "description": "美国军方12月28日空袭古巴首都哈瓦那的军事设施和海军造船厂。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T00:06:52+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-27",
+      "url": "https://kaopu.news/story/2026-12-27/trump-cuba-threat-liberation-claim-9d4d31",
+      "reference": [
+        "法广",
+        "联合早报",
+        "朝鲜日报",
+        "英国广播公司"
+      ],
+      "section": "us",
+      "sourceCount": 319,
+      "sources": []
+    },
+    {
+      "id": "ai-hackers-payment-account-theft-6830f5",
+      "title": "黑客借助AI攻击多家企业银企直联系统致资金被盗",
+      "description": "中国多家企业与银行直连的财务系统近期遭黑客入侵，企业账户资金被盗。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-30T23:45:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-26",
+      "url": "https://kaopu.news/story/2026-12-26/ai-hackers-payment-account-theft-6830f5",
+      "reference": [
+        "财新",
+        "联合早报",
+        "德国之声",
+        "中央通訊社"
+      ],
+      "section": "ai",
+      "sourceCount": 20,
+      "sources": []
+    },
+    {
+      "id": "li-qiang-signs-counterespionage-regulations-484c7d",
+      "title": "国务院公布反间谍法实施条例将于2027年2月施行",
+      "description": "国务院总理李强12月28日签署第855号国务院令，公布《中华人民共和国反间谍法实施条例》。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-30T23:43:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-30",
+      "url": "https://kaopu.news/story/2026-12-30/li-qiang-signs-counterespionage-regulations-484c7d",
+      "reference": [
+        "澎湃新闻",
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "china",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "fed-publishes-december-minutes-rate-path-16e6ce",
+      "title": "美联储纪要显示几乎所有与会者认为进一步加息合适",
+      "description": "当地时间12月30日，美国联邦储备委员会公布联邦公开市场委员会（FOMC）12月货币政策会议纪要。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-30T23:38:56.288032+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-30",
+      "url": "https://kaopu.news/story/2026-12-30/fed-publishes-december-minutes-rate-path-16e6ce",
+      "reference": [
+        "中央通訊社",
+        "法广",
+        "澎湃新闻",
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "fico-putin-urges-ceasefires-prisoner-swaps-c8a537",
+      "title": "俄乌在美国斡旋下各交换350名战俘",
+      "description": "俄罗斯与乌克兰在美国斡旋下完成一轮战俘交换，双方各有350人获释。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-30T23:33:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/fico-putin-urges-ceasefires-prisoner-swaps-c8a537",
+      "reference": [
+        "联合早报",
+        "法广"
+      ],
+      "section": "world",
+      "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "new-york-stocks-close-lower-0988d1",
+      "title": "科技股走弱拖累美股三大指数周三收跌",
+      "description": "美国股市周三（12月30日）三大股指全线收跌，科技股走弱之际，投资者评估美联储会议纪要。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-30T23:31:47.271468+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-30",
+      "url": "https://kaopu.news/story/2026-12-30/new-york-stocks-close-lower-0988d1",
+      "reference": [
+        "澎湃新闻",
+        "中央通訊社",
+        "第一财经"
+      ],
+      "section": "business",
+      "sourceCount": 3,
+      "sources": []
+    },
     {
       "id": "spacex-anthropic-ai-grok-training-halted-c3d3a7",
       "title": "马斯克称SpaceX与Anthropic已化解模型争议",
@@ -41,27 +243,6 @@
       ],
       "section": "world",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "trump-cuba-threat-liberation-claim-9d4d31",
-      "title": "美国空袭哈瓦那港军事设施致造船厂受损",
-      "description": "美国于12月28日空袭古巴首都哈瓦那港附近的军事设施和海军造船厂。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T23:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-27",
-      "url": "https://kaopu.news/story/2026-12-27/trump-cuba-threat-liberation-claim-9d4d31",
-      "reference": [
-        "法广",
-        "联合早报",
-        "朝鲜日报",
-        "英国广播公司"
-      ],
-      "section": "us",
-      "sourceCount": 318,
       "sources": []
     },
     {
@@ -119,25 +300,6 @@
       ],
       "section": "us",
       "sourceCount": 4,
-      "sources": []
-    },
-    {
-      "id": "new-york-stocks-close-lower-0988d1",
-      "title": "纽约股市三大指数收盘全线下跌",
-      "description": "纽约股市三大指数30日收跌：道指跌0.98%至49962.51点，标普500指数跌0.84%至7331.44点，纳指跌0.83%至24729.82点。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T21:53:58+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/new-york-stocks-close-lower-0988d1",
-      "reference": [
-        "澎湃新闻",
-        "中央通訊社"
-      ],
-      "section": "business",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -367,26 +529,6 @@
       "sources": []
     },
     {
-      "id": "fed-publishes-december-minutes-rate-path-16e6ce",
-      "title": "美联储纪要显示官员一致支持加息",
-      "description": "美联储于当地时间12月30日公布12月货币政策会议纪要，内容涉及12月8日至9日举行的政策会议。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T19:32:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/fed-publishes-december-minutes-rate-path-16e6ce",
-      "reference": [
-        "中央通訊社",
-        "法广",
-        "澎湃新闻"
-      ],
-      "section": "business",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "finn-slough-residents-raise-shops-flood-cda3f2",
       "title": "列治文芬恩斯劳居民抬升店铺半米防洪",
       "description": "列治文南部历史渔村芬恩斯劳的部分居民今年不得不抬高房屋和店铺避洪。",
@@ -497,27 +639,6 @@
       ],
       "section": "us",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "kim-links-us-ties-to-nuclear-status-8ec133",
-      "title": "金正恩称朝鲜已在三方向部署洲际导弹系统",
-      "description": "朝鲜领导人金正恩在平壤举行的最高人民会议施政演说中披露，朝鲜已在三个方向部署机动式和地下部署型洲际弹道导弹系统；两支新组建的战略导弹部队将从2027年1月起进入战斗值班。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T16:14:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/kim-links-us-ties-to-nuclear-status-8ec133",
-      "reference": [
-        "联合早报",
-        "韩国国际广播电台",
-        "法广",
-        "财新"
-      ],
-      "section": "asia",
-      "sourceCount": 9,
       "sources": []
     },
     {
@@ -691,25 +812,6 @@
       "sources": []
     },
     {
-      "id": "fico-putin-urges-ceasefires-prisoner-swaps-c8a537",
-      "title": "美国斡旋下俄乌在白俄罗斯各交换350名战俘",
-      "description": "俄罗斯与乌克兰在美国斡旋下于白俄罗斯开展新一轮战俘交换。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T15:02:27+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/fico-putin-urges-ceasefires-prisoner-swaps-c8a537",
-      "reference": [
-        "联合早报",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "fan-shiming-five-nursing-home-closures-6d5fb3",
       "title": "范世明测算中国养老院2026年上半年日均关闭约五家",
       "description": "湘潭大学公共管理学院讲师范世明测算，2026年上半年平均每天约有5家养老院关闭。",
@@ -835,26 +937,6 @@
       ],
       "section": "ai",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "li-qiang-signs-counterespionage-regulations-484c7d",
-      "title": "中国国务院公布反间谍法实施条例",
-      "description": "中国国务院12月30日公布《中华人民共和国反间谍法实施条例》。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T14:25:54+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/li-qiang-signs-counterespionage-regulations-484c7d",
-      "reference": [
-        "澎湃新闻",
-        "联合早报",
-        "中央通訊社"
-      ],
-      "section": "china",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -1063,27 +1145,6 @@
       ],
       "section": "world",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "ai-hackers-payment-account-theft-6830f5",
-      "title": "黑客借助AI入侵银企直联系统盗取企业资金",
-      "description": "黑客利用人工智能工具扫描企业办公自动化（OA）和企业资源计划（ERP）系统，寻找漏洞并取得控制权限，继而伪造付款指令，通过银企直联通道转走资金。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T13:27:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-26",
-      "url": "https://kaopu.news/story/2026-12-26/ai-hackers-payment-account-theft-6830f5",
-      "reference": [
-        "财新",
-        "联合早报",
-        "德国之声",
-        "中央通訊社"
-      ],
-      "section": "ai",
-      "sourceCount": 19,
       "sources": []
     },
     {
@@ -2873,44 +2934,6 @@
       "sources": []
     },
     {
-      "id": "cuba-detains-seven-dissidents-after-us-strike-0dac77",
-      "title": "美军空袭后人权团体称古巴拘捕至少7名异议人士",
-      "description": "美军12月28日清晨轰炸哈瓦那军事设施后，古巴人权团体称，古巴政府已拘捕至少7名异议人士。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T07:06:09+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/cuba-detains-seven-dissidents-after-us-strike-0dac77",
-      "reference": [
-        "法广",
-        "公视"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "south-korea-immigration-sites-data-leak-bf2d06",
-      "title": "韩国出入境网站遭攻击近40万条外国人信息泄露",
-      "description": "韩国法务部称，旗下K-ETA、签证门户网站及HiKorea遭网络攻击。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T06:57:15+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/south-korea-immigration-sites-data-leak-bf2d06",
-      "reference": [
-        "联合早报",
-        "韩国国际广播电台"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "cai-fangliang-resigns-feihe-president-b9a764",
       "title": "蔡方良因身体原因辞去飞鹤总裁职务",
       "description": "中国飞鹤12月30日公告称，57岁的蔡方良因个人身体原因辞去总裁职务，继续担任执行董事，并出任集团战略顾问。",
@@ -2947,27 +2970,6 @@
       ],
       "section": "us",
       "sourceCount": 5,
-      "sources": []
-    },
-    {
-      "id": "hacker-steals-google-gemini-model-code-99a9ef",
-      "title": "谷歌披露两款Gemini模型代码被盗",
-      "description": "谷歌披露，身份不明的攻击者在12月24日至25日期间侵入一处托管Gemini模型的独立云端测试环境，复制了Gemini 4 Hydrogen和Gemini 4 Carbon相关版本的代码。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T06:45:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/hacker-steals-google-gemini-model-code-99a9ef",
-      "reference": [
-        "中央通訊社",
-        "世界日报",
-        "SBS",
-        "财新"
-      ],
-      "section": "ai",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -5041,25 +5043,6 @@
       ],
       "section": "sports",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-wins-three-golds-world-tour-finals-1bfc07",
-      "title": "王祉怡击败陈雨菲夺得总决赛女单冠军",
-      "description": "2026年世界羽联世界巡回赛总决赛于12月13日在杭州结束。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-16T23:34:46+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-14",
-      "url": "https://kaopu.news/story/2026-12-14/china-wins-three-golds-world-tour-finals-1bfc07",
-      "reference": [
-        "澎湃新闻",
-        "东亚日报"
-      ],
-      "section": "sports",
-      "sourceCount": 3,
       "sources": []
     }
   ]
