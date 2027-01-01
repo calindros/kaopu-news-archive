@@ -1,19 +1,59 @@
 {
   "details": {
     "date": "2027-01-01",
-    "timestamp": 1798767307,
+    "timestamp": 1798773818,
     "totalPages": 1,
     "total": 269
   },
   "stories": [
     {
-      "id": "trump-cuba-threat-liberation-claim-9d4d31",
-      "title": "路透称美情报未见古巴研发威胁美国导弹证据",
-      "description": "路透社援引三名知情人士称，美国情报机构尚未发现古巴正在研发可打击美国本土导弹的证据。",
+      "id": "china-2026-film-box-office-falls-34-percent-35a3cf",
+      "title": "国家电影局公布2026年票房达341.1亿元",
+      "description": "国家电影局1月1日公布，2026年全国电影票房为341.1亿元，城市院线观影人次8.69亿。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2027-01-01T01:19:00+00:00",
+      "updatedAt": "2027-01-01T02:21:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-31",
+      "url": "https://kaopu.news/story/2026-12-31/china-2026-film-box-office-falls-34-percent-35a3cf",
+      "reference": [
+        "财新",
+        "澎湃新闻"
+      ],
+      "section": "culture",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "trump-canada-auto-parts-tariffs-50-percent-fe3420",
+      "title": "特朗普将加拿大汽车及零部件关税提高至35%",
+      "description": "美国总统唐纳德·特朗普于2026年12月31日签署公告，将加拿大输美汽车及汽车零部件关税从25%提高至35%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-01T02:20:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/trump-canada-auto-parts-tariffs-50-percent-fe3420",
+      "reference": [
+        "中央通訊社",
+        "星岛日报加拿大版",
+        "加拿大国际广播电台",
+        "法广"
+      ],
+      "section": "world",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "trump-cuba-threat-liberation-claim-9d4d31",
+      "title": "美国空袭哈瓦那港军事设施理由遭情报质疑",
+      "description": "美国于2026年12月28日空袭古巴首都哈瓦那港附近的军事设施和海军造船厂。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-01T02:10:00+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-27",
       "url": "https://kaopu.news/story/2026-12-27/trump-cuba-threat-liberation-claim-9d4d31",
@@ -24,24 +64,230 @@
         "英国广播公司"
       ],
       "section": "us",
-      "sourceCount": 332,
+      "sourceCount": 337,
+      "sources": []
+    },
+    {
+      "id": "us-announces-eb5-investment-threshold-increase-ba7eca",
+      "title": "美国国土安全部将上调EB-5投资移民门槛",
+      "description": "美国国土安全部已于2026年12月28日在《联邦公报》刊登公告，EB-5投资移民最低投资额将从2027年1月1日起上调。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-01T02:02:16+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-29",
+      "url": "https://kaopu.news/story/2026-12-29/us-announces-eb5-investment-threshold-increase-ba7eca",
+      "reference": [
+        "中央通訊社",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 3,
+      "sources": []
+    },
+    {
+      "id": "china-medical-security-law-takes-effect-c6361d",
+      "title": "多领域新规于2027年元旦正式施行",
+      "description": "医疗保障、耕地保护、市场监管、财税和交通等领域的一批新规自2027年1月1日起施行，涉及医保制度、药品目录、商标执法、消费税及车辆安全等事项。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-01T01:55:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-01",
+      "url": "https://kaopu.news/story/2027-01-01/china-medical-security-law-takes-effect-c6361d",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "life",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "malaysia-anti-graft-arrests-airmen-smuggling-6b5a20",
+      "title": "据报马来西亚反贪会拘捕两名涉贿协助走私空军人员",
+      "description": "据《当今大马》报道，一名消息人士向《马新社》透露，马来西亚反贪会逮捕了两名空军人员，怀疑他们收受走私集团贿赂，并动用空军资产将毒品等物品从马来西亚半岛运往纳闽。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-01T01:35:40+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-01",
+      "url": "https://kaopu.news/story/2027-01-01/malaysia-anti-graft-arrests-airmen-smuggling-6b5a20",
+      "reference": [
+        "当今大马"
+      ],
+      "section": "asia",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "researchers-explore-diet-mental-health-e6b6a2",
+      "title": "研究人员探讨饮食调整对心理健康的帮助",
+      "description": "研究人员正通过肠脑轴研究饮食与情绪的关联，并评估饮食改变能否辅助心理健康治疗。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-01T01:33:18+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-01",
+      "url": "https://kaopu.news/story/2027-01-01/researchers-explore-diet-mental-health-e6b6a2",
+      "reference": [
+        "英国广播公司"
+      ],
+      "section": "life",
+      "sourceCount": 1,
       "sources": []
     },
     {
       "id": "guangzhou-court-declares-evergrande-property-bankrupt-fba363",
-      "title": "广州中院裁定恒大地产集团有限公司破产",
+      "title": "广州中院裁定宣告恒大地产集团破产",
       "description": "广州中级人民法院于2026年12月31日裁定宣告恒大地产集团有限公司破产。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2027-01-01T00:59:00+00:00",
+      "updatedAt": "2027-01-01T01:33:00+00:00",
       "occurredAt": "",
       "publishedAt": "2027-01-01",
       "url": "https://kaopu.news/story/2027-01-01/guangzhou-court-declares-evergrande-property-bankrupt-fba363",
       "reference": [
-        "联合早报"
+        "联合早报",
+        "澎湃新闻"
       ],
       "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "us-israel-iran-war-energy-crisis-831d71",
+      "title": "两大超预期变化改写全球经济增长叙事",
+      "description": "2026年，美以伊战争与人工智能资本开支骤增，成为改写全球经济增长叙事的两项超预期变化：战争扰乱能源供应，AI投资则带动相关出口增长，为产业链经济体提供动能。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-01T01:32:52.702064+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-30",
+      "url": "https://kaopu.news/story/2026-12-30/us-israel-iran-war-energy-crisis-831d71",
+      "reference": [
+        "澎湃新闻",
+        "世界日报",
+        "瑞士新闻简讯",
+        "SBS"
+      ],
+      "section": "world",
+      "sourceCount": 7,
+      "sources": []
+    },
+    {
+      "id": "china-wuyi-inventory-case-accepted-e10bc9",
+      "title": "中国武夷子公司存货遭擅自处置报案获受理",
+      "description": "中国武夷于2026年12月31日公告称，全资子公司中武（福建）跨境电子商务有限责任公司发现部分贸易项目中的石材和纸浆库存异常。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-01T01:32:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-01",
+      "url": "https://kaopu.news/story/2027-01-01/china-wuyi-inventory-case-accepted-e10bc9",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "business",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "lu-hsiu-yen-taiwan-five-principles-245899",
+      "title": "卢秀燕元旦阐述五项坚持称台湾需要时将同行",
+      "description": "前台中市长卢秀燕元旦在脸书发表谈话，重申她对中华民国、宪法、自由民主、民生优先和台海和平的五项坚持，并表示台湾有需要时，她会准备好与大家继续前行。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-01T01:26:42+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-01",
+      "url": "https://kaopu.news/story/2027-01-01/lu-hsiu-yen-taiwan-five-principles-245899",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "doj-probes-liu-china-intelligence-links-15c56a",
+      "title": "美媒称司法部调查刘婷婷涉情报活动",
+      "description": "《纽约时报》援引知情人士称，美国司法部正在调查前威凯平和而德律师事务所律师刘婷婷是否受中国情报部门指使，利用工作关系接近美国驻北京外交官，并与至少一名美国外交官发展恋爱关系。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-01T01:23:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-30",
+      "url": "https://kaopu.news/story/2026-12-30/doj-probes-liu-china-intelligence-links-15c56a",
+      "reference": [
+        "世界日报",
+        "朝鲜日报",
+        "纽约时报",
+        "联合早报"
+      ],
+      "section": "us",
+      "sourceCount": 8,
+      "sources": []
+    },
+    {
+      "id": "bay-area-transit-tolls-rise-87d1cd",
+      "title": "湾区多项出行费用将从新年起上调",
+      "description": "湾区多项出行费用将在新年上调。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-01T01:20:11+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-01",
+      "url": "https://kaopu.news/story/2027-01-01/bay-area-transit-tolls-rise-87d1cd",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "california-minimum-wage-rises-1740-05034f",
+      "title": "加州元旦起最低时薪升至17.40美元",
+      "description": "加州全州最低时薪自2027年元旦起升至每小时17.40美元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-01T01:12:01+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-01",
+      "url": "https://kaopu.news/story/2027-01-01/california-minimum-wage-rises-1740-05034f",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "openai-richard-ho-chip-fab-option-93167e",
+      "title": "OpenAI硬件副总裁称不排除未来自建晶圆厂",
+      "description": "OpenAI硬件副总裁理查德·何近期接受Semafor专访时表示，随着人工智能模型提升芯片设计和数据中心优化能力，公司不排除未来自建晶圆厂，并走向彻底垂直整合。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-01T01:00:22+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-01",
+      "url": "https://kaopu.news/story/2027-01-01/openai-richard-ho-chip-fab-option-93167e",
+      "reference": [
+        "中央通訊社"
+      ],
+      "section": "ai",
       "sourceCount": 1,
       "sources": []
     },
@@ -81,27 +327,6 @@
       ],
       "section": "china",
       "sourceCount": 3,
-      "sources": []
-    },
-    {
-      "id": "trump-canada-auto-parts-tariffs-50-percent-fe3420",
-      "title": "特朗普宣布将加拿大汽车及零部件关税提高至35%",
-      "description": "美国总统特朗普于2026年12月31日宣布，将加拿大输美汽车及汽车零部件的关税从25%提高至35%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2027-01-01T00:43:57+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-29",
-      "url": "https://kaopu.news/story/2026-12-29/trump-canada-auto-parts-tariffs-50-percent-fe3420",
-      "reference": [
-        "中央通訊社",
-        "星岛日报加拿大版",
-        "加拿大国际广播电台",
-        "法广"
-      ],
-      "section": "world",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -350,24 +575,6 @@
       "sources": []
     },
     {
-      "id": "china-medical-security-law-takes-effect-c6361d",
-      "title": "《医疗保障法》正式施行，医保治理进入法治轨道",
-      "description": "《中华人民共和国医疗保障法》于2027年1月1日起施行，成为中国医保领域第一部统合基础制度的专门法律。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T23:49:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2027-01-01",
-      "url": "https://kaopu.news/story/2027-01-01/china-medical-security-law-takes-effect-c6361d",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "alexandr-wang-apologizes-over-ai-remarks-9138b2",
       "title": "Meta人工智能主管汪滔因录音曝光道歉",
       "description": "Meta首席人工智能官汪滔因私人活动中的谈话录音曝光而道歉。",
@@ -484,27 +691,6 @@
       ],
       "section": "world",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "doj-probes-liu-china-intelligence-links-15c56a",
-      "title": "美媒称司法部调查刘婷婷涉受指使接近驻京外交官",
-      "description": "《纽约时报》等媒体报道，美国司法部一直在调查前威凯平和而德律师事务所律师刘婷婷是否受中国情报机构指使，借工作关系接近美国驻北京官员。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T23:02:46+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/doj-probes-liu-china-intelligence-links-15c56a",
-      "reference": [
-        "世界日报",
-        "朝鲜日报",
-        "纽约时报",
-        "联合早报"
-      ],
-      "section": "us",
-      "sourceCount": 7,
       "sources": []
     },
     {
@@ -944,27 +1130,6 @@
       "sources": []
     },
     {
-      "id": "cuba-detains-seven-dissidents-after-us-strike-0dac77",
-      "title": "美军空袭后古巴加紧哈瓦那军事布防",
-      "description": "美军袭击哈瓦那港区周边军事目标后，古巴军方提升首都多处地点的武装戒备。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T15:51:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/cuba-detains-seven-dissidents-after-us-strike-0dac77",
-      "reference": [
-        "法广",
-        "公视",
-        "朝鲜日报",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "china-embassy-urges-chinese-miners-evacuate-drc-c169c0",
       "title": "中国驻刚果（金）使馆敦促在刚采金公民撤离矿区",
       "description": "中国驻刚果（金）使馆近日要求仍在刚东地区从事采金及相关活动的中国公民停止作业并撤离，尤其是南基伍省卡拉、卡伦布、洛梅拉等矿区及周边人员；撤离应以确保安全为前提。",
@@ -998,27 +1163,6 @@
       ],
       "section": "china",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "us-israel-iran-war-energy-crisis-831d71",
-      "title": "美以对伊战争延续至年底并推高美国通胀",
-      "description": "2026年2月28日，美国和以色列对伊朗发动空袭，战争延续至年底，谈判仍陷僵局。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T14:50:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/us-israel-iran-war-energy-crisis-831d71",
-      "reference": [
-        "澎湃新闻",
-        "世界日报",
-        "瑞士新闻简讯",
-        "SBS"
-      ],
-      "section": "world",
-      "sourceCount": 5,
       "sources": []
     },
     {
@@ -1660,24 +1804,6 @@
       ],
       "section": "asia",
       "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "china-2026-film-box-office-falls-34-percent-35a3cf",
-      "title": "中国2026年电影票房同比下降34%",
-      "description": "国家电影专资办数据显示，中国2026年电影票房收入为341亿元，较上年下降34%。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T12:15:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-31",
-      "url": "https://kaopu.news/story/2026-12-31/china-2026-film-box-office-falls-34-percent-35a3cf",
-      "reference": [
-        "财新"
-      ],
-      "section": "culture",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -2720,25 +2846,6 @@
       "sources": []
     },
     {
-      "id": "woolworths-cyberattack-causes-billion-sales-loss-e67155",
-      "title": "网络攻击致伍尔沃思销售额减少约10亿澳元",
-      "description": "伍尔沃思12月31日称，网络攻击令其12月8日至30日销售额减少约10亿澳元（约合人民币44.13亿元），其中约8.6亿澳元来自澳洲食品业务。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T09:02:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-31",
-      "url": "https://kaopu.news/story/2026-12-31/woolworths-cyberattack-causes-billion-sales-loss-e67155",
-      "reference": [
-        "联合早报",
-        "财新"
-      ],
-      "section": "business",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "indonesia-east-java-earthquake-no-tsunami-warning-c360e2",
       "title": "印度尼西亚东爪哇外海地震致至少11栋建筑受损",
       "description": "印度尼西亚东爪哇省外海当地时间12月31日上午9时16分发生地震，震中附近至少11栋建筑受损，目前没有人员伤亡报告，也未发布海啸预警。",
@@ -3070,25 +3177,6 @@
       "sources": []
     },
     {
-      "id": "taiwan-cabinet-childcare-hour-reduction-no-pay-cut-26a3e1",
-      "title": "台湾公部门员工育儿每日免勤一小时新制将于元旦实施",
-      "description": "台湾行政院推动的公部门育儿支持新制将于2027年1月1日实施。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T07:41:02+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-31",
-      "url": "https://kaopu.news/story/2026-12-31/taiwan-cabinet-childcare-hour-reduction-no-pay-cut-26a3e1",
-      "reference": [
-        "公视",
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "ecuador-king-air-crash-cuenca-two-dead-9e2d42",
       "title": "厄瓜多军机冲入昆卡商业区致两名空军人员死亡",
       "description": "厄瓜多一架空军小型飞机在安第斯山区城市昆卡的机场偏离跑道，冲入商业区，造成两名空军人员死亡。",
@@ -3160,24 +3248,6 @@
         "联合早报"
       ],
       "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "rafizi-police-questioning-ramanan-scandal-478065",
-      "title": "拉菲兹二度受警方传召协助调查拉玛南涉企业黑帮丑闻",
-      "description": "马来西亚警方于12月31日再次传召同心党共同领袖拉菲兹，协助调查人资部长拉玛南涉企业黑帮丑闻的指控。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T07:09:22+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-31",
-      "url": "https://kaopu.news/story/2026-12-31/rafizi-police-questioning-ramanan-scandal-478065",
-      "reference": [
-        "当今大马"
-      ],
-      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
@@ -3341,44 +3411,6 @@
       "publishedAt": "2026-12-30",
       "url": "https://kaopu.news/story/2026-12-30/california-law-grants-human-customer-service-rights-7d031b",
       "reference": [
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "atmospheric-river-storm-disrupts-bay-area-071825",
-      "title": "强烈大气河流致湾区严重洪涝和交通中断",
-      "description": "强烈大气河流于12月29日晚至30日凌晨袭击旧金山湾区，造成严重洪水、山坡滑动和道路封闭，旧金山国际机场积水，航班大面积延误或取消。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T06:20:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/atmospheric-river-storm-disrupts-bay-area-071825",
-      "reference": [
-        "世界日报",
-        "星岛日报美国版"
-      ],
-      "section": "us",
-      "sourceCount": 6,
-      "sources": []
-    },
-    {
-      "id": "nakanishi-found-dead-newtown-creek-3d0675",
-      "title": "日裔男子离开纽约夜店三天后遗体在纽顿溪被发现",
-      "description": "35岁日裔男子中西（Keith Nakanishi）12月19日凌晨离开布鲁克林东威廉斯堡的Pacha New York后失踪，最后一次被人看见约在凌晨3时30分。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T06:19:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-31",
-      "url": "https://kaopu.news/story/2026-12-31/nakanishi-found-dead-newtown-creek-3d0675",
-      "reference": [
-        "星岛日报美国版",
         "世界日报"
       ],
       "section": "us",
@@ -3602,45 +3634,6 @@
       "sources": []
     },
     {
-      "id": "hong-kong-care365-cancer-car-t-cover-4308bf",
-      "title": "港惠保推出癌症药物及CAR-T疗法保障",
-      "description": "Avo保险承保、柏盛健康提供药事及跨境医疗服务支持的“港惠保Care365”近日推出，面向香港居民提供指定癌症药物和CAR-T疗法费用保障，年保费为365港元，并接入中国大陆跨境就医网络。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T05:01:51.492369+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-31",
-      "url": "https://kaopu.news/story/2026-12-31/hong-kong-care365-cancer-car-t-cover-4308bf",
-      "reference": [
-        "第一财经"
-      ],
-      "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "shanghai-taxi-rules-platform-regulation-dbbe31",
-      "title": "上海网约车新规实施后在线运力下降",
-      "description": "上海新版《上海市出租汽车条例》于12月20日实施，将网约车、巡游出租车及相关平台纳入统一监管，并明确实行总量调控。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T04:57:42+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/shanghai-taxi-rules-platform-regulation-dbbe31",
-      "reference": [
-        "第一财经",
-        "联合早报",
-        "金融时报",
-        "中央通訊社"
-      ],
-      "section": "life",
-      "sourceCount": 4,
-      "sources": []
-    },
-    {
       "id": "taiwan-manufacturing-gauge-stays-yellow-red-deddaa",
       "title": "台经院公布11月制造业景气灯号续亮黄红灯",
       "description": "台湾经济研究院31日公布，11月制造业景气灯号维持代表景气扬升的黄红灯，信号值为16.08分，较10月减少1.14分。",
@@ -3732,6 +3725,25 @@
       ],
       "section": "culture",
       "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "uae-orders-trial-omani-copilot-6bf710",
+      "title": "阿联酋检方将涉袭机长副驾驶移交法院",
+      "description": "当地时间12月30日，阿联酋检方宣布，检察长哈马德·赛义夫·沙姆西已决定将涉嫌袭击迪拜航空机长的阿曼籍副驾驶移交法院。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-31T02:25:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-30",
+      "url": "https://kaopu.news/story/2026-12-30/uae-orders-trial-omani-copilot-6bf710",
+      "reference": [
+        "联合早报",
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 2,
       "sources": []
     },
     {
@@ -4136,24 +4148,6 @@
         "世界日报"
       ],
       "section": "ai",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "trump-backs-huang-nvidia-return-3350d6",
-      "title": "特朗普公开支持黄仁勋重返英伟达",
-      "description": "黄仁勋与新加坡人工智能公司Megaspeed前高层黄乐的婚外情被媒体曝出后，于11月12日辞去英伟达首席执行官、总裁和董事职务，由首席财务官柯蕾丝（Colette Kress）暂代首席执行官。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-30T06:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/trump-backs-huang-nvidia-return-3350d6",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },

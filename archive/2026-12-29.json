@@ -2,7 +2,7 @@
   "details": {
     "date": "2026-12-29",
     "totalPages": 0,
-    "total": 164
+    "total": 165
   },
   "stories": [
     {
@@ -2562,6 +2562,22 @@
       "url": "https://kaopu.news/story/2026-12-29/byd-hungary-plant-permit-delays-test-supply-model-982e61",
       "reference": [],
       "section": "business",
+      "sourceCount": "",
+      "sources": []
+    },
+    {
+      "id": "google-deepmind-gemini-encryption-safeguards-9b6dd3",
+      "title": "谷歌为Gemini Carbon和Neon部署加密防护",
+      "description": "Google DeepMind已开始为最新Gemini模型Carbon和Neon部署防护，并计划修订《生成式AI禁止使用政策》，明确禁止用户借旗下模型破解广泛使用的密码学方案，或削弱加密技术的安全性。该机构在12月27日的说明中公布相关措施；Google没有说明违反政策者会受到何种处置。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2026-12-29T00:46:14+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-28",
+      "url": "https://kaopu.news/story/2026-12-28/google-deepmind-gemini-encryption-safeguards-9b6dd3",
+      "reference": [],
+      "section": "ai",
       "sourceCount": "",
       "sources": []
     },
