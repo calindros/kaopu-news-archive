@@ -1,7 +1,7 @@
 {
   "details": {
     "date": "2027-01-02",
-    "timestamp": 1798860090,
+    "timestamp": 1798868052,
     "totalPages": 1,
     "total": 267
   },
@@ -9,11 +9,11 @@
     {
       "id": "us-israel-resume-strikes-iran-targets-1270f6",
       "title": "美以对伊朗发动新一轮大规模打击",
-      "description": "美以于伊朗当地时间1月2日凌晨对伊朗境内多个地点发动新一轮大规模军事打击。",
+      "description": "美国和以色列于1月2日凌晨对伊朗发动新一轮大规模军事打击，德黑兰、马什哈德和伊斯法罕等地传出爆炸。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2027-01-02T03:17:00+00:00",
+      "updatedAt": "2027-01-02T04:20:00+00:00",
       "occurredAt": "",
       "publishedAt": "2027-01-01",
       "url": "https://kaopu.news/story/2027-01-01/us-israel-resume-strikes-iran-targets-1270f6",
@@ -24,26 +24,104 @@
         "法广"
       ],
       "section": "world",
-      "sourceCount": 57,
+      "sourceCount": 69,
       "sources": []
     },
     {
       "id": "democrats-win-midterms-control-both-chambers-fd6748",
-      "title": "杰弗里斯誓言推动立法结束对伊战争",
-      "description": "美国总统特朗普宣布对伊朗发动攻击后，众议院民主党领袖杰弗里斯1月1日在X平台表示，民主党人将在下周初推动具有约束力的立法，要求结束对伊战争，并将动用一切可用手段阻止战事继续。",
+      "title": "特朗普下令美军元旦对伊朗发动大规模袭击",
+      "description": "美国总统唐纳德·特朗普下令美军于元旦对伊朗发动新一轮大规模导弹和无人机袭击。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2027-01-02T03:06:57+00:00",
+      "updatedAt": "2027-01-02T04:07:20+00:00",
       "occurredAt": "",
       "publishedAt": "2026-12-30",
       "url": "https://kaopu.news/story/2026-12-30/democrats-win-midterms-control-both-chambers-fd6748",
       "reference": [
         "世界日报",
+        "联合早报",
+        "英国广播公司"
+      ],
+      "section": "us",
+      "sourceCount": 6,
+      "sources": []
+    },
+    {
+      "id": "trump-signs-nasa-act-taiwan-space-cooperation-1175f1",
+      "title": "特朗普签署法案要求扩大美台民用太空合作",
+      "description": "美国总统特朗普于2026年12月30日签署《2026年美国国家航空暨太空总署授权法案》（H.R. 7273）。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T03:31:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-31",
+      "url": "https://kaopu.news/story/2026-12-31/trump-signs-nasa-act-taiwan-space-cooperation-1175f1",
+      "reference": [
+        "中央通訊社",
         "联合早报"
       ],
       "section": "us",
-      "sourceCount": 5,
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "malaysia-police-probe-david-udin-political-donations-32051f",
+      "title": "马来西亚警方调查大卫乌丁是否涉政治献金",
+      "description": "马来西亚警方正在调查空军运毒案主嫌大卫乌丁是否涉及政治献金，并于元旦前夕在沙巴逮捕9名疑似团伙成员。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T03:29:05+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-02",
+      "url": "https://kaopu.news/story/2027-01-02/malaysia-police-probe-david-udin-political-donations-32051f",
+      "reference": [
+        "当今大马"
+      ],
+      "section": "asia",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-stocks-fall-below-39000-9f9c57",
+      "title": "台股2026年全年涨近万点刷新年度涨点纪录",
+      "description": "台湾股市2026年最后一个交易日收跌240.64点，报38835.27点，成交值约新台币5356.59亿元。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T03:25:52+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-31",
+      "url": "https://kaopu.news/story/2026-12-31/taiwan-stocks-fall-below-39000-9f9c57",
+      "reference": [
+        "中央通訊社",
+        "公视"
+      ],
+      "section": "business",
+      "sourceCount": 17,
+      "sources": []
+    },
+    {
+      "id": "palestinian-media-reports-israeli-airstrikes-kill-ten-045f30",
+      "title": "以军元旦空袭加沙多地致20人死亡",
+      "description": "以色列军方1月1日对加沙城及中部代尔拜拉赫等地发动空袭。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T03:14:38+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-01",
+      "url": "https://kaopu.news/story/2027-01-01/palestinian-media-reports-israeli-airstrikes-kill-ten-045f30",
+      "reference": [
+        "澎湃新闻",
+        "法广",
+        "联合早报",
+        "公视"
+      ],
+      "section": "world",
+      "sourceCount": 4,
       "sources": []
     },
     {
@@ -1092,26 +1170,6 @@
       "sources": []
     },
     {
-      "id": "palestinian-media-reports-israeli-airstrikes-kill-ten-045f30",
-      "title": "以军元旦袭击加沙造成15人死亡",
-      "description": "以色列军方元旦在加沙多地发动空袭并开火，造成15人死亡，包括两名儿童。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2027-01-01T13:38:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2027-01-01",
-      "url": "https://kaopu.news/story/2027-01-01/palestinian-media-reports-israeli-airstrikes-kill-ten-045f30",
-      "reference": [
-        "澎湃新闻",
-        "法广",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "anwar-khaled-deputy-pm-offer-rejected-e68af9",
       "title": "安华确认巫统部长继续履职扎希除外",
       "description": "马来西亚首相安华12月31日表示，巫统部长目前将继续履职，阿末扎希除外。",
@@ -1847,24 +1905,6 @@
       ],
       "section": "business",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "trump-signs-nasa-act-taiwan-space-cooperation-1175f1",
-      "title": "特朗普签署NASA法案推动美台民用太空合作",
-      "description": "美国总统唐纳德·特朗普于2026年12月30日签署《2026年美国国家航空暨太空总署授权法案》（H.R. 7273），白宫于次日公布签署消息。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2027-01-01T09:12:20+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-31",
-      "url": "https://kaopu.news/story/2026-12-31/trump-signs-nasa-act-taiwan-space-cooperation-1175f1",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "us",
-      "sourceCount": 3,
       "sources": []
     },
     {
@@ -3020,24 +3060,6 @@
       "sources": []
     },
     {
-      "id": "lu-hsiu-yen-taiwan-five-principles-245899",
-      "title": "卢秀燕元旦阐述五项坚持称台湾需要时将同行",
-      "description": "前台中市长卢秀燕元旦在脸书发表谈话，重申她对中华民国、宪法、自由民主、民生优先和台海和平的五项坚持，并表示台湾有需要时，她会准备好与大家继续前行。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2027-01-01T01:26:42+00:00",
-      "occurredAt": "",
-      "publishedAt": "2027-01-01",
-      "url": "https://kaopu.news/story/2027-01-01/lu-hsiu-yen-taiwan-five-principles-245899",
-      "reference": [
-        "中央通訊社"
-      ],
-      "section": "asia",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
       "id": "doj-probes-liu-china-intelligence-links-15c56a",
       "title": "美媒称司法部调查刘婷婷是否受中国情报机构指使",
       "description": "据《纽约时报》援引知情人士报道，美国司法部正在调查前威凯平和而德律师刘婷婷是否受中国情报机构指使，利用工作关系接近美国驻北京外交官。",
@@ -3148,24 +3170,6 @@
         "东亚日报"
       ],
       "section": "china",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "kim-jong-un-reaffirms-russia-support-174e0d",
-      "title": "金正恩致普京新年贺电重申援俄决心",
-      "description": "金正恩于12月30日向俄罗斯总统普京致新年贺电，重申朝鲜将依据两国全面战略伙伴关系条约，向俄罗斯提供政治支持和一切可能的援助。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T23:49:05+00:00",
-      "occurredAt": "",
-      "publishedAt": "2027-01-01",
-      "url": "https://kaopu.news/story/2027-01-01/kim-jong-un-reaffirms-russia-support-174e0d",
-      "reference": [
-        "东亚日报"
-      ],
-      "section": "asia",
       "sourceCount": 1,
       "sources": []
     },
