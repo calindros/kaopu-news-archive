@@ -1,19 +1,19 @@
 {
   "details": {
     "date": "2027-01-02",
-    "timestamp": 1798868052,
+    "timestamp": 1798871241,
     "totalPages": 1,
-    "total": 267
+    "total": 268
   },
   "stories": [
     {
       "id": "us-israel-resume-strikes-iran-targets-1270f6",
-      "title": "美以对伊朗发动新一轮大规模打击",
-      "description": "美国和以色列于1月2日凌晨对伊朗发动新一轮大规模军事打击，德黑兰、马什哈德和伊斯法罕等地传出爆炸。",
+      "title": "美国和以色列对伊朗发动大规模军事打击",
+      "description": "美国和以色列于1月2日凌晨对伊朗发动大规模军事打击。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2027-01-02T04:20:00+00:00",
+      "updatedAt": "2027-01-02T05:18:00+00:00",
       "occurredAt": "",
       "publishedAt": "2027-01-01",
       "url": "https://kaopu.news/story/2027-01-01/us-israel-resume-strikes-iran-targets-1270f6",
@@ -24,13 +24,144 @@
         "法广"
       ],
       "section": "world",
-      "sourceCount": 69,
+      "sourceCount": 84,
+      "sources": []
+    },
+    {
+      "id": "china-regulators-issue-mini-program-compliance-guide-bf06f1",
+      "title": "三部门联合印发小程序平台合规经营指引",
+      "description": "市场监管总局、税务总局和国家网信办联合印发《网络交易小程序平台合规经营指引》，对网络交易小程序平台经营者提出合规要求。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T05:05:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-02",
+      "url": "https://kaopu.news/story/2027-01-02/china-regulators-issue-mini-program-compliance-guide-bf06f1",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "china",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "taiwan-legislative-by-elections-march-2027-befb7a",
+      "title": "国民党公布立委补选提名与合作安排",
+      "description": "中国国民党1月2日公布台湾8个区域立委补选选区的提名及合作方案：在金门、云林县第二选区、嘉义市、台南市第三选区、高雄市第八选区和彰化县第四选区征召党内人士；台中市第七选区不提名，支持台湾民众党候选人，嘉义县第一选区则支持无党籍人士。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T04:52:01+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-27",
+      "url": "https://kaopu.news/story/2026-12-27/taiwan-legislative-by-elections-march-2027-befb7a",
+      "reference": [
+        "中央通訊社",
+        "公视",
+        "联合早报"
+      ],
+      "section": "asia",
+      "sourceCount": 10,
+      "sources": []
+    },
+    {
+      "id": "jeffries-urges-pause-ai-model-development-91bb2e",
+      "title": "杰弗里斯呼吁暂停先进人工智能模型研发",
+      "description": "美国众议院候任议长哈基姆·杰弗里斯主张放慢先进人工智能模型研发，并在安全得到保障前暂停开发。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T04:50:33+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-01",
+      "url": "https://kaopu.news/story/2027-01-01/jeffries-urges-pause-ai-model-development-91bb2e",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "ai",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "japan-weather-agency-warns-heavy-snow-traffic-6fd52f",
+      "title": "日本列岛遭遇恶劣天气 多人受伤",
+      "description": "日本列岛受强烈冬季型气压分布影响，北日本等地出现恶劣天气。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T04:42:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-27",
+      "url": "https://kaopu.news/story/2026-12-27/japan-weather-agency-warns-heavy-snow-traffic-6fd52f",
+      "reference": [
+        "联合早报",
+        "共同网",
+        "日本放送协会",
+        "公视"
+      ],
+      "section": "asia",
+      "sourceCount": 9,
+      "sources": []
+    },
+    {
+      "id": "trump-admits-no-evidence-iran-seeking-nuclear-material-19f3a9",
+      "title": "特朗普承认美方未发现伊朗试图获取库存核材料证据",
+      "description": "特朗普当地时间1月1日晚称，美方没有证据显示伊朗试图获取库存中约2万磅（约9.07吨）核材料，也未发现纳坦兹附近“镐山”地下设施有太多活动。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T04:37:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-02",
+      "url": "https://kaopu.news/story/2027-01-02/trump-admits-no-evidence-iran-seeking-nuclear-material-19f3a9",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "uae-partial-airspace-closure-delays-dubai-flights-070182",
+      "title": "阿联酋临时部分关闭领空致迪拜航班延误取消",
+      "description": "阿联酋因地区局势发展，于1月2日早些时候临时对部分领空实施关闭措施。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T04:36:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-02",
+      "url": "https://kaopu.news/story/2027-01-02/uae-partial-airspace-closure-delays-dubai-flights-070182",
+      "reference": [
+        "澎湃新闻"
+      ],
+      "section": "world",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "jetblue-a320-nose-gear-landing-injures-five-ec2717",
+      "title": "捷蓝航空客机前起落架故障迫降致5人受伤",
+      "description": "捷蓝航空一架从哥伦比亚卡塔赫纳飞往佛罗里达州劳德岱堡的空客A320，因前起落架无法放下，于2027年1月1日在劳德岱堡-好莱坞国际机场依靠两个主起落架着陆，随后机鼻擦碰跑道，造成5名乘客受伤并被送医。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T04:20:33+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-02",
+      "url": "https://kaopu.news/story/2027-01-02/jetblue-a320-nose-gear-landing-injures-five-ec2717",
+      "reference": [
+        "世界日报"
+      ],
+      "section": "world",
+      "sourceCount": 1,
       "sources": []
     },
     {
       "id": "democrats-win-midterms-control-both-chambers-fd6748",
-      "title": "特朗普下令美军元旦对伊朗发动大规模袭击",
-      "description": "美国总统唐纳德·特朗普下令美军于元旦对伊朗发动新一轮大规模导弹和无人机袭击。",
+      "title": "民主党拟立法迫使特朗普结束对伊战争",
+      "description": "美国军方1月1日对伊朗发动新一轮大规模导弹和无人机袭击。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
@@ -41,10 +172,11 @@
       "reference": [
         "世界日报",
         "联合早报",
+        "法广",
         "英国广播公司"
       ],
       "section": "us",
-      "sourceCount": 6,
+      "sourceCount": 8,
       "sources": []
     },
     {
@@ -125,6 +257,25 @@
       "sources": []
     },
     {
+      "id": "us-intelligence-says-cuba-drone-reliance-china-3baf95",
+      "title": "美情报评估称古巴加快发展军用无人系统",
+      "description": "美国官员1月1日公开一封提交国会的五页信函，称古巴自2026年初加快发展军用无人系统，以回应美军推翻委内瑞拉前领导人马杜洛的军事行动。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T03:02:31+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-02",
+      "url": "https://kaopu.news/story/2027-01-02/us-intelligence-says-cuba-drone-reliance-china-3baf95",
+      "reference": [
+        "联合早报",
+        "法广"
+      ],
+      "section": "world",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
       "id": "china-extends-four-loan-subsidies-2027-616b97",
       "title": "六部门将四类贷款贴息政策延至2027年底",
       "description": "中国财政部等六部门于2026年12月29日发布通知，决定延续并优化财政金融协同促内需政策。",
@@ -197,26 +348,6 @@
       ],
       "section": "china",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "taiwan-legislative-by-elections-march-2027-befb7a",
-      "title": "国民党公布八席立委补选提名合作安排",
-      "description": "2027年1月2日，中国国民党公布8个区域立委补选选区的提名与合作安排：6个选区征召党内人士，台中市第7选区和嘉义县第1选区不提名，分别支持台湾民众党人选吴皇升和无党籍前朴子市长吴品叡。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2027-01-02T02:31:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-27",
-      "url": "https://kaopu.news/story/2026-12-27/taiwan-legislative-by-elections-march-2027-befb7a",
-      "reference": [
-        "中央通訊社",
-        "公视",
-        "联合早报"
-      ],
-      "section": "asia",
-      "sourceCount": 9,
       "sources": []
     },
     {
@@ -296,24 +427,6 @@
       ],
       "section": "asia",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "us-intelligence-says-cuba-drone-reliance-china-3baf95",
-      "title": "美国情报评估称古巴军用无人机发展依赖中国",
-      "description": "1月1日发布的解密美国情报评估称，古巴高度依赖中国发展军用无人机系统，以应对美国潜在军事行动。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2027-01-02T01:54:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2027-01-02",
-      "url": "https://kaopu.news/story/2027-01-02/us-intelligence-says-cuba-drone-reliance-china-3baf95",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -698,24 +811,6 @@
       ],
       "section": "asia",
       "sourceCount": 28,
-      "sources": []
-    },
-    {
-      "id": "jeffries-urges-pause-ai-model-development-91bb2e",
-      "title": "杰弗里斯呼吁安全确认前暂停先进人工智能模型开发",
-      "description": "候任美国众议院议长哈基姆·杰弗里斯主张放慢先进人工智能模型的研发，并在安全得到确认前暂停推进。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2027-01-01T21:47:28+00:00",
-      "occurredAt": "",
-      "publishedAt": "2027-01-01",
-      "url": "https://kaopu.news/story/2027-01-01/jeffries-urges-pause-ai-model-development-91bb2e",
-      "reference": [
-        "世界日报"
-      ],
-      "section": "ai",
-      "sourceCount": 1,
       "sources": []
     },
     {
@@ -1564,27 +1659,6 @@
       ],
       "section": "life",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "japan-weather-agency-warns-heavy-snow-traffic-6fd52f",
-      "title": "日本强风降雪致多人受伤并扰乱铁路运行",
-      "description": "日本受强烈冬季型气压分布影响，1月1日多地出现强风和降雪，造成人员受伤，首都圈JR东日本多条普通铁路线路暂停运行。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2027-01-01T11:05:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-27",
-      "url": "https://kaopu.news/story/2026-12-27/japan-weather-agency-warns-heavy-snow-traffic-6fd52f",
-      "reference": [
-        "联合早报",
-        "共同网",
-        "日本放送协会",
-        "公视"
-      ],
-      "section": "asia",
-      "sourceCount": 8,
       "sources": []
     },
     {
@@ -3174,25 +3248,6 @@
       "sources": []
     },
     {
-      "id": "russian-advance-slows-ukraine-infrastructure-attacks-9afd6d",
-      "title": "ISW数据显示俄军2026年推进不足70平方公里",
-      "description": "美国战争研究所（ISW）截至2026年12月30日的统计显示，俄军2026年在乌克兰推进面积不足70平方公里，是2022年战争爆发以来年度推进面积最小的一年。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T23:44:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-31",
-      "url": "https://kaopu.news/story/2026-12-31/russian-advance-slows-ukraine-infrastructure-attacks-9afd6d",
-      "reference": [
-        "英国广播公司",
-        "联合早报"
-      ],
-      "section": "world",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "ai-hackers-payment-account-theft-6830f5",
       "title": "工信部警示银企直联端口遭攻击致资金被盗",
       "description": "工业和信息化部网络安全威胁和漏洞信息共享平台（NVDB）12月31日发布风险提示称，近日有攻击者利用暴露在公共互联网的办公、财务和银企直联系统等高危漏洞，以及API接口缺少认证或鉴权薄弱等问题，伪造付款指令，通过银企直联通道转走企业和机构账户资金。",
@@ -3211,25 +3266,6 @@
       ],
       "section": "ai",
       "sourceCount": 25,
-      "sources": []
-    },
-    {
-      "id": "us-airstrike-cuba-civilians-dilemma-4e5981",
-      "title": "美军空袭哈瓦那港区军事设施居民忧再遭袭",
-      "description": "美国军方12月28日空袭古巴首都哈瓦那港区卡萨布兰卡一处军事设施，设施遭到重创；空袭后，古巴部分往返航班取消。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T23:14:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-30",
-      "url": "https://kaopu.news/story/2026-12-30/us-airstrike-cuba-civilians-dilemma-4e5981",
-      "reference": [
-        "联合早报",
-        "澎湃新闻"
-      ],
-      "section": "world",
-      "sourceCount": 2,
       "sources": []
     },
     {
@@ -3413,24 +3449,6 @@
       ],
       "section": "china",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "china-defense-responds-bangladesh-j10ce-deal-c85201",
-      "title": "孟加拉国签署采购20架歼-10CE战机协议",
-      "description": "孟加拉国已签署从中国采购歼-10CE多用途战机的协议，采购方案涉及20架飞机。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T13:37:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-31",
-      "url": "https://kaopu.news/story/2026-12-31/china-defense-responds-bangladesh-j10ce-deal-c85201",
-      "reference": [
-        "澎湃新闻"
-      ],
-      "section": "china",
-      "sourceCount": 2,
       "sources": []
     },
     {
