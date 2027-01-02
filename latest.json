@@ -1,19 +1,19 @@
 {
   "details": {
     "date": "2027-01-02",
-    "timestamp": 1798896834,
+    "timestamp": 1798903820,
     "totalPages": 1,
     "total": 267
   },
   "stories": [
     {
       "id": "us-israel-resume-strikes-iran-targets-1270f6",
-      "title": "美以对伊朗发动大规模打击伊方随即反击",
-      "description": "美国和以色列于伊朗当地时间1月2日凌晨对伊朗发动新一轮大规模军事打击，伊朗随即展开反击，冲突波及中东多地。",
+      "title": "美国和以色列重启对伊朗大规模军事打击",
+      "description": "美国和以色列1月2日凌晨重启对伊朗的大规模军事打击，伊朗随后宣布对美以目标展开反击。",
       "context": "",
       "keyFacts": [],
       "timeline": [],
-      "updatedAt": "2027-01-02T13:11:00+00:00",
+      "updatedAt": "2027-01-02T14:21:00+00:00",
       "occurredAt": "",
       "publishedAt": "2027-01-01",
       "url": "https://kaopu.news/story/2027-01-01/us-israel-resume-strikes-iran-targets-1270f6",
@@ -24,7 +24,103 @@
         "法广"
       ],
       "section": "world",
-      "sourceCount": 140,
+      "sourceCount": 147,
+      "sources": []
+    },
+    {
+      "id": "iqiyi-ai-gala-draws-viewer-debate-c962bd",
+      "title": "爱奇艺跨年晚会全员AI形象引发观感争议",
+      "description": "爱奇艺制作的《纳逗Pro 2026-2027爱奇艺跨年晚会》于2026年12月31日在安徽卫视播出，并在爱奇艺同步上线。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T14:18:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-02",
+      "url": "https://kaopu.news/story/2027-01-02/iqiyi-ai-gala-draws-viewer-debate-c962bd",
+      "reference": [
+        "澎湃新闻",
+        "中央通訊社",
+        "联合早报"
+      ],
+      "section": "ai",
+      "sourceCount": 4,
+      "sources": []
+    },
+    {
+      "id": "pge-cuts-residential-electricity-gas-rates-e8c536",
+      "title": "PG&E下调住宅电力和天然气费率",
+      "description": "太平洋煤电公司（PG&E）自2027年1月1日起下调住宅电价0.6%、天然气费率2%。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T14:00:56+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-02",
+      "url": "https://kaopu.news/story/2027-01-02/pge-cuts-residential-electricity-gas-rates-e8c536",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "life",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "southern-california-storms-may-disrupt-pasadena-rose-parade-363fa5",
+      "title": "强冬季风暴袭击加州南部造成洪灾",
+      "description": "强烈冬季风暴席卷加州，南加州在1月1日遭遇暴雨、洪水、强风和龙卷风，部分地区面临严重山洪与泥石流威胁。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T14:00:55+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-27",
+      "url": "https://kaopu.news/story/2026-12-27/southern-california-storms-may-disrupt-pasadena-rose-parade-363fa5",
+      "reference": [
+        "世界日报",
+        "星岛日报美国版",
+        "联合早报",
+        "公视"
+      ],
+      "section": "us",
+      "sourceCount": 19,
+      "sources": []
+    },
+    {
+      "id": "northern-california-storms-raise-river-flood-risk-71642c",
+      "title": "北加州风暴与暖湿大气河推高河流洪水风险",
+      "description": "北加州将迎来多股风暴和较暖的大气河，持续降雨及积雪融化会增加主要河流的洪水风险。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T14:00:54+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-02",
+      "url": "https://kaopu.news/story/2027-01-02/northern-california-storms-raise-river-flood-risk-71642c",
+      "reference": [
+        "星岛日报美国版"
+      ],
+      "section": "us",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
+      "id": "san-mateo-prosecutors-weigh-train-attack-charges-db5237",
+      "title": "加州火车女子被指辱骂踢打华男后遭解雇",
+      "description": "28岁的华裔男子奥利弗·邵称，2026年12月10日，他乘坐加州火车（Caltrain）从山景城返回旧金山时，遭塔希莉娅·瑟曼斯辱骂、威胁并踢打。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T14:00:51+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-01",
+      "url": "https://kaopu.news/story/2027-01-01/san-mateo-prosecutors-weigh-train-attack-charges-db5237",
+      "reference": [
+        "星岛日报美国版",
+        "世界日报"
+      ],
+      "section": "us",
+      "sourceCount": 3,
       "sources": []
     },
     {
@@ -86,6 +182,24 @@
       ],
       "section": "us",
       "sourceCount": 345,
+      "sources": []
+    },
+    {
+      "id": "germany-new-year-fireworks-deaths-ban-debate-08dd93",
+      "title": "德国跨年夜烟花事故致死再引禁放争议",
+      "description": "德国多地跨年夜发生烟花爆竹伤亡事故，至少两人死亡、多人受伤，警察和救援人员也遭到袭击。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T13:04:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-02",
+      "url": "https://kaopu.news/story/2027-01-02/germany-new-year-fireworks-deaths-ban-debate-08dd93",
+      "reference": [
+        "德国之声"
+      ],
+      "section": "world",
+      "sourceCount": 1,
       "sources": []
     },
     {
@@ -258,27 +372,6 @@
       ],
       "section": "asia",
       "sourceCount": 2,
-      "sources": []
-    },
-    {
-      "id": "southern-california-storms-may-disrupt-pasadena-rose-parade-363fa5",
-      "title": "加州冬季风暴迫使玫瑰花车游行改期",
-      "description": "强烈冬季风暴于1月1日在加州达到高峰，暴雨、强风和雷电导致南加州多地积水、洪水、泥石流风险及交通中断。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2027-01-02T11:20:19+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-27",
-      "url": "https://kaopu.news/story/2026-12-27/southern-california-storms-may-disrupt-pasadena-rose-parade-363fa5",
-      "reference": [
-        "世界日报",
-        "星岛日报美国版",
-        "联合早报",
-        "公视"
-      ],
-      "section": "us",
-      "sourceCount": 18,
       "sources": []
     },
     {
@@ -1602,26 +1695,6 @@
       "sources": []
     },
     {
-      "id": "iqiyi-ai-gala-draws-viewer-debate-c962bd",
-      "title": "爱奇艺AI跨年晚会播出后引发观众讨论",
-      "description": "爱奇艺制作的《纳逗Pro 2026-2027爱奇艺跨年晚会》于2026年12月31日在安徽卫视播出，并在爱奇艺同步上线。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2027-01-02T00:56:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2027-01-02",
-      "url": "https://kaopu.news/story/2027-01-02/iqiyi-ai-gala-draws-viewer-debate-c962bd",
-      "reference": [
-        "澎湃新闻",
-        "中央通訊社",
-        "联合早报"
-      ],
-      "section": "ai",
-      "sourceCount": 3,
-      "sources": []
-    },
-    {
       "id": "openai-codex-upload-code-after-optout-78a779",
       "title": "OpenAI承认Codex漏检设置误传本地代码",
       "description": "OpenAI承认，Codex曾在用户关闭数据分析功能后，仍将本地代码改动及其他文件内容发送至公司接口。",
@@ -1875,6 +1948,24 @@
       "sources": []
     },
     {
+      "id": "dalio-ai-new-species-may-surpass-humans-c5fd12",
+      "title": "达利欧称人类造出可能超越自身的AI新物种",
+      "description": "桥水基金创始人雷·达利欧在年终文章中称，人工智能仿佛拥有自己的头脑，人类实际上创造出一种可能比人类更聪明、更强大的“新物种”。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-01T16:00:00+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-02",
+      "url": "https://kaopu.news/story/2027-01-02/dalio-ai-new-species-may-surpass-humans-c5fd12",
+      "reference": [
+        "财富"
+      ],
+      "section": "ai",
+      "sourceCount": 1,
+      "sources": []
+    },
+    {
       "id": "north-academy-alleged-autism-therapy-overbilling-7481cd",
       "title": "华尔街日报指北方学院涉嫌虚报自闭症治疗时数",
       "description": "《世界日报》转述《华尔街日报》的报道指称，佛罗里达州北方学院涉嫌向州医疗补助计划（Medicaid）虚报自闭症治疗时数。",
@@ -2007,25 +2098,6 @@
       "sources": []
     },
     {
-      "id": "san-mateo-prosecutors-weigh-train-attack-charges-db5237",
-      "title": "瑟曼斯被指火车上辱骂威胁华裔乘客检方审查是否起诉",
-      "description": "华裔男子奥利佛·邵称，2026年12月10日下班后从山景城乘坐加州火车返回旧金山住处时，遭塔希莉亚·瑟曼斯以种族歧视言语辱骂、恐吓并踢踹。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2027-01-01T14:41:28+00:00",
-      "occurredAt": "",
-      "publishedAt": "2027-01-01",
-      "url": "https://kaopu.news/story/2027-01-01/san-mateo-prosecutors-weigh-train-attack-charges-db5237",
-      "reference": [
-        "星岛日报美国版",
-        "世界日报"
-      ],
-      "section": "us",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "xi-qishi-article-addresses-party-discipline-bc6f29",
       "title": "习近平在《求是》驳斥反腐过头质疑",
       "description": "中共中央机关刊物《求是》2027年第1期于1月1日刊发习近平署名文章《深入学习贯彻党的二十届五中全会精神》，披露他在2026年10月中共二十届五中全会上的讲话。",
@@ -2059,24 +2131,6 @@
         "澎湃新闻"
       ],
       "section": "business",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "judge-rules-ice-detention-illegal-orders-release-14193e",
-      "title": "联邦法官裁定ICE拘留旧金山大学教授违法并下令释放",
-      "description": "美国联邦地区法院法官丹尼尔·卡拉布雷塔周二深夜裁定，美国移民及海关执法局（ICE）拘留旧金山大学护理学教授安·拉瓦尼违法，并下令立即释放。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2027-01-01T14:00:55+00:00",
-      "occurredAt": "",
-      "publishedAt": "2027-01-01",
-      "url": "https://kaopu.news/story/2027-01-01/judge-rules-ice-detention-illegal-orders-release-14193e",
-      "reference": [
-        "星岛日报美国版"
-      ],
-      "section": "us",
       "sourceCount": 1,
       "sources": []
     },
@@ -2751,24 +2805,6 @@
         "联合早报"
       ],
       "section": "life",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "to-lam-announces-vietnam-apec-priorities-8e56ba",
-      "title": "苏林公布越南2027年APEC三项合作重点",
-      "description": "越共中央总书记兼越南国家主席苏林1月1日发表特别致辞，公布越南主办2027年亚太经合组织（APEC）会议的三项区域经济合作重点，并介绍会议主题“共建自立自强、创新创意和共同繁荣的新纪元”。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2027-01-01T08:58:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2027-01-01",
-      "url": "https://kaopu.news/story/2027-01-01/to-lam-announces-vietnam-apec-priorities-8e56ba",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "world",
       "sourceCount": 1,
       "sources": []
     },
@@ -3739,25 +3775,6 @@
       "sources": []
     },
     {
-      "id": "new-york-mta-ibx-review-targets-2035-315e73",
-      "title": "MTA公布IBX环评草案暂定2035年完工",
-      "description": "纽约大都会运输署（MTA）于12月30日公布皇后区至布鲁克林跨区快线（IBX）环境影响评估草案，将2035年列为暂定完工目标，并评估工程对沿线社区的影响。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T11:00:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-31",
-      "url": "https://kaopu.news/story/2026-12-31/new-york-mta-ibx-review-targets-2035-315e73",
-      "reference": [
-        "世界日报",
-        "星岛日报美国版"
-      ],
-      "section": "life",
-      "sourceCount": 2,
-      "sources": []
-    },
-    {
       "id": "electric-heavy-trucks-gain-market-share-cost-edge-677e42",
       "title": "新能源重卡凭运营成本优势加快渗透",
       "description": "中国新能源重卡市场渗透率快速上升，燃油与电动重卡的运营成本差距正推动车辆替代，传统车企、新势力及自动驾驶企业也在参与竞争。",
@@ -4050,25 +4067,6 @@
       ],
       "section": "business",
       "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "supermicro-investors-allege-nvidia-server-smuggling-2dffb2",
-      "title": "股东诉状指美超微多年走私辉达芯片服务器",
-      "description": "美超微股东于2026年12月22日向旧金山联邦法院提交修正诉状，指控公司人员多年通过贿赂和转运，将搭载辉达先进人工智能芯片的服务器销往中国。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2026-12-31T03:47:42+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-31",
-      "url": "https://kaopu.news/story/2026-12-31/supermicro-investors-allege-nvidia-server-smuggling-2dffb2",
-      "reference": [
-        "世界日报",
-        "中央通訊社"
-      ],
-      "section": "ai",
-      "sourceCount": 2,
       "sources": []
     },
     {
