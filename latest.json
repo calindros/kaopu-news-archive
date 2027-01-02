@@ -1,7 +1,7 @@
 {
   "details": {
     "date": "2027-01-02",
-    "timestamp": 1798878198,
+    "timestamp": 1798882540,
     "totalPages": 1,
     "total": 268
   },
@@ -44,6 +44,46 @@
       ],
       "section": "asia",
       "sourceCount": 5,
+      "sources": []
+    },
+    {
+      "id": "byd-2026-global-sales-growth-hits-six-year-low-e0f9cd",
+      "title": "比亚迪2026年销量仅增0.07%创六年新低",
+      "description": "比亚迪1月1日公布的产销数据显示，2026年全年售出汽车4,605,774辆，仅比上年多3,338辆，销量同比增长0.07%，为六年来最低增幅；路透社和汽车之家均报道了这组数据。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T07:08:45+00:00",
+      "occurredAt": "",
+      "publishedAt": "2027-01-01",
+      "url": "https://kaopu.news/story/2027-01-01/byd-2026-global-sales-growth-hits-six-year-low-e0f9cd",
+      "reference": [
+        "联合早报",
+        "中央通訊社"
+      ],
+      "section": "business",
+      "sourceCount": 2,
+      "sources": []
+    },
+    {
+      "id": "southern-california-storms-may-disrupt-pasadena-rose-parade-363fa5",
+      "title": "南加州风暴令玫瑰节赛事推迟至1月2日",
+      "description": "南加州强风暴带来暴雨、洪水和撤离，玫瑰花车游行与大学美式足球季后赛玫瑰杯均从原定的1月1日改期至1月2日。",
+      "context": "",
+      "keyFacts": [],
+      "timeline": [],
+      "updatedAt": "2027-01-02T07:02:29+00:00",
+      "occurredAt": "",
+      "publishedAt": "2026-12-27",
+      "url": "https://kaopu.news/story/2026-12-27/southern-california-storms-may-disrupt-pasadena-rose-parade-363fa5",
+      "reference": [
+        "世界日报",
+        "星岛日报美国版",
+        "联合早报",
+        "公视"
+      ],
+      "section": "us",
+      "sourceCount": 15,
       "sources": []
     },
     {
@@ -885,27 +925,6 @@
       "sources": []
     },
     {
-      "id": "southern-california-storms-may-disrupt-pasadena-rose-parade-363fa5",
-      "title": "南加州元旦风暴导致玫瑰花车游行延期",
-      "description": "1月1日，强烈风暴袭击南加州，带来暴雨、强风和洪水，部分地区发生龙卷风，多个社区出现停电、救援和撤离行动。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2027-01-02T02:15:09+00:00",
-      "occurredAt": "",
-      "publishedAt": "2026-12-27",
-      "url": "https://kaopu.news/story/2026-12-27/southern-california-storms-may-disrupt-pasadena-rose-parade-363fa5",
-      "reference": [
-        "世界日报",
-        "星岛日报美国版",
-        "联合早报",
-        "公视"
-      ],
-      "section": "us",
-      "sourceCount": 14,
-      "sources": []
-    },
-    {
       "id": "trump-cuba-threat-liberation-claim-9d4d31",
       "title": "《华尔街日报》称美军部署装备准备再袭古巴",
       "description": "《华尔街日报》报道称，美国正在部署进攻性军事装备，以便特朗普下令时可对古巴发动第二轮打击。",
@@ -1742,24 +1761,6 @@
         "公视"
       ],
       "section": "world",
-      "sourceCount": 1,
-      "sources": []
-    },
-    {
-      "id": "byd-2026-global-sales-growth-hits-six-year-low-e0f9cd",
-      "title": "比亚迪2026年全球销量仅增0.07%创六年新低",
-      "description": "比亚迪1月1日公布的产销数据显示，2026年全球销量为460万5774辆，比2025年增加3338辆，增幅仅0.07%，从上年的7.7%放缓至六年来最低。",
-      "context": "",
-      "keyFacts": [],
-      "timeline": [],
-      "updatedAt": "2027-01-01T13:05:00+00:00",
-      "occurredAt": "",
-      "publishedAt": "2027-01-01",
-      "url": "https://kaopu.news/story/2027-01-01/byd-2026-global-sales-growth-hits-six-year-low-e0f9cd",
-      "reference": [
-        "联合早报"
-      ],
-      "section": "business",
       "sourceCount": 1,
       "sources": []
     },
